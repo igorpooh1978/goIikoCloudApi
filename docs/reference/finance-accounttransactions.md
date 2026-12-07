@@ -64,12 +64,14 @@ if err != nil {
 
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| 200 OK | Запрос обработан. Формат результата указан ниже. | [`AccountTransactionsResponse`](models-account.md#accounttransactionsresponse) | [`*AccountTransactionsResponse`](../../api.gen.go#L2386) |
+| [200 OK](#listfinanceaccounttransactionsv1-http-200) | Поля `items`, `startBalance`, `sumTotal` | [`AccountTransactionsResponse`](models-account.md#accounttransactionsresponse) | [`*AccountTransactionsResponse`](../../api.gen.go#L2386) |
 
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
 
-#### Тело успешного ответа HTTP 200
+#### ListFinanceAccountTransactionsV1 HTTP 200
+
+Поля `items`, `startBalance`, `sumTotal`.
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |

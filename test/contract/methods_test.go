@@ -109,14 +109,25 @@ func TestOperationReferenceCoversContract(t *testing.T) {
 		t.Fatal(err)
 	}
 	rowPattern := regexp.MustCompile("\\| `([^\n`]+)` \\| \\[`([A-Za-z0-9]+)`\\]\\(reference/([a-z0-9-]+\\.md)#([a-z0-9]+)\\)")
-	matches := rowPattern.FindAllStringSubmatch(string(index), -1)
+	indexText := string(index)
+	matches := rowPattern.FindAllStringSubmatchIndex(indexText, -1)
 	if len(matches) != len(operations) {
 		t.Fatalf("got %d documented paths, want %d", len(matches), len(operations))
 	}
 	pages := make(map[string]string)
 	statusRow := regexp.MustCompile(`(?m)^\| (\[)?([2-5][0-9]{2})(?: |\])`)
 	for _, match := range matches {
-		route, name, filename, anchor := match[1], match[2], match[3], match[4]
+		route := indexText[match[2]:match[3]]
+		name := indexText[match[4]:match[5]]
+		filename := indexText[match[6]:match[7]]
+		anchor := indexText[match[8]:match[9]]
+		rest, _, _ := strings.Cut(indexText[match[1]:], "\n")
+		columns := strings.Split(rest, "|")
+		if len(columns) != 6 {
+			t.Errorf("%s has no Request, Response, success and error columns", route)
+			continue
+		}
+		requestCell, responseCell, successCell := strings.TrimSpace(columns[1]), strings.TrimSpace(columns[2]), columns[3]
 		operation := operations[route]
 		if name != operation.Connection {
 			t.Errorf("%s documents method %s, want %s", route, name, operation.Connection)
@@ -141,6 +152,16 @@ func TestOperationReferenceCoversContract(t *testing.T) {
 			continue
 		}
 		var statuses []string
+		for _, status := range operation.Responses {
+			if !strings.HasPrefix(status, "2") {
+				continue
+			}
+			link := "[" + status + "](reference/" + filename + "#" + anchor + "-http-" + status + ") — "
+			heading := "#### " + name + " HTTP " + status + "\n"
+			if !strings.Contains(successCell, link) || !strings.Contains(section, heading) {
+				t.Errorf("%s index does not link to the description of HTTP %s", route, status)
+			}
+		}
 		for _, row := range statusRow.FindAllStringSubmatch(section, -1) {
 			statuses = append(statuses, row[2])
 			if row[2][0] != '2' && !strings.Contains(section, "../errors.md#http-"+row[2]+")") {
@@ -155,16 +176,43 @@ func TestOperationReferenceCoversContract(t *testing.T) {
 			t.Errorf("%s has no matching Connection method", name)
 			continue
 		}
-		if method.Type.NumOut() == 2 && name != "RefreshAccessToken" {
-			_, success, found := strings.Cut(section, "#### Тело успешного ответа HTTP ")
+		switch {
+		case name == "RefreshAccessToken":
+			if !strings.Contains(requestCell, "`V2AccessTokenJSONRequestBody`") ||
+				!strings.Contains(responseCell, "`Token`") {
+				t.Error("authentication row must show the wire model and SDK Token")
+			}
+		case method.Type.NumOut() == 1:
+			if responseCell != "Без тела" {
+				t.Errorf("%s documents a response model for a bodyless operation", route)
+			}
+		default:
+			// Reflection resolves type aliases. The signature preserves the
+			// public name callers see, including aliases for JSON objects.
+			_, signature, _ := strings.Cut(section, "\n"+name+"(")
+			signature, _, _ = strings.Cut(signature, "\n")
+			_, responseType, declared := strings.Cut(signature, ") (")
+			responseType, trimmed := strings.CutSuffix(responseType, ", error)")
+			if !declared || !trimmed || !strings.Contains(responseCell, "`"+responseType+"`") {
+				t.Errorf("%s index does not identify its public Go response type", route)
+			}
+			_, success, found := strings.Cut(section, "#### "+name+" HTTP ")
 			if !found {
 				t.Errorf("%s has no success body reference", route)
 			} else {
 				checkReferenceExample(t, route+" response", success, method.Type.Out(0))
 			}
 		}
-		if !strings.Contains(section, "var request iikocloud.") {
+		_, requestType, hasRequest := strings.Cut(section, "var request iikocloud.")
+		if !hasRequest {
+			if name != "RefreshAccessToken" && requestCell != "Без тела" {
+				t.Errorf("%s documents a request model for a bodyless operation", route)
+			}
 			continue
+		}
+		requestType, _, _ = strings.Cut(requestType, "\n")
+		if !strings.Contains(requestCell, "`"+requestType+"`") && !strings.Contains(requestCell, "`*"+requestType+"`") {
+			t.Errorf("%s index does not identify request model %s", route, requestType)
 		}
 		if method.Type.NumIn() < 3 {
 			t.Errorf("%s has no request argument", route)

@@ -76,7 +76,7 @@ if err != nil {
 
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| 201 Created | iiko сообщает о создании объекта. | [`InternalEmployeesEmployeeResponse`](models-internal-employees.md#internal-employees-employeeresponse) | [`*InternalEmployeesEmployeeResponse`](../../api.gen.go#L23865) |
+| [201 Created](#createemployeesemployeev1-http-201) | Объект создан, поля `cardNumber`, `code`, `email` и ещё 16 | [`InternalEmployeesEmployeeResponse`](models-internal-employees.md#internal-employees-employeeresponse) | [`*InternalEmployeesEmployeeResponse`](../../api.gen.go#L23865) |
 | [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [403 Forbidden](../errors.md#http-403) | Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
@@ -90,7 +90,9 @@ if err != nil {
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
 
-#### Тело успешного ответа HTTP 201
+#### CreateEmployeesEmployeeV1 HTTP 201
+
+Объект создан, поля `cardNumber`, `code`, `email` и ещё 16.
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -179,7 +181,7 @@ if err != nil {
 
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| 200 OK | Запрос обработан. Формат результата указан ниже. | [`InternalEmployeesEmployeeFireResponse`](models-internal-employees.md#internal-employees-employeefireresponse) | [`*InternalEmployeesEmployeeFireResponse`](../../api.gen.go#L23838) |
+| [200 OK](#fireemployeesemployeev1-http-200) | Список в `firedIds` | [`InternalEmployeesEmployeeFireResponse`](models-internal-employees.md#internal-employees-employeefireresponse) | [`*InternalEmployeesEmployeeFireResponse`](../../api.gen.go#L23838) |
 | [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [403 Forbidden](../errors.md#http-403) | Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
@@ -191,7 +193,9 @@ if err != nil {
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
 
-#### Тело успешного ответа HTTP 200
+#### FireEmployeesEmployeeV1 HTTP 200
+
+Список в `firedIds`.
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -257,7 +261,7 @@ if err != nil {
 
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| 200 OK | Запрос обработан. Формат результата указан ниже. | [`InternalEmployeesEmployeeResponse`](models-internal-employees.md#internal-employees-employeeresponse) | [`*InternalEmployeesEmployeeResponse`](../../api.gen.go#L23865) |
+| [200 OK](#getemployeesemployeev1-http-200) | Поля `cardNumber`, `code`, `email` и ещё 16 | [`InternalEmployeesEmployeeResponse`](models-internal-employees.md#internal-employees-employeeresponse) | [`*InternalEmployeesEmployeeResponse`](../../api.gen.go#L23865) |
 | [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [403 Forbidden](../errors.md#http-403) | Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
@@ -269,7 +273,9 @@ if err != nil {
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
 
-#### Тело успешного ответа HTTP 200
+#### GetEmployeesEmployeeV1 HTTP 200
+
+Поля `cardNumber`, `code`, `email` и ещё 16.
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -362,7 +368,7 @@ if err != nil {
 
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| 200 OK | Запрос обработан. Формат результата указан ниже. | [`InternalEmployeesSwaggerEmployeeListResponse`](models-internal-employees.md#internal-employees-swaggeremployeelistresponse) | [`*InternalEmployeesSwaggerEmployeeListResponse`](../../api.gen.go#L23994) |
+| [200 OK](#listemployeesemployeesv1-http-200) | Список в `items` | [`InternalEmployeesSwaggerEmployeeListResponse`](models-internal-employees.md#internal-employees-swaggeremployeelistresponse) | [`*InternalEmployeesSwaggerEmployeeListResponse`](../../api.gen.go#L23994) |
 | [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [403 Forbidden](../errors.md#http-403) | Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
@@ -373,7 +379,9 @@ if err != nil {
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
 
-#### Тело успешного ответа HTTP 200
+#### ListEmployeesEmployeesV1 HTTP 200
+
+Список в `items`.
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -451,7 +459,7 @@ if err != nil {
 
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| 200 OK | Запрос обработан. Формат результата указан ниже. | [`InternalEmployeesEmployeeRestoreResponse`](models-internal-employees.md#internal-employees-employeerestoreresponse) | [`*InternalEmployeesEmployeeRestoreResponse`](../../api.gen.go#L23931) |
+| [200 OK](#restoreemployeesemployeev1-http-200) | Список в `restoredIds` | [`InternalEmployeesEmployeeRestoreResponse`](models-internal-employees.md#internal-employees-employeerestoreresponse) | [`*InternalEmployeesEmployeeRestoreResponse`](../../api.gen.go#L23931) |
 | [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [403 Forbidden](../errors.md#http-403) | Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
@@ -463,7 +471,9 @@ if err != nil {
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
 
-#### Тело успешного ответа HTTP 200
+#### RestoreEmployeesEmployeeV1 HTTP 200
+
+Список в `restoredIds`.
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -546,7 +556,7 @@ if err != nil {
 
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| 200 OK | Запрос обработан. Формат результата указан ниже. | [`InternalEmployeesEmployeeResponse`](models-internal-employees.md#internal-employees-employeeresponse) | [`*InternalEmployeesEmployeeResponse`](../../api.gen.go#L23865) |
+| [200 OK](#updateemployeesemployeev1-http-200) | Поля `cardNumber`, `code`, `email` и ещё 16 | [`InternalEmployeesEmployeeResponse`](models-internal-employees.md#internal-employees-employeeresponse) | [`*InternalEmployeesEmployeeResponse`](../../api.gen.go#L23865) |
 | [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [403 Forbidden](../errors.md#http-403) | Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
@@ -560,7 +570,9 @@ if err != nil {
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
 
-#### Тело успешного ответа HTTP 200
+#### UpdateEmployeesEmployeeV1 HTTP 200
+
+Поля `cardNumber`, `code`, `email` и ещё 16.
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |

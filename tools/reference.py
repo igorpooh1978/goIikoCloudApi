@@ -325,10 +325,10 @@ def field_table(schema, schemas, positions, schema_names, model_links, operation
     return [*lines, ""]
 
 
-def type_link(name, positions):
+def type_link(name, positions, prefix="../../"):
     stripped = name.lstrip("*")
     line = positions.get(stripped)
-    return f"[`{name}`](../../api.gen.go#L{line})" if line else inline_code(name)
+    return f"[`{name}`]({prefix}api.gen.go#L{line})" if line else inline_code(name)
 
 
 PURPOSES = {
@@ -539,7 +539,11 @@ def operation_doc(op, schemas, positions, schema_names, model_links, operation_l
         else:
             label = status_link(label, status)
             result = error_result(op)
-        condition = response_condition(op.route, status, response.get("description", ""))
+        if status in op.successes:
+            label = f"[{label}](#{success_anchor(op, status)})"
+            condition = success_summary(op, status, schema, schemas)
+        else:
+            condition = response_condition(op.route, status, response.get("description", ""))
         sample_type = wire_type(schema, positions, schema_names, model_links) if schema else "Без JSON-модели"
         lines.append(f"| {label} | {condition} | {sample_type} | {result} |")
     lines.extend([
@@ -554,15 +558,104 @@ def operation_doc(op, schemas, positions, schema_names, model_links, operation_l
         lines.extend([f"Итог бизнес-операции проверяйте через [{name}]({link}).", ""])
     for status in op.successes:
         schema = source_type(response_codes[status])
+        heading = success_heading(op, status)
+        lines.extend([f"#### {heading}", "", success_summary(op, status, schema, schemas) + ".", ""])
         if not schema:
-            lines.extend([f"HTTP {status} приходит без документированного JSON-тела.", ""])
             continue
-        lines.extend([f"#### Тело успешного ответа HTTP {status}", ""])
         lines.extend(field_table(schema, schemas, positions, schema_names, model_links, operation_links, op.route))
         example = model_example(schema, schemas, preview_depth=2)
         lines.extend(["Пример структуры JSON. Значения демонстрационные.", "",
                       "```json", json.dumps(example, indent=2, ensure_ascii=False), "```", ""])
     return lines
+
+
+SUCCESS_SUMMARIES = {
+    "POST /api/1/cities": "Список городов в `cities`",
+    "POST /api/1/regions": "Список районов в `regions`",
+    "POST /api/1/streets/by_city": "Улицы выбранного города в `streets`",
+    "POST /api/1/streets/by_id": "Найденные по идентификаторам улицы в `streets`",
+    "POST /api/1/commands/status": "Состояние команды в `state`",
+    "POST /api/1/deliveries/update_tracking_link": "Ссылка отслеживания обновлена, тело отсутствует",
+    "POST /api/2/menu": "Внешние меню `externalMenus` и ценовые категории `priceCategories`",
+    "POST /api/v2/access_token": "Новый токен `token` и идентификатор `correlationId`",
+}
+RESPONSE_METADATA = {"correlationId", "limit", "offset", "totalCount", "revision"}
+
+
+def success_heading(op, status):
+    return f"{op.name} HTTP {status}"
+
+
+def success_anchor(op, status):
+    return success_heading(op, status).lower().replace(" ", "-")
+
+
+def success_summary(op, status, schema, schemas):
+    if op.route in SUCCESS_SUMMARIES:
+        return SUCCESS_SUMMARIES[op.route]
+    if op.route in ASYNC_CREATES:
+        return "Команда принята, итог проверяется по `correlationId`"
+    if not schema:
+        return "Операция выполнена, тело отсутствует"
+    _, properties = schema_properties(schema, schemas)
+    fields = sorted(properties.keys() - RESPONSE_METADATA) or sorted(properties)
+    if fields:
+        names = ", ".join(map(inline_code, fields[:3]))
+        if len(fields) > 3:
+            names += f" и ещё {len(fields) - 3}"
+        if len(fields) == 1 and properties[fields[0]].get("type") == "array":
+            return f"Список в `{fields[0]}`"
+        return f"Объект создан, поля {names}" if status == "201" else f"Поля {names}"
+    model = schema.get("$ref", "").split("/")[-1]
+    definition = schemas.get(model, schema)
+    if definition.get("type") == "array":
+        name = op.success_fields.get(status, "").removeprefix("*[]")
+        return f"Массив элементов `{name}`" if name else "Массив JSON"
+    variants = definition.get("oneOf", []) or definition.get("anyOf", [])
+    if variants:
+        return "Формат JSON зависит от варианта ответа"
+    if definition.get("type") == "object" and not definition.get("additionalProperties"):
+        return "JSON-объект без объявленных полей"
+    return "JSON по схеме в колонке Response"
+
+
+def index_model(name, schema, positions, model_links):
+    model = schema.get("$ref", "").split("/")[-1]
+    if not model and schema.get("type") == "array":
+        model = schema.get("items", {}).get("$ref", "").split("/")[-1]
+    if name and model in model_links:
+        return f"[`{name}`](reference/{model_links[model]})"
+    if name:
+        return type_link(name, positions, prefix="../")
+    return "JSON"
+
+
+def index_bodies(op, link, schemas, positions, model_links):
+    request = source_type(op.spec.get("requestBody", {}))
+    if op.name == "RefreshAccessToken":
+        body = index_model(op.raw + "JSONRequestBody", request, positions, model_links)
+        request_cell = f"{body} из `Config`"
+    elif op.request_type:
+        request_cell = index_model(op.request_type, request, positions, model_links)
+    else:
+        request_cell = "Без тела"
+
+    responses, successes = [], []
+    for status in op.successes:
+        schema = source_type(op.spec["responses"][status])
+        name = op.success_fields.get(status, "")
+        if len(op.successes) == 1 and op.name != "RefreshAccessToken":
+            name = op.response_type
+        response_cell = index_model(name, schema, positions, model_links) if schema else "Без тела"
+        if op.name == "RefreshAccessToken":
+            response_cell += f" · SDK [`Token`]({link})"
+        responses.append(response_cell)
+        page = link.split("#", 1)[0]
+        successes.append(f"[{status}]({page}#{success_anchor(op, status)}) — {success_summary(op, status, schema, schemas)}")
+    if len(op.successes) > 1:
+        responses = [f"{status} — {body}" for status, body in zip(op.successes, responses)]
+    return request_cell, "<br>".join(responses), "<br>".join(successes)
+
 
 
 def error_result(op):
@@ -637,8 +730,8 @@ def generate_reference(operations, spec, state, wire_code):
         f'Операций: {len(operations)}. Схем: {len(state["schemas"])}. '
         f'Типов событий вебхуков: {len(state["webhooks"])}.',
         "",
-        "Вызывайте методы на результате `Connect`. Ссылка в каждой строке ведёт к сигнатуре, "
-        "полям запроса, примерам и всем документированным ответам.",
+        "Вызывайте методы на результате `Connect`. `Request` и `Response` показывают модели тела запроса "
+        "и успешного ответа. Ссылка на статус открывает описание результата и пример JSON, если тело предусмотрено.",
         "",
         "[Вложенные модели](reference/models.md) · [Как обработать ошибку](errors.md)",
         "",
@@ -655,16 +748,16 @@ def generate_reference(operations, spec, state, wire_code):
         filename = slug + ".md"
         if filename in entries:
             raise ValueError(f"duplicate documentation filename for tag {tag}")
-        index.extend([f"## {tag}", "", "| HTTP | Метод Connection | Успех | Ошибки по OpenAPI |",
-                      "| --- | --- | --- | --- |"])
+        index.extend([f"## {tag}", "", "| HTTP | Метод Connection | Request | Response | Успех | Ошибки по OpenAPI |",
+                      "| --- | --- | --- | --- | --- | --- |"])
         page = [GENERATED_MARKER, "", f"# {tag}", "", "[Все операции](../operations.md)", ""]
         for op in rows:
             link = f"reference/{filename}#{op.name.lower()}"
-            code = ", ".join(op.successes)
+            request, response, success = index_bodies(op, link, schemas, positions, model_links)
             status = " · deprecated" if op.deprecated else ""
             errors = ", ".join(status_link(code, code, prefix="") for code in sorted(op.spec["responses"])
                                if code not in op.successes)
-            index.append(f"| `{op.route}` | [`{op.name}`]({link}){status} | {code} | {errors or '—'} |")
+            index.append(f"| `{op.route}` | [`{op.name}`]({link}){status} | {request} | {response} | {success} | {errors or '—'} |")
             page.extend(operation_doc(op, schemas, positions, schema_names, model_links, operation_links))
         index.append("")
         entries[filename] = "\n".join(page)

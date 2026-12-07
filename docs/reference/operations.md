@@ -60,7 +60,7 @@ if err != nil {
 
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| 200 OK | Получено состояние команды. В JSON возможен итог Error. | [`IikoTransportPublicApiContractsCommandsGetCommandStatusResponse`](models-commands.md#iikotransport-publicapi-contracts-commands-getcommandstatusresponse) | [`*IikoTransportPublicApiContractsCommandsGetCommandStatusResponse`](../../api.gen.go#L16097) |
+| [200 OK](#getcommandstatusv1-http-200) | Состояние команды в `state` | [`IikoTransportPublicApiContractsCommandsGetCommandStatusResponse`](models-commands.md#iikotransport-publicapi-contracts-commands-getcommandstatusresponse) | [`*IikoTransportPublicApiContractsCommandsGetCommandStatusResponse`](../../api.gen.go#L16097) |
 | [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [408 Request Timeout](../errors.md#http-408) | Истекло время, отведённое на обработку запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
@@ -70,7 +70,9 @@ if err != nil {
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
 
-#### Тело успешного ответа HTTP 200
+#### GetCommandStatusV1 HTTP 200
+
+Состояние команды в `state`.
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |

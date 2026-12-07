@@ -64,7 +64,7 @@ if err != nil {
 
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| 200 OK | Запрос обработан. Формат результата указан ниже. | [`IndependentPriceListSaveResponse`](models-independent.md#independentpricelistsaveresponse) | [`*IndependentPriceListSaveResponse`](../../api.gen.go#L7167) |
+| [200 OK](#createinventoryindependentpricelistv1-http-200) | Поля `messages`, `priceListId` | [`IndependentPriceListSaveResponse`](models-independent.md#independentpricelistsaveresponse) | [`*IndependentPriceListSaveResponse`](../../api.gen.go#L7167) |
 | [400 Bad Request](../errors.md#http-400) | iiko отклонила входные данные или содержимое прайс-листа. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [403 Forbidden](../errors.md#http-403) | Переданная организация недоступна с текущим API-ключом. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
@@ -77,7 +77,9 @@ if err != nil {
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
 
-#### Тело успешного ответа HTTP 200
+#### CreateInventoryIndependentPriceListV1 HTTP 200
+
+Поля `messages`, `priceListId`.
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -145,7 +147,7 @@ if err != nil {
 
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| 200 OK | Запрос обработан. Формат результата указан ниже. | [`IndependentPriceListDeleteResponse`](models-independent.md#independentpricelistdeleteresponse) | [`*IndependentPriceListDeleteResponse`](../../api.gen.go#L7086) |
+| [200 OK](#deleteinventoryindependentpricelistv1-http-200) | Поля `priceListId` | [`IndependentPriceListDeleteResponse`](models-independent.md#independentpricelistdeleteresponse) | [`*IndependentPriceListDeleteResponse`](../../api.gen.go#L7086) |
 | [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [403 Forbidden](../errors.md#http-403) | Переданная организация недоступна с текущим API-ключом. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
@@ -159,7 +161,9 @@ if err != nil {
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
 
-#### Тело успешного ответа HTTP 200
+#### DeleteInventoryIndependentPriceListV1 HTTP 200
+
+Поля `priceListId`.
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -228,7 +232,7 @@ if err != nil {
 
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| 200 OK | Запрос обработан. Формат результата указан ниже. | [`IndependentPriceListListResponse`](models-independent.md#independentpricelistlistresponse) | [`*IndependentPriceListListResponse`](../../api.gen.go#L7137) |
+| [200 OK](#listinventoryindependentpricelistsv1-http-200) | Поля `date`, `dateFrom`, `dateTo` и ещё 2 | [`IndependentPriceListListResponse`](models-independent.md#independentpricelistlistresponse) | [`*IndependentPriceListListResponse`](../../api.gen.go#L7137) |
 | [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [403 Forbidden](../errors.md#http-403) | Переданная организация недоступна с текущим API-ключом. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
@@ -241,7 +245,9 @@ if err != nil {
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
 
-#### Тело успешного ответа HTTP 200
+#### ListInventoryIndependentPriceListsV1 HTTP 200
+
+Поля `date`, `dateFrom`, `dateTo` и ещё 2.
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -329,7 +335,7 @@ if err != nil {
 
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| 200 OK | Запрос обработан. Формат результата указан ниже. | [`IndependentPriceListSaveResponse`](models-independent.md#independentpricelistsaveresponse) | [`*IndependentPriceListSaveResponse`](../../api.gen.go#L7167) |
+| [200 OK](#updateinventoryindependentpricelistv1-http-200) | Поля `messages`, `priceListId` | [`IndependentPriceListSaveResponse`](models-independent.md#independentpricelistsaveresponse) | [`*IndependentPriceListSaveResponse`](../../api.gen.go#L7167) |
 | [400 Bad Request](../errors.md#http-400) | iiko отклонила входные данные или содержимое прайс-листа. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [403 Forbidden](../errors.md#http-403) | Переданная организация недоступна с текущим API-ключом. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
@@ -343,7 +349,9 @@ if err != nil {
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
 
-#### Тело успешного ответа HTTP 200
+#### UpdateInventoryIndependentPriceListV1 HTTP 200
+
+Поля `messages`, `priceListId`.
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |

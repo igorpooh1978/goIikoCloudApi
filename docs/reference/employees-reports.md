@@ -65,7 +65,7 @@ if err != nil {
 
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| 200 OK | Запрос обработан. Формат результата указан ниже. | [`InternalReportsPersonalReportResponse`](models-internal-reports.md#internal-reports-personalreportresponse) | [`*InternalReportsPersonalReportResponse`](../../api.gen.go#L25002) |
+| [200 OK](#getemployeesreportspersonalv1-http-200) | Поля `dateFrom`, `dateTo`, `employeeId` и ещё 3 | [`InternalReportsPersonalReportResponse`](models-internal-reports.md#internal-reports-personalreportresponse) | [`*InternalReportsPersonalReportResponse`](../../api.gen.go#L25002) |
 | [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [403 Forbidden](../errors.md#http-403) | Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
@@ -77,7 +77,9 @@ if err != nil {
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
 
-#### Тело успешного ответа HTTP 200
+#### GetEmployeesReportsPersonalV1 HTTP 200
+
+Поля `dateFrom`, `dateTo`, `employeeId` и ещё 3.
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -152,7 +154,7 @@ if err != nil {
 
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| 200 OK | Запрос обработан. Формат результата указан ниже. | [`InternalReportsTransactionTotalsResponse`](models-internal-reports.md#internal-reports-transactiontotalsresponse) | [`*InternalReportsTransactionTotalsResponse`](../../api.gen.go#L25122) |
+| [200 OK](#getemployeesreportstransactiontotalsv1-http-200) | Поля `accrualsSum`, `advancesSum`, `closingBalance` и ещё 8 | [`InternalReportsTransactionTotalsResponse`](models-internal-reports.md#internal-reports-transactiontotalsresponse) | [`*InternalReportsTransactionTotalsResponse`](../../api.gen.go#L25122) |
 | [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [403 Forbidden](../errors.md#http-403) | Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
@@ -164,7 +166,9 @@ if err != nil {
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
 
-#### Тело успешного ответа HTTP 200
+#### GetEmployeesReportsTransactionTotalsV1 HTTP 200
+
+Поля `accrualsSum`, `advancesSum`, `closingBalance` и ещё 8.
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
