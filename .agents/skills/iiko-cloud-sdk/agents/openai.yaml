@@ -1,0 +1,4 @@
+interface:
+  display_name: "iikoCloud Go SDK"
+  short_description: "Find, call, and verify iikoCloud HTTP methods"
+  default_prompt: "Use $iiko-cloud-sdk to locate the documented Go method and show its required and optional parameters."
