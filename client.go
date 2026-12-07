@@ -21,6 +21,10 @@ const (
 	// DefaultBaseURL is the iikoCloud API origin used when Config.BaseURL is empty.
 	DefaultBaseURL = "https://api-ru.iiko.services"
 
+	// DefaultTimeoutSeconds is the default Timeout header for Connection methods
+	// whose iikoCloud operation accepts that header.
+	DefaultTimeoutSeconds = 15
+
 	tokenPath       = "/api/v2/access_token"
 	tokenLifetime   = time.Hour
 	refreshLeadTime = 5 * time.Minute
@@ -144,7 +148,7 @@ func Connect(ctx context.Context, cfg Config) (*Connection, error) {
 		}
 		auth.token = &token
 	}
-	if _, err := auth.currentToken(ctx, nil); err != nil {
+	if _, err := auth.currentToken(ctx, nil, nil); err != nil {
 		return nil, err
 	}
 	client, err := NewClientWithResponses(origin.String(), WithHTTPClient(auth))
@@ -157,14 +161,39 @@ func Connect(ctx context.Context, cfg Config) (*Connection, error) {
 // AccessToken returns a copy of the active credential, refreshing it if needed.
 // Most callers use Connection methods, which attach the token automatically.
 func (c *Connection) AccessToken(ctx context.Context) (Token, error) {
-	token, err := c.auth.currentToken(ctx, nil)
+	token, err := c.auth.currentToken(ctx, nil, nil)
 	if err != nil {
 		return Token{}, err
 	}
 	return *token, nil
 }
 
-func (s *session) currentToken(ctx context.Context, rejected *Token) (*Token, error) {
+// RefreshAccessToken uses POST /api/v2/access_token to refresh the token with
+// this connection's credentials or joins a refresh already in flight.
+// A nil timeoutSeconds uses the default server timeout of 15 seconds.
+func (c *Connection) RefreshAccessToken(ctx context.Context, timeoutSeconds *int) (Token, error) {
+	seconds, err := requestTimeout(timeoutSeconds)
+	if err != nil {
+		return Token{}, err
+	}
+	token, err := c.auth.currentToken(ctx, nil, &seconds)
+	if err != nil {
+		return Token{}, err
+	}
+	return *token, nil
+}
+
+func requestTimeout(seconds *int) (int, error) {
+	if seconds == nil {
+		return DefaultTimeoutSeconds, nil
+	}
+	if *seconds <= 0 {
+		return 0, fmt.Errorf("iikocloud: timeout must be positive, got %d", *seconds)
+	}
+	return *seconds, nil
+}
+
+func (s *session) currentToken(ctx context.Context, rejected *Token, refreshTimeout *int) (*Token, error) {
 	if err := ctx.Err(); err != nil {
 		return nil, err
 	}
@@ -172,7 +201,7 @@ func (s *session) currentToken(ctx context.Context, rejected *Token) (*Token, er
 	if rejected != nil && s.token == rejected {
 		s.token = nil
 	}
-	if s.token != nil && strings.TrimSpace(s.token.Value) != "" && time.Until(s.token.ExpiresAt) > refreshLeadTime {
+	if refreshTimeout == nil && s.token != nil && strings.TrimSpace(s.token.Value) != "" && time.Until(s.token.ExpiresAt) > refreshLeadTime {
 		token := s.token
 		s.mu.Unlock()
 		return token, nil
@@ -190,7 +219,7 @@ func (s *session) currentToken(ctx context.Context, rejected *Token) (*Token, er
 	s.refreshing = refresh
 	s.mu.Unlock()
 
-	token, err := s.exchange(ctx)
+	token, err := s.exchange(ctx, refreshTimeout)
 
 	s.mu.Lock()
 	if err == nil {
@@ -203,8 +232,9 @@ func (s *session) currentToken(ctx context.Context, rejected *Token) (*Token, er
 	return token, err
 }
 
-func (s *session) exchange(ctx context.Context) (*Token, error) {
-	req, err := NewV2AccessTokenRequest(s.origin.String(), nil, s.login)
+func (s *session) exchange(ctx context.Context, timeoutSeconds *int) (*Token, error) {
+	params := &V2AccessTokenParams{Timeout: timeoutSeconds}
+	req, err := NewV2AccessTokenRequest(s.origin.String(), params, s.login)
 	if err != nil {
 		return nil, fmt.Errorf("iikocloud: build token request: %w", err)
 	}
@@ -240,7 +270,7 @@ func (s *session) Do(req *http.Request) (*http.Response, error) {
 	}
 
 	ctx := req.Context()
-	token, err := s.currentToken(ctx, nil)
+	token, err := s.currentToken(ctx, nil, nil)
 	if err != nil {
 		closeUnsentBody(req)
 		return nil, err
@@ -258,7 +288,7 @@ func (s *session) Do(req *http.Request) (*http.Response, error) {
 		s.invalidate(token)
 		return nil, err
 	}
-	fresh, err := s.currentToken(ctx, token)
+	fresh, err := s.currentToken(ctx, token, nil)
 	if err != nil {
 		return nil, err
 	}

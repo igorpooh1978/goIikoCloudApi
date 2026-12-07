@@ -1,7 +1,12 @@
 # Работа с goIikoCloudApi
 
-- Начинайте с [README](README.md) и [индекса HTTP-операций](docs/operations.md). Для задачи по API загрузите [навык iiko-cloud-sdk](.agents/skills/iiko-cloud-sdk/SKILL.md).
+- Начинайте с [README](README.md) и [индекса HTTP-операций](docs/operations.md). По каждой ссылке есть сигнатура метода `Connection`, параметры, вызов и ответы. Для задачи по API загрузите [навык iiko-cloud-sdk](.agents/skills/iiko-cloud-sdk/SKILL.md).
 - Сверяйте HTTP-метод, путь, параметры и коды ответа по [официальной OpenAPI](https://api-ru.iiko.services/api-docs/docs). Используйте нужную версию метода и пометки deprecated из индекса.
 - В прикладном коде используйте `Connect` и один `Connection` на клиентский API-ключ. Поведение токенов, хранилища и ошибок описано в [документации подключения](docs/client.md).
-- Меняйте `api.gen.go` через `python tools/openapi.py generate`. Одновременно обновляйте справочник и отпечатки. Порядок проверок описан в [документации сопровождения](docs/maintenance.md).
+- Меняйте `api.gen.go`, `methods.gen.go` и `docs/reference/` через `python tools/openapi.py generate`. Одновременно обновляйте справочник и отпечатки. Порядок проверок описан в [документации сопровождения](docs/maintenance.md).
 - Для проверки HTTP используйте локальный TLS-сервер из `test/contract`. Перед изменениями на действующей организации согласуйте организацию и конкретные операции. Храните реальные учётные данные вне репозитория.
+
+## GitHub Issues и PR
+
+- Ведите задачи SDK через [GitHub Issues](https://github.com/igorpooh1978/goIikoCloudApi/issues). Перед началом укажите владельца, рабочую ветку и SHA актуальной `main`. Для планов используйте метку `status:planned`, для исполнения и проверки — `status:active`.
+- Связывайте PR с Issue. После успешных обязательных проверок сливайте PR в `main` с учётом правил защиты ветки. Проверьте слияние и закрытие Issue, затем снимите `status:active`. Если задачу исключили из плана, закройте её с причиной `not planned`.

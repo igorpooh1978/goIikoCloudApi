@@ -2,7 +2,6 @@ package iikocloud
 
 import (
 	"context"
-	"fmt"
 
 	"github.com/google/uuid"
 )
@@ -22,13 +21,10 @@ type OrganizationsSettingsRequest = V1OrganizationsSettingsJSONRequestBody
 // OrganizationsSettingsResponse contains settings for the selected organizations.
 type OrganizationsSettingsResponse = IikoTransportPublicApiContractsOrganizationsOrganizationsSettingsResponse
 
-// DefaultTimeoutSeconds is the server-side Timeout used by the organization methods.
-const DefaultTimeoutSeconds = 15
-
 // GetOrganizations calls POST /api/1/organizations. A nil request sends {}.
 // A nil timeoutSeconds uses 15 seconds. The Connection supplies Authorization.
 func (c *Connection) GetOrganizations(ctx context.Context, request *OrganizationsRequest, timeoutSeconds *int) (*OrganizationsResponse, error) {
-	seconds, err := organizationTimeout(timeoutSeconds)
+	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
 	}
@@ -50,7 +46,7 @@ func (c *Connection) GetOrganizations(ctx context.Context, request *Organization
 // request sends {}. Pass OrganizationIds to select the organizations by ID.
 // A nil timeoutSeconds uses 15 seconds. The Connection supplies Authorization.
 func (c *Connection) GetOrganizationsSettings(ctx context.Context, request *OrganizationsSettingsRequest, timeoutSeconds *int) (*OrganizationsSettingsResponse, error) {
-	seconds, err := organizationTimeout(timeoutSeconds)
+	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
 	}
@@ -66,14 +62,4 @@ func (c *Connection) GetOrganizationsSettings(ctx context.Context, request *Orga
 		return nil, responseError("POST /api/1/organizations/settings", resp.StatusCode())
 	}
 	return resp.JSON200, nil
-}
-
-func organizationTimeout(seconds *int) (int, error) {
-	if seconds == nil {
-		return DefaultTimeoutSeconds, nil
-	}
-	if *seconds <= 0 {
-		return 0, fmt.Errorf("iikocloud: Timeout must be positive, got %d", *seconds)
-	}
-	return *seconds, nil
 }

@@ -283,7 +283,7 @@ func TestNomenclatureProductList(t *testing.T) {
 			if err := json.NewDecoder(r.Body).Decode(&body); err != nil || len(body) != 1 || body["limit"] != 100 {
 				t.Errorf("unexpected list request: %v, %v", body, err)
 			}
-			sendJSON(w, http.StatusOK, `{"items":[{"uzFiscalCode":"01234567890123456//00001"}]}`)
+			sendJSON(w, http.StatusOK, `{"items":[{"code":"sample-001","name":"Example"}]}`)
 		default:
 			t.Errorf("unexpected path %s", r.URL.Path)
 			w.WriteHeader(http.StatusNotFound)
@@ -303,7 +303,7 @@ func TestNomenclatureProductList(t *testing.T) {
 		t.Fatal("expected one typed product")
 	}
 	product := (*response.JSON200.Items)[0]
-	if product.UzFiscalCode == nil || *product.UzFiscalCode != "01234567890123456//00001" {
-		t.Fatal("uzFiscalCode lost during decoding")
+	if product.Code == nil || *product.Code != "sample-001" || product.Name == nil || *product.Name != "Example" {
+		t.Fatal("product fields lost during decoding")
 	}
 }

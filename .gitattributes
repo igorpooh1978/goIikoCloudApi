@@ -1,2 +1,4 @@
 * text=auto eol=lf
 api.gen.go linguist-generated=true
+methods.gen.go linguist-generated=true
+docs/reference/*.md linguist-generated=true

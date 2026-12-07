@@ -10,6 +10,8 @@ import tempfile
 import urllib.request
 from pathlib import Path
 
+from reference import connection_name, describe_operations, generate_methods, generate_reference, write_reference
+
 ROOT = Path(__file__).resolve().parents[1]
 UPSTREAM = "https://api-ru.iiko.services/api-docs/docs"
 GENERATOR = "github.com/oapi-codegen/oapi-codegen/v2/cmd/oapi-codegen@v2.9.0"
@@ -61,6 +63,7 @@ def operation_name(path, method, operations):
 def snapshot(spec):
     operations = {}
     seen = set()
+    connection_names = set()
     for path, path_item in sorted(spec["paths"].items()):
         for method, operation in sorted(path_item.items()):
             if method not in METHODS:
@@ -69,8 +72,14 @@ def snapshot(spec):
             if name in seen:
                 raise ValueError("duplicate Go operation name: " + name)
             seen.add(name)
-            operations[method.upper() + " " + path] = {
+            route = method.upper() + " " + path
+            conn_name = connection_name(route)
+            if conn_name in connection_names:
+                raise ValueError("duplicate Connection method: " + conn_name)
+            connection_names.add(conn_name)
+            operations[route] = {
                 "go": name,
+                "connection": conn_name,
                 "tags": operation.get("tags", []),
                 "deprecated": operation.get("deprecated", False),
                 "sha256": fingerprint({
@@ -152,58 +161,6 @@ def prepare(spec, state):
     return clean
 
 
-def write_index(spec, state):
-    groups = {}
-    for route, entry in state["operations"].items():
-        groups.setdefault(next(iter(entry["tags"]), "Other"), []).append((route, entry))
-    lines = [
-        "# Операции iikoCloud SDK",
-        "",
-        f'Операций: {len(state["operations"])}. Схем: {len(state["schemas"])}. '
-        f'Типов событий вебхуков: {len(state["webhooks"])}.',
-        "",
-        "Вызывайте эти методы на результате `Connect`. `Timeout` — необязательный заголовок iiko в секундах.",
-        "Ниже — наличие тела, обязательные и необязательные поля верхнего уровня по OpenAPI, а также статусы успеха. "
-        "Вложенные поля, ограничения и варианты смотрите в Go-типах и OpenAPI.",
-        "",
-    ]
-    for tag, rows in sorted(groups.items(), key=lambda pair: pair[0].lower()):
-        lines.extend([f"## {tag}", "", "| HTTP | Go | Тело | Обязательные поля | Необязательные поля | Успех |",
-                      "| --- | --- | --- | --- | --- | --- |"])
-        for route, entry in rows:
-            method, path = route.split(" ", 1)
-            operation = spec["paths"][path][method.lower()]
-            body = operation.get("requestBody", {})
-            schema = body.get("content", {}).get("application/json", {}).get("schema", {})
-            required, properties = schema_fields(schema, spec)
-            optional_label = format_fields(properties - required)
-            required_label = format_fields(required)
-            body_label = ("обязательно" if body.get("required") else "необязательно") if body else "—"
-            if entry["deprecated"]:
-                body_label += " · deprecated"
-            success = ", ".join(code for code in sorted(operation["responses"]) if code.startswith("2"))
-            name = entry["go"] + "WithResponse"
-            lines.append(f"| `{route}` | `{name}` | {body_label} | {required_label} | {optional_label} | {success} |")
-        lines.append("")
-    (ROOT / "docs" / "operations.md").write_text("\n".join(lines), encoding="utf-8", newline="\n")
-
-
-def schema_fields(schema, spec):
-    if "$ref" in schema:
-        schema = spec["components"]["schemas"][schema["$ref"].split("/")[-1]]
-    required = set(schema.get("required", []))
-    properties = set(schema.get("properties", {}))
-    for member in schema.get("allOf", []):
-        member_required, member_properties = schema_fields(member, spec)
-        required.update(member_required)
-        properties.update(member_properties)
-    return required, properties
-
-
-def format_fields(fields):
-    return ", ".join(f"`{field}`" for field in sorted(fields)) or "—"
-
-
 def generate(spec, state):
     with tempfile.TemporaryDirectory() as work:
         normalized = Path(work) / "openapi.json"
@@ -216,8 +173,12 @@ def generate(spec, state):
         missing = {entry["go"] for entry in state["operations"].values()} - methods
         if missing:
             raise ValueError("missing generated operations: " + ", ".join(sorted(missing)))
+        operations = describe_operations(spec, state, code)
+        methods_code = generate_methods(operations)
+        index, reference = generate_reference(operations, spec, state, code)
         (ROOT / "api.gen.go").write_bytes(generated.read_bytes())
-    write_index(spec, state)
+    (ROOT / "methods.gen.go").write_bytes(methods_code)
+    write_reference(index, reference)
     BASELINE.write_text(json.dumps(state, indent=2, sort_keys=True, ensure_ascii=False) + "\n",
                         encoding="utf-8", newline="\n")
 
