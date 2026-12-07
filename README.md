@@ -3,7 +3,7 @@
 Типизированный Go SDK для iikoCloud API. Клиент отправляет HTTP-запросы, управляет токеном конкретного API-ключа и разбирает ошибки iiko. Go 1.27.4.
 
 ```bash
-go get github.com/igorpooh1978/goIikoCloudApi@v0.4.0
+go get github.com/igorpooh1978/goIikoCloudApi@v0.4.1
 ```
 
 ```go
