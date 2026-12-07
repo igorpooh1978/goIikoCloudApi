@@ -160,6 +160,44 @@ if err != nil {
 // Здесь можно работать с result.
 ```
 
+<a name="listinventoryaccountingcategoriesv1-pagination"></a>
+
+### Пагинация
+
+[Лимиты всех методов](../pagination-methods.md).
+
+`limit` · макс. не указан, `0` означает без лимита, SDK по умолчанию 100.
+
+`offset` увеличивается на число записей в `entities`. Итератор останавливается на пустой странице или при достижении `totalCount`.
+Явное значение «без лимита» или «только подсчёт» выполняет один запрос. При пропуске лимита итератор использует свой размер страницы по умолчанию.
+
+~~~go
+IterInventoryAccountingCategoriesV1Pages(ctx context.Context, request InventoryV1AccountingCategoriesListRequest, timeoutSeconds *int) iter.Seq2[*AccountingCategoryListResponse, error]
+~~~
+
+Используйте запрос, описанный выше, с его фильтрами и обязательными полями.
+
+~~~go
+for page, err := range conn.IterInventoryAccountingCategoriesV1Pages(ctx, request, nil) {
+    if err != nil {
+        return err
+    }
+    if page.Entities != nil {
+        fmt.Println(len(*page.Entities))
+    }
+}
+~~~
+
+Чтобы собрать записи в один срез, передайте тот же запрос.
+
+~~~go
+records, err := conn.ListAllInventoryAccountingCategoriesV1(ctx, request, nil)
+if err != nil {
+    return err
+}
+fmt.Println(len(records))
+~~~
+
 ### Ответы
 
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
@@ -336,6 +374,44 @@ if err != nil {
 }
 // Здесь можно работать с result.
 ```
+
+<a name="listinventoryconceptionsv1-pagination"></a>
+
+### Пагинация
+
+[Лимиты всех методов](../pagination-methods.md).
+
+`limit` · макс. не указан, `0` означает без лимита, SDK по умолчанию 100.
+
+`offset` увеличивается на число записей в `entities`. Итератор останавливается на пустой странице или при достижении `totalCount`.
+Явное значение «без лимита» или «только подсчёт» выполняет один запрос. При пропуске лимита итератор использует свой размер страницы по умолчанию.
+
+~~~go
+IterInventoryConceptionsV1Pages(ctx context.Context, request InventoryV1ConceptionsListRequest, timeoutSeconds *int) iter.Seq2[*ConceptionListResponse, error]
+~~~
+
+Используйте запрос, описанный выше, с его фильтрами и обязательными полями.
+
+~~~go
+for page, err := range conn.IterInventoryConceptionsV1Pages(ctx, request, nil) {
+    if err != nil {
+        return err
+    }
+    if page.Entities != nil {
+        fmt.Println(len(*page.Entities))
+    }
+}
+~~~
+
+Чтобы собрать записи в один срез, передайте тот же запрос.
+
+~~~go
+records, err := conn.ListAllInventoryConceptionsV1(ctx, request, nil)
+if err != nil {
+    return err
+}
+fmt.Println(len(records))
+~~~
 
 ### Ответы
 
@@ -515,6 +591,44 @@ if err != nil {
 // Здесь можно работать с result.
 ```
 
+<a name="listinventorymeasureunitsv1-pagination"></a>
+
+### Пагинация
+
+[Лимиты всех методов](../pagination-methods.md).
+
+`limit` · макс. не указан, `0` означает без лимита, SDK по умолчанию 100.
+
+`offset` увеличивается на число записей в `entities`. Итератор останавливается на пустой странице или при достижении `totalCount`.
+Явное значение «без лимита» или «только подсчёт» выполняет один запрос. При пропуске лимита итератор использует свой размер страницы по умолчанию.
+
+~~~go
+IterInventoryMeasureUnitsV1Pages(ctx context.Context, request InventoryV1MeasureUnitsListRequest, timeoutSeconds *int) iter.Seq2[*MeasureUnitListResponse, error]
+~~~
+
+Используйте запрос, описанный выше, с его фильтрами и обязательными полями.
+
+~~~go
+for page, err := range conn.IterInventoryMeasureUnitsV1Pages(ctx, request, nil) {
+    if err != nil {
+        return err
+    }
+    if page.Entities != nil {
+        fmt.Println(len(*page.Entities))
+    }
+}
+~~~
+
+Чтобы собрать записи в один срез, передайте тот же запрос.
+
+~~~go
+records, err := conn.ListAllInventoryMeasureUnitsV1(ctx, request, nil)
+if err != nil {
+    return err
+}
+fmt.Println(len(records))
+~~~
+
 ### Ответы
 
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
@@ -691,6 +805,44 @@ if err != nil {
 }
 // Здесь можно работать с result.
 ```
+
+<a name="listinventorypaymenttypesv1-pagination"></a>
+
+### Пагинация
+
+[Лимиты всех методов](../pagination-methods.md).
+
+`limit` · макс. не указан, `0` означает без лимита, SDK по умолчанию 100.
+
+`offset` увеличивается на число записей в `entities`. Итератор останавливается на пустой странице или при достижении `totalCount`.
+Явное значение «без лимита» или «только подсчёт» выполняет один запрос. При пропуске лимита итератор использует свой размер страницы по умолчанию.
+
+~~~go
+IterInventoryPaymentTypesV1Pages(ctx context.Context, request InventoryV1PaymentTypesListRequest, timeoutSeconds *int) iter.Seq2[*PaymentTypeListResponse, error]
+~~~
+
+Используйте запрос, описанный выше, с его фильтрами и обязательными полями.
+
+~~~go
+for page, err := range conn.IterInventoryPaymentTypesV1Pages(ctx, request, nil) {
+    if err != nil {
+        return err
+    }
+    if page.Entities != nil {
+        fmt.Println(len(*page.Entities))
+    }
+}
+~~~
+
+Чтобы собрать записи в один срез, передайте тот же запрос.
+
+~~~go
+records, err := conn.ListAllInventoryPaymentTypesV1(ctx, request, nil)
+if err != nil {
+    return err
+}
+fmt.Println(len(records))
+~~~
 
 ### Ответы
 

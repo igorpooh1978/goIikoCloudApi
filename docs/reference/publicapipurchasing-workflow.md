@@ -316,6 +316,43 @@ if err != nil {
 // Здесь можно работать с result.
 ```
 
+<a name="listpurchasingworkflowsv1-pagination"></a>
+
+### Пагинация
+
+[Лимиты всех методов](../pagination-methods.md).
+
+`limit` · макс. не указан, SDK по умолчанию 100.
+
+`offset` увеличивается на число записей в `workflows`. Итератор останавливается на пустой странице.
+
+~~~go
+IterPurchasingWorkflowsV1Pages(ctx context.Context, request PurchasingV1WorkflowsListRequest) iter.Seq2[*WorkflowWorkflowListResponse, error]
+~~~
+
+Используйте запрос, описанный выше, с его фильтрами и обязательными полями.
+
+~~~go
+for page, err := range conn.IterPurchasingWorkflowsV1Pages(ctx, request) {
+    if err != nil {
+        return err
+    }
+    if page.Workflows != nil {
+        fmt.Println(len(*page.Workflows))
+    }
+}
+~~~
+
+Чтобы собрать записи в один срез, передайте тот же запрос.
+
+~~~go
+records, err := conn.ListAllPurchasingWorkflowsV1(ctx, request)
+if err != nil {
+    return err
+}
+fmt.Println(len(records))
+~~~
+
 ### Ответы
 
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |

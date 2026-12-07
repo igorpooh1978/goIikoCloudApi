@@ -67,6 +67,43 @@ if err != nil {
 // Здесь можно работать с result.
 ```
 
+<a name="listfinanceitemcategoriesv1-pagination"></a>
+
+### Пагинация
+
+[Лимиты всех методов](../pagination-methods.md).
+
+`limit` · макс. не указан, SDK по умолчанию 100.
+
+`offset` увеличивается на число записей в `items`. Итератор останавливается на пустой странице или при достижении `totalCount`.
+
+~~~go
+IterFinanceItemCategoriesV1Pages(ctx context.Context, request FinanceV1ItemCategoryListRequest, timeoutSeconds *int) iter.Seq2[*ItemCategoryListResponse, error]
+~~~
+
+Используйте запрос, описанный выше, с его фильтрами и обязательными полями.
+
+~~~go
+for page, err := range conn.IterFinanceItemCategoriesV1Pages(ctx, request, nil) {
+    if err != nil {
+        return err
+    }
+    if page.Items != nil {
+        fmt.Println(len(*page.Items))
+    }
+}
+~~~
+
+Чтобы собрать записи в один срез, передайте тот же запрос.
+
+~~~go
+records, err := conn.ListAllFinanceItemCategoriesV1(ctx, request, nil)
+if err != nil {
+    return err
+}
+fmt.Println(len(records))
+~~~
+
 ### Ответы
 
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
@@ -162,6 +199,43 @@ if err != nil {
 }
 // Здесь можно работать с result.
 ```
+
+<a name="listfinancetaxcategoriesv1-pagination"></a>
+
+### Пагинация
+
+[Лимиты всех методов](../pagination-methods.md).
+
+`limit` · макс. не указан, SDK по умолчанию 100.
+
+`offset` увеличивается на число записей в `items`. Итератор останавливается на пустой странице или при достижении `totalCount`.
+
+~~~go
+IterFinanceTaxCategoriesV1Pages(ctx context.Context, request FinanceV1TaxCategoryListRequest, timeoutSeconds *int) iter.Seq2[*TaxCategoryListResponse, error]
+~~~
+
+Используйте запрос, описанный выше, с его фильтрами и обязательными полями.
+
+~~~go
+for page, err := range conn.IterFinanceTaxCategoriesV1Pages(ctx, request, nil) {
+    if err != nil {
+        return err
+    }
+    if page.Items != nil {
+        fmt.Println(len(*page.Items))
+    }
+}
+~~~
+
+Чтобы собрать записи в один срез, передайте тот же запрос.
+
+~~~go
+records, err := conn.ListAllFinanceTaxCategoriesV1(ctx, request, nil)
+if err != nil {
+    return err
+}
+fmt.Println(len(records))
+~~~
 
 ### Ответы
 

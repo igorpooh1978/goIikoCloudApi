@@ -258,6 +258,43 @@ if err != nil {
 // Здесь можно работать с result.
 ```
 
+<a name="listpurchasingordersv1-pagination"></a>
+
+### Пагинация
+
+[Лимиты всех методов](../pagination-methods.md).
+
+`limit` · макс. не указан, SDK по умолчанию 100.
+
+`offset` увеличивается на число записей в `orders`. Итератор останавливается на пустой странице.
+
+~~~go
+IterPurchasingOrdersV1Pages(ctx context.Context, request PurchasingV1OrdersListRequest) iter.Seq2[*OrdersOrderListResponse, error]
+~~~
+
+Используйте запрос, описанный выше, с его фильтрами и обязательными полями.
+
+~~~go
+for page, err := range conn.IterPurchasingOrdersV1Pages(ctx, request) {
+    if err != nil {
+        return err
+    }
+    if page.Orders != nil {
+        fmt.Println(len(*page.Orders))
+    }
+}
+~~~
+
+Чтобы собрать записи в один срез, передайте тот же запрос.
+
+~~~go
+records, err := conn.ListAllPurchasingOrdersV1(ctx, request)
+if err != nil {
+    return err
+}
+fmt.Println(len(records))
+~~~
+
 ### Ответы
 
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |

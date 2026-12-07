@@ -282,6 +282,43 @@ if err != nil {
 // Здесь можно работать с result.
 ```
 
+<a name="listnomenclaturegroupsv1-pagination"></a>
+
+### Пагинация
+
+[Лимиты всех методов](../pagination-methods.md).
+
+`limit` · мин. 1, макс. 1000, SDK по умолчанию 100.
+
+`offset` увеличивается на число записей в `groups`. Итератор останавливается на пустой странице.
+
+~~~go
+IterNomenclatureGroupsV1Pages(ctx context.Context, request NomenclatureV1GroupListRequest, timeoutSeconds *int) iter.Seq2[*NomenclatureGroupListResponse, error]
+~~~
+
+Используйте запрос, описанный выше, с его фильтрами и обязательными полями.
+
+~~~go
+for page, err := range conn.IterNomenclatureGroupsV1Pages(ctx, request, nil) {
+    if err != nil {
+        return err
+    }
+    if page.Groups != nil {
+        fmt.Println(len(*page.Groups))
+    }
+}
+~~~
+
+Чтобы собрать записи в один срез, передайте тот же запрос.
+
+~~~go
+records, err := conn.ListAllNomenclatureGroupsV1(ctx, request, nil)
+if err != nil {
+    return err
+}
+fmt.Println(len(records))
+~~~
+
 ### Ответы
 
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
@@ -768,6 +805,43 @@ if err != nil {
 }
 // Здесь можно работать с result.
 ```
+
+<a name="listnomenclaturegroupsv2-pagination"></a>
+
+### Пагинация
+
+[Лимиты всех методов](../pagination-methods.md).
+
+`limit` · мин. 1, макс. 1000, SDK по умолчанию 100.
+
+`offset` увеличивается на число записей в `groups`. Итератор останавливается на пустой странице.
+
+~~~go
+IterNomenclatureGroupsV2Pages(ctx context.Context, request NomenclatureV2GroupListRequest, timeoutSeconds *int) iter.Seq2[*NomenclatureGroupListResponse, error]
+~~~
+
+Используйте запрос, описанный выше, с его фильтрами и обязательными полями.
+
+~~~go
+for page, err := range conn.IterNomenclatureGroupsV2Pages(ctx, request, nil) {
+    if err != nil {
+        return err
+    }
+    if page.Groups != nil {
+        fmt.Println(len(*page.Groups))
+    }
+}
+~~~
+
+Чтобы собрать записи в один срез, передайте тот же запрос.
+
+~~~go
+records, err := conn.ListAllNomenclatureGroupsV2(ctx, request, nil)
+if err != nil {
+    return err
+}
+fmt.Println(len(records))
+~~~
 
 ### Ответы
 

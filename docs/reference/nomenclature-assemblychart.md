@@ -1686,6 +1686,35 @@ if err != nil {
 // Здесь можно работать с result.
 ```
 
+<a name="listnomenclatureassemblychartsv3-pagination"></a>
+
+### Пагинация
+
+[Лимиты всех методов](../pagination-methods.md).
+
+`limit` · макс. не указан, `<=0` означает без лимита, пропуск поля означает без лимита, SDK по умолчанию 100.
+
+`offset` увеличивается на число записей в `items`. Итератор останавливается на пустой странице или при достижении `count`.
+На каждой странице сохраняются `preparedCharts`, `deletedAssemblyChartIds` и `knownRevision`. Исходная `knownRevision` используется на всех страницах. Сохраните полученную ревизию для следующей синхронизации после обработки всех страниц.
+Явное значение «без лимита» или «только подсчёт» выполняет один запрос. При пропуске лимита итератор использует свой размер страницы по умолчанию.
+
+~~~go
+IterNomenclatureAssemblyChartsV3Pages(ctx context.Context, request NomenclatureV3AssemblyChartListRequest, timeoutSeconds *int) iter.Seq2[*AssemblyChartListResponseV3, error]
+~~~
+
+Используйте запрос, описанный выше, с его фильтрами и обязательными полями.
+
+~~~go
+for page, err := range conn.IterNomenclatureAssemblyChartsV3Pages(ctx, request, nil) {
+    if err != nil {
+        return err
+    }
+    if page.Items != nil {
+        fmt.Println(len(*page.Items))
+    }
+}
+~~~
+
 ### Ответы
 
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |

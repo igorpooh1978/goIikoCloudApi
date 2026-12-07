@@ -303,6 +303,43 @@ if err != nil {
 // Здесь можно работать с result.
 ```
 
+<a name="listinventorycounteragentsv1-pagination"></a>
+
+### Пагинация
+
+[Лимиты всех методов](../pagination-methods.md).
+
+`limit` · мин. 1, макс. 500, SDK по умолчанию 100.
+
+`offset` увеличивается на число записей в `counteragents`. Итератор останавливается на пустой странице или при достижении `totalCount`.
+
+~~~go
+IterInventoryCounteragentsV1Pages(ctx context.Context, request InventoryV1CounteragentsListRequest, timeoutSeconds *int) iter.Seq2[*GetCounteragentsResponse, error]
+~~~
+
+Используйте запрос, описанный выше, с его фильтрами и обязательными полями.
+
+~~~go
+for page, err := range conn.IterInventoryCounteragentsV1Pages(ctx, request, nil) {
+    if err != nil {
+        return err
+    }
+    if page.Counteragents != nil {
+        fmt.Println(len(*page.Counteragents))
+    }
+}
+~~~
+
+Чтобы собрать записи в один срез, передайте тот же запрос.
+
+~~~go
+records, err := conn.ListAllInventoryCounteragentsV1(ctx, request, nil)
+if err != nil {
+    return err
+}
+fmt.Println(len(records))
+~~~
+
 ### Ответы
 
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |

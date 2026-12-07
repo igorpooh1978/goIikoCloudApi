@@ -237,6 +237,44 @@ if err != nil {
 // Здесь можно работать с result.
 ```
 
+<a name="listnomenclaturecategoriesv1-pagination"></a>
+
+### Пагинация
+
+[Лимиты всех методов](../pagination-methods.md).
+
+`limit` · макс. не указан, `<=0` означает без лимита, SDK по умолчанию 100.
+
+`offset` увеличивается на число записей в `items`. Итератор останавливается на пустой странице или при достижении `totalCount`.
+Явное значение «без лимита» или «только подсчёт» выполняет один запрос. При пропуске лимита итератор использует свой размер страницы по умолчанию.
+
+~~~go
+IterNomenclatureCategoriesV1Pages(ctx context.Context, request NomenclatureV1CategoryListRequest, timeoutSeconds *int) iter.Seq2[*NomenclatureCategoryListResponse, error]
+~~~
+
+Используйте запрос, описанный выше, с его фильтрами и обязательными полями.
+
+~~~go
+for page, err := range conn.IterNomenclatureCategoriesV1Pages(ctx, request, nil) {
+    if err != nil {
+        return err
+    }
+    if page.Items != nil {
+        fmt.Println(len(*page.Items))
+    }
+}
+~~~
+
+Чтобы собрать записи в один срез, передайте тот же запрос.
+
+~~~go
+records, err := conn.ListAllNomenclatureCategoriesV1(ctx, request, nil)
+if err != nil {
+    return err
+}
+fmt.Println(len(records))
+~~~
+
 ### Ответы
 
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
