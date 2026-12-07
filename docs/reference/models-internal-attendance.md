@@ -72,7 +72,7 @@ OpenAPI `internal_attendance.AttendanceListRequest`. Go [`AttendanceAttendanceLi
 | `employeeIds` | Список идентификаторов — сотрудник. | массив `string` (`uuid`) | необязательное | — |
 | `endAt` | Дата и время окончания периода или фактического события. | `string` | обязательное | — |
 | `isClosed` | Подробности приведены в описании схемы OpenAPI. | `boolean` | необязательное | — |
-| `limit` | Верхняя граница числа элементов в одной странице выдачи. | `integer` | необязательное | — |
+| `limit` | Верхняя граница числа элементов в одной странице выдачи. | `integer` | необязательное | `minimum=1`, `maximum=1000` |
 | `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
 | `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | обязательное | — |
 | `shouldIncludePaymentDetails` | Определяет, применять ли — `include` / оплата / `details`. | `boolean` | необязательное | — |
@@ -89,7 +89,7 @@ OpenAPI `internal_attendance.AttendanceListResponse`. Go [`AttendanceAttendanceL
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
 | `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`AttendanceAttendanceResponse`](models-internal-attendance.md#internal-attendance-attendanceresponse) | необязательное | — |
-| `limit` | Верхняя граница числа элементов в одной странице выдачи. | `integer` | необязательное | — |
+| `limit` | Верхняя граница числа элементов в одной странице выдачи. | `integer` | необязательное | `minimum=1`, `maximum=1000` |
 | `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
 | `totalCount` | Общее число записей, удовлетворяющих запросу, до разбиения на страницы. | `integer` | необязательное | — |
 
@@ -143,7 +143,7 @@ OpenAPI `internal_attendance.AttendanceTypeListResponse`. Go [`AttendanceAttenda
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
 | `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`AttendanceAttendanceTypeItem`](models-internal-attendance.md#internal-attendance-attendancetypeitem) | необязательное | — |
-| `limit` | Верхняя граница числа элементов в одной странице выдачи. | `integer` | необязательное | — |
+| `limit` | Верхняя граница числа элементов в одной странице выдачи. | `integer` | необязательное | `minimum=1`, `maximum=1000` |
 | `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
 | `totalCount` | Общее число записей, удовлетворяющих запросу, до разбиения на страницы. | `integer` | необязательное | — |
 

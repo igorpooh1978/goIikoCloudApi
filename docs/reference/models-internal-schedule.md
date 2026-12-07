@@ -57,7 +57,7 @@ OpenAPI `internal_schedule.ScheduleListRequest`. Go [`ScheduleScheduleListReques
 | `dateFrom` | Начальная граница периода. | `string` (`date`) | обязательное | — |
 | `dateTo` | Конечная граница периода. | `string` (`date`) | обязательное | — |
 | `employeeIds` | Список идентификаторов — сотрудник. | массив `string` (`uuid`) | необязательное | — |
-| `limit` | Верхняя граница числа элементов в одной странице выдачи. | `integer` | необязательное | — |
+| `limit` | Верхняя граница числа элементов в одной странице выдачи. | `integer` | необязательное | `minimum=1`, `maximum=1000` |
 | `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
 | `organizationIds` | Организации, по которым запрашиваются данные. См. [GetOrganizations](organizations.md#getorganizations). | массив `string` (`uuid`) | необязательное | — |
 | `withPaymentDetails` | Признак — `with` / оплата / `details`. | `boolean` | необязательное | — |
@@ -73,7 +73,7 @@ OpenAPI `internal_schedule.ScheduleListResponse`. Go [`ScheduleScheduleListRespo
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
 | `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`ScheduleScheduleResponse`](models-internal-schedule.md#internal-schedule-scheduleresponse) | необязательное | — |
-| `limit` | Верхняя граница числа элементов в одной странице выдачи. | `integer` | необязательное | — |
+| `limit` | Верхняя граница числа элементов в одной странице выдачи. | `integer` | необязательное | `minimum=1`, `maximum=1000` |
 | `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
 | `totalCount` | Общее число записей, удовлетворяющих запросу, до разбиения на страницы. | `integer` | необязательное | — |
 
@@ -129,7 +129,7 @@ OpenAPI `internal_schedule.ScheduleTypeListRequest`. Go [`ScheduleScheduleTypeLi
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
-| `limit` | Верхняя граница числа элементов в одной странице выдачи. | `integer` | необязательное | — |
+| `limit` | Верхняя граница числа элементов в одной странице выдачи. | `integer` | необязательное | `minimum=1`, `maximum=1000` |
 | `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
 | `organizationIds` | Организации, по которым запрашиваются данные. См. [GetOrganizations](organizations.md#getorganizations). | массив `string` (`uuid`) | необязательное | — |
 
@@ -144,7 +144,7 @@ OpenAPI `internal_schedule.ScheduleTypeListResponse`. Go [`ScheduleScheduleTypeL
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
 | `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`ScheduleScheduleTypeResponse`](models-internal-schedule.md#internal-schedule-scheduletyperesponse) | необязательное | — |
-| `limit` | Верхняя граница числа элементов в одной странице выдачи. | `integer` | необязательное | — |
+| `limit` | Верхняя граница числа элементов в одной странице выдачи. | `integer` | необязательное | `minimum=1`, `maximum=1000` |
 | `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
 | `totalCount` | Общее число записей, удовлетворяющих запросу, до разбиения на страницы. | `integer` | необязательное | — |
 
