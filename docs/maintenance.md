@@ -4,7 +4,7 @@
 
 | Файл | Назначение |
 | --- | --- |
-| `client.go`, `errors.go`, `organizations.go` | Подключение, HTTP, кэш токенов, разбор ошибок, сокращённые методы организаций |
+| `client.go`, `errors.go`, `logging.go`, `organizations.go` | Подключение, HTTP, кэш токенов, разбор ошибок, события SDK, сокращённые методы организаций |
 | `api.gen.go` | Транспортные HTTP-операции, DTO запросов и ответов, модели вебхуков |
 | `methods.gen.go` | Методы `Connection` с типизированным результатом |
 | `docs/operations.md`, `docs/reference/`, `docs/contract.json` | Индекс, справочник каждого метода и отпечатки контракта |

@@ -240,6 +240,9 @@ def generate_methods(operations):
         "", "package iikocloud", "", 'import "context"', "",
     ]
     methods.extend(method_source(op) for op in operations if not op.manual)
+    methods.append("var documentedHTTPRoutes = map[string]struct{}{")
+    methods.extend(f"{json.dumps(op.route)}: {{}}," for op in operations)
+    methods.extend(["}", ""])
     return subprocess.run(
         ["gofmt"], input="\n".join(methods).encode("utf-8"), stdout=subprocess.PIPE, check=True,
     ).stdout

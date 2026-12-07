@@ -20,7 +20,7 @@ sequenceDiagram
 
 | Вызов SDK | Обязательные параметры | Необязательные параметры | Результат |
 | --- | --- | --- | --- |
-| `Connect(ctx, cfg)` | `ctx`, `cfg.AppID` (UUID), `cfg.ClientSecret`, `cfg.APIKey` | `BaseURL`, `HTTPTimeout`, `Transport`, `TokenStore` | `*Connection` с действующим токеном |
+| `Connect(ctx, cfg)` | `ctx`, `cfg.AppID` (UUID), `cfg.ClientSecret`, `cfg.APIKey` | `BaseURL`, `HTTPTimeout`, `Transport`, `TokenStore`, `Logger` | `*Connection` с действующим токеном |
 | `GetOrganizations(ctx, request, timeoutSeconds)` | `ctx`. SDK подставляет Bearer-токен | `request` (`nil` отправляет `{}`), `timeoutSeconds` (`nil` использует 15). Поля тела `organizationIds`, `returnAdditionalInfo`, `includeDisabled`, `returnExternalData` | `*OrganizationsResponse` с `Organizations` и `CorrelationId` |
 | `GetOrganizationsSettings(ctx, request, timeoutSeconds)` | `ctx`. SDK подставляет Bearer-токен | `request` (`nil` отправляет `{}`), `timeoutSeconds` (`nil` использует 15). Поля тела `organizationIds`, `includeDisabled`, `parameters`, `returnExternalData` | `*OrganizationsSettingsResponse` с `Organizations` и `CorrelationId` |
 
@@ -94,3 +94,5 @@ if errors.As(err, &apiErr) {
 ```
 
 `APIError` содержит HTTP-статус, коды `Code` и `ErrorCode`, диагностические `Message` и `Details`, `CorrelationID`, исходный заголовок `RetryAfter`. При ответе шлюза без JSON остаются HTTP-статус и доступные заголовки. Сетевые ошибки и отмена контекста доступны через `errors.As` и `errors.Is`. [Форматы ошибок iiko](https://api.iiko.help/docs/concepts/api-errors/)
+
+Для журналирования HTTP-вызовов и событий сессии подключите логгер приложения через [Config.Logger](logging.md).

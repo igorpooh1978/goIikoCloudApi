@@ -8,6 +8,7 @@ import (
 	"encoding/hex"
 	"errors"
 	"fmt"
+	"log/slog"
 	"net/http"
 	"net/url"
 	"strings"
@@ -45,6 +46,8 @@ type Config struct {
 	Transport http.RoundTripper
 	// TokenStore optionally persists tokens across Connection lifetimes.
 	TokenStore TokenStore
+	// Logger optionally receives structured events. Nil disables SDK logging.
+	Logger Logger
 }
 
 // Token holds a bearer credential and its estimated expiry. Treat Value as a secret.
@@ -82,6 +85,7 @@ type session struct {
 	login  V2AccessTokenJSONRequestBody
 	store  TokenStore
 	scope  TokenScope
+	logger Logger
 
 	mu         sync.Mutex
 	token      *Token
@@ -136,7 +140,8 @@ func Connect(ctx context.Context, cfg Config) (*Connection, error) {
 		login: V2AccessTokenJSONRequestBody{
 			AppId: appID, ClientSecret: cfg.ClientSecret, ApiKey: cfg.APIKey,
 		},
-		store: cfg.TokenStore,
+		store:  cfg.TokenStore,
+		logger: cfg.Logger,
 		scope: TokenScope{
 			BaseURL: origin.String(), AppID: appID.String(), APIKeySHA256: hex.EncodeToString(keyHash[:]),
 		},
@@ -155,6 +160,7 @@ func Connect(ctx context.Context, cfg Config) (*Connection, error) {
 	if err != nil {
 		return nil, fmt.Errorf("iikocloud: initialize client: %w", err)
 	}
+	auth.log(ctx, slog.LevelInfo, "iikocloud.session.connected")
 	return &Connection{ClientWithResponses: client, auth: auth}, nil
 }
 
@@ -229,6 +235,9 @@ func (s *session) currentToken(ctx context.Context, rejected *Token, refreshTime
 	s.refreshing = nil
 	close(refresh.done)
 	s.mu.Unlock()
+	if err == nil {
+		s.log(ctx, slog.LevelInfo, "iikocloud.token.refreshed")
+	}
 	return token, err
 }
 
@@ -300,6 +309,10 @@ func (s *session) Do(req *http.Request) (*http.Response, error) {
 		}
 	}
 	request.Header.Set("Authorization", "Bearer "+fresh.Value)
+	if s.logger != nil {
+		s.log(ctx, slog.LevelDebug, "iikocloud.http.retry", slog.String("operation", logOperation(request)),
+			slog.String("reason", "token_refresh"))
+	}
 	resp, err = s.send(request)
 	if errors.As(err, &apiError) && apiError.StatusCode == http.StatusUnauthorized {
 		s.invalidate(fresh)
@@ -323,7 +336,9 @@ func (s *session) invalidate(token *Token) {
 }
 
 func (s *session) send(req *http.Request) (*http.Response, error) {
+	requestLog := s.startRequestLog(req)
 	resp, err := s.http.Do(req)
+	s.finishRequestLog(req, requestLog, resp, err)
 	if err != nil {
 		return nil, fmt.Errorf("iikocloud: %s %s: %w", req.Method, req.URL.Path, err)
 	}
