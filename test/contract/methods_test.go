@@ -19,35 +19,36 @@ import (
 	iiko "github.com/igorpooh1978/goIikoCloudApi"
 )
 
-func readOperationNames(t *testing.T) map[string]string {
+type documentedOperation struct {
+	Connection string
+	Responses  []string
+}
+
+func readOperationContract(t *testing.T) map[string]documentedOperation {
 	t.Helper()
 	data, err := os.ReadFile("../../docs/contract.json")
 	if err != nil {
 		t.Fatal(err)
 	}
 	var contract struct {
-		Operations map[string]struct {
-			Connection string
-		}
+		Operations map[string]documentedOperation
 	}
 	if err := json.Unmarshal(data, &contract); err != nil {
 		t.Fatal(err)
 	}
-	names := make(map[string]string, len(contract.Operations))
-	for route, operation := range contract.Operations {
-		if operation.Connection == "" {
-			t.Fatalf("no Connection method for %s", route)
-		}
-		names[route] = operation.Connection
-	}
-	if len(names) == 0 {
+	if len(contract.Operations) == 0 {
 		t.Fatal("empty operation catalog")
 	}
-	return names
+	for route, operation := range contract.Operations {
+		if operation.Connection == "" || len(operation.Responses) == 0 {
+			t.Fatalf("incomplete operation contract for %s", route)
+		}
+	}
+	return contract.Operations
 }
 
 func TestAllConnectionMethodsDispatchDocumentedRoutes(t *testing.T) {
-	operations := readOperationNames(t)
+	operations := readOperationContract(t)
 	var calls atomic.Int32
 	server := httptest.NewTLSServer(http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {
 		if calls.Add(1) == 1 {
@@ -77,7 +78,7 @@ func TestAllConnectionMethodsDispatchDocumentedRoutes(t *testing.T) {
 	}
 	slices.Sort(routes)
 	for _, route := range routes {
-		name := operations[route]
+		name := operations[route].Connection
 		t.Run(name, func(t *testing.T) {
 			method := reflect.ValueOf(conn).MethodByName(name)
 			if !method.IsValid() {
@@ -102,7 +103,7 @@ func TestAllConnectionMethodsDispatchDocumentedRoutes(t *testing.T) {
 }
 
 func TestOperationReferenceCoversContract(t *testing.T) {
-	operations := readOperationNames(t)
+	operations := readOperationContract(t)
 	index, err := os.ReadFile("../../docs/operations.md")
 	if err != nil {
 		t.Fatal(err)
@@ -113,10 +114,12 @@ func TestOperationReferenceCoversContract(t *testing.T) {
 		t.Fatalf("got %d documented paths, want %d", len(matches), len(operations))
 	}
 	pages := make(map[string]string)
+	statusRow := regexp.MustCompile(`(?m)^\| (\[)?([2-5][0-9]{2})(?: |\])`)
 	for _, match := range matches {
 		route, name, filename, anchor := match[1], match[2], match[3], match[4]
-		if want := operations[route]; want != name {
-			t.Errorf("%s documents method %s, want %s", route, name, want)
+		operation := operations[route]
+		if name != operation.Connection {
+			t.Errorf("%s documents method %s, want %s", route, name, operation.Connection)
 			continue
 		}
 		delete(operations, route)
@@ -137,27 +140,57 @@ func TestOperationReferenceCoversContract(t *testing.T) {
 			t.Errorf("%s has no linked reference section with a call and responses", route)
 			continue
 		}
+		var statuses []string
+		for _, row := range statusRow.FindAllStringSubmatch(section, -1) {
+			statuses = append(statuses, row[2])
+			if row[2][0] != '2' && !strings.Contains(section, "../errors.md#http-"+row[2]+")") {
+				t.Errorf("%s has no error guide link for HTTP %s", route, row[2])
+			}
+		}
+		if !slices.Equal(statuses, operation.Responses) {
+			t.Errorf("%s documents statuses %v, want %v", route, statuses, operation.Responses)
+		}
+		method, ok := reflect.TypeFor[*iiko.Connection]().MethodByName(name)
+		if !ok {
+			t.Errorf("%s has no matching Connection method", name)
+			continue
+		}
+		if method.Type.NumOut() == 2 && name != "RefreshAccessToken" {
+			_, success, found := strings.Cut(section, "#### Тело успешного ответа HTTP ")
+			if !found {
+				t.Errorf("%s has no success body reference", route)
+			} else {
+				checkReferenceExample(t, route+" response", success, method.Type.Out(0))
+			}
+		}
 		if !strings.Contains(section, "var request iikocloud.") {
 			continue
 		}
-		method, ok := reflect.TypeFor[*iiko.Connection]().MethodByName(name)
-		if !ok || method.Type.NumIn() < 3 {
-			t.Errorf("%s has no matching Connection method with a request", name)
+		if method.Type.NumIn() < 3 {
+			t.Errorf("%s has no request argument", route)
 			continue
 		}
-		arg := method.Type.In(2)
-		if arg.Kind() == reflect.Pointer {
-			arg = arg.Elem()
+		if !strings.Contains(section, "| JSON-поле | Назначение |") &&
+			!strings.Contains(section, "OpenAPI не перечисляет отдельные поля для этого тела.") {
+			t.Errorf("%s has no request field descriptions", route)
 		}
-		_, example, hasJSON := strings.Cut(section, "```json\n")
-		example, _, isClosed := strings.Cut(example, "\n```")
-		if !hasJSON || !isClosed {
-			t.Errorf("%s request documentation has no JSON example", route)
-			continue
-		}
-		if err := json.Unmarshal([]byte(example), reflect.New(arg).Interface()); err != nil {
-			t.Errorf("%s request example does not decode as %s: %v", route, arg, err)
-		}
+		checkReferenceExample(t, route+" request", section, method.Type.In(2))
+	}
+}
+
+func checkReferenceExample(t *testing.T, label, section string, typ reflect.Type) {
+	t.Helper()
+	_, example, hasJSON := strings.Cut(section, "```json\n")
+	example, _, isClosed := strings.Cut(example, "\n```")
+	if !hasJSON || !isClosed {
+		t.Errorf("%s documentation has no JSON example", label)
+		return
+	}
+	if typ.Kind() == reflect.Pointer {
+		typ = typ.Elem()
+	}
+	if err := json.Unmarshal([]byte(example), reflect.New(typ).Interface()); err != nil {
+		t.Errorf("%s example does not decode as %s: %v", label, typ, err)
 	}
 }
 

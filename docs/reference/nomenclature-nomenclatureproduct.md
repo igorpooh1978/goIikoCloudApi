@@ -26,98 +26,100 @@ CreateNomenclatureProductV1(ctx context.Context, request NomenclatureV1ProductCr
 
 OpenAPI требует JSON-тело.
 
-| JSON-поле | Тип | Наличие | Ограничения |
-| --- | --- | --- | --- |
-| `accountingCategoryId` | `string` (`uuid`) | необязательное | — |
-| `alcoholClass` | `string` | необязательное | — |
-| `allergenGroupIds` | массив `string` (`uuid`) | необязательное | — |
-| `amountIndependentOfParentAmount` | `boolean` | необязательное | — |
-| `amountUnitId` | `string` (`uuid`) | обязательное | — |
-| `barcodes` | массив [`NomenclatureProductBarcode`](../../api.gen.go#L8508) | необязательное | — |
-| `canBuyFromCashdesk` | `boolean` | необязательное | — |
-| `canChangeAmountCookedDish` | `boolean` | необязательное | — |
-| `canSetOpenPrice` | `boolean` | необязательное | — |
-| `categoryId` | `string` (`uuid`) | необязательное | — |
-| `chequePrintable` | `boolean` | необязательное | — |
-| `code` | `string` | обязательное | — |
-| `coldLossPercent` | `number` | необязательное | — |
-| `color` | `allOf` ([`NomenclatureProductRGBColor`](../../api.gen.go#L9033)) | необязательное | — |
-| `containers` | массив [`NomenclatureProductContainer`](../../api.gen.go#L8553) | необязательное | — |
-| `cookWithMainDish` | `boolean` | необязательное | — |
-| `cookingTimeNormal` | `integer` | необязательное | — |
-| `cookingTimePeak` | `integer` | необязательное | — |
-| `cookingType` | `string` | необязательное | — |
-| `customCategories` | массив [`NomenclatureProductCustomCategory`](../../api.gen.go#L8877) | необязательное | — |
-| `defaultContainerId` | `string` (`uuid`) | необязательное | — |
-| `defaultCourse` | `integer` | необязательное | — |
-| `defaultIncludedInMenu` | `boolean` | необязательное | — |
-| `defaultMaximumStoreBalanceLevel` | `number` | необязательное | — |
-| `defaultMinimumStoreBalanceLevel` | `number` | необязательное | — |
-| `defaultSalePrice` | `number` | необязательное | — |
-| `description` | `string` | необязательное | — |
-| `descriptionEnglish` | `string` | необязательное | — |
-| `disabledProductSizeIds` | массив `string` (`uuid`) | необязательное | — |
-| `egaisAlcCode` | `string` | необязательное | — |
-| `estimatedPurchasePrice` | `number` | необязательное | — |
-| `excludedSectionIds` | массив `string` (`uuid`) | необязательное | — |
-| `expirationDate` | `integer` | необязательное | — |
-| `fontColor` | `allOf` ([`NomenclatureProductRGBColor`](../../api.gen.go#L9033)) | необязательное | — |
-| `frontImageId` | `string` (`uuid`) | необязательное | — |
-| `fullName` | `string` | необязательное | — |
-| `fullNameEnglish` | `string` | необязательное | — |
-| `gtin` | `string` | необязательное | — |
-| `hotLossPercent` | `number` | необязательное | — |
-| `images` | массив [`NomenclatureProductImage`](../../api.gen.go#L8904) | необязательное | — |
-| `invoiceSupplierId` | `string` (`uuid`) | необязательное | — |
-| `isCalculateUnitWeight` | `boolean` | необязательное | — |
-| `isDishOfDay` | `boolean` | необязательное | — |
-| `isFixedPrice` | `boolean` | необязательное | — |
-| `isFlyerProgram` | `boolean` | необязательное | — |
-| `isNotInStoreMovement` | `boolean` | необязательное | — |
-| `isNutritionValueAutoCalculated` | `boolean` | необязательное | — |
-| `isPercentageOfAlcoholApplicable` | `boolean` | необязательное | — |
-| `isTimePayProduct` | `boolean` | необязательное | — |
-| `itemCategoryId` | `string` (`uuid`) | необязательное | — |
-| `markupSettings` | массив [`NomenclatureProductMarkupSetting`](../../api.gen.go#L8946) | необязательное | — |
-| `maximumStoreBalanceLevels` | массив [`NomenclatureProductStoreBalanceLevel`](../../api.gen.go#L9390) | необязательное | — |
-| `minimumStoreBalanceLevels` | массив [`NomenclatureProductStoreBalanceLevel`](../../api.gen.go#L9390) | необязательное | — |
-| `minimumTimePayProductDurationMinutes` | `integer` | необязательное | — |
-| `modifierSchemaId` | `string` (`uuid`) | необязательное | — |
-| `modifierSchemaRedefinitions` | массив [`NomenclatureProductModifierSchemaRedefinition`](../../api.gen.go#L8988) | необязательное | — |
-| `modifiers` | массив [`NomenclatureProductModifier`](../../api.gen.go#L8955) | необязательное | — |
-| `name` | `string` | обязательное | — |
-| `nameEnglish` | `string` | необязательное | — |
-| `nameKitchen` | `string` | необязательное | — |
-| `nutritionValues` | массив [`NomenclatureProductNutritionValue`](../../api.gen.go#L9009) | необязательное | — |
-| `outerEconomicActivityNomenclatureCode` | `string` | необязательное | — |
-| `parentGroupId` | `string` (`uuid`) | необязательное | — |
-| `percentageOfAlcohol` | `number` | необязательное | — |
-| `placeTypeId` | `string` (`uuid`) | необязательное | — |
-| `position` | `integer` | необязательное | — |
-| `prechequePrintable` | `boolean` | необязательное | — |
-| `priceMarkupPercent` | `number` | необязательное | — |
-| `printOnAdd` | `boolean` | необязательное | — |
-| `producerIds` | массив `string` (`uuid`) | необязательное | — |
-| `productArticle` | `string` | необязательное | — |
-| `productId` | `string` (`uuid`) | необязательное | — |
-| `productScaleId` | `string` (`uuid`) | необязательное | — |
-| `productSizeFactors` | `allOf` ([`NomenclatureProductSizeFactors`](../../api.gen.go#L9384)) | необязательное | — |
-| `productTagIds` | массив `string` (`uuid`) | необязательное | — |
-| `productTypeForCooking` | `string` | необязательное | — |
-| `rateSchedule` | `allOf` ([`NomenclatureProductRateSchedule`](../../api.gen.go#L9066)) | необязательное | — |
-| `relativeRateSchedule` | `boolean` | необязательное | — |
-| `sourceNature` | `string` | необязательное | — |
-| `taxCategoryId` | `string` (`uuid`) | необязательное | — |
-| `timePayProductDurationStepMinutes` | `integer` | необязательное | — |
-| `transferType` | `string` | необязательное | — |
-| `type` | `string` | обязательное | — |
-| `unitCapacity` | `number` | необязательное | — |
-| `unitWeight` | `number` | необязательное | — |
-| `useBalanceForInventory` | `boolean` | необязательное | — |
-| `useBalanceForSell` | `boolean` | необязательное | — |
-| `useDefaultCookingTime` | `boolean` | необязательное | — |
-| `useRangeForInvoices` | `boolean` | необязательное | — |
-| `uzFiscalCode` | `string` | необязательное | — |
+Модель JSON — [`NomenclatureProductCreateRequest`](models-nomenclature.md#nomenclatureproductcreaterequest).
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `accountingCategoryId` | Идентификатор категории бухгалтерского учёта. | `string` (`uuid`) | необязательное | — |
+| `alcoholClass` | Данные — алкоголь / `class`. | `string` | необязательное | — |
+| `allergenGroupIds` | Список идентификаторов — аллерген / группа. См. [ListNomenclatureAllergenGroupsV1](nomenclature-directories.md#listnomenclatureallergengroupsv1). | массив `string` (`uuid`) | необязательное | — |
+| `amountIndependentOfParentAmount` | Количество компонента рассчитывается независимо от количества основного блюда. | `boolean` | необязательное | — |
+| `amountUnitId` | Идентификатор единицы измерения товара. См. [ListNomenclatureAmountUnitsV1](nomenclature-directories.md#listnomenclatureamountunitsv1). | `string` (`uuid`) | обязательное | — |
+| `barcodes` | Штрихкоды, закреплённые за товаром. | массив [`NomenclatureProductBarcode`](models-nomenclature.md#nomenclatureproductbarcode) | необязательное | — |
+| `canBuyFromCashdesk` | Разрешает продажу позиции через кассу. | `boolean` | необязательное | — |
+| `canChangeAmountCookedDish` | Указывает, доступно ли действие — изменение / количество / `cooked` / блюдо. | `boolean` | необязательное | — |
+| `canSetOpenPrice` | Разрешает вручную указать цену при продаже. | `boolean` | необязательное | — |
+| `categoryId` | Идентификатор — категория. | `string` (`uuid`) | необязательное | — |
+| `chequePrintable` | Определяет, печатать ли позицию в чеке. | `boolean` | необязательное | — |
+| `code` | Код для быстрого поиска товара на кассе. iiko задаёт диапазон длины от 0 до 8 цифр и требует поле в запросе создания. | `string` | обязательное | — |
+| `coldLossPercent` | Доля в процентах — `cold` / потери. | `number` | необязательное | — |
+| `color` | Цвет записи или элемента интерфейса в формате соответствующей модели. | `allOf` ([`NomenclatureProductRGBColor`](models-nomenclature.md#nomenclatureproductrgbcolor)) | необязательное | — |
+| `containers` | Подробности приведены в описании схемы OpenAPI. | массив [`NomenclatureProductContainer`](models-nomenclature.md#nomenclatureproductcontainer) | необязательное | — |
+| `cookWithMainDish` | Признак — `cook` / `with` / `main` / блюдо. | `boolean` | необязательное | — |
+| `cookingTimeNormal` | Данные — `cooking` / время / `normal`. | `integer` | необязательное | — |
+| `cookingTimePeak` | Данные — `cooking` / время / `peak`. | `integer` | необязательное | — |
+| `cookingType` | Вид — `cooking`. | `string` | необязательное | — |
+| `customCategories` | Пользовательские категории товара. Пустой список или null обозначают отсутствие назначенных категорий. | массив [`NomenclatureProductCustomCategory`](models-nomenclature.md#nomenclatureproductcustomcategory) | необязательное | — |
+| `defaultContainerId` | Идентификатор — значение по умолчанию / фасовка или тара. | `string` (`uuid`) | необязательное | — |
+| `defaultCourse` | Данные — значение по умолчанию / очерёдность подачи. | `integer` | необязательное | — |
+| `defaultIncludedInMenu` | Признак — значение по умолчанию / `included` / `in` / меню. | `boolean` | необязательное | — |
+| `defaultMaximumStoreBalanceLevel` | Данные — значение по умолчанию / верхняя граница / склад / остаток или баланс / `level`. | `number` | необязательное | — |
+| `defaultMinimumStoreBalanceLevel` | Данные — значение по умолчанию / нижняя граница / склад / остаток или баланс / `level`. | `number` | необязательное | — |
+| `defaultSalePrice` | Цена продажи по умолчанию для товара. | `number` | необязательное | — |
+| `description` | Текстовое описание записи. | `string` | необязательное | — |
+| `descriptionEnglish` | Данные — описание / `english`. | `string` | необязательное | — |
+| `disabledProductSizeIds` | Список идентификаторов — `disabled` / товар / размер. | массив `string` (`uuid`) | необязательное | — |
+| `egaisAlcCode` | Код — `egaisalc`. | `string` | необязательное | — |
+| `estimatedPurchasePrice` | Цена — `estimatedpurchase`. | `number` | необязательное | — |
+| `excludedSectionIds` | Список идентификаторов — исключение / секция. | массив `string` (`uuid`) | необязательное | — |
+| `expirationDate` | Дата — срок действия. | `integer` | необязательное | — |
+| `fontColor` | Цвет текста на кнопке позиции в кассовом интерфейсе. | `allOf` ([`NomenclatureProductRGBColor`](models-nomenclature.md#nomenclatureproductrgbcolor)) | необязательное | — |
+| `frontImageId` | Идентификатор — `front` / изображение. | `string` (`uuid`) | необязательное | — |
+| `fullName` | Название — `full`. | `string` | необязательное | — |
+| `fullNameEnglish` | Данные — `full` / название / `english`. | `string` | необязательное | — |
+| `gtin` | Подробности приведены в описании схемы OpenAPI. | `string` | необязательное | — |
+| `hotLossPercent` | Доля в процентах — `hot` / потери. | `number` | необязательное | — |
+| `images` | Подробности приведены в описании схемы OpenAPI. | массив [`NomenclatureProductImage`](models-nomenclature.md#nomenclatureproductimage) | необязательное | — |
+| `invoiceSupplierId` | Идентификатор — накладная / поставщик. | `string` (`uuid`) | необязательное | — |
+| `isCalculateUnitWeight` | Признак — `calculate` / единица измерения / вес. | `boolean` | необязательное | — |
+| `isDishOfDay` | Признак — блюдо / `of` / день. | `boolean` | необязательное | — |
+| `isFixedPrice` | Признак — `fixed` / цена. | `boolean` | необязательное | — |
+| `isFlyerProgram` | Подробности приведены в описании схемы OpenAPI. | `boolean` | необязательное | — |
+| `isNotInStoreMovement` | Признак — `not` / `in` / склад / `movement`. | `boolean` | необязательное | — |
+| `isNutritionValueAutoCalculated` | Признак — пищевая ценность / значение / `auto` / `calculated`. | `boolean` | необязательное | — |
+| `isPercentageOfAlcoholApplicable` | Признак — `percentage` / `of` / алкоголь / `applicable`. | `boolean` | необязательное | — |
+| `isTimePayProduct` | Признак — время / `pay` / товар. | `boolean` | необязательное | — |
+| `itemCategoryId` | Идентификатор — позиция / категория. | `string` (`uuid`) | необязательное | — |
+| `markupSettings` | Список — `markup` / настройки. | массив [`NomenclatureProductMarkupSetting`](models-nomenclature.md#nomenclatureproductmarkupsetting) | необязательное | — |
+| `maximumStoreBalanceLevels` | Список — верхняя граница / склад / остаток или баланс / `levels`. | массив [`NomenclatureProductStoreBalanceLevel`](models-nomenclature.md#nomenclatureproductstorebalancelevel) | необязательное | — |
+| `minimumStoreBalanceLevels` | Список — нижняя граница / склад / остаток или баланс / `levels`. | массив [`NomenclatureProductStoreBalanceLevel`](models-nomenclature.md#nomenclatureproductstorebalancelevel) | необязательное | — |
+| `minimumTimePayProductDurationMinutes` | Данные — нижняя граница / время / `pay` / товар / длительность / `minutes`. | `integer` | необязательное | — |
+| `modifierSchemaId` | Идентификатор — модификатор / `schema`. | `string` (`uuid`) | необязательное | — |
+| `modifierSchemaRedefinitions` | Список — модификатор / `schema` / `redefinitions`. | массив [`NomenclatureProductModifierSchemaRedefinition`](models-nomenclature.md#nomenclatureproductmodifierschemaredefinition) | необязательное | — |
+| `modifiers` | Модификаторы позиции и их параметры. | массив [`NomenclatureProductModifier`](models-nomenclature.md#nomenclatureproductmodifier) | необязательное | — |
+| `name` | Отображаемое наименование записи. | `string` | обязательное | — |
+| `nameEnglish` | Данные — название / `english`. | `string` | необязательное | — |
+| `nameKitchen` | Данные — название / кухня. | `string` | необязательное | — |
+| `nutritionValues` | Список — пищевая ценность / `values`. | массив [`NomenclatureProductNutritionValue`](models-nomenclature.md#nomenclatureproductnutritionvalue) | необязательное | — |
+| `outerEconomicActivityNomenclatureCode` | Код — `outereconomicactivitynomenclature`. | `string` | необязательное | — |
+| `parentGroupId` | Идентификатор — родительская запись / группа. | `string` (`uuid`) | необязательное | — |
+| `percentageOfAlcohol` | Данные — `percentage` / `of` / алкоголь. | `number` | необязательное | — |
+| `placeTypeId` | Идентификатор — `place` / вид. | `string` (`uuid`) | необязательное | — |
+| `position` | Данные — позиция или должность. | `integer` | необязательное | — |
+| `prechequePrintable` | Подробности приведены в описании схемы OpenAPI. | `boolean` | необязательное | — |
+| `priceMarkupPercent` | Доля в процентах — цена / `markup`. | `number` | необязательное | — |
+| `printOnAdd` | Подробности приведены в описании схемы OpenAPI. | `boolean` | необязательное | — |
+| `producerIds` | Список идентификаторов — `producer`. | массив `string` (`uuid`) | необязательное | — |
+| `productArticle` | Артикул товара для сопоставления и поиска. | `string` | необязательное | — |
+| `productId` | Идентификатор карточки товара в номенклатуре. См. [ListNomenclatureProductsV2](nomenclature-nomenclatureproduct.md#listnomenclatureproductsv2). | `string` (`uuid`) | необязательное | — |
+| `productScaleId` | Идентификатор — товар / `scale`. | `string` (`uuid`) | необязательное | — |
+| `productSizeFactors` | Данные — товар / размер / `factors`. | `allOf` ([`NomenclatureProductSizeFactors`](models-nomenclature.md#nomenclatureproductsizefactors)) | необязательное | — |
+| `productTagIds` | Список идентификаторов — товар / тег. | массив `string` (`uuid`) | необязательное | — |
+| `productTypeForCooking` | Данные — товар / вид / `for` / `cooking`. | `string` | необязательное | — |
+| `rateSchedule` | Данные — `rate` / график. | `allOf` ([`NomenclatureProductRateSchedule`](models-nomenclature.md#nomenclatureproductrateschedule)) | необязательное | — |
+| `relativeRateSchedule` | Признак — `relative` / `rate` / график. | `boolean` | необязательное | — |
+| `sourceNature` | Данные — источник / `nature`. | `string` | необязательное | — |
+| `taxCategoryId` | Идентификатор — налог / категория. | `string` (`uuid`) | необязательное | — |
+| `timePayProductDurationStepMinutes` | Данные — время / `pay` / товар / длительность / `step` / `minutes`. | `integer` | необязательное | — |
+| `transferType` | Вид — перемещение. | `string` | необязательное | — |
+| `type` | Вид записи или операции. Его значение выбирает допустимую модель либо вариант обработки. | `string` | обязательное | — |
+| `unitCapacity` | Данные — единица измерения / `capacity`. | `number` | необязательное | — |
+| `unitWeight` | Данные — единица измерения / вес. | `number` | необязательное | — |
+| `useBalanceForInventory` | Включает использование — остаток или баланс / `for` / `inventory`. | `boolean` | необязательное | — |
+| `useBalanceForSell` | Включает использование — остаток или баланс / `for` / `sell`. | `boolean` | необязательное | — |
+| `useDefaultCookingTime` | Включает использование — значение по умолчанию / `cooking` / время. | `boolean` | необязательное | — |
+| `useRangeForInvoices` | Подробности приведены в описании схемы OpenAPI. | `boolean` | необязательное | — |
+| `uzFiscalCode` | Код — `uz` / фискальные данные. | `string` | необязательное | — |
 
 ### Пример тела
 
@@ -140,29 +142,43 @@ if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
 result, err := conn.CreateNomenclatureProductV1(ctx, request, nil)
+if err != nil {
+    return err
+}
+// Здесь можно работать с result.
 ```
 
 ### Ответы
 
-| HTTP | Результат | Модель JSON по OpenAPI |
-| --- | --- | --- |
-| 201 Created | [`*NomenclatureProductCreateResponse`](../../api.gen.go#L8865) | [`NomenclatureProductCreateResponse`](../../api.gen.go#L8865) |
-| 400 Bad Request | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 401 Unauthorized | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 403 Forbidden | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 429 Too Many Requests | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 500 Internal Server Error | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 502 Bad Gateway | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-
-При ошибке HTTP SDK возвращает [`APIError`](../client.md#ошибки-и-повторы).
-
-Поля ответа HTTP 201.
-
-| JSON-поле | Тип | Наличие | Ограничения |
+| HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| `message` | `string` | необязательное | — |
-| `productArticle` | `string` | необязательное | — |
-| `productId` | `string` (`uuid`) | необязательное | — |
+| 201 Created | iiko сообщает о создании объекта. | [`NomenclatureProductCreateResponse`](models-nomenclature.md#nomenclatureproductcreateresponse) | [`*NomenclatureProductCreateResponse`](../../api.gen.go#L8865) |
+| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [403 Forbidden](../errors.md#http-403) | Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [502 Bad Gateway](../errors.md#http-502) | Ошибка шлюза или внутреннего сервиса iiko. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+
+Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
+[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+
+#### Тело успешного ответа HTTP 201
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `message` | Сообщение iiko об успешном создании карточки. | `string` | необязательное | — |
+| `productArticle` | Артикул созданного товара. | `string` | необязательное | — |
+| `productId` | Идентификатор созданной карточки. Используйте его при чтении или обновлении товара. См. [ListNomenclatureProductsV2](nomenclature-nomenclatureproduct.md#listnomenclatureproductsv2). | `string` (`uuid`) | необязательное | — |
+
+Пример структуры JSON. Значения демонстрационные.
+
+```json
+{
+  "message": "example",
+  "productId": "00000000-0000-4000-8000-000000000001"
+}
+```
 
 ## DeleteNomenclatureProductV1
 
@@ -186,9 +202,11 @@ DeleteNomenclatureProductV1(ctx context.Context, request NomenclatureV1ProductDe
 
 OpenAPI требует JSON-тело.
 
-| JSON-поле | Тип | Наличие | Ограничения |
-| --- | --- | --- | --- |
-| `productIds` | массив `string` (`uuid`) | обязательное | — |
+Модель JSON — [`NomenclatureProductDeleteRequest`](models-nomenclature.md#nomenclatureproductdeleterequest).
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `productIds` | Список идентификаторов — товар. | массив `string` (`uuid`) | обязательное | — |
 
 ### Пример тела
 
@@ -210,27 +228,40 @@ if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
 result, err := conn.DeleteNomenclatureProductV1(ctx, request, nil)
+if err != nil {
+    return err
+}
+// Здесь можно работать с result.
 ```
 
 ### Ответы
 
-| HTTP | Результат | Модель JSON по OpenAPI |
-| --- | --- | --- |
-| 200 OK | [`*NomenclatureProductDeleteResponse`](../../api.gen.go#L8898) | [`NomenclatureProductDeleteResponse`](../../api.gen.go#L8898) |
-| 400 Bad Request | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 401 Unauthorized | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 403 Forbidden | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 429 Too Many Requests | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 500 Internal Server Error | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 502 Bad Gateway | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-
-При ошибке HTTP SDK возвращает [`APIError`](../client.md#ошибки-и-повторы).
-
-Поля ответа HTTP 200.
-
-| JSON-поле | Тип | Наличие | Ограничения |
+| HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| `message` | `string` | необязательное | — |
+| 200 OK | Запрос обработан. Формат результата указан ниже. | [`NomenclatureProductDeleteResponse`](models-nomenclature.md#nomenclatureproductdeleteresponse) | [`*NomenclatureProductDeleteResponse`](../../api.gen.go#L8898) |
+| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [403 Forbidden](../errors.md#http-403) | Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [502 Bad Gateway](../errors.md#http-502) | Ошибка шлюза или внутреннего сервиса iiko. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+
+Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
+[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+
+#### Тело успешного ответа HTTP 200
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `message` | Текст, которым iiko поясняет результат операции. | `string` | необязательное | — |
+
+Пример структуры JSON. Значения демонстрационные.
+
+```json
+{
+  "message": "example"
+}
+```
 
 ## ListNomenclatureProductsV1
 
@@ -254,11 +285,13 @@ ListNomenclatureProductsV1(ctx context.Context, request NomenclatureV1ProductLis
 
 OpenAPI требует JSON-тело.
 
-| JSON-поле | Тип | Наличие | Ограничения |
-| --- | --- | --- | --- |
-| `filters` | массив [`InternalDocumentNomenclatureProductV2Filter`](../../api.gen.go#L23757) | необязательное | — |
-| `limit` | `integer` | необязательное | — |
-| `offset` | `integer` | необязательное | — |
+Модель JSON — [`NomenclatureProductListRequest`](models-nomenclature.md#nomenclatureproductlistrequest).
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `filters` | Фильтры по полям номенклатуры. Запись должна удовлетворять всем переданным условиям одновременно. | массив [`InternalDocumentNomenclatureProductV2Filter`](models-internal-document-nomenclature-product-v2.md#internal-document-nomenclature-product-v2-filter) | необязательное | — |
+| `limit` | Верхняя граница числа элементов в одной странице выдачи. Допустимые значения от 1 до 1000. | `integer` | необязательное | — |
+| `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
 
 ### Пример тела
 
@@ -278,29 +311,49 @@ if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
 result, err := conn.ListNomenclatureProductsV1(ctx, request, nil)
+if err != nil {
+    return err
+}
+// Здесь можно работать с result.
 ```
 
 ### Ответы
 
-| HTTP | Результат | Модель JSON по OpenAPI |
-| --- | --- | --- |
-| 200 OK | [`*NomenclatureProductListResponse`](../../api.gen.go#L8931) | [`NomenclatureProductListResponse`](../../api.gen.go#L8931) |
-| 400 Bad Request | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 401 Unauthorized | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 403 Forbidden | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 429 Too Many Requests | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 500 Internal Server Error | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-
-При ошибке HTTP SDK возвращает [`APIError`](../client.md#ошибки-и-повторы).
-
-Поля ответа HTTP 200.
-
-| JSON-поле | Тип | Наличие | Ограничения |
+| HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| `items` | массив [`NomenclatureProductResponse`](../../api.gen.go#L9072) | необязательное | — |
-| `limit` | `integer` | необязательное | — |
-| `offset` | `integer` | необязательное | — |
-| `totalCount` | `integer` | необязательное | — |
+| 200 OK | Запрос обработан. Формат результата указан ниже. | [`NomenclatureProductListResponse`](models-nomenclature.md#nomenclatureproductlistresponse) | [`*NomenclatureProductListResponse`](../../api.gen.go#L8931) |
+| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [403 Forbidden](../errors.md#http-403) | Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+
+Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
+[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+
+#### Тело успешного ответа HTTP 200
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `items` | Карточки товаров на текущей странице. | массив [`NomenclatureProductResponse`](models-nomenclature.md#nomenclatureproductresponse) | необязательное | — |
+| `limit` | Верхняя граница числа элементов в одной странице выдачи. Допустимые значения от 1 до 1000. | `integer` | необязательное | — |
+| `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
+| `totalCount` | Общее число записей, удовлетворяющих запросу, до разбиения на страницы. | `integer` | необязательное | — |
+
+Пример структуры JSON. Значения демонстрационные.
+
+```json
+{
+  "items": [
+    {
+      "name": "example",
+      "productId": "00000000-0000-4000-8000-000000000001"
+    }
+  ],
+  "limit": 1,
+  "totalCount": 1
+}
+```
 
 ## RestoreNomenclatureProductV1
 
@@ -324,9 +377,11 @@ RestoreNomenclatureProductV1(ctx context.Context, request NomenclatureV1ProductR
 
 OpenAPI требует JSON-тело.
 
-| JSON-поле | Тип | Наличие | Ограничения |
-| --- | --- | --- | --- |
-| `productIds` | массив `string` (`uuid`) | обязательное | — |
+Модель JSON — [`NomenclatureProductUndeleteRequest`](models-nomenclature.md#nomenclatureproductundeleterequest).
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `productIds` | Список идентификаторов — товар. | массив `string` (`uuid`) | обязательное | — |
 
 ### Пример тела
 
@@ -348,27 +403,40 @@ if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
 result, err := conn.RestoreNomenclatureProductV1(ctx, request, nil)
+if err != nil {
+    return err
+}
+// Здесь можно работать с result.
 ```
 
 ### Ответы
 
-| HTTP | Результат | Модель JSON по OpenAPI |
-| --- | --- | --- |
-| 200 OK | [`*NomenclatureProductUndeleteResponse`](../../api.gen.go#L9408) | [`NomenclatureProductUndeleteResponse`](../../api.gen.go#L9408) |
-| 400 Bad Request | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 401 Unauthorized | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 403 Forbidden | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 429 Too Many Requests | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 500 Internal Server Error | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 502 Bad Gateway | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-
-При ошибке HTTP SDK возвращает [`APIError`](../client.md#ошибки-и-повторы).
-
-Поля ответа HTTP 200.
-
-| JSON-поле | Тип | Наличие | Ограничения |
+| HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| `message` | `string` | необязательное | — |
+| 200 OK | Запрос обработан. Формат результата указан ниже. | [`NomenclatureProductUndeleteResponse`](models-nomenclature.md#nomenclatureproductundeleteresponse) | [`*NomenclatureProductUndeleteResponse`](../../api.gen.go#L9408) |
+| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [403 Forbidden](../errors.md#http-403) | Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [502 Bad Gateway](../errors.md#http-502) | Ошибка шлюза или внутреннего сервиса iiko. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+
+Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
+[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+
+#### Тело успешного ответа HTTP 200
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `message` | Текст, которым iiko поясняет результат операции. | `string` | необязательное | — |
+
+Пример структуры JSON. Значения демонстрационные.
+
+```json
+{
+  "message": "example"
+}
+```
 
 ## UpdateNomenclatureProductV1
 
@@ -392,98 +460,100 @@ UpdateNomenclatureProductV1(ctx context.Context, request NomenclatureV1ProductUp
 
 OpenAPI требует JSON-тело.
 
-| JSON-поле | Тип | Наличие | Ограничения |
-| --- | --- | --- | --- |
-| `accountingCategoryId` | `string` (`uuid`) | необязательное | — |
-| `alcoholClass` | `string` | необязательное | — |
-| `allergenGroupIds` | массив `string` (`uuid`) | необязательное | — |
-| `amountIndependentOfParentAmount` | `boolean` | необязательное | — |
-| `amountUnitId` | `string` (`uuid`) | обязательное | — |
-| `barcodes` | массив [`NomenclatureProductBarcode`](../../api.gen.go#L8508) | необязательное | — |
-| `canBuyFromCashdesk` | `boolean` | необязательное | — |
-| `canChangeAmountCookedDish` | `boolean` | необязательное | — |
-| `canSetOpenPrice` | `boolean` | необязательное | — |
-| `categoryId` | `string` (`uuid`) | необязательное | — |
-| `chequePrintable` | `boolean` | необязательное | — |
-| `code` | `string` | обязательное | — |
-| `coldLossPercent` | `number` | необязательное | — |
-| `color` | `allOf` ([`NomenclatureProductRGBColor`](../../api.gen.go#L9033)) | необязательное | — |
-| `containers` | массив [`NomenclatureProductContainer`](../../api.gen.go#L8553) | необязательное | — |
-| `cookWithMainDish` | `boolean` | необязательное | — |
-| `cookingTimeNormal` | `integer` | необязательное | — |
-| `cookingTimePeak` | `integer` | необязательное | — |
-| `cookingType` | `string` | необязательное | — |
-| `customCategories` | массив [`NomenclatureProductCustomCategory`](../../api.gen.go#L8877) | необязательное | — |
-| `defaultContainerId` | `string` (`uuid`) | необязательное | — |
-| `defaultCourse` | `integer` | необязательное | — |
-| `defaultIncludedInMenu` | `boolean` | необязательное | — |
-| `defaultMaximumStoreBalanceLevel` | `number` | необязательное | — |
-| `defaultMinimumStoreBalanceLevel` | `number` | необязательное | — |
-| `defaultSalePrice` | `number` | необязательное | — |
-| `description` | `string` | необязательное | — |
-| `descriptionEnglish` | `string` | необязательное | — |
-| `disabledProductSizeIds` | массив `string` (`uuid`) | необязательное | — |
-| `egaisAlcCode` | `string` | необязательное | — |
-| `estimatedPurchasePrice` | `number` | необязательное | — |
-| `excludedSectionIds` | массив `string` (`uuid`) | необязательное | — |
-| `expirationDate` | `integer` | необязательное | — |
-| `fontColor` | `allOf` ([`NomenclatureProductRGBColor`](../../api.gen.go#L9033)) | необязательное | — |
-| `frontImageId` | `string` (`uuid`) | необязательное | — |
-| `fullName` | `string` | необязательное | — |
-| `fullNameEnglish` | `string` | необязательное | — |
-| `gtin` | `string` | необязательное | — |
-| `hotLossPercent` | `number` | необязательное | — |
-| `images` | массив [`NomenclatureProductImage`](../../api.gen.go#L8904) | необязательное | — |
-| `invoiceSupplierId` | `string` (`uuid`) | необязательное | — |
-| `isCalculateUnitWeight` | `boolean` | необязательное | — |
-| `isDishOfDay` | `boolean` | необязательное | — |
-| `isFixedPrice` | `boolean` | необязательное | — |
-| `isFlyerProgram` | `boolean` | необязательное | — |
-| `isNotInStoreMovement` | `boolean` | необязательное | — |
-| `isNutritionValueAutoCalculated` | `boolean` | необязательное | — |
-| `isPercentageOfAlcoholApplicable` | `boolean` | необязательное | — |
-| `isTimePayProduct` | `boolean` | необязательное | — |
-| `itemCategoryId` | `string` (`uuid`) | необязательное | — |
-| `markupSettings` | массив [`NomenclatureProductMarkupSetting`](../../api.gen.go#L8946) | необязательное | — |
-| `maximumStoreBalanceLevels` | массив [`NomenclatureProductStoreBalanceLevel`](../../api.gen.go#L9390) | необязательное | — |
-| `minimumStoreBalanceLevels` | массив [`NomenclatureProductStoreBalanceLevel`](../../api.gen.go#L9390) | необязательное | — |
-| `minimumTimePayProductDurationMinutes` | `integer` | необязательное | — |
-| `modifierSchemaId` | `string` (`uuid`) | необязательное | — |
-| `modifierSchemaRedefinitions` | массив [`NomenclatureProductModifierSchemaRedefinition`](../../api.gen.go#L8988) | необязательное | — |
-| `modifiers` | массив [`NomenclatureProductModifier`](../../api.gen.go#L8955) | необязательное | — |
-| `name` | `string` | обязательное | — |
-| `nameEnglish` | `string` | необязательное | — |
-| `nameKitchen` | `string` | необязательное | — |
-| `nutritionValues` | массив [`NomenclatureProductNutritionValue`](../../api.gen.go#L9009) | необязательное | — |
-| `outerEconomicActivityNomenclatureCode` | `string` | необязательное | — |
-| `parentGroupId` | `string` (`uuid`) | необязательное | — |
-| `percentageOfAlcohol` | `number` | необязательное | — |
-| `placeTypeId` | `string` (`uuid`) | необязательное | — |
-| `position` | `integer` | необязательное | — |
-| `prechequePrintable` | `boolean` | необязательное | — |
-| `priceMarkupPercent` | `number` | необязательное | — |
-| `printOnAdd` | `boolean` | необязательное | — |
-| `producerIds` | массив `string` (`uuid`) | необязательное | — |
-| `productArticle` | `string` | необязательное | — |
-| `productId` | `string` (`uuid`) | обязательное | — |
-| `productScaleId` | `string` (`uuid`) | необязательное | — |
-| `productSizeFactors` | `allOf` ([`NomenclatureProductSizeFactors`](../../api.gen.go#L9384)) | необязательное | — |
-| `productTagIds` | массив `string` (`uuid`) | необязательное | — |
-| `productTypeForCooking` | `string` | необязательное | — |
-| `rateSchedule` | `allOf` ([`NomenclatureProductRateSchedule`](../../api.gen.go#L9066)) | необязательное | — |
-| `relativeRateSchedule` | `boolean` | необязательное | — |
-| `sourceNature` | `string` | необязательное | — |
-| `taxCategoryId` | `string` (`uuid`) | необязательное | — |
-| `timePayProductDurationStepMinutes` | `integer` | необязательное | — |
-| `transferType` | `string` | необязательное | — |
-| `type` | `string` | обязательное | — |
-| `unitCapacity` | `number` | необязательное | — |
-| `unitWeight` | `number` | необязательное | — |
-| `useBalanceForInventory` | `boolean` | необязательное | — |
-| `useBalanceForSell` | `boolean` | необязательное | — |
-| `useDefaultCookingTime` | `boolean` | необязательное | — |
-| `useRangeForInvoices` | `boolean` | необязательное | — |
-| `uzFiscalCode` | `string` | необязательное | — |
+Модель JSON — [`NomenclatureProductUpdateRequest`](models-nomenclature.md#nomenclatureproductupdaterequest).
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `accountingCategoryId` | Идентификатор категории бухгалтерского учёта. | `string` (`uuid`) | необязательное | — |
+| `alcoholClass` | Данные — алкоголь / `class`. | `string` | необязательное | — |
+| `allergenGroupIds` | Список идентификаторов — аллерген / группа. См. [ListNomenclatureAllergenGroupsV1](nomenclature-directories.md#listnomenclatureallergengroupsv1). | массив `string` (`uuid`) | необязательное | — |
+| `amountIndependentOfParentAmount` | Количество компонента рассчитывается независимо от количества основного блюда. | `boolean` | необязательное | — |
+| `amountUnitId` | Идентификатор единицы измерения товара. См. [ListNomenclatureAmountUnitsV1](nomenclature-directories.md#listnomenclatureamountunitsv1). | `string` (`uuid`) | обязательное | — |
+| `barcodes` | Штрихкоды, закреплённые за товаром. | массив [`NomenclatureProductBarcode`](models-nomenclature.md#nomenclatureproductbarcode) | необязательное | — |
+| `canBuyFromCashdesk` | Разрешает продажу позиции через кассу. | `boolean` | необязательное | — |
+| `canChangeAmountCookedDish` | Указывает, доступно ли действие — изменение / количество / `cooked` / блюдо. | `boolean` | необязательное | — |
+| `canSetOpenPrice` | Разрешает вручную указать цену при продаже. | `boolean` | необязательное | — |
+| `categoryId` | Идентификатор — категория. | `string` (`uuid`) | необязательное | — |
+| `chequePrintable` | Определяет, печатать ли позицию в чеке. | `boolean` | необязательное | — |
+| `code` | Код для быстрого поиска товара на кассе. iiko задаёт диапазон длины от 0 до 8 цифр и требует поле в запросе обновления. | `string` | обязательное | — |
+| `coldLossPercent` | Доля в процентах — `cold` / потери. | `number` | необязательное | — |
+| `color` | Цвет записи или элемента интерфейса в формате соответствующей модели. | `allOf` ([`NomenclatureProductRGBColor`](models-nomenclature.md#nomenclatureproductrgbcolor)) | необязательное | — |
+| `containers` | Подробности приведены в описании схемы OpenAPI. | массив [`NomenclatureProductContainer`](models-nomenclature.md#nomenclatureproductcontainer) | необязательное | — |
+| `cookWithMainDish` | Признак — `cook` / `with` / `main` / блюдо. | `boolean` | необязательное | — |
+| `cookingTimeNormal` | Данные — `cooking` / время / `normal`. | `integer` | необязательное | — |
+| `cookingTimePeak` | Данные — `cooking` / время / `peak`. | `integer` | необязательное | — |
+| `cookingType` | Вид — `cooking`. | `string` | необязательное | — |
+| `customCategories` | Пользовательские категории товара. Пустой список или null обозначают отсутствие назначенных категорий. | массив [`NomenclatureProductCustomCategory`](models-nomenclature.md#nomenclatureproductcustomcategory) | необязательное | — |
+| `defaultContainerId` | Идентификатор — значение по умолчанию / фасовка или тара. | `string` (`uuid`) | необязательное | — |
+| `defaultCourse` | Данные — значение по умолчанию / очерёдность подачи. | `integer` | необязательное | — |
+| `defaultIncludedInMenu` | Признак — значение по умолчанию / `included` / `in` / меню. | `boolean` | необязательное | — |
+| `defaultMaximumStoreBalanceLevel` | Данные — значение по умолчанию / верхняя граница / склад / остаток или баланс / `level`. | `number` | необязательное | — |
+| `defaultMinimumStoreBalanceLevel` | Данные — значение по умолчанию / нижняя граница / склад / остаток или баланс / `level`. | `number` | необязательное | — |
+| `defaultSalePrice` | Цена продажи по умолчанию для товара. | `number` | необязательное | — |
+| `description` | Текстовое описание записи. | `string` | необязательное | — |
+| `descriptionEnglish` | Данные — описание / `english`. | `string` | необязательное | — |
+| `disabledProductSizeIds` | Список идентификаторов — `disabled` / товар / размер. | массив `string` (`uuid`) | необязательное | — |
+| `egaisAlcCode` | Код — `egaisalc`. | `string` | необязательное | — |
+| `estimatedPurchasePrice` | Цена — `estimatedpurchase`. | `number` | необязательное | — |
+| `excludedSectionIds` | Список идентификаторов — исключение / секция. | массив `string` (`uuid`) | необязательное | — |
+| `expirationDate` | Дата — срок действия. | `integer` | необязательное | — |
+| `fontColor` | Цвет текста на кнопке позиции в кассовом интерфейсе. | `allOf` ([`NomenclatureProductRGBColor`](models-nomenclature.md#nomenclatureproductrgbcolor)) | необязательное | — |
+| `frontImageId` | Идентификатор — `front` / изображение. | `string` (`uuid`) | необязательное | — |
+| `fullName` | Название — `full`. | `string` | необязательное | — |
+| `fullNameEnglish` | Данные — `full` / название / `english`. | `string` | необязательное | — |
+| `gtin` | Подробности приведены в описании схемы OpenAPI. | `string` | необязательное | — |
+| `hotLossPercent` | Доля в процентах — `hot` / потери. | `number` | необязательное | — |
+| `images` | Подробности приведены в описании схемы OpenAPI. | массив [`NomenclatureProductImage`](models-nomenclature.md#nomenclatureproductimage) | необязательное | — |
+| `invoiceSupplierId` | Идентификатор — накладная / поставщик. | `string` (`uuid`) | необязательное | — |
+| `isCalculateUnitWeight` | Признак — `calculate` / единица измерения / вес. | `boolean` | необязательное | — |
+| `isDishOfDay` | Признак — блюдо / `of` / день. | `boolean` | необязательное | — |
+| `isFixedPrice` | Признак — `fixed` / цена. | `boolean` | необязательное | — |
+| `isFlyerProgram` | Подробности приведены в описании схемы OpenAPI. | `boolean` | необязательное | — |
+| `isNotInStoreMovement` | Признак — `not` / `in` / склад / `movement`. | `boolean` | необязательное | — |
+| `isNutritionValueAutoCalculated` | Признак — пищевая ценность / значение / `auto` / `calculated`. | `boolean` | необязательное | — |
+| `isPercentageOfAlcoholApplicable` | Признак — `percentage` / `of` / алкоголь / `applicable`. | `boolean` | необязательное | — |
+| `isTimePayProduct` | Признак — время / `pay` / товар. | `boolean` | необязательное | — |
+| `itemCategoryId` | Идентификатор — позиция / категория. | `string` (`uuid`) | необязательное | — |
+| `markupSettings` | Список — `markup` / настройки. | массив [`NomenclatureProductMarkupSetting`](models-nomenclature.md#nomenclatureproductmarkupsetting) | необязательное | — |
+| `maximumStoreBalanceLevels` | Список — верхняя граница / склад / остаток или баланс / `levels`. | массив [`NomenclatureProductStoreBalanceLevel`](models-nomenclature.md#nomenclatureproductstorebalancelevel) | необязательное | — |
+| `minimumStoreBalanceLevels` | Список — нижняя граница / склад / остаток или баланс / `levels`. | массив [`NomenclatureProductStoreBalanceLevel`](models-nomenclature.md#nomenclatureproductstorebalancelevel) | необязательное | — |
+| `minimumTimePayProductDurationMinutes` | Данные — нижняя граница / время / `pay` / товар / длительность / `minutes`. | `integer` | необязательное | — |
+| `modifierSchemaId` | Идентификатор — модификатор / `schema`. | `string` (`uuid`) | необязательное | — |
+| `modifierSchemaRedefinitions` | Список — модификатор / `schema` / `redefinitions`. | массив [`NomenclatureProductModifierSchemaRedefinition`](models-nomenclature.md#nomenclatureproductmodifierschemaredefinition) | необязательное | — |
+| `modifiers` | Модификаторы позиции и их параметры. | массив [`NomenclatureProductModifier`](models-nomenclature.md#nomenclatureproductmodifier) | необязательное | — |
+| `name` | Отображаемое наименование записи. | `string` | обязательное | — |
+| `nameEnglish` | Данные — название / `english`. | `string` | необязательное | — |
+| `nameKitchen` | Данные — название / кухня. | `string` | необязательное | — |
+| `nutritionValues` | Список — пищевая ценность / `values`. | массив [`NomenclatureProductNutritionValue`](models-nomenclature.md#nomenclatureproductnutritionvalue) | необязательное | — |
+| `outerEconomicActivityNomenclatureCode` | Код — `outereconomicactivitynomenclature`. | `string` | необязательное | — |
+| `parentGroupId` | Идентификатор — родительская запись / группа. | `string` (`uuid`) | необязательное | — |
+| `percentageOfAlcohol` | Данные — `percentage` / `of` / алкоголь. | `number` | необязательное | — |
+| `placeTypeId` | Идентификатор — `place` / вид. | `string` (`uuid`) | необязательное | — |
+| `position` | Данные — позиция или должность. | `integer` | необязательное | — |
+| `prechequePrintable` | Подробности приведены в описании схемы OpenAPI. | `boolean` | необязательное | — |
+| `priceMarkupPercent` | Доля в процентах — цена / `markup`. | `number` | необязательное | — |
+| `printOnAdd` | Подробности приведены в описании схемы OpenAPI. | `boolean` | необязательное | — |
+| `producerIds` | Список идентификаторов — `producer`. | массив `string` (`uuid`) | необязательное | — |
+| `productArticle` | Артикул товара для сопоставления и поиска. | `string` | необязательное | — |
+| `productId` | Идентификатор карточки товара в номенклатуре. См. [ListNomenclatureProductsV2](nomenclature-nomenclatureproduct.md#listnomenclatureproductsv2). | `string` (`uuid`) | обязательное | — |
+| `productScaleId` | Идентификатор — товар / `scale`. | `string` (`uuid`) | необязательное | — |
+| `productSizeFactors` | Данные — товар / размер / `factors`. | `allOf` ([`NomenclatureProductSizeFactors`](models-nomenclature.md#nomenclatureproductsizefactors)) | необязательное | — |
+| `productTagIds` | Список идентификаторов — товар / тег. | массив `string` (`uuid`) | необязательное | — |
+| `productTypeForCooking` | Данные — товар / вид / `for` / `cooking`. | `string` | необязательное | — |
+| `rateSchedule` | Данные — `rate` / график. | `allOf` ([`NomenclatureProductRateSchedule`](models-nomenclature.md#nomenclatureproductrateschedule)) | необязательное | — |
+| `relativeRateSchedule` | Признак — `relative` / `rate` / график. | `boolean` | необязательное | — |
+| `sourceNature` | Данные — источник / `nature`. | `string` | необязательное | — |
+| `taxCategoryId` | Идентификатор — налог / категория. | `string` (`uuid`) | необязательное | — |
+| `timePayProductDurationStepMinutes` | Данные — время / `pay` / товар / длительность / `step` / `minutes`. | `integer` | необязательное | — |
+| `transferType` | Вид — перемещение. | `string` | необязательное | — |
+| `type` | Вид записи или операции. Его значение выбирает допустимую модель либо вариант обработки. | `string` | обязательное | — |
+| `unitCapacity` | Данные — единица измерения / `capacity`. | `number` | необязательное | — |
+| `unitWeight` | Данные — единица измерения / вес. | `number` | необязательное | — |
+| `useBalanceForInventory` | Включает использование — остаток или баланс / `for` / `inventory`. | `boolean` | необязательное | — |
+| `useBalanceForSell` | Включает использование — остаток или баланс / `for` / `sell`. | `boolean` | необязательное | — |
+| `useDefaultCookingTime` | Включает использование — значение по умолчанию / `cooking` / время. | `boolean` | необязательное | — |
+| `useRangeForInvoices` | Подробности приведены в описании схемы OpenAPI. | `boolean` | необязательное | — |
+| `uzFiscalCode` | Код — `uz` / фискальные данные. | `string` | необязательное | — |
 
 ### Пример тела
 
@@ -507,29 +577,43 @@ if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
 result, err := conn.UpdateNomenclatureProductV1(ctx, request, nil)
+if err != nil {
+    return err
+}
+// Здесь можно работать с result.
 ```
 
 ### Ответы
 
-| HTTP | Результат | Модель JSON по OpenAPI |
-| --- | --- | --- |
-| 200 OK | [`*NomenclatureProductUpdateResponse`](../../api.gen.go#L9705) | [`NomenclatureProductUpdateResponse`](../../api.gen.go#L9705) |
-| 400 Bad Request | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 401 Unauthorized | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 403 Forbidden | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 429 Too Many Requests | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 500 Internal Server Error | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 502 Bad Gateway | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-
-При ошибке HTTP SDK возвращает [`APIError`](../client.md#ошибки-и-повторы).
-
-Поля ответа HTTP 200.
-
-| JSON-поле | Тип | Наличие | Ограничения |
+| HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| `message` | `string` | необязательное | — |
-| `productArticle` | `string` | необязательное | — |
-| `productId` | `string` (`uuid`) | необязательное | — |
+| 200 OK | Запрос обработан. Формат результата указан ниже. | [`NomenclatureProductUpdateResponse`](models-nomenclature.md#nomenclatureproductupdateresponse) | [`*NomenclatureProductUpdateResponse`](../../api.gen.go#L9705) |
+| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [403 Forbidden](../errors.md#http-403) | Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [502 Bad Gateway](../errors.md#http-502) | Ошибка шлюза или внутреннего сервиса iiko. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+
+Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
+[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+
+#### Тело успешного ответа HTTP 200
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `message` | Текст, которым iiko поясняет результат операции. | `string` | необязательное | — |
+| `productArticle` | Артикул товара для сопоставления и поиска. | `string` | необязательное | — |
+| `productId` | Идентификатор карточки товара в номенклатуре. См. [ListNomenclatureProductsV2](nomenclature-nomenclatureproduct.md#listnomenclatureproductsv2). | `string` (`uuid`) | необязательное | — |
+
+Пример структуры JSON. Значения демонстрационные.
+
+```json
+{
+  "message": "example",
+  "productId": "00000000-0000-4000-8000-000000000001"
+}
+```
 
 ## UpdateNomenclatureProductBarcodesV1
 
@@ -553,10 +637,12 @@ UpdateNomenclatureProductBarcodesV1(ctx context.Context, request NomenclatureV1P
 
 OpenAPI требует JSON-тело.
 
-| JSON-поле | Тип | Наличие | Ограничения |
-| --- | --- | --- | --- |
-| `barcodes` | массив [`NomenclatureProductBarcode`](../../api.gen.go#L8508) | обязательное | — |
-| `productId` | `string` (`uuid`) | обязательное | — |
+Модель JSON — [`NomenclatureProductUpdateBarcodesRequest`](models-nomenclature.md#nomenclatureproductupdatebarcodesrequest).
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `barcodes` | Штрихкоды, закреплённые за товаром. | массив [`NomenclatureProductBarcode`](models-nomenclature.md#nomenclatureproductbarcode) | обязательное | — |
+| `productId` | Идентификатор карточки товара в номенклатуре. См. [ListNomenclatureProductsV2](nomenclature-nomenclatureproduct.md#listnomenclatureproductsv2). | `string` (`uuid`) | обязательное | — |
 
 ### Пример тела
 
@@ -582,31 +668,45 @@ if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
 result, err := conn.UpdateNomenclatureProductBarcodesV1(ctx, request, nil)
+if err != nil {
+    return err
+}
+// Здесь можно работать с result.
 ```
 
 ### Ответы
 
-| HTTP | Результат | Модель JSON по OpenAPI |
-| --- | --- | --- |
-| 200 OK | [`*NomenclatureProductUpdateBarcodesResponse`](../../api.gen.go#L9423) | [`NomenclatureProductUpdateBarcodesResponse`](../../api.gen.go#L9423) |
-| 400 Bad Request | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 401 Unauthorized | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 403 Forbidden | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 404 Not Found | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 405 Method Not Allowed | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 409 Conflict | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 429 Too Many Requests | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 500 Internal Server Error | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 502 Bad Gateway | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-
-При ошибке HTTP SDK возвращает [`APIError`](../client.md#ошибки-и-повторы).
-
-Поля ответа HTTP 200.
-
-| JSON-поле | Тип | Наличие | Ограничения |
+| HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| `message` | `string` | необязательное | — |
-| `productId` | `string` (`uuid`) | необязательное | — |
+| 200 OK | Запрос обработан. Формат результата указан ниже. | [`NomenclatureProductUpdateBarcodesResponse`](models-nomenclature.md#nomenclatureproductupdatebarcodesresponse) | [`*NomenclatureProductUpdateBarcodesResponse`](../../api.gen.go#L9423) |
+| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [403 Forbidden](../errors.md#http-403) | Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [404 Not Found](../errors.md#http-404) | Ресурс не найден. Что именно отсутствует, уточняет ответ iiko. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [405 Method Not Allowed](../errors.md#http-405) | HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [409 Conflict](../errors.md#http-409) | Запрос конфликтует с существующими данными или состоянием записи. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [502 Bad Gateway](../errors.md#http-502) | Ошибка шлюза или внутреннего сервиса iiko. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+
+Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
+[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+
+#### Тело успешного ответа HTTP 200
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `message` | Текст, которым iiko поясняет результат операции. | `string` | необязательное | — |
+| `productId` | Идентификатор карточки товара в номенклатуре. См. [ListNomenclatureProductsV2](nomenclature-nomenclatureproduct.md#listnomenclatureproductsv2). | `string` (`uuid`) | необязательное | — |
+
+Пример структуры JSON. Значения демонстрационные.
+
+```json
+{
+  "message": "example",
+  "productId": "00000000-0000-4000-8000-000000000001"
+}
+```
 
 ## CreateNomenclatureProductV2
 
@@ -628,98 +728,100 @@ CreateNomenclatureProductV2(ctx context.Context, request NomenclatureV2ProductCr
 
 OpenAPI требует JSON-тело.
 
-| JSON-поле | Тип | Наличие | Ограничения |
-| --- | --- | --- | --- |
-| `accountingCategoryId` | `string` (`uuid`) | необязательное | — |
-| `alcoholClass` | `string` | необязательное | — |
-| `allergenGroupIds` | массив `string` (`uuid`) | необязательное | — |
-| `amountIndependentOfParentAmount` | `boolean` | необязательное | — |
-| `amountUnitId` | `string` (`uuid`) | обязательное | — |
-| `barcodes` | массив [`NomenclatureProductBarcode`](../../api.gen.go#L8508) | необязательное | — |
-| `canBuyFromCashdesk` | `boolean` | необязательное | — |
-| `canChangeAmountCookedDish` | `boolean` | необязательное | — |
-| `canSetOpenPrice` | `boolean` | необязательное | — |
-| `categoryId` | `string` (`uuid`) | необязательное | — |
-| `chequePrintable` | `boolean` | необязательное | — |
-| `code` | `string` | обязательное | — |
-| `coldLossPercent` | `number` | необязательное | — |
-| `color` | `allOf` ([`NomenclatureProductRGBColor`](../../api.gen.go#L9033)) | необязательное | — |
-| `containers` | массив [`NomenclatureProductContainer`](../../api.gen.go#L8553) | необязательное | — |
-| `cookWithMainDish` | `boolean` | необязательное | — |
-| `cookingTimeNormal` | `integer` | необязательное | — |
-| `cookingTimePeak` | `integer` | необязательное | — |
-| `cookingType` | `string` | необязательное | — |
-| `customCategories` | массив [`NomenclatureProductCustomCategory`](../../api.gen.go#L8877) | необязательное | — |
-| `defaultContainerId` | `string` (`uuid`) | необязательное | — |
-| `defaultCourse` | `integer` | необязательное | — |
-| `defaultIncludedInMenu` | `boolean` | необязательное | — |
-| `defaultMaximumStoreBalanceLevel` | `number` | необязательное | — |
-| `defaultMinimumStoreBalanceLevel` | `number` | необязательное | — |
-| `defaultSalePrice` | `number` | необязательное | — |
-| `description` | `string` | необязательное | — |
-| `descriptionEnglish` | `string` | необязательное | — |
-| `disabledProductSizeIds` | массив `string` (`uuid`) | необязательное | — |
-| `egaisAlcCode` | `string` | необязательное | — |
-| `estimatedPurchasePrice` | `number` | необязательное | — |
-| `excludedSectionIds` | массив `string` (`uuid`) | необязательное | — |
-| `expirationDate` | `integer` | необязательное | — |
-| `fontColor` | `allOf` ([`NomenclatureProductRGBColor`](../../api.gen.go#L9033)) | необязательное | — |
-| `frontImageId` | `string` (`uuid`) | необязательное | — |
-| `fullName` | `string` | необязательное | — |
-| `fullNameEnglish` | `string` | необязательное | — |
-| `gtin` | `string` | необязательное | — |
-| `hotLossPercent` | `number` | необязательное | — |
-| `images` | массив [`NomenclatureProductImage`](../../api.gen.go#L8904) | необязательное | — |
-| `invoiceSupplierId` | `string` (`uuid`) | необязательное | — |
-| `isCalculateUnitWeight` | `boolean` | необязательное | — |
-| `isDishOfDay` | `boolean` | необязательное | — |
-| `isFixedPrice` | `boolean` | необязательное | — |
-| `isFlyerProgram` | `boolean` | необязательное | — |
-| `isNotInStoreMovement` | `boolean` | необязательное | — |
-| `isNutritionValueAutoCalculated` | `boolean` | необязательное | — |
-| `isPercentageOfAlcoholApplicable` | `boolean` | необязательное | — |
-| `isTimePayProduct` | `boolean` | необязательное | — |
-| `itemCategoryId` | `string` (`uuid`) | необязательное | — |
-| `markupSettings` | массив [`NomenclatureProductMarkupSetting`](../../api.gen.go#L8946) | необязательное | — |
-| `maximumStoreBalanceLevels` | массив [`NomenclatureProductStoreBalanceLevel`](../../api.gen.go#L9390) | необязательное | — |
-| `minimumStoreBalanceLevels` | массив [`NomenclatureProductStoreBalanceLevel`](../../api.gen.go#L9390) | необязательное | — |
-| `minimumTimePayProductDurationMinutes` | `integer` | необязательное | — |
-| `modifierSchemaId` | `string` (`uuid`) | необязательное | — |
-| `modifierSchemaRedefinitions` | массив [`NomenclatureProductModifierSchemaRedefinition`](../../api.gen.go#L8988) | необязательное | — |
-| `modifiers` | массив [`NomenclatureProductModifier`](../../api.gen.go#L8955) | необязательное | — |
-| `name` | `string` | обязательное | — |
-| `nameEnglish` | `string` | необязательное | — |
-| `nameKitchen` | `string` | необязательное | — |
-| `nutritionValues` | массив [`NomenclatureProductNutritionValue`](../../api.gen.go#L9009) | необязательное | — |
-| `outerEconomicActivityNomenclatureCode` | `string` | необязательное | — |
-| `parentGroupId` | `string` (`uuid`) | необязательное | — |
-| `percentageOfAlcohol` | `number` | необязательное | — |
-| `placeTypeId` | `string` (`uuid`) | необязательное | — |
-| `position` | `integer` | необязательное | — |
-| `prechequePrintable` | `boolean` | необязательное | — |
-| `priceMarkupPercent` | `number` | необязательное | — |
-| `printOnAdd` | `boolean` | необязательное | — |
-| `producerIds` | массив `string` (`uuid`) | необязательное | — |
-| `productArticle` | `string` | необязательное | — |
-| `productId` | `string` (`uuid`) | необязательное | — |
-| `productScaleId` | `string` (`uuid`) | необязательное | — |
-| `productSizeFactors` | `allOf` ([`NomenclatureProductSizeFactors`](../../api.gen.go#L9384)) | необязательное | — |
-| `productTagIds` | массив `string` (`uuid`) | необязательное | — |
-| `productTypeForCooking` | `string` | необязательное | — |
-| `rateSchedule` | `allOf` ([`NomenclatureProductRateSchedule`](../../api.gen.go#L9066)) | необязательное | — |
-| `relativeRateSchedule` | `boolean` | необязательное | — |
-| `sourceNature` | `string` | необязательное | — |
-| `taxCategoryId` | `string` (`uuid`) | необязательное | — |
-| `timePayProductDurationStepMinutes` | `integer` | необязательное | — |
-| `transferType` | `string` | необязательное | — |
-| `type` | `string` | обязательное | — |
-| `unitCapacity` | `number` | необязательное | — |
-| `unitWeight` | `number` | необязательное | — |
-| `useBalanceForInventory` | `boolean` | необязательное | — |
-| `useBalanceForSell` | `boolean` | необязательное | — |
-| `useDefaultCookingTime` | `boolean` | необязательное | — |
-| `useRangeForInvoices` | `boolean` | необязательное | — |
-| `uzFiscalCode` | `string` | необязательное | — |
+Модель JSON — [`NomenclatureProductCreateRequest`](models-nomenclature.md#nomenclatureproductcreaterequest).
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `accountingCategoryId` | Идентификатор категории бухгалтерского учёта. | `string` (`uuid`) | необязательное | — |
+| `alcoholClass` | Данные — алкоголь / `class`. | `string` | необязательное | — |
+| `allergenGroupIds` | Список идентификаторов — аллерген / группа. См. [ListNomenclatureAllergenGroupsV1](nomenclature-directories.md#listnomenclatureallergengroupsv1). | массив `string` (`uuid`) | необязательное | — |
+| `amountIndependentOfParentAmount` | Количество компонента рассчитывается независимо от количества основного блюда. | `boolean` | необязательное | — |
+| `amountUnitId` | Идентификатор единицы измерения товара. См. [ListNomenclatureAmountUnitsV1](nomenclature-directories.md#listnomenclatureamountunitsv1). | `string` (`uuid`) | обязательное | — |
+| `barcodes` | Штрихкоды, закреплённые за товаром. | массив [`NomenclatureProductBarcode`](models-nomenclature.md#nomenclatureproductbarcode) | необязательное | — |
+| `canBuyFromCashdesk` | Разрешает продажу позиции через кассу. | `boolean` | необязательное | — |
+| `canChangeAmountCookedDish` | Указывает, доступно ли действие — изменение / количество / `cooked` / блюдо. | `boolean` | необязательное | — |
+| `canSetOpenPrice` | Разрешает вручную указать цену при продаже. | `boolean` | необязательное | — |
+| `categoryId` | Идентификатор — категория. | `string` (`uuid`) | необязательное | — |
+| `chequePrintable` | Определяет, печатать ли позицию в чеке. | `boolean` | необязательное | — |
+| `code` | Код для быстрого поиска товара на кассе. iiko задаёт диапазон длины от 0 до 8 цифр и требует поле в запросе создания. | `string` | обязательное | — |
+| `coldLossPercent` | Доля в процентах — `cold` / потери. | `number` | необязательное | — |
+| `color` | Цвет записи или элемента интерфейса в формате соответствующей модели. | `allOf` ([`NomenclatureProductRGBColor`](models-nomenclature.md#nomenclatureproductrgbcolor)) | необязательное | — |
+| `containers` | Подробности приведены в описании схемы OpenAPI. | массив [`NomenclatureProductContainer`](models-nomenclature.md#nomenclatureproductcontainer) | необязательное | — |
+| `cookWithMainDish` | Признак — `cook` / `with` / `main` / блюдо. | `boolean` | необязательное | — |
+| `cookingTimeNormal` | Данные — `cooking` / время / `normal`. | `integer` | необязательное | — |
+| `cookingTimePeak` | Данные — `cooking` / время / `peak`. | `integer` | необязательное | — |
+| `cookingType` | Вид — `cooking`. | `string` | необязательное | — |
+| `customCategories` | Пользовательские категории товара. Пустой список или null обозначают отсутствие назначенных категорий. | массив [`NomenclatureProductCustomCategory`](models-nomenclature.md#nomenclatureproductcustomcategory) | необязательное | — |
+| `defaultContainerId` | Идентификатор — значение по умолчанию / фасовка или тара. | `string` (`uuid`) | необязательное | — |
+| `defaultCourse` | Данные — значение по умолчанию / очерёдность подачи. | `integer` | необязательное | — |
+| `defaultIncludedInMenu` | Признак — значение по умолчанию / `included` / `in` / меню. | `boolean` | необязательное | — |
+| `defaultMaximumStoreBalanceLevel` | Данные — значение по умолчанию / верхняя граница / склад / остаток или баланс / `level`. | `number` | необязательное | — |
+| `defaultMinimumStoreBalanceLevel` | Данные — значение по умолчанию / нижняя граница / склад / остаток или баланс / `level`. | `number` | необязательное | — |
+| `defaultSalePrice` | Цена продажи по умолчанию для товара. | `number` | необязательное | — |
+| `description` | Текстовое описание записи. | `string` | необязательное | — |
+| `descriptionEnglish` | Данные — описание / `english`. | `string` | необязательное | — |
+| `disabledProductSizeIds` | Список идентификаторов — `disabled` / товар / размер. | массив `string` (`uuid`) | необязательное | — |
+| `egaisAlcCode` | Код — `egaisalc`. | `string` | необязательное | — |
+| `estimatedPurchasePrice` | Цена — `estimatedpurchase`. | `number` | необязательное | — |
+| `excludedSectionIds` | Список идентификаторов — исключение / секция. | массив `string` (`uuid`) | необязательное | — |
+| `expirationDate` | Дата — срок действия. | `integer` | необязательное | — |
+| `fontColor` | Цвет текста на кнопке позиции в кассовом интерфейсе. | `allOf` ([`NomenclatureProductRGBColor`](models-nomenclature.md#nomenclatureproductrgbcolor)) | необязательное | — |
+| `frontImageId` | Идентификатор — `front` / изображение. | `string` (`uuid`) | необязательное | — |
+| `fullName` | Название — `full`. | `string` | необязательное | — |
+| `fullNameEnglish` | Данные — `full` / название / `english`. | `string` | необязательное | — |
+| `gtin` | Подробности приведены в описании схемы OpenAPI. | `string` | необязательное | — |
+| `hotLossPercent` | Доля в процентах — `hot` / потери. | `number` | необязательное | — |
+| `images` | Подробности приведены в описании схемы OpenAPI. | массив [`NomenclatureProductImage`](models-nomenclature.md#nomenclatureproductimage) | необязательное | — |
+| `invoiceSupplierId` | Идентификатор — накладная / поставщик. | `string` (`uuid`) | необязательное | — |
+| `isCalculateUnitWeight` | Признак — `calculate` / единица измерения / вес. | `boolean` | необязательное | — |
+| `isDishOfDay` | Признак — блюдо / `of` / день. | `boolean` | необязательное | — |
+| `isFixedPrice` | Признак — `fixed` / цена. | `boolean` | необязательное | — |
+| `isFlyerProgram` | Подробности приведены в описании схемы OpenAPI. | `boolean` | необязательное | — |
+| `isNotInStoreMovement` | Признак — `not` / `in` / склад / `movement`. | `boolean` | необязательное | — |
+| `isNutritionValueAutoCalculated` | Признак — пищевая ценность / значение / `auto` / `calculated`. | `boolean` | необязательное | — |
+| `isPercentageOfAlcoholApplicable` | Признак — `percentage` / `of` / алкоголь / `applicable`. | `boolean` | необязательное | — |
+| `isTimePayProduct` | Признак — время / `pay` / товар. | `boolean` | необязательное | — |
+| `itemCategoryId` | Идентификатор — позиция / категория. | `string` (`uuid`) | необязательное | — |
+| `markupSettings` | Список — `markup` / настройки. | массив [`NomenclatureProductMarkupSetting`](models-nomenclature.md#nomenclatureproductmarkupsetting) | необязательное | — |
+| `maximumStoreBalanceLevels` | Список — верхняя граница / склад / остаток или баланс / `levels`. | массив [`NomenclatureProductStoreBalanceLevel`](models-nomenclature.md#nomenclatureproductstorebalancelevel) | необязательное | — |
+| `minimumStoreBalanceLevels` | Список — нижняя граница / склад / остаток или баланс / `levels`. | массив [`NomenclatureProductStoreBalanceLevel`](models-nomenclature.md#nomenclatureproductstorebalancelevel) | необязательное | — |
+| `minimumTimePayProductDurationMinutes` | Данные — нижняя граница / время / `pay` / товар / длительность / `minutes`. | `integer` | необязательное | — |
+| `modifierSchemaId` | Идентификатор — модификатор / `schema`. | `string` (`uuid`) | необязательное | — |
+| `modifierSchemaRedefinitions` | Список — модификатор / `schema` / `redefinitions`. | массив [`NomenclatureProductModifierSchemaRedefinition`](models-nomenclature.md#nomenclatureproductmodifierschemaredefinition) | необязательное | — |
+| `modifiers` | Модификаторы позиции и их параметры. | массив [`NomenclatureProductModifier`](models-nomenclature.md#nomenclatureproductmodifier) | необязательное | — |
+| `name` | Отображаемое наименование записи. | `string` | обязательное | — |
+| `nameEnglish` | Данные — название / `english`. | `string` | необязательное | — |
+| `nameKitchen` | Данные — название / кухня. | `string` | необязательное | — |
+| `nutritionValues` | Список — пищевая ценность / `values`. | массив [`NomenclatureProductNutritionValue`](models-nomenclature.md#nomenclatureproductnutritionvalue) | необязательное | — |
+| `outerEconomicActivityNomenclatureCode` | Код — `outereconomicactivitynomenclature`. | `string` | необязательное | — |
+| `parentGroupId` | Идентификатор — родительская запись / группа. | `string` (`uuid`) | необязательное | — |
+| `percentageOfAlcohol` | Данные — `percentage` / `of` / алкоголь. | `number` | необязательное | — |
+| `placeTypeId` | Идентификатор — `place` / вид. | `string` (`uuid`) | необязательное | — |
+| `position` | Данные — позиция или должность. | `integer` | необязательное | — |
+| `prechequePrintable` | Подробности приведены в описании схемы OpenAPI. | `boolean` | необязательное | — |
+| `priceMarkupPercent` | Доля в процентах — цена / `markup`. | `number` | необязательное | — |
+| `printOnAdd` | Подробности приведены в описании схемы OpenAPI. | `boolean` | необязательное | — |
+| `producerIds` | Список идентификаторов — `producer`. | массив `string` (`uuid`) | необязательное | — |
+| `productArticle` | Артикул товара для сопоставления и поиска. | `string` | необязательное | — |
+| `productId` | Идентификатор карточки товара в номенклатуре. См. [ListNomenclatureProductsV2](nomenclature-nomenclatureproduct.md#listnomenclatureproductsv2). | `string` (`uuid`) | необязательное | — |
+| `productScaleId` | Идентификатор — товар / `scale`. | `string` (`uuid`) | необязательное | — |
+| `productSizeFactors` | Данные — товар / размер / `factors`. | `allOf` ([`NomenclatureProductSizeFactors`](models-nomenclature.md#nomenclatureproductsizefactors)) | необязательное | — |
+| `productTagIds` | Список идентификаторов — товар / тег. | массив `string` (`uuid`) | необязательное | — |
+| `productTypeForCooking` | Данные — товар / вид / `for` / `cooking`. | `string` | необязательное | — |
+| `rateSchedule` | Данные — `rate` / график. | `allOf` ([`NomenclatureProductRateSchedule`](models-nomenclature.md#nomenclatureproductrateschedule)) | необязательное | — |
+| `relativeRateSchedule` | Признак — `relative` / `rate` / график. | `boolean` | необязательное | — |
+| `sourceNature` | Данные — источник / `nature`. | `string` | необязательное | — |
+| `taxCategoryId` | Идентификатор — налог / категория. | `string` (`uuid`) | необязательное | — |
+| `timePayProductDurationStepMinutes` | Данные — время / `pay` / товар / длительность / `step` / `minutes`. | `integer` | необязательное | — |
+| `transferType` | Вид — перемещение. | `string` | необязательное | — |
+| `type` | Вид записи или операции. Его значение выбирает допустимую модель либо вариант обработки. | `string` | обязательное | — |
+| `unitCapacity` | Данные — единица измерения / `capacity`. | `number` | необязательное | — |
+| `unitWeight` | Данные — единица измерения / вес. | `number` | необязательное | — |
+| `useBalanceForInventory` | Включает использование — остаток или баланс / `for` / `inventory`. | `boolean` | необязательное | — |
+| `useBalanceForSell` | Включает использование — остаток или баланс / `for` / `sell`. | `boolean` | необязательное | — |
+| `useDefaultCookingTime` | Включает использование — значение по умолчанию / `cooking` / время. | `boolean` | необязательное | — |
+| `useRangeForInvoices` | Подробности приведены в описании схемы OpenAPI. | `boolean` | необязательное | — |
+| `uzFiscalCode` | Код — `uz` / фискальные данные. | `string` | необязательное | — |
 
 ### Пример тела
 
@@ -742,29 +844,43 @@ if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
 result, err := conn.CreateNomenclatureProductV2(ctx, request, nil)
+if err != nil {
+    return err
+}
+// Здесь можно работать с result.
 ```
 
 ### Ответы
 
-| HTTP | Результат | Модель JSON по OpenAPI |
-| --- | --- | --- |
-| 201 Created | [`*NomenclatureProductCreateResponse`](../../api.gen.go#L8865) | [`NomenclatureProductCreateResponse`](../../api.gen.go#L8865) |
-| 400 Bad Request | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 401 Unauthorized | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 403 Forbidden | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 429 Too Many Requests | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 500 Internal Server Error | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 502 Bad Gateway | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-
-При ошибке HTTP SDK возвращает [`APIError`](../client.md#ошибки-и-повторы).
-
-Поля ответа HTTP 201.
-
-| JSON-поле | Тип | Наличие | Ограничения |
+| HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| `message` | `string` | необязательное | — |
-| `productArticle` | `string` | необязательное | — |
-| `productId` | `string` (`uuid`) | необязательное | — |
+| 201 Created | iiko сообщает о создании объекта. | [`NomenclatureProductCreateResponse`](models-nomenclature.md#nomenclatureproductcreateresponse) | [`*NomenclatureProductCreateResponse`](../../api.gen.go#L8865) |
+| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [403 Forbidden](../errors.md#http-403) | Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [502 Bad Gateway](../errors.md#http-502) | Ошибка шлюза или внутреннего сервиса iiko. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+
+Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
+[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+
+#### Тело успешного ответа HTTP 201
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `message` | Сообщение iiko об успешном создании карточки. | `string` | необязательное | — |
+| `productArticle` | Артикул созданного товара. | `string` | необязательное | — |
+| `productId` | Идентификатор созданной карточки. Используйте его при чтении или обновлении товара. См. [ListNomenclatureProductsV2](nomenclature-nomenclatureproduct.md#listnomenclatureproductsv2). | `string` (`uuid`) | необязательное | — |
+
+Пример структуры JSON. Значения демонстрационные.
+
+```json
+{
+  "message": "example",
+  "productId": "00000000-0000-4000-8000-000000000001"
+}
+```
 
 ## DeleteNomenclatureProductV2
 
@@ -786,9 +902,11 @@ DeleteNomenclatureProductV2(ctx context.Context, request NomenclatureV2ProductDe
 
 OpenAPI требует JSON-тело.
 
-| JSON-поле | Тип | Наличие | Ограничения |
-| --- | --- | --- | --- |
-| `productIds` | массив `string` (`uuid`) | обязательное | — |
+Модель JSON — [`NomenclatureProductDeleteRequest`](models-nomenclature.md#nomenclatureproductdeleterequest).
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `productIds` | Список идентификаторов — товар. | массив `string` (`uuid`) | обязательное | — |
 
 ### Пример тела
 
@@ -810,27 +928,40 @@ if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
 result, err := conn.DeleteNomenclatureProductV2(ctx, request, nil)
+if err != nil {
+    return err
+}
+// Здесь можно работать с result.
 ```
 
 ### Ответы
 
-| HTTP | Результат | Модель JSON по OpenAPI |
-| --- | --- | --- |
-| 200 OK | [`*NomenclatureProductDeleteResponse`](../../api.gen.go#L8898) | [`NomenclatureProductDeleteResponse`](../../api.gen.go#L8898) |
-| 400 Bad Request | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 401 Unauthorized | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 403 Forbidden | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 429 Too Many Requests | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 500 Internal Server Error | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 502 Bad Gateway | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-
-При ошибке HTTP SDK возвращает [`APIError`](../client.md#ошибки-и-повторы).
-
-Поля ответа HTTP 200.
-
-| JSON-поле | Тип | Наличие | Ограничения |
+| HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| `message` | `string` | необязательное | — |
+| 200 OK | Запрос обработан. Формат результата указан ниже. | [`NomenclatureProductDeleteResponse`](models-nomenclature.md#nomenclatureproductdeleteresponse) | [`*NomenclatureProductDeleteResponse`](../../api.gen.go#L8898) |
+| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [403 Forbidden](../errors.md#http-403) | Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [502 Bad Gateway](../errors.md#http-502) | Ошибка шлюза или внутреннего сервиса iiko. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+
+Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
+[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+
+#### Тело успешного ответа HTTP 200
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `message` | Текст, которым iiko поясняет результат операции. | `string` | необязательное | — |
+
+Пример структуры JSON. Значения демонстрационные.
+
+```json
+{
+  "message": "example"
+}
+```
 
 ## ListNomenclatureProductsV2
 
@@ -852,11 +983,13 @@ ListNomenclatureProductsV2(ctx context.Context, request NomenclatureV2ProductLis
 
 OpenAPI требует JSON-тело.
 
-| JSON-поле | Тип | Наличие | Ограничения |
-| --- | --- | --- | --- |
-| `filters` | массив [`InternalDocumentNomenclatureProductV2Filter`](../../api.gen.go#L23757) | необязательное | — |
-| `limit` | `integer` | необязательное | — |
-| `offset` | `integer` | необязательное | — |
+Модель JSON — [`NomenclatureProductListRequest`](models-nomenclature.md#nomenclatureproductlistrequest).
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `filters` | Фильтры по полям номенклатуры. Запись должна удовлетворять всем переданным условиям одновременно. | массив [`InternalDocumentNomenclatureProductV2Filter`](models-internal-document-nomenclature-product-v2.md#internal-document-nomenclature-product-v2-filter) | необязательное | — |
+| `limit` | Верхняя граница числа элементов в одной странице выдачи. Допустимые значения от 1 до 1000. | `integer` | необязательное | — |
+| `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
 
 ### Пример тела
 
@@ -876,29 +1009,49 @@ if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
 result, err := conn.ListNomenclatureProductsV2(ctx, request, nil)
+if err != nil {
+    return err
+}
+// Здесь можно работать с result.
 ```
 
 ### Ответы
 
-| HTTP | Результат | Модель JSON по OpenAPI |
-| --- | --- | --- |
-| 200 OK | [`*NomenclatureProductListResponse`](../../api.gen.go#L8931) | [`NomenclatureProductListResponse`](../../api.gen.go#L8931) |
-| 400 Bad Request | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 401 Unauthorized | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 403 Forbidden | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 429 Too Many Requests | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 500 Internal Server Error | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-
-При ошибке HTTP SDK возвращает [`APIError`](../client.md#ошибки-и-повторы).
-
-Поля ответа HTTP 200.
-
-| JSON-поле | Тип | Наличие | Ограничения |
+| HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| `items` | массив [`NomenclatureProductResponse`](../../api.gen.go#L9072) | необязательное | — |
-| `limit` | `integer` | необязательное | — |
-| `offset` | `integer` | необязательное | — |
-| `totalCount` | `integer` | необязательное | — |
+| 200 OK | Запрос обработан. Формат результата указан ниже. | [`NomenclatureProductListResponse`](models-nomenclature.md#nomenclatureproductlistresponse) | [`*NomenclatureProductListResponse`](../../api.gen.go#L8931) |
+| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [403 Forbidden](../errors.md#http-403) | Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+
+Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
+[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+
+#### Тело успешного ответа HTTP 200
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `items` | Карточки товаров на текущей странице. | массив [`NomenclatureProductResponse`](models-nomenclature.md#nomenclatureproductresponse) | необязательное | — |
+| `limit` | Верхняя граница числа элементов в одной странице выдачи. Допустимые значения от 1 до 1000. | `integer` | необязательное | — |
+| `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
+| `totalCount` | Общее число записей, удовлетворяющих запросу, до разбиения на страницы. | `integer` | необязательное | — |
+
+Пример структуры JSON. Значения демонстрационные.
+
+```json
+{
+  "items": [
+    {
+      "name": "example",
+      "productId": "00000000-0000-4000-8000-000000000001"
+    }
+  ],
+  "limit": 1,
+  "totalCount": 1
+}
+```
 
 ## RestoreNomenclatureProductV2
 
@@ -920,9 +1073,11 @@ RestoreNomenclatureProductV2(ctx context.Context, request NomenclatureV2ProductR
 
 OpenAPI требует JSON-тело.
 
-| JSON-поле | Тип | Наличие | Ограничения |
-| --- | --- | --- | --- |
-| `productIds` | массив `string` (`uuid`) | обязательное | — |
+Модель JSON — [`NomenclatureProductUndeleteRequest`](models-nomenclature.md#nomenclatureproductundeleterequest).
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `productIds` | Список идентификаторов — товар. | массив `string` (`uuid`) | обязательное | — |
 
 ### Пример тела
 
@@ -944,27 +1099,40 @@ if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
 result, err := conn.RestoreNomenclatureProductV2(ctx, request, nil)
+if err != nil {
+    return err
+}
+// Здесь можно работать с result.
 ```
 
 ### Ответы
 
-| HTTP | Результат | Модель JSON по OpenAPI |
-| --- | --- | --- |
-| 200 OK | [`*NomenclatureProductUndeleteResponse`](../../api.gen.go#L9408) | [`NomenclatureProductUndeleteResponse`](../../api.gen.go#L9408) |
-| 400 Bad Request | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 401 Unauthorized | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 403 Forbidden | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 429 Too Many Requests | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 500 Internal Server Error | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 502 Bad Gateway | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-
-При ошибке HTTP SDK возвращает [`APIError`](../client.md#ошибки-и-повторы).
-
-Поля ответа HTTP 200.
-
-| JSON-поле | Тип | Наличие | Ограничения |
+| HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| `message` | `string` | необязательное | — |
+| 200 OK | Запрос обработан. Формат результата указан ниже. | [`NomenclatureProductUndeleteResponse`](models-nomenclature.md#nomenclatureproductundeleteresponse) | [`*NomenclatureProductUndeleteResponse`](../../api.gen.go#L9408) |
+| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [403 Forbidden](../errors.md#http-403) | Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [502 Bad Gateway](../errors.md#http-502) | Ошибка шлюза или внутреннего сервиса iiko. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+
+Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
+[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+
+#### Тело успешного ответа HTTP 200
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `message` | Текст, которым iiko поясняет результат операции. | `string` | необязательное | — |
+
+Пример структуры JSON. Значения демонстрационные.
+
+```json
+{
+  "message": "example"
+}
+```
 
 ## UpdateNomenclatureProductV2
 
@@ -986,98 +1154,100 @@ UpdateNomenclatureProductV2(ctx context.Context, request NomenclatureV2ProductUp
 
 OpenAPI требует JSON-тело.
 
-| JSON-поле | Тип | Наличие | Ограничения |
-| --- | --- | --- | --- |
-| `accountingCategoryId` | `string` (`uuid`) | необязательное | — |
-| `alcoholClass` | `string` | необязательное | — |
-| `allergenGroupIds` | массив `string` (`uuid`) | необязательное | — |
-| `amountIndependentOfParentAmount` | `boolean` | необязательное | — |
-| `amountUnitId` | `string` (`uuid`) | обязательное | — |
-| `barcodes` | массив [`NomenclatureProductBarcode`](../../api.gen.go#L8508) | необязательное | — |
-| `canBuyFromCashdesk` | `boolean` | необязательное | — |
-| `canChangeAmountCookedDish` | `boolean` | необязательное | — |
-| `canSetOpenPrice` | `boolean` | необязательное | — |
-| `categoryId` | `string` (`uuid`) | необязательное | — |
-| `chequePrintable` | `boolean` | необязательное | — |
-| `code` | `string` | обязательное | — |
-| `coldLossPercent` | `number` | необязательное | — |
-| `color` | `allOf` ([`NomenclatureProductRGBColor`](../../api.gen.go#L9033)) | необязательное | — |
-| `containers` | массив [`NomenclatureProductContainer`](../../api.gen.go#L8553) | необязательное | — |
-| `cookWithMainDish` | `boolean` | необязательное | — |
-| `cookingTimeNormal` | `integer` | необязательное | — |
-| `cookingTimePeak` | `integer` | необязательное | — |
-| `cookingType` | `string` | необязательное | — |
-| `customCategories` | массив [`NomenclatureProductCustomCategory`](../../api.gen.go#L8877) | необязательное | — |
-| `defaultContainerId` | `string` (`uuid`) | необязательное | — |
-| `defaultCourse` | `integer` | необязательное | — |
-| `defaultIncludedInMenu` | `boolean` | необязательное | — |
-| `defaultMaximumStoreBalanceLevel` | `number` | необязательное | — |
-| `defaultMinimumStoreBalanceLevel` | `number` | необязательное | — |
-| `defaultSalePrice` | `number` | необязательное | — |
-| `description` | `string` | необязательное | — |
-| `descriptionEnglish` | `string` | необязательное | — |
-| `disabledProductSizeIds` | массив `string` (`uuid`) | необязательное | — |
-| `egaisAlcCode` | `string` | необязательное | — |
-| `estimatedPurchasePrice` | `number` | необязательное | — |
-| `excludedSectionIds` | массив `string` (`uuid`) | необязательное | — |
-| `expirationDate` | `integer` | необязательное | — |
-| `fontColor` | `allOf` ([`NomenclatureProductRGBColor`](../../api.gen.go#L9033)) | необязательное | — |
-| `frontImageId` | `string` (`uuid`) | необязательное | — |
-| `fullName` | `string` | необязательное | — |
-| `fullNameEnglish` | `string` | необязательное | — |
-| `gtin` | `string` | необязательное | — |
-| `hotLossPercent` | `number` | необязательное | — |
-| `images` | массив [`NomenclatureProductImage`](../../api.gen.go#L8904) | необязательное | — |
-| `invoiceSupplierId` | `string` (`uuid`) | необязательное | — |
-| `isCalculateUnitWeight` | `boolean` | необязательное | — |
-| `isDishOfDay` | `boolean` | необязательное | — |
-| `isFixedPrice` | `boolean` | необязательное | — |
-| `isFlyerProgram` | `boolean` | необязательное | — |
-| `isNotInStoreMovement` | `boolean` | необязательное | — |
-| `isNutritionValueAutoCalculated` | `boolean` | необязательное | — |
-| `isPercentageOfAlcoholApplicable` | `boolean` | необязательное | — |
-| `isTimePayProduct` | `boolean` | необязательное | — |
-| `itemCategoryId` | `string` (`uuid`) | необязательное | — |
-| `markupSettings` | массив [`NomenclatureProductMarkupSetting`](../../api.gen.go#L8946) | необязательное | — |
-| `maximumStoreBalanceLevels` | массив [`NomenclatureProductStoreBalanceLevel`](../../api.gen.go#L9390) | необязательное | — |
-| `minimumStoreBalanceLevels` | массив [`NomenclatureProductStoreBalanceLevel`](../../api.gen.go#L9390) | необязательное | — |
-| `minimumTimePayProductDurationMinutes` | `integer` | необязательное | — |
-| `modifierSchemaId` | `string` (`uuid`) | необязательное | — |
-| `modifierSchemaRedefinitions` | массив [`NomenclatureProductModifierSchemaRedefinition`](../../api.gen.go#L8988) | необязательное | — |
-| `modifiers` | массив [`NomenclatureProductModifier`](../../api.gen.go#L8955) | необязательное | — |
-| `name` | `string` | обязательное | — |
-| `nameEnglish` | `string` | необязательное | — |
-| `nameKitchen` | `string` | необязательное | — |
-| `nutritionValues` | массив [`NomenclatureProductNutritionValue`](../../api.gen.go#L9009) | необязательное | — |
-| `outerEconomicActivityNomenclatureCode` | `string` | необязательное | — |
-| `parentGroupId` | `string` (`uuid`) | необязательное | — |
-| `percentageOfAlcohol` | `number` | необязательное | — |
-| `placeTypeId` | `string` (`uuid`) | необязательное | — |
-| `position` | `integer` | необязательное | — |
-| `prechequePrintable` | `boolean` | необязательное | — |
-| `priceMarkupPercent` | `number` | необязательное | — |
-| `printOnAdd` | `boolean` | необязательное | — |
-| `producerIds` | массив `string` (`uuid`) | необязательное | — |
-| `productArticle` | `string` | необязательное | — |
-| `productId` | `string` (`uuid`) | обязательное | — |
-| `productScaleId` | `string` (`uuid`) | необязательное | — |
-| `productSizeFactors` | `allOf` ([`NomenclatureProductSizeFactors`](../../api.gen.go#L9384)) | необязательное | — |
-| `productTagIds` | массив `string` (`uuid`) | необязательное | — |
-| `productTypeForCooking` | `string` | необязательное | — |
-| `rateSchedule` | `allOf` ([`NomenclatureProductRateSchedule`](../../api.gen.go#L9066)) | необязательное | — |
-| `relativeRateSchedule` | `boolean` | необязательное | — |
-| `sourceNature` | `string` | необязательное | — |
-| `taxCategoryId` | `string` (`uuid`) | необязательное | — |
-| `timePayProductDurationStepMinutes` | `integer` | необязательное | — |
-| `transferType` | `string` | необязательное | — |
-| `type` | `string` | обязательное | — |
-| `unitCapacity` | `number` | необязательное | — |
-| `unitWeight` | `number` | необязательное | — |
-| `useBalanceForInventory` | `boolean` | необязательное | — |
-| `useBalanceForSell` | `boolean` | необязательное | — |
-| `useDefaultCookingTime` | `boolean` | необязательное | — |
-| `useRangeForInvoices` | `boolean` | необязательное | — |
-| `uzFiscalCode` | `string` | необязательное | — |
+Модель JSON — [`NomenclatureProductUpdateRequest`](models-nomenclature.md#nomenclatureproductupdaterequest).
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `accountingCategoryId` | Идентификатор категории бухгалтерского учёта. | `string` (`uuid`) | необязательное | — |
+| `alcoholClass` | Данные — алкоголь / `class`. | `string` | необязательное | — |
+| `allergenGroupIds` | Список идентификаторов — аллерген / группа. См. [ListNomenclatureAllergenGroupsV1](nomenclature-directories.md#listnomenclatureallergengroupsv1). | массив `string` (`uuid`) | необязательное | — |
+| `amountIndependentOfParentAmount` | Количество компонента рассчитывается независимо от количества основного блюда. | `boolean` | необязательное | — |
+| `amountUnitId` | Идентификатор единицы измерения товара. См. [ListNomenclatureAmountUnitsV1](nomenclature-directories.md#listnomenclatureamountunitsv1). | `string` (`uuid`) | обязательное | — |
+| `barcodes` | Штрихкоды, закреплённые за товаром. | массив [`NomenclatureProductBarcode`](models-nomenclature.md#nomenclatureproductbarcode) | необязательное | — |
+| `canBuyFromCashdesk` | Разрешает продажу позиции через кассу. | `boolean` | необязательное | — |
+| `canChangeAmountCookedDish` | Указывает, доступно ли действие — изменение / количество / `cooked` / блюдо. | `boolean` | необязательное | — |
+| `canSetOpenPrice` | Разрешает вручную указать цену при продаже. | `boolean` | необязательное | — |
+| `categoryId` | Идентификатор — категория. | `string` (`uuid`) | необязательное | — |
+| `chequePrintable` | Определяет, печатать ли позицию в чеке. | `boolean` | необязательное | — |
+| `code` | Код для быстрого поиска товара на кассе. iiko задаёт диапазон длины от 0 до 8 цифр и требует поле в запросе обновления. | `string` | обязательное | — |
+| `coldLossPercent` | Доля в процентах — `cold` / потери. | `number` | необязательное | — |
+| `color` | Цвет записи или элемента интерфейса в формате соответствующей модели. | `allOf` ([`NomenclatureProductRGBColor`](models-nomenclature.md#nomenclatureproductrgbcolor)) | необязательное | — |
+| `containers` | Подробности приведены в описании схемы OpenAPI. | массив [`NomenclatureProductContainer`](models-nomenclature.md#nomenclatureproductcontainer) | необязательное | — |
+| `cookWithMainDish` | Признак — `cook` / `with` / `main` / блюдо. | `boolean` | необязательное | — |
+| `cookingTimeNormal` | Данные — `cooking` / время / `normal`. | `integer` | необязательное | — |
+| `cookingTimePeak` | Данные — `cooking` / время / `peak`. | `integer` | необязательное | — |
+| `cookingType` | Вид — `cooking`. | `string` | необязательное | — |
+| `customCategories` | Пользовательские категории товара. Пустой список или null обозначают отсутствие назначенных категорий. | массив [`NomenclatureProductCustomCategory`](models-nomenclature.md#nomenclatureproductcustomcategory) | необязательное | — |
+| `defaultContainerId` | Идентификатор — значение по умолчанию / фасовка или тара. | `string` (`uuid`) | необязательное | — |
+| `defaultCourse` | Данные — значение по умолчанию / очерёдность подачи. | `integer` | необязательное | — |
+| `defaultIncludedInMenu` | Признак — значение по умолчанию / `included` / `in` / меню. | `boolean` | необязательное | — |
+| `defaultMaximumStoreBalanceLevel` | Данные — значение по умолчанию / верхняя граница / склад / остаток или баланс / `level`. | `number` | необязательное | — |
+| `defaultMinimumStoreBalanceLevel` | Данные — значение по умолчанию / нижняя граница / склад / остаток или баланс / `level`. | `number` | необязательное | — |
+| `defaultSalePrice` | Цена продажи по умолчанию для товара. | `number` | необязательное | — |
+| `description` | Текстовое описание записи. | `string` | необязательное | — |
+| `descriptionEnglish` | Данные — описание / `english`. | `string` | необязательное | — |
+| `disabledProductSizeIds` | Список идентификаторов — `disabled` / товар / размер. | массив `string` (`uuid`) | необязательное | — |
+| `egaisAlcCode` | Код — `egaisalc`. | `string` | необязательное | — |
+| `estimatedPurchasePrice` | Цена — `estimatedpurchase`. | `number` | необязательное | — |
+| `excludedSectionIds` | Список идентификаторов — исключение / секция. | массив `string` (`uuid`) | необязательное | — |
+| `expirationDate` | Дата — срок действия. | `integer` | необязательное | — |
+| `fontColor` | Цвет текста на кнопке позиции в кассовом интерфейсе. | `allOf` ([`NomenclatureProductRGBColor`](models-nomenclature.md#nomenclatureproductrgbcolor)) | необязательное | — |
+| `frontImageId` | Идентификатор — `front` / изображение. | `string` (`uuid`) | необязательное | — |
+| `fullName` | Название — `full`. | `string` | необязательное | — |
+| `fullNameEnglish` | Данные — `full` / название / `english`. | `string` | необязательное | — |
+| `gtin` | Подробности приведены в описании схемы OpenAPI. | `string` | необязательное | — |
+| `hotLossPercent` | Доля в процентах — `hot` / потери. | `number` | необязательное | — |
+| `images` | Подробности приведены в описании схемы OpenAPI. | массив [`NomenclatureProductImage`](models-nomenclature.md#nomenclatureproductimage) | необязательное | — |
+| `invoiceSupplierId` | Идентификатор — накладная / поставщик. | `string` (`uuid`) | необязательное | — |
+| `isCalculateUnitWeight` | Признак — `calculate` / единица измерения / вес. | `boolean` | необязательное | — |
+| `isDishOfDay` | Признак — блюдо / `of` / день. | `boolean` | необязательное | — |
+| `isFixedPrice` | Признак — `fixed` / цена. | `boolean` | необязательное | — |
+| `isFlyerProgram` | Подробности приведены в описании схемы OpenAPI. | `boolean` | необязательное | — |
+| `isNotInStoreMovement` | Признак — `not` / `in` / склад / `movement`. | `boolean` | необязательное | — |
+| `isNutritionValueAutoCalculated` | Признак — пищевая ценность / значение / `auto` / `calculated`. | `boolean` | необязательное | — |
+| `isPercentageOfAlcoholApplicable` | Признак — `percentage` / `of` / алкоголь / `applicable`. | `boolean` | необязательное | — |
+| `isTimePayProduct` | Признак — время / `pay` / товар. | `boolean` | необязательное | — |
+| `itemCategoryId` | Идентификатор — позиция / категория. | `string` (`uuid`) | необязательное | — |
+| `markupSettings` | Список — `markup` / настройки. | массив [`NomenclatureProductMarkupSetting`](models-nomenclature.md#nomenclatureproductmarkupsetting) | необязательное | — |
+| `maximumStoreBalanceLevels` | Список — верхняя граница / склад / остаток или баланс / `levels`. | массив [`NomenclatureProductStoreBalanceLevel`](models-nomenclature.md#nomenclatureproductstorebalancelevel) | необязательное | — |
+| `minimumStoreBalanceLevels` | Список — нижняя граница / склад / остаток или баланс / `levels`. | массив [`NomenclatureProductStoreBalanceLevel`](models-nomenclature.md#nomenclatureproductstorebalancelevel) | необязательное | — |
+| `minimumTimePayProductDurationMinutes` | Данные — нижняя граница / время / `pay` / товар / длительность / `minutes`. | `integer` | необязательное | — |
+| `modifierSchemaId` | Идентификатор — модификатор / `schema`. | `string` (`uuid`) | необязательное | — |
+| `modifierSchemaRedefinitions` | Список — модификатор / `schema` / `redefinitions`. | массив [`NomenclatureProductModifierSchemaRedefinition`](models-nomenclature.md#nomenclatureproductmodifierschemaredefinition) | необязательное | — |
+| `modifiers` | Модификаторы позиции и их параметры. | массив [`NomenclatureProductModifier`](models-nomenclature.md#nomenclatureproductmodifier) | необязательное | — |
+| `name` | Отображаемое наименование записи. | `string` | обязательное | — |
+| `nameEnglish` | Данные — название / `english`. | `string` | необязательное | — |
+| `nameKitchen` | Данные — название / кухня. | `string` | необязательное | — |
+| `nutritionValues` | Список — пищевая ценность / `values`. | массив [`NomenclatureProductNutritionValue`](models-nomenclature.md#nomenclatureproductnutritionvalue) | необязательное | — |
+| `outerEconomicActivityNomenclatureCode` | Код — `outereconomicactivitynomenclature`. | `string` | необязательное | — |
+| `parentGroupId` | Идентификатор — родительская запись / группа. | `string` (`uuid`) | необязательное | — |
+| `percentageOfAlcohol` | Данные — `percentage` / `of` / алкоголь. | `number` | необязательное | — |
+| `placeTypeId` | Идентификатор — `place` / вид. | `string` (`uuid`) | необязательное | — |
+| `position` | Данные — позиция или должность. | `integer` | необязательное | — |
+| `prechequePrintable` | Подробности приведены в описании схемы OpenAPI. | `boolean` | необязательное | — |
+| `priceMarkupPercent` | Доля в процентах — цена / `markup`. | `number` | необязательное | — |
+| `printOnAdd` | Подробности приведены в описании схемы OpenAPI. | `boolean` | необязательное | — |
+| `producerIds` | Список идентификаторов — `producer`. | массив `string` (`uuid`) | необязательное | — |
+| `productArticle` | Артикул товара для сопоставления и поиска. | `string` | необязательное | — |
+| `productId` | Идентификатор карточки товара в номенклатуре. См. [ListNomenclatureProductsV2](nomenclature-nomenclatureproduct.md#listnomenclatureproductsv2). | `string` (`uuid`) | обязательное | — |
+| `productScaleId` | Идентификатор — товар / `scale`. | `string` (`uuid`) | необязательное | — |
+| `productSizeFactors` | Данные — товар / размер / `factors`. | `allOf` ([`NomenclatureProductSizeFactors`](models-nomenclature.md#nomenclatureproductsizefactors)) | необязательное | — |
+| `productTagIds` | Список идентификаторов — товар / тег. | массив `string` (`uuid`) | необязательное | — |
+| `productTypeForCooking` | Данные — товар / вид / `for` / `cooking`. | `string` | необязательное | — |
+| `rateSchedule` | Данные — `rate` / график. | `allOf` ([`NomenclatureProductRateSchedule`](models-nomenclature.md#nomenclatureproductrateschedule)) | необязательное | — |
+| `relativeRateSchedule` | Признак — `relative` / `rate` / график. | `boolean` | необязательное | — |
+| `sourceNature` | Данные — источник / `nature`. | `string` | необязательное | — |
+| `taxCategoryId` | Идентификатор — налог / категория. | `string` (`uuid`) | необязательное | — |
+| `timePayProductDurationStepMinutes` | Данные — время / `pay` / товар / длительность / `step` / `minutes`. | `integer` | необязательное | — |
+| `transferType` | Вид — перемещение. | `string` | необязательное | — |
+| `type` | Вид записи или операции. Его значение выбирает допустимую модель либо вариант обработки. | `string` | обязательное | — |
+| `unitCapacity` | Данные — единица измерения / `capacity`. | `number` | необязательное | — |
+| `unitWeight` | Данные — единица измерения / вес. | `number` | необязательное | — |
+| `useBalanceForInventory` | Включает использование — остаток или баланс / `for` / `inventory`. | `boolean` | необязательное | — |
+| `useBalanceForSell` | Включает использование — остаток или баланс / `for` / `sell`. | `boolean` | необязательное | — |
+| `useDefaultCookingTime` | Включает использование — значение по умолчанию / `cooking` / время. | `boolean` | необязательное | — |
+| `useRangeForInvoices` | Подробности приведены в описании схемы OpenAPI. | `boolean` | необязательное | — |
+| `uzFiscalCode` | Код — `uz` / фискальные данные. | `string` | необязательное | — |
 
 ### Пример тела
 
@@ -1101,29 +1271,43 @@ if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
 result, err := conn.UpdateNomenclatureProductV2(ctx, request, nil)
+if err != nil {
+    return err
+}
+// Здесь можно работать с result.
 ```
 
 ### Ответы
 
-| HTTP | Результат | Модель JSON по OpenAPI |
-| --- | --- | --- |
-| 200 OK | [`*NomenclatureProductUpdateResponse`](../../api.gen.go#L9705) | [`NomenclatureProductUpdateResponse`](../../api.gen.go#L9705) |
-| 400 Bad Request | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 401 Unauthorized | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 403 Forbidden | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 429 Too Many Requests | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 500 Internal Server Error | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 502 Bad Gateway | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-
-При ошибке HTTP SDK возвращает [`APIError`](../client.md#ошибки-и-повторы).
-
-Поля ответа HTTP 200.
-
-| JSON-поле | Тип | Наличие | Ограничения |
+| HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| `message` | `string` | необязательное | — |
-| `productArticle` | `string` | необязательное | — |
-| `productId` | `string` (`uuid`) | необязательное | — |
+| 200 OK | Запрос обработан. Формат результата указан ниже. | [`NomenclatureProductUpdateResponse`](models-nomenclature.md#nomenclatureproductupdateresponse) | [`*NomenclatureProductUpdateResponse`](../../api.gen.go#L9705) |
+| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [403 Forbidden](../errors.md#http-403) | Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [502 Bad Gateway](../errors.md#http-502) | Ошибка шлюза или внутреннего сервиса iiko. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+
+Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
+[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+
+#### Тело успешного ответа HTTP 200
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `message` | Текст, которым iiko поясняет результат операции. | `string` | необязательное | — |
+| `productArticle` | Артикул товара для сопоставления и поиска. | `string` | необязательное | — |
+| `productId` | Идентификатор карточки товара в номенклатуре. См. [ListNomenclatureProductsV2](nomenclature-nomenclatureproduct.md#listnomenclatureproductsv2). | `string` (`uuid`) | необязательное | — |
+
+Пример структуры JSON. Значения демонстрационные.
+
+```json
+{
+  "message": "example",
+  "productId": "00000000-0000-4000-8000-000000000001"
+}
+```
 
 ## UpdateNomenclatureProductBarcodesV2
 
@@ -1145,10 +1329,12 @@ UpdateNomenclatureProductBarcodesV2(ctx context.Context, request NomenclatureV2P
 
 OpenAPI требует JSON-тело.
 
-| JSON-поле | Тип | Наличие | Ограничения |
-| --- | --- | --- | --- |
-| `barcodes` | массив [`NomenclatureProductBarcode`](../../api.gen.go#L8508) | обязательное | — |
-| `productId` | `string` (`uuid`) | обязательное | — |
+Модель JSON — [`NomenclatureProductUpdateBarcodesRequest`](models-nomenclature.md#nomenclatureproductupdatebarcodesrequest).
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `barcodes` | Штрихкоды, закреплённые за товаром. | массив [`NomenclatureProductBarcode`](models-nomenclature.md#nomenclatureproductbarcode) | обязательное | — |
+| `productId` | Идентификатор карточки товара в номенклатуре. См. [ListNomenclatureProductsV2](nomenclature-nomenclatureproduct.md#listnomenclatureproductsv2). | `string` (`uuid`) | обязательное | — |
 
 ### Пример тела
 
@@ -1174,28 +1360,42 @@ if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
 result, err := conn.UpdateNomenclatureProductBarcodesV2(ctx, request, nil)
+if err != nil {
+    return err
+}
+// Здесь можно работать с result.
 ```
 
 ### Ответы
 
-| HTTP | Результат | Модель JSON по OpenAPI |
-| --- | --- | --- |
-| 200 OK | [`*NomenclatureProductUpdateBarcodesResponse`](../../api.gen.go#L9423) | [`NomenclatureProductUpdateBarcodesResponse`](../../api.gen.go#L9423) |
-| 400 Bad Request | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 401 Unauthorized | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 403 Forbidden | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 404 Not Found | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 405 Method Not Allowed | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 409 Conflict | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 429 Too Many Requests | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 500 Internal Server Error | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 502 Bad Gateway | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-
-При ошибке HTTP SDK возвращает [`APIError`](../client.md#ошибки-и-повторы).
-
-Поля ответа HTTP 200.
-
-| JSON-поле | Тип | Наличие | Ограничения |
+| HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| `message` | `string` | необязательное | — |
-| `productId` | `string` (`uuid`) | необязательное | — |
+| 200 OK | Запрос обработан. Формат результата указан ниже. | [`NomenclatureProductUpdateBarcodesResponse`](models-nomenclature.md#nomenclatureproductupdatebarcodesresponse) | [`*NomenclatureProductUpdateBarcodesResponse`](../../api.gen.go#L9423) |
+| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [403 Forbidden](../errors.md#http-403) | Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [404 Not Found](../errors.md#http-404) | Ресурс не найден. Что именно отсутствует, уточняет ответ iiko. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [405 Method Not Allowed](../errors.md#http-405) | HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [409 Conflict](../errors.md#http-409) | Запрос конфликтует с существующими данными или состоянием записи. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [502 Bad Gateway](../errors.md#http-502) | Ошибка шлюза или внутреннего сервиса iiko. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+
+Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
+[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+
+#### Тело успешного ответа HTTP 200
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `message` | Текст, которым iiko поясняет результат операции. | `string` | необязательное | — |
+| `productId` | Идентификатор карточки товара в номенклатуре. См. [ListNomenclatureProductsV2](nomenclature-nomenclatureproduct.md#listnomenclatureproductsv2). | `string` (`uuid`) | необязательное | — |
+
+Пример структуры JSON. Значения демонстрационные.
+
+```json
+{
+  "message": "example",
+  "productId": "00000000-0000-4000-8000-000000000001"
+}
+```

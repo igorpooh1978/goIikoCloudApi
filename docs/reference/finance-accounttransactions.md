@@ -24,12 +24,14 @@ ListFinanceAccountTransactionsV1(ctx context.Context, request FinanceV1AccountTr
 
 OpenAPI требует JSON-тело.
 
-| JSON-поле | Тип | Наличие | Ограничения |
-| --- | --- | --- | --- |
-| `accountId` | `string` | обязательное | — |
-| `from` | `string` | обязательное | — |
-| `organizationId` | `string` | обязательное | — |
-| `to` | `string` | обязательное | — |
+Модель JSON — [`AccountTransactionsListRequest`](models-account.md#accounttransactionslistrequest).
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `accountId` | Идентификатор — счёт. | `string` | обязательное | — |
+| `from` | Данные — начальная граница или источник. | `string` | обязательное | — |
+| `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` | обязательное | — |
+| `to` | Данные — конечная граница или получатель. | `string` | обязательное | — |
 
 ### Пример тела
 
@@ -52,20 +54,35 @@ if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
 result, err := conn.ListFinanceAccountTransactionsV1(ctx, request, nil)
+if err != nil {
+    return err
+}
+// Здесь можно работать с result.
 ```
 
 ### Ответы
 
-| HTTP | Результат | Модель JSON по OpenAPI |
-| --- | --- | --- |
-| 200 OK | [`*AccountTransactionsResponse`](../../api.gen.go#L2386) | [`AccountTransactionsResponse`](../../api.gen.go#L2386) |
-
-При ошибке HTTP SDK возвращает [`APIError`](../client.md#ошибки-и-повторы).
-
-Поля ответа HTTP 200.
-
-| JSON-поле | Тип | Наличие | Ограничения |
+| HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| `items` | массив [`TransactionItem`](../../api.gen.go#L13525) | необязательное | — |
-| `startBalance` | `number` | необязательное | — |
-| `sumTotal` | `number` | необязательное | — |
+| 200 OK | Запрос обработан. Формат результата указан ниже. | [`AccountTransactionsResponse`](models-account.md#accounttransactionsresponse) | [`*AccountTransactionsResponse`](../../api.gen.go#L2386) |
+
+Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
+[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+
+#### Тело успешного ответа HTTP 200
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`TransactionItem`](models-transaction.md#transactionitem) | необязательное | — |
+| `startBalance` | Данные — начало / остаток или баланс. | `number` | необязательное | — |
+| `sumTotal` | Данные — сумма / итоговое значение. | `number` | необязательное | — |
+
+Пример структуры JSON. Значения демонстрационные.
+
+```json
+{
+  "items": [
+    {}
+  ]
+}
+```

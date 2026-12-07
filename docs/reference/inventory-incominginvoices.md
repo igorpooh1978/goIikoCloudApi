@@ -26,11 +26,13 @@ CancelInventoryIncomingInvoiceV1(ctx context.Context, request InventoryV1Incomin
 
 OpenAPI требует JSON-тело.
 
-| JSON-поле | Тип | Наличие | Ограничения |
-| --- | --- | --- | --- |
-| `documentId` | `string` | обязательное | — |
-| `includeIngredients` | `boolean` | необязательное | — |
-| `organizationId` | `string` | обязательное | — |
+Модель JSON — [`GetByIDRequest`](models-get.md#getbyidrequest).
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `documentId` | Идентификатор документа. Для изменения существующего документа используйте ID из чтения этого типа документа. | `string` | обязательное | — |
+| `includeIngredients` | Подробности приведены в описании схемы OpenAPI. | `boolean` | необязательное | — |
+| `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` | обязательное | — |
 
 ### Пример тела
 
@@ -51,28 +53,41 @@ if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
 result, err := conn.CancelInventoryIncomingInvoiceV1(ctx, request, nil)
+if err != nil {
+    return err
+}
+// Здесь можно работать с result.
 ```
 
 ### Ответы
 
-| HTTP | Результат | Модель JSON по OpenAPI |
-| --- | --- | --- |
-| 200 OK | [`*IncomingInvoiceSaveResponse`](../../api.gen.go#L6372) | [`IncomingInvoiceSaveResponse`](../../api.gen.go#L6372) |
-| 400 Bad Request | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 401 Unauthorized | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 405 Method Not Allowed | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 429 Too Many Requests | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 500 Internal Server Error | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-
-При ошибке HTTP SDK возвращает [`APIError`](../client.md#ошибки-и-повторы).
-
-Поля ответа HTTP 200.
-
-| JSON-поле | Тип | Наличие | Ограничения |
+| HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| `documentId` | `string` | необязательное | — |
-| `documentNumber` | `string` | необязательное | — |
-| `message` | `string` | необязательное | — |
+| 200 OK | Запрос обработан. Формат результата указан ниже. | [`IncomingInvoiceSaveResponse`](models-incoming.md#incominginvoicesaveresponse) | [`*IncomingInvoiceSaveResponse`](../../api.gen.go#L6372) |
+| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [405 Method Not Allowed](../errors.md#http-405) | HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+
+Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
+[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+
+#### Тело успешного ответа HTTP 200
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `documentId` | Идентификатор документа. Для изменения существующего документа используйте ID из чтения этого типа документа. | `string` | необязательное | — |
+| `documentNumber` | Номер документа для отображения и поиска. | `string` | необязательное | — |
+| `message` | Текст, которым iiko поясняет результат операции. | `string` | необязательное | — |
+
+Пример структуры JSON. Значения демонстрационные.
+
+```json
+{
+  "message": "example"
+}
+```
 
 ## CreateInventoryIncomingInvoiceV1
 
@@ -94,27 +109,29 @@ CreateInventoryIncomingInvoiceV1(ctx context.Context, request InventoryV1Incomin
 
 OpenAPI требует JSON-тело.
 
-| JSON-поле | Тип | Наличие | Ограничения |
-| --- | --- | --- | --- |
-| `comment` | `string` | необязательное | — |
-| `conception` | `string` | необязательное | — |
-| `counteragent` | `string` | обязательное | — |
-| `date` | `string` | обязательное | — |
-| `defaultStore` | `string` | необязательное | — |
-| `deliveryOnTime` | `boolean` | необязательное | — |
-| `documentId` | `string` | необязательное | — |
-| `dueDate` | `string` | необязательное | — |
-| `employeePassToAccount` | `string` | необязательное | — |
-| `incomingDate` | `string` | необязательное | — |
-| `incomingDocumentNumber` | `string` | необязательное | — |
-| `internalOutgoingInvoiceId` | `string` | необязательное | — |
-| `invoice` | `string` | необязательное | — |
-| `isAutomatic` | `boolean` | необязательное | — |
-| `isEditable` | `boolean` | необязательное | — |
-| `items` | массив [`IncomingInvoiceRequestItem`](../../api.gen.go#L6330) | обязательное | — |
-| `number` | `string` | необязательное | — |
-| `organizationId` | `string` | обязательное | — |
-| `transportInvoiceNumber` | `string` | необязательное | — |
+Модель JSON — [`IncomingInvoiceRequest`](models-incoming.md#incominginvoicerequest).
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `comment` | Свободный комментарий к записи или операции. | `string` | необязательное | — |
+| `conception` | Концепция, к которой отнесена запись. | `string` | необязательное | — |
+| `counteragent` | Контрагент, участвующий в операции. | `string` | обязательное | — |
+| `date` | Дата, к которой относится запись или операция. | `string` | обязательное | — |
+| `defaultStore` | Склад, используемый по умолчанию. | `string` | необязательное | — |
+| `deliveryOnTime` | Время — доставка / `on`. | `boolean` | необязательное | — |
+| `documentId` | Идентификатор документа. Для изменения существующего документа используйте ID из чтения этого типа документа. | `string` | необязательное | — |
+| `dueDate` | Крайний срок исполнения или оплаты, в зависимости от вида документа. | `string` | необязательное | — |
+| `employeePassToAccount` | Данные — сотрудник / `pass` / конечная граница или получатель / счёт. | `string` | необязательное | — |
+| `incomingDate` | Дата — `incoming`. | `string` | необязательное | — |
+| `incomingDocumentNumber` | Номер — `incoming` / документ. | `string` | необязательное | — |
+| `internalOutgoingInvoiceId` | Идентификатор — `internal` / расходный документ / накладная. | `string` | необязательное | — |
+| `invoice` | Данные — накладная. | `string` | необязательное | — |
+| `isAutomatic` | Признак автоматического формирования записи или выполнения действия. | `boolean` | необязательное | — |
+| `isEditable` | Указывает, разрешено ли редактирование записи. | `boolean` | необязательное | — |
+| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`IncomingInvoiceRequestItem`](models-incoming.md#incominginvoicerequestitem) | обязательное | — |
+| `number` | Номер записи или документа. | `string` | необязательное | — |
+| `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` | обязательное | — |
+| `transportInvoiceNumber` | Номер — `transport` / накладная. | `string` | необязательное | — |
 
 ### Пример тела
 
@@ -144,27 +161,40 @@ if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
 result, err := conn.CreateInventoryIncomingInvoiceV1(ctx, request, nil)
+if err != nil {
+    return err
+}
+// Здесь можно работать с result.
 ```
 
 ### Ответы
 
-| HTTP | Результат | Модель JSON по OpenAPI |
-| --- | --- | --- |
-| 201 Created | [`*IncomingInvoiceSaveResponse`](../../api.gen.go#L6372) | [`IncomingInvoiceSaveResponse`](../../api.gen.go#L6372) |
-| 400 Bad Request | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 401 Unauthorized | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 429 Too Many Requests | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 500 Internal Server Error | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-
-При ошибке HTTP SDK возвращает [`APIError`](../client.md#ошибки-и-повторы).
-
-Поля ответа HTTP 201.
-
-| JSON-поле | Тип | Наличие | Ограничения |
+| HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| `documentId` | `string` | необязательное | — |
-| `documentNumber` | `string` | необязательное | — |
-| `message` | `string` | необязательное | — |
+| 201 Created | iiko сообщает о создании объекта. | [`IncomingInvoiceSaveResponse`](models-incoming.md#incominginvoicesaveresponse) | [`*IncomingInvoiceSaveResponse`](../../api.gen.go#L6372) |
+| [400 Bad Request](../errors.md#http-400) | Данные не прошли проверку, тело отсутствует или JSON не разобран. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+
+Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
+[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+
+#### Тело успешного ответа HTTP 201
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `documentId` | Идентификатор документа. Для изменения существующего документа используйте ID из чтения этого типа документа. | `string` | необязательное | — |
+| `documentNumber` | Номер документа для отображения и поиска. | `string` | необязательное | — |
+| `message` | Текст, которым iiko поясняет результат операции. | `string` | необязательное | — |
+
+Пример структуры JSON. Значения демонстрационные.
+
+```json
+{
+  "message": "example"
+}
+```
 
 ## GetInventoryIncomingInvoiceV1
 
@@ -186,11 +216,13 @@ GetInventoryIncomingInvoiceV1(ctx context.Context, request InventoryV1IncomingIn
 
 OpenAPI требует JSON-тело.
 
-| JSON-поле | Тип | Наличие | Ограничения |
-| --- | --- | --- | --- |
-| `documentId` | `string` | обязательное | — |
-| `includeIngredients` | `boolean` | необязательное | — |
-| `organizationId` | `string` | обязательное | — |
+Модель JSON — [`GetByIDRequest`](models-get.md#getbyidrequest).
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `documentId` | Идентификатор документа. Для изменения существующего документа используйте ID из чтения этого типа документа. | `string` | обязательное | — |
+| `includeIngredients` | Подробности приведены в описании схемы OpenAPI. | `boolean` | необязательное | — |
+| `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` | обязательное | — |
 
 ### Пример тела
 
@@ -211,51 +243,66 @@ if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
 result, err := conn.GetInventoryIncomingInvoiceV1(ctx, request, nil)
+if err != nil {
+    return err
+}
+// Здесь можно работать с result.
 ```
 
 ### Ответы
 
-| HTTP | Результат | Модель JSON по OpenAPI |
-| --- | --- | --- |
-| 200 OK | [`*IncomingInvoice`](../../api.gen.go#L6075) | [`IncomingInvoice`](../../api.gen.go#L6075) |
-| 400 Bad Request | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 401 Unauthorized | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 404 Not Found | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 429 Too Many Requests | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 500 Internal Server Error | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-
-При ошибке HTTP SDK возвращает [`APIError`](../client.md#ошибки-и-повторы).
-
-Поля ответа HTTP 200.
-
-| JSON-поле | Тип | Наличие | Ограничения |
+| HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| `comment` | `string` | необязательное | — |
-| `conception` | `string` | необязательное | — |
-| `counteragent` | `string` | необязательное | — |
-| `date` | `string` | необязательное | — |
-| `dateCreated` | `string` | необязательное | — |
-| `dateModified` | `string` | необязательное | — |
-| `defaultStore` | `string` | необязательное | — |
-| `deliveryOnTime` | `boolean` | необязательное | — |
-| `documentId` | `string` | необязательное | — |
-| `dueDate` | `string` | необязательное | — |
-| `employeePassToAccount` | `string` | необязательное | — |
-| `incomingDate` | `string` | необязательное | — |
-| `incomingDocumentNumber` | `string` | необязательное | — |
-| `internalOutgoingInvoiceId` | `string` | необязательное | — |
-| `invoice` | `string` | необязательное | — |
-| `isAutomatic` | `boolean` | необязательное | — |
-| `isEditable` | `boolean` | необязательное | — |
-| `items` | массив [`IncomingInvoiceItem`](../../api.gen.go#L6156) | необязательное | — |
-| `matchesToTheOrder` | `boolean` | необязательное | — |
-| `number` | `string` | необязательное | — |
-| `paymentDate` | `string` | необязательное | — |
-| `revision` | `integer` | необязательное | — |
-| `status` | `string` | необязательное | — |
-| `transportInvoiceNumber` | `string` | необязательное | — |
-| `userCreated` | `string` | необязательное | — |
-| `userModified` | `string` | необязательное | — |
+| 200 OK | Запрос обработан. Формат результата указан ниже. | [`IncomingInvoice`](models-incoming.md#incominginvoice) | [`*IncomingInvoice`](../../api.gen.go#L6075) |
+| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [404 Not Found](../errors.md#http-404) | Не найдена сущность «документ». Проверьте идентификатор и организацию. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+
+Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
+[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+
+#### Тело успешного ответа HTTP 200
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `comment` | Свободный комментарий к записи или операции. | `string` | необязательное | — |
+| `conception` | Концепция, к которой отнесена запись. | `string` | необязательное | — |
+| `counteragent` | Контрагент, участвующий в операции. | `string` | необязательное | — |
+| `date` | Дата, к которой относится запись или операция. | `string` | необязательное | — |
+| `dateCreated` | Дата и время создания записи. | `string` | необязательное | — |
+| `dateModified` | Дата и время последнего изменения записи. | `string` | необязательное | — |
+| `defaultStore` | Склад, используемый по умолчанию. | `string` | необязательное | — |
+| `deliveryOnTime` | Время — доставка / `on`. | `boolean` | необязательное | — |
+| `documentId` | Идентификатор документа. Для изменения существующего документа используйте ID из чтения этого типа документа. | `string` | необязательное | — |
+| `dueDate` | Крайний срок исполнения или оплаты, в зависимости от вида документа. | `string` | необязательное | — |
+| `employeePassToAccount` | Данные — сотрудник / `pass` / конечная граница или получатель / счёт. | `string` | необязательное | — |
+| `incomingDate` | Дата — `incoming`. | `string` | необязательное | — |
+| `incomingDocumentNumber` | Номер — `incoming` / документ. | `string` | необязательное | — |
+| `internalOutgoingInvoiceId` | Идентификатор — `internal` / расходный документ / накладная. | `string` | необязательное | — |
+| `invoice` | Данные — накладная. | `string` | необязательное | — |
+| `isAutomatic` | Признак автоматического формирования записи или выполнения действия. | `boolean` | необязательное | — |
+| `isEditable` | Указывает, разрешено ли редактирование записи. | `boolean` | необязательное | — |
+| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`IncomingInvoiceItem`](models-incoming.md#incominginvoiceitem) | необязательное | — |
+| `matchesToTheOrder` | Признак — `matches` / конечная граница или получатель / `the` / заказ. | `boolean` | необязательное | — |
+| `number` | Номер записи или документа. | `string` | необязательное | — |
+| `paymentDate` | Дата — оплата. | `string` | необязательное | — |
+| `revision` | Версия записи для выгрузки изменений и синхронизации. | `integer` | необязательное | — |
+| `status` | Состояние записи в её жизненном цикле. Допустимые значения задаёт модель статуса. | `string` | необязательное | — |
+| `transportInvoiceNumber` | Номер — `transport` / накладная. | `string` | необязательное | — |
+| `userCreated` | Пользователь, создавший запись. | `string` | необязательное | — |
+| `userModified` | Пользователь, изменивший запись последним. | `string` | необязательное | — |
+
+Пример структуры JSON. Значения демонстрационные.
+
+```json
+{
+  "items": [
+    {}
+  ]
+}
+```
 
 ## ListInventoryIncomingInvoicesV1
 
@@ -277,15 +324,17 @@ ListInventoryIncomingInvoicesV1(ctx context.Context, request InventoryV1Incoming
 
 OpenAPI требует JSON-тело.
 
-| JSON-поле | Тип | Наличие | Ограничения |
-| --- | --- | --- | --- |
-| `from` | `string` | обязательное | — |
-| `includeIngredients` | `boolean` | необязательное | — |
-| `organizationId` | `string` | обязательное | — |
-| `returnFullDetails` | `boolean` | необязательное | — |
-| `revision` | `integer` | необязательное | — |
-| `storeIds` | массив `string` (`uuid`) | необязательное | — |
-| `to` | `string` | обязательное | — |
+Модель JSON — [`ListRequest`](models-list.md#listrequest).
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `from` | Данные — начальная граница или источник. | `string` | обязательное | — |
+| `includeIngredients` | Подробности приведены в описании схемы OpenAPI. | `boolean` | необязательное | — |
+| `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` | обязательное | — |
+| `returnFullDetails` | Признак — возврат / `full` / `details`. | `boolean` | необязательное | — |
+| `revision` | Версия записи для выгрузки изменений и синхронизации. | `integer` | необязательное | — |
+| `storeIds` | Список идентификаторов — склад. | массив `string` (`uuid`) | необязательное | — |
+| `to` | Данные — конечная граница или получатель. | `string` | обязательное | — |
 
 ### Пример тела
 
@@ -307,19 +356,38 @@ if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
 result, err := conn.ListInventoryIncomingInvoicesV1(ctx, request, nil)
+if err != nil {
+    return err
+}
+// Здесь можно работать с result.
 ```
 
 ### Ответы
 
-| HTTP | Результат | Модель JSON по OpenAPI |
-| --- | --- | --- |
-| 200 OK | `*[]IncomingInvoiceListItem` | массив [`IncomingInvoiceListItem`](../../api.gen.go#L6210) |
-| 400 Bad Request | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 401 Unauthorized | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 429 Too Many Requests | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 500 Internal Server Error | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
+| HTTP | Когда приходит | Тело ответа iiko | Результат Go |
+| --- | --- | --- | --- |
+| 200 OK | Запрос обработан. Формат результата указан ниже. | массив [`IncomingInvoiceListItem`](models-incoming.md#incominginvoicelistitem) | `*[]IncomingInvoiceListItem` |
+| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 
-При ошибке HTTP SDK возвращает [`APIError`](../client.md#ошибки-и-повторы).
+Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
+[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+
+#### Тело успешного ответа HTTP 200
+
+Пример структуры JSON. Значения демонстрационные.
+
+```json
+[
+  {
+    "items": [
+      {}
+    ]
+  }
+]
+```
 
 ## AddInventoryIncomingInvoiceModifyPaymentV1
 
@@ -341,14 +409,16 @@ AddInventoryIncomingInvoiceModifyPaymentV1(ctx context.Context, request Inventor
 
 OpenAPI требует JSON-тело.
 
-| JSON-поле | Тип | Наличие | Ограничения |
-| --- | --- | --- | --- |
-| `accountId` | `string` | обязательное | — |
-| `amount` | `number` | обязательное | — |
-| `cfoItemId` | `string` | необязательное | — |
-| `documentId` | `string` | обязательное | — |
-| `organizationId` | `string` | обязательное | — |
-| `paymentDate` | `string` | обязательное | — |
+Модель JSON — [`PayRequest`](models-pay.md#payrequest).
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `accountId` | Идентификатор — счёт. | `string` | обязательное | — |
+| `amount` | Количество в единице измерения позиции, если поле относится к товару. Для платежа — денежная сумма. | `number` | обязательное | — |
+| `cfoItemId` | Идентификатор — `cfo` / позиция. | `string` | необязательное | — |
+| `documentId` | Идентификатор документа. Для изменения существующего документа используйте ID из чтения этого типа документа. | `string` | обязательное | — |
+| `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` | обязательное | — |
+| `paymentDate` | Дата — оплата. | `string` | обязательное | — |
 
 ### Пример тела
 
@@ -372,28 +442,41 @@ if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
 result, err := conn.AddInventoryIncomingInvoiceModifyPaymentV1(ctx, request, nil)
+if err != nil {
+    return err
+}
+// Здесь можно работать с result.
 ```
 
 ### Ответы
 
-| HTTP | Результат | Модель JSON по OpenAPI |
-| --- | --- | --- |
-| 201 Created | [`*AccountingTransactionUserResponse`](../../api.gen.go#L2461) | [`AccountingTransactionUserResponse`](../../api.gen.go#L2461) |
-| 400 Bad Request | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 401 Unauthorized | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 405 Method Not Allowed | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 429 Too Many Requests | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 500 Internal Server Error | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-
-При ошибке HTTP SDK возвращает [`APIError`](../client.md#ошибки-и-повторы).
-
-Поля ответа HTTP 201.
-
-| JSON-поле | Тип | Наличие | Ограничения |
+| HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| `accountingTransactionId` | `string` | необязательное | — |
-| `message` | `string` | необязательное | — |
-| `organizationId` | `string` | необязательное | — |
+| 201 Created | iiko сообщает о создании объекта. | [`AccountingTransactionUserResponse`](models-accounting.md#accountingtransactionuserresponse) | [`*AccountingTransactionUserResponse`](../../api.gen.go#L2461) |
+| [400 Bad Request](../errors.md#http-400) | Ошибка валидации, пустое или неверное JSON-тело, либо счёт уже оплачен. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [405 Method Not Allowed](../errors.md#http-405) | HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+
+Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
+[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+
+#### Тело успешного ответа HTTP 201
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `accountingTransactionId` | Идентификатор — учёт / транзакция. | `string` | необязательное | — |
+| `message` | Текст, которым iiko поясняет результат операции. | `string` | необязательное | — |
+| `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` | необязательное | — |
+
+Пример структуры JSON. Значения демонстрационные.
+
+```json
+{
+  "message": "example"
+}
+```
 
 ## SetInventoryIncomingInvoicePatchPaymentDateV1
 
@@ -415,11 +498,13 @@ SetInventoryIncomingInvoicePatchPaymentDateV1(ctx context.Context, request Inven
 
 OpenAPI требует JSON-тело.
 
-| JSON-поле | Тип | Наличие | Ограничения |
-| --- | --- | --- | --- |
-| `documentId` | `string` | обязательное | — |
-| `organizationId` | `string` | обязательное | — |
-| `paymentDate` | `string` | обязательное | — |
+Модель JSON — [`SetPaymentDateRequest`](models-set.md#setpaymentdaterequest).
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `documentId` | Идентификатор документа. Для изменения существующего документа используйте ID из чтения этого типа документа. | `string` | обязательное | — |
+| `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` | обязательное | — |
+| `paymentDate` | Дата — оплата. | `string` | обязательное | — |
 
 ### Пример тела
 
@@ -441,26 +526,39 @@ if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
 result, err := conn.SetInventoryIncomingInvoicePatchPaymentDateV1(ctx, request, nil)
+if err != nil {
+    return err
+}
+// Здесь можно работать с result.
 ```
 
 ### Ответы
 
-| HTTP | Результат | Модель JSON по OpenAPI |
-| --- | --- | --- |
-| 200 OK | [`*SetPaymentDateResponse`](../../api.gen.go#L12643) | [`SetPaymentDateResponse`](../../api.gen.go#L12643) |
-| 400 Bad Request | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 401 Unauthorized | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 405 Method Not Allowed | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 429 Too Many Requests | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 500 Internal Server Error | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-
-При ошибке HTTP SDK возвращает [`APIError`](../client.md#ошибки-и-повторы).
-
-Поля ответа HTTP 200.
-
-| JSON-поле | Тип | Наличие | Ограничения |
+| HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| `message` | `string` | необязательное | — |
+| 200 OK | Запрос обработан. Формат результата указан ниже. | [`SetPaymentDateResponse`](models-set.md#setpaymentdateresponse) | [`*SetPaymentDateResponse`](../../api.gen.go#L12643) |
+| [400 Bad Request](../errors.md#http-400) | Данные не прошли проверку, JSON не разобран или у счёта ещё нет оплаты. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [405 Method Not Allowed](../errors.md#http-405) | HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+
+Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
+[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+
+#### Тело успешного ответа HTTP 200
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `message` | Текст, которым iiko поясняет результат операции. | `string` | необязательное | — |
+
+Пример структуры JSON. Значения демонстрационные.
+
+```json
+{
+  "message": "example"
+}
+```
 
 ## PostInventoryIncomingInvoiceV1
 
@@ -482,11 +580,13 @@ PostInventoryIncomingInvoiceV1(ctx context.Context, request InventoryV1IncomingI
 
 OpenAPI требует JSON-тело.
 
-| JSON-поле | Тип | Наличие | Ограничения |
-| --- | --- | --- | --- |
-| `documentId` | `string` | обязательное | — |
-| `includeIngredients` | `boolean` | необязательное | — |
-| `organizationId` | `string` | обязательное | — |
+Модель JSON — [`GetByIDRequest`](models-get.md#getbyidrequest).
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `documentId` | Идентификатор документа. Для изменения существующего документа используйте ID из чтения этого типа документа. | `string` | обязательное | — |
+| `includeIngredients` | Подробности приведены в описании схемы OpenAPI. | `boolean` | необязательное | — |
+| `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` | обязательное | — |
 
 ### Пример тела
 
@@ -507,28 +607,41 @@ if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
 result, err := conn.PostInventoryIncomingInvoiceV1(ctx, request, nil)
+if err != nil {
+    return err
+}
+// Здесь можно работать с result.
 ```
 
 ### Ответы
 
-| HTTP | Результат | Модель JSON по OpenAPI |
-| --- | --- | --- |
-| 200 OK | [`*IncomingInvoiceSaveResponse`](../../api.gen.go#L6372) | [`IncomingInvoiceSaveResponse`](../../api.gen.go#L6372) |
-| 400 Bad Request | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 401 Unauthorized | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 405 Method Not Allowed | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 429 Too Many Requests | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 500 Internal Server Error | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-
-При ошибке HTTP SDK возвращает [`APIError`](../client.md#ошибки-и-повторы).
-
-Поля ответа HTTP 200.
-
-| JSON-поле | Тип | Наличие | Ограничения |
+| HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| `documentId` | `string` | необязательное | — |
-| `documentNumber` | `string` | необязательное | — |
-| `message` | `string` | необязательное | — |
+| 200 OK | Запрос обработан. Формат результата указан ниже. | [`IncomingInvoiceSaveResponse`](models-incoming.md#incominginvoicesaveresponse) | [`*IncomingInvoiceSaveResponse`](../../api.gen.go#L6372) |
+| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [405 Method Not Allowed](../errors.md#http-405) | HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+
+Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
+[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+
+#### Тело успешного ответа HTTP 200
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `documentId` | Идентификатор документа. Для изменения существующего документа используйте ID из чтения этого типа документа. | `string` | необязательное | — |
+| `documentNumber` | Номер документа для отображения и поиска. | `string` | необязательное | — |
+| `message` | Текст, которым iiko поясняет результат операции. | `string` | необязательное | — |
+
+Пример структуры JSON. Значения демонстрационные.
+
+```json
+{
+  "message": "example"
+}
+```
 
 ## UnpostInventoryIncomingInvoiceV1
 
@@ -550,11 +663,13 @@ UnpostInventoryIncomingInvoiceV1(ctx context.Context, request InventoryV1Incomin
 
 OpenAPI требует JSON-тело.
 
-| JSON-поле | Тип | Наличие | Ограничения |
-| --- | --- | --- | --- |
-| `documentId` | `string` | обязательное | — |
-| `includeIngredients` | `boolean` | необязательное | — |
-| `organizationId` | `string` | обязательное | — |
+Модель JSON — [`GetByIDRequest`](models-get.md#getbyidrequest).
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `documentId` | Идентификатор документа. Для изменения существующего документа используйте ID из чтения этого типа документа. | `string` | обязательное | — |
+| `includeIngredients` | Подробности приведены в описании схемы OpenAPI. | `boolean` | необязательное | — |
+| `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` | обязательное | — |
 
 ### Пример тела
 
@@ -575,28 +690,41 @@ if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
 result, err := conn.UnpostInventoryIncomingInvoiceV1(ctx, request, nil)
+if err != nil {
+    return err
+}
+// Здесь можно работать с result.
 ```
 
 ### Ответы
 
-| HTTP | Результат | Модель JSON по OpenAPI |
-| --- | --- | --- |
-| 200 OK | [`*IncomingInvoiceSaveResponse`](../../api.gen.go#L6372) | [`IncomingInvoiceSaveResponse`](../../api.gen.go#L6372) |
-| 400 Bad Request | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 401 Unauthorized | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 405 Method Not Allowed | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 429 Too Many Requests | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 500 Internal Server Error | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-
-При ошибке HTTP SDK возвращает [`APIError`](../client.md#ошибки-и-повторы).
-
-Поля ответа HTTP 200.
-
-| JSON-поле | Тип | Наличие | Ограничения |
+| HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| `documentId` | `string` | необязательное | — |
-| `documentNumber` | `string` | необязательное | — |
-| `message` | `string` | необязательное | — |
+| 200 OK | Запрос обработан. Формат результата указан ниже. | [`IncomingInvoiceSaveResponse`](models-incoming.md#incominginvoicesaveresponse) | [`*IncomingInvoiceSaveResponse`](../../api.gen.go#L6372) |
+| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [405 Method Not Allowed](../errors.md#http-405) | HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+
+Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
+[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+
+#### Тело успешного ответа HTTP 200
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `documentId` | Идентификатор документа. Для изменения существующего документа используйте ID из чтения этого типа документа. | `string` | необязательное | — |
+| `documentNumber` | Номер документа для отображения и поиска. | `string` | необязательное | — |
+| `message` | Текст, которым iiko поясняет результат операции. | `string` | необязательное | — |
+
+Пример структуры JSON. Значения демонстрационные.
+
+```json
+{
+  "message": "example"
+}
+```
 
 ## UpdateInventoryIncomingInvoiceV1
 
@@ -618,27 +746,29 @@ UpdateInventoryIncomingInvoiceV1(ctx context.Context, request InventoryV1Incomin
 
 OpenAPI требует JSON-тело.
 
-| JSON-поле | Тип | Наличие | Ограничения |
-| --- | --- | --- | --- |
-| `comment` | `string` | необязательное | — |
-| `conception` | `string` | необязательное | — |
-| `counteragent` | `string` | обязательное | — |
-| `date` | `string` | обязательное | — |
-| `defaultStore` | `string` | необязательное | — |
-| `deliveryOnTime` | `boolean` | необязательное | — |
-| `documentId` | `string` | необязательное | — |
-| `dueDate` | `string` | необязательное | — |
-| `employeePassToAccount` | `string` | необязательное | — |
-| `incomingDate` | `string` | необязательное | — |
-| `incomingDocumentNumber` | `string` | необязательное | — |
-| `internalOutgoingInvoiceId` | `string` | необязательное | — |
-| `invoice` | `string` | необязательное | — |
-| `isAutomatic` | `boolean` | необязательное | — |
-| `isEditable` | `boolean` | необязательное | — |
-| `items` | массив [`IncomingInvoiceRequestItem`](../../api.gen.go#L6330) | обязательное | — |
-| `number` | `string` | необязательное | — |
-| `organizationId` | `string` | обязательное | — |
-| `transportInvoiceNumber` | `string` | необязательное | — |
+Модель JSON — [`IncomingInvoiceRequest`](models-incoming.md#incominginvoicerequest).
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `comment` | Свободный комментарий к записи или операции. | `string` | необязательное | — |
+| `conception` | Концепция, к которой отнесена запись. | `string` | необязательное | — |
+| `counteragent` | Контрагент, участвующий в операции. | `string` | обязательное | — |
+| `date` | Дата, к которой относится запись или операция. | `string` | обязательное | — |
+| `defaultStore` | Склад, используемый по умолчанию. | `string` | необязательное | — |
+| `deliveryOnTime` | Время — доставка / `on`. | `boolean` | необязательное | — |
+| `documentId` | Идентификатор документа. Для изменения существующего документа используйте ID из чтения этого типа документа. | `string` | необязательное | — |
+| `dueDate` | Крайний срок исполнения или оплаты, в зависимости от вида документа. | `string` | необязательное | — |
+| `employeePassToAccount` | Данные — сотрудник / `pass` / конечная граница или получатель / счёт. | `string` | необязательное | — |
+| `incomingDate` | Дата — `incoming`. | `string` | необязательное | — |
+| `incomingDocumentNumber` | Номер — `incoming` / документ. | `string` | необязательное | — |
+| `internalOutgoingInvoiceId` | Идентификатор — `internal` / расходный документ / накладная. | `string` | необязательное | — |
+| `invoice` | Данные — накладная. | `string` | необязательное | — |
+| `isAutomatic` | Признак автоматического формирования записи или выполнения действия. | `boolean` | необязательное | — |
+| `isEditable` | Указывает, разрешено ли редактирование записи. | `boolean` | необязательное | — |
+| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`IncomingInvoiceRequestItem`](models-incoming.md#incominginvoicerequestitem) | обязательное | — |
+| `number` | Номер записи или документа. | `string` | необязательное | — |
+| `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` | обязательное | — |
+| `transportInvoiceNumber` | Номер — `transport` / накладная. | `string` | необязательное | — |
 
 ### Пример тела
 
@@ -668,28 +798,41 @@ if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
 result, err := conn.UpdateInventoryIncomingInvoiceV1(ctx, request, nil)
+if err != nil {
+    return err
+}
+// Здесь можно работать с result.
 ```
 
 ### Ответы
 
-| HTTP | Результат | Модель JSON по OpenAPI |
-| --- | --- | --- |
-| 200 OK | [`*IncomingInvoiceSaveResponse`](../../api.gen.go#L6372) | [`IncomingInvoiceSaveResponse`](../../api.gen.go#L6372) |
-| 400 Bad Request | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 401 Unauthorized | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 409 Conflict | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 429 Too Many Requests | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 500 Internal Server Error | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-
-При ошибке HTTP SDK возвращает [`APIError`](../client.md#ошибки-и-повторы).
-
-Поля ответа HTTP 200.
-
-| JSON-поле | Тип | Наличие | Ограничения |
+| HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| `documentId` | `string` | необязательное | — |
-| `documentNumber` | `string` | необязательное | — |
-| `message` | `string` | необязательное | — |
+| 200 OK | Запрос обработан. Формат результата указан ниже. | [`IncomingInvoiceSaveResponse`](models-incoming.md#incominginvoicesaveresponse) | [`*IncomingInvoiceSaveResponse`](../../api.gen.go#L6372) |
+| [400 Bad Request](../errors.md#http-400) | Ошибка валидации, отсутствие или неверный формат JSON либо документ не найден. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [409 Conflict](../errors.md#http-409) | Документ вышел из состояния черновика NEW. Редактирование возможно в состоянии черновика. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+
+Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
+[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+
+#### Тело успешного ответа HTTP 200
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `documentId` | Идентификатор документа. Для изменения существующего документа используйте ID из чтения этого типа документа. | `string` | необязательное | — |
+| `documentNumber` | Номер документа для отображения и поиска. | `string` | необязательное | — |
+| `message` | Текст, которым iiko поясняет результат операции. | `string` | необязательное | — |
+
+Пример структуры JSON. Значения демонстрационные.
+
+```json
+{
+  "message": "example"
+}
+```
 
 ## CreateInventoryIncomingInvoiceV2
 
@@ -711,27 +854,29 @@ CreateInventoryIncomingInvoiceV2(ctx context.Context, request InventoryV2Incomin
 
 OpenAPI требует JSON-тело.
 
-| JSON-поле | Тип | Наличие | Ограничения |
-| --- | --- | --- | --- |
-| `comment` | `string` | необязательное | — |
-| `conception` | `string` | необязательное | — |
-| `counteragent` | `string` | обязательное | — |
-| `date` | `string` | обязательное | — |
-| `defaultStore` | `string` | необязательное | — |
-| `deliveryOnTime` | `boolean` | необязательное | — |
-| `documentId` | `string` | необязательное | — |
-| `dueDate` | `string` | необязательное | — |
-| `employeePassToAccount` | `string` | необязательное | — |
-| `incomingDate` | `string` | необязательное | — |
-| `incomingDocumentNumber` | `string` | необязательное | — |
-| `internalOutgoingInvoiceId` | `string` | необязательное | — |
-| `invoice` | `string` | необязательное | — |
-| `isAutomatic` | `boolean` | необязательное | — |
-| `isEditable` | `boolean` | необязательное | — |
-| `items` | массив [`IncomingInvoiceRequestItem`](../../api.gen.go#L6330) | обязательное | — |
-| `number` | `string` | необязательное | — |
-| `organizationId` | `string` | обязательное | — |
-| `transportInvoiceNumber` | `string` | необязательное | — |
+Модель JSON — [`IncomingInvoiceRequest`](models-incoming.md#incominginvoicerequest).
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `comment` | Свободный комментарий к записи или операции. | `string` | необязательное | — |
+| `conception` | Концепция, к которой отнесена запись. | `string` | необязательное | — |
+| `counteragent` | Контрагент, участвующий в операции. | `string` | обязательное | — |
+| `date` | Дата, к которой относится запись или операция. | `string` | обязательное | — |
+| `defaultStore` | Склад, используемый по умолчанию. | `string` | необязательное | — |
+| `deliveryOnTime` | Время — доставка / `on`. | `boolean` | необязательное | — |
+| `documentId` | Идентификатор документа. Для изменения существующего документа используйте ID из чтения этого типа документа. | `string` | необязательное | — |
+| `dueDate` | Крайний срок исполнения или оплаты, в зависимости от вида документа. | `string` | необязательное | — |
+| `employeePassToAccount` | Данные — сотрудник / `pass` / конечная граница или получатель / счёт. | `string` | необязательное | — |
+| `incomingDate` | Дата — `incoming`. | `string` | необязательное | — |
+| `incomingDocumentNumber` | Номер — `incoming` / документ. | `string` | необязательное | — |
+| `internalOutgoingInvoiceId` | Идентификатор — `internal` / расходный документ / накладная. | `string` | необязательное | — |
+| `invoice` | Данные — накладная. | `string` | необязательное | — |
+| `isAutomatic` | Признак автоматического формирования записи или выполнения действия. | `boolean` | необязательное | — |
+| `isEditable` | Указывает, разрешено ли редактирование записи. | `boolean` | необязательное | — |
+| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`IncomingInvoiceRequestItem`](models-incoming.md#incominginvoicerequestitem) | обязательное | — |
+| `number` | Номер записи или документа. | `string` | необязательное | — |
+| `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` | обязательное | — |
+| `transportInvoiceNumber` | Номер — `transport` / накладная. | `string` | необязательное | — |
 
 ### Пример тела
 
@@ -761,27 +906,40 @@ if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
 result, err := conn.CreateInventoryIncomingInvoiceV2(ctx, request, nil)
+if err != nil {
+    return err
+}
+// Здесь можно работать с result.
 ```
 
 ### Ответы
 
-| HTTP | Результат | Модель JSON по OpenAPI |
-| --- | --- | --- |
-| 201 Created | [`*IncomingInvoiceSaveResponse`](../../api.gen.go#L6372) | [`IncomingInvoiceSaveResponse`](../../api.gen.go#L6372) |
-| 400 Bad Request | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 401 Unauthorized | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 429 Too Many Requests | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 500 Internal Server Error | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-
-При ошибке HTTP SDK возвращает [`APIError`](../client.md#ошибки-и-повторы).
-
-Поля ответа HTTP 201.
-
-| JSON-поле | Тип | Наличие | Ограничения |
+| HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| `documentId` | `string` | необязательное | — |
-| `documentNumber` | `string` | необязательное | — |
-| `message` | `string` | необязательное | — |
+| 201 Created | iiko сообщает о создании объекта. | [`IncomingInvoiceSaveResponse`](models-incoming.md#incominginvoicesaveresponse) | [`*IncomingInvoiceSaveResponse`](../../api.gen.go#L6372) |
+| [400 Bad Request](../errors.md#http-400) | Данные не прошли проверку, тело отсутствует или JSON не разобран. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+
+Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
+[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+
+#### Тело успешного ответа HTTP 201
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `documentId` | Идентификатор документа. Для изменения существующего документа используйте ID из чтения этого типа документа. | `string` | необязательное | — |
+| `documentNumber` | Номер документа для отображения и поиска. | `string` | необязательное | — |
+| `message` | Текст, которым iiko поясняет результат операции. | `string` | необязательное | — |
+
+Пример структуры JSON. Значения демонстрационные.
+
+```json
+{
+  "message": "example"
+}
+```
 
 ## DeleteInventoryIncomingInvoiceV2
 
@@ -803,11 +961,13 @@ DeleteInventoryIncomingInvoiceV2(ctx context.Context, request InventoryV2Incomin
 
 OpenAPI требует JSON-тело.
 
-| JSON-поле | Тип | Наличие | Ограничения |
-| --- | --- | --- | --- |
-| `documentId` | `string` | обязательное | — |
-| `includeIngredients` | `boolean` | необязательное | — |
-| `organizationId` | `string` | обязательное | — |
+Модель JSON — [`GetByIDRequest`](models-get.md#getbyidrequest).
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `documentId` | Идентификатор документа. Для изменения существующего документа используйте ID из чтения этого типа документа. | `string` | обязательное | — |
+| `includeIngredients` | Подробности приведены в описании схемы OpenAPI. | `boolean` | необязательное | — |
+| `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` | обязательное | — |
 
 ### Пример тела
 
@@ -828,28 +988,41 @@ if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
 result, err := conn.DeleteInventoryIncomingInvoiceV2(ctx, request, nil)
+if err != nil {
+    return err
+}
+// Здесь можно работать с result.
 ```
 
 ### Ответы
 
-| HTTP | Результат | Модель JSON по OpenAPI |
-| --- | --- | --- |
-| 200 OK | [`*IncomingInvoiceSaveResponse`](../../api.gen.go#L6372) | [`IncomingInvoiceSaveResponse`](../../api.gen.go#L6372) |
-| 400 Bad Request | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 401 Unauthorized | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 405 Method Not Allowed | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 429 Too Many Requests | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 500 Internal Server Error | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-
-При ошибке HTTP SDK возвращает [`APIError`](../client.md#ошибки-и-повторы).
-
-Поля ответа HTTP 200.
-
-| JSON-поле | Тип | Наличие | Ограничения |
+| HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| `documentId` | `string` | необязательное | — |
-| `documentNumber` | `string` | необязательное | — |
-| `message` | `string` | необязательное | — |
+| 200 OK | Запрос обработан. Формат результата указан ниже. | [`IncomingInvoiceSaveResponse`](models-incoming.md#incominginvoicesaveresponse) | [`*IncomingInvoiceSaveResponse`](../../api.gen.go#L6372) |
+| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [405 Method Not Allowed](../errors.md#http-405) | HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+
+Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
+[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+
+#### Тело успешного ответа HTTP 200
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `documentId` | Идентификатор документа. Для изменения существующего документа используйте ID из чтения этого типа документа. | `string` | необязательное | — |
+| `documentNumber` | Номер документа для отображения и поиска. | `string` | необязательное | — |
+| `message` | Текст, которым iiko поясняет результат операции. | `string` | необязательное | — |
+
+Пример структуры JSON. Значения демонстрационные.
+
+```json
+{
+  "message": "example"
+}
+```
 
 ## GetInventoryIncomingInvoiceV2
 
@@ -871,11 +1044,13 @@ GetInventoryIncomingInvoiceV2(ctx context.Context, request InventoryV2IncomingIn
 
 OpenAPI требует JSON-тело.
 
-| JSON-поле | Тип | Наличие | Ограничения |
-| --- | --- | --- | --- |
-| `documentId` | `string` | обязательное | — |
-| `includeIngredients` | `boolean` | необязательное | — |
-| `organizationId` | `string` | обязательное | — |
+Модель JSON — [`GetByIDRequest`](models-get.md#getbyidrequest).
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `documentId` | Идентификатор документа. Для изменения существующего документа используйте ID из чтения этого типа документа. | `string` | обязательное | — |
+| `includeIngredients` | Подробности приведены в описании схемы OpenAPI. | `boolean` | необязательное | — |
+| `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` | обязательное | — |
 
 ### Пример тела
 
@@ -896,51 +1071,66 @@ if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
 result, err := conn.GetInventoryIncomingInvoiceV2(ctx, request, nil)
+if err != nil {
+    return err
+}
+// Здесь можно работать с result.
 ```
 
 ### Ответы
 
-| HTTP | Результат | Модель JSON по OpenAPI |
-| --- | --- | --- |
-| 200 OK | [`*IncomingInvoice`](../../api.gen.go#L6075) | [`IncomingInvoice`](../../api.gen.go#L6075) |
-| 400 Bad Request | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 401 Unauthorized | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 404 Not Found | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 429 Too Many Requests | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 500 Internal Server Error | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-
-При ошибке HTTP SDK возвращает [`APIError`](../client.md#ошибки-и-повторы).
-
-Поля ответа HTTP 200.
-
-| JSON-поле | Тип | Наличие | Ограничения |
+| HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| `comment` | `string` | необязательное | — |
-| `conception` | `string` | необязательное | — |
-| `counteragent` | `string` | необязательное | — |
-| `date` | `string` | необязательное | — |
-| `dateCreated` | `string` | необязательное | — |
-| `dateModified` | `string` | необязательное | — |
-| `defaultStore` | `string` | необязательное | — |
-| `deliveryOnTime` | `boolean` | необязательное | — |
-| `documentId` | `string` | необязательное | — |
-| `dueDate` | `string` | необязательное | — |
-| `employeePassToAccount` | `string` | необязательное | — |
-| `incomingDate` | `string` | необязательное | — |
-| `incomingDocumentNumber` | `string` | необязательное | — |
-| `internalOutgoingInvoiceId` | `string` | необязательное | — |
-| `invoice` | `string` | необязательное | — |
-| `isAutomatic` | `boolean` | необязательное | — |
-| `isEditable` | `boolean` | необязательное | — |
-| `items` | массив [`IncomingInvoiceItem`](../../api.gen.go#L6156) | необязательное | — |
-| `matchesToTheOrder` | `boolean` | необязательное | — |
-| `number` | `string` | необязательное | — |
-| `paymentDate` | `string` | необязательное | — |
-| `revision` | `integer` | необязательное | — |
-| `status` | `string` | необязательное | — |
-| `transportInvoiceNumber` | `string` | необязательное | — |
-| `userCreated` | `string` | необязательное | — |
-| `userModified` | `string` | необязательное | — |
+| 200 OK | Запрос обработан. Формат результата указан ниже. | [`IncomingInvoice`](models-incoming.md#incominginvoice) | [`*IncomingInvoice`](../../api.gen.go#L6075) |
+| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [404 Not Found](../errors.md#http-404) | Не найдена сущность «документ». Проверьте идентификатор и организацию. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+
+Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
+[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+
+#### Тело успешного ответа HTTP 200
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `comment` | Свободный комментарий к записи или операции. | `string` | необязательное | — |
+| `conception` | Концепция, к которой отнесена запись. | `string` | необязательное | — |
+| `counteragent` | Контрагент, участвующий в операции. | `string` | необязательное | — |
+| `date` | Дата, к которой относится запись или операция. | `string` | необязательное | — |
+| `dateCreated` | Дата и время создания записи. | `string` | необязательное | — |
+| `dateModified` | Дата и время последнего изменения записи. | `string` | необязательное | — |
+| `defaultStore` | Склад, используемый по умолчанию. | `string` | необязательное | — |
+| `deliveryOnTime` | Время — доставка / `on`. | `boolean` | необязательное | — |
+| `documentId` | Идентификатор документа. Для изменения существующего документа используйте ID из чтения этого типа документа. | `string` | необязательное | — |
+| `dueDate` | Крайний срок исполнения или оплаты, в зависимости от вида документа. | `string` | необязательное | — |
+| `employeePassToAccount` | Данные — сотрудник / `pass` / конечная граница или получатель / счёт. | `string` | необязательное | — |
+| `incomingDate` | Дата — `incoming`. | `string` | необязательное | — |
+| `incomingDocumentNumber` | Номер — `incoming` / документ. | `string` | необязательное | — |
+| `internalOutgoingInvoiceId` | Идентификатор — `internal` / расходный документ / накладная. | `string` | необязательное | — |
+| `invoice` | Данные — накладная. | `string` | необязательное | — |
+| `isAutomatic` | Признак автоматического формирования записи или выполнения действия. | `boolean` | необязательное | — |
+| `isEditable` | Указывает, разрешено ли редактирование записи. | `boolean` | необязательное | — |
+| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`IncomingInvoiceItem`](models-incoming.md#incominginvoiceitem) | необязательное | — |
+| `matchesToTheOrder` | Признак — `matches` / конечная граница или получатель / `the` / заказ. | `boolean` | необязательное | — |
+| `number` | Номер записи или документа. | `string` | необязательное | — |
+| `paymentDate` | Дата — оплата. | `string` | необязательное | — |
+| `revision` | Версия записи для выгрузки изменений и синхронизации. | `integer` | необязательное | — |
+| `status` | Состояние записи в её жизненном цикле. Допустимые значения задаёт модель статуса. | `string` | необязательное | — |
+| `transportInvoiceNumber` | Номер — `transport` / накладная. | `string` | необязательное | — |
+| `userCreated` | Пользователь, создавший запись. | `string` | необязательное | — |
+| `userModified` | Пользователь, изменивший запись последним. | `string` | необязательное | — |
+
+Пример структуры JSON. Значения демонстрационные.
+
+```json
+{
+  "items": [
+    {}
+  ]
+}
+```
 
 ## ListInventoryIncomingInvoicesV2
 
@@ -962,15 +1152,17 @@ ListInventoryIncomingInvoicesV2(ctx context.Context, request InventoryV2Incoming
 
 OpenAPI требует JSON-тело.
 
-| JSON-поле | Тип | Наличие | Ограничения |
-| --- | --- | --- | --- |
-| `from` | `string` | обязательное | — |
-| `includeIngredients` | `boolean` | необязательное | — |
-| `organizationId` | `string` | обязательное | — |
-| `returnFullDetails` | `boolean` | необязательное | — |
-| `revision` | `integer` | необязательное | — |
-| `storeIds` | массив `string` (`uuid`) | необязательное | — |
-| `to` | `string` | обязательное | — |
+Модель JSON — [`ListRequest`](models-list.md#listrequest).
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `from` | Данные — начальная граница или источник. | `string` | обязательное | — |
+| `includeIngredients` | Подробности приведены в описании схемы OpenAPI. | `boolean` | необязательное | — |
+| `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` | обязательное | — |
+| `returnFullDetails` | Признак — возврат / `full` / `details`. | `boolean` | необязательное | — |
+| `revision` | Версия записи для выгрузки изменений и синхронизации. | `integer` | необязательное | — |
+| `storeIds` | Список идентификаторов — склад. | массив `string` (`uuid`) | необязательное | — |
+| `to` | Данные — конечная граница или получатель. | `string` | обязательное | — |
 
 ### Пример тела
 
@@ -992,19 +1184,38 @@ if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
 result, err := conn.ListInventoryIncomingInvoicesV2(ctx, request, nil)
+if err != nil {
+    return err
+}
+// Здесь можно работать с result.
 ```
 
 ### Ответы
 
-| HTTP | Результат | Модель JSON по OpenAPI |
-| --- | --- | --- |
-| 200 OK | `*[]IncomingInvoiceListItem` | массив [`IncomingInvoiceListItem`](../../api.gen.go#L6210) |
-| 400 Bad Request | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 401 Unauthorized | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 429 Too Many Requests | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 500 Internal Server Error | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
+| HTTP | Когда приходит | Тело ответа iiko | Результат Go |
+| --- | --- | --- | --- |
+| 200 OK | Запрос обработан. Формат результата указан ниже. | массив [`IncomingInvoiceListItem`](models-incoming.md#incominginvoicelistitem) | `*[]IncomingInvoiceListItem` |
+| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 
-При ошибке HTTP SDK возвращает [`APIError`](../client.md#ошибки-и-повторы).
+Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
+[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+
+#### Тело успешного ответа HTTP 200
+
+Пример структуры JSON. Значения демонстрационные.
+
+```json
+[
+  {
+    "items": [
+      {}
+    ]
+  }
+]
+```
 
 ## AddInventoryIncomingInvoiceModifyPaymentV2
 
@@ -1026,14 +1237,16 @@ AddInventoryIncomingInvoiceModifyPaymentV2(ctx context.Context, request Inventor
 
 OpenAPI требует JSON-тело.
 
-| JSON-поле | Тип | Наличие | Ограничения |
-| --- | --- | --- | --- |
-| `accountId` | `string` | обязательное | — |
-| `amount` | `number` | обязательное | — |
-| `cfoItemId` | `string` | необязательное | — |
-| `documentId` | `string` | обязательное | — |
-| `organizationId` | `string` | обязательное | — |
-| `paymentDate` | `string` | обязательное | — |
+Модель JSON — [`PayRequest`](models-pay.md#payrequest).
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `accountId` | Идентификатор — счёт. | `string` | обязательное | — |
+| `amount` | Количество в единице измерения позиции, если поле относится к товару. Для платежа — денежная сумма. | `number` | обязательное | — |
+| `cfoItemId` | Идентификатор — `cfo` / позиция. | `string` | необязательное | — |
+| `documentId` | Идентификатор документа. Для изменения существующего документа используйте ID из чтения этого типа документа. | `string` | обязательное | — |
+| `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` | обязательное | — |
+| `paymentDate` | Дата — оплата. | `string` | обязательное | — |
 
 ### Пример тела
 
@@ -1057,28 +1270,41 @@ if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
 result, err := conn.AddInventoryIncomingInvoiceModifyPaymentV2(ctx, request, nil)
+if err != nil {
+    return err
+}
+// Здесь можно работать с result.
 ```
 
 ### Ответы
 
-| HTTP | Результат | Модель JSON по OpenAPI |
-| --- | --- | --- |
-| 201 Created | [`*AccountingTransactionUserResponse`](../../api.gen.go#L2461) | [`AccountingTransactionUserResponse`](../../api.gen.go#L2461) |
-| 400 Bad Request | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 401 Unauthorized | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 405 Method Not Allowed | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 429 Too Many Requests | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 500 Internal Server Error | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-
-При ошибке HTTP SDK возвращает [`APIError`](../client.md#ошибки-и-повторы).
-
-Поля ответа HTTP 201.
-
-| JSON-поле | Тип | Наличие | Ограничения |
+| HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| `accountingTransactionId` | `string` | необязательное | — |
-| `message` | `string` | необязательное | — |
-| `organizationId` | `string` | необязательное | — |
+| 201 Created | iiko сообщает о создании объекта. | [`AccountingTransactionUserResponse`](models-accounting.md#accountingtransactionuserresponse) | [`*AccountingTransactionUserResponse`](../../api.gen.go#L2461) |
+| [400 Bad Request](../errors.md#http-400) | Ошибка валидации, пустое или неверное JSON-тело, либо счёт уже оплачен. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [405 Method Not Allowed](../errors.md#http-405) | HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+
+Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
+[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+
+#### Тело успешного ответа HTTP 201
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `accountingTransactionId` | Идентификатор — учёт / транзакция. | `string` | необязательное | — |
+| `message` | Текст, которым iiko поясняет результат операции. | `string` | необязательное | — |
+| `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` | необязательное | — |
+
+Пример структуры JSON. Значения демонстрационные.
+
+```json
+{
+  "message": "example"
+}
+```
 
 ## SetInventoryIncomingInvoicePatchPaymentDateV2
 
@@ -1100,11 +1326,13 @@ SetInventoryIncomingInvoicePatchPaymentDateV2(ctx context.Context, request Inven
 
 OpenAPI требует JSON-тело.
 
-| JSON-поле | Тип | Наличие | Ограничения |
-| --- | --- | --- | --- |
-| `documentId` | `string` | обязательное | — |
-| `organizationId` | `string` | обязательное | — |
-| `paymentDate` | `string` | обязательное | — |
+Модель JSON — [`SetPaymentDateRequest`](models-set.md#setpaymentdaterequest).
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `documentId` | Идентификатор документа. Для изменения существующего документа используйте ID из чтения этого типа документа. | `string` | обязательное | — |
+| `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` | обязательное | — |
+| `paymentDate` | Дата — оплата. | `string` | обязательное | — |
 
 ### Пример тела
 
@@ -1126,26 +1354,39 @@ if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
 result, err := conn.SetInventoryIncomingInvoicePatchPaymentDateV2(ctx, request, nil)
+if err != nil {
+    return err
+}
+// Здесь можно работать с result.
 ```
 
 ### Ответы
 
-| HTTP | Результат | Модель JSON по OpenAPI |
-| --- | --- | --- |
-| 200 OK | [`*SetPaymentDateResponse`](../../api.gen.go#L12643) | [`SetPaymentDateResponse`](../../api.gen.go#L12643) |
-| 400 Bad Request | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 401 Unauthorized | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 405 Method Not Allowed | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 429 Too Many Requests | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 500 Internal Server Error | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-
-При ошибке HTTP SDK возвращает [`APIError`](../client.md#ошибки-и-повторы).
-
-Поля ответа HTTP 200.
-
-| JSON-поле | Тип | Наличие | Ограничения |
+| HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| `message` | `string` | необязательное | — |
+| 200 OK | Запрос обработан. Формат результата указан ниже. | [`SetPaymentDateResponse`](models-set.md#setpaymentdateresponse) | [`*SetPaymentDateResponse`](../../api.gen.go#L12643) |
+| [400 Bad Request](../errors.md#http-400) | Данные не прошли проверку, JSON не разобран или у счёта ещё нет оплаты. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [405 Method Not Allowed](../errors.md#http-405) | HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+
+Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
+[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+
+#### Тело успешного ответа HTTP 200
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `message` | Текст, которым iiko поясняет результат операции. | `string` | необязательное | — |
+
+Пример структуры JSON. Значения демонстрационные.
+
+```json
+{
+  "message": "example"
+}
+```
 
 ## PostInventoryIncomingInvoiceV2
 
@@ -1167,11 +1408,13 @@ PostInventoryIncomingInvoiceV2(ctx context.Context, request InventoryV2IncomingI
 
 OpenAPI требует JSON-тело.
 
-| JSON-поле | Тип | Наличие | Ограничения |
-| --- | --- | --- | --- |
-| `documentId` | `string` | обязательное | — |
-| `includeIngredients` | `boolean` | необязательное | — |
-| `organizationId` | `string` | обязательное | — |
+Модель JSON — [`GetByIDRequest`](models-get.md#getbyidrequest).
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `documentId` | Идентификатор документа. Для изменения существующего документа используйте ID из чтения этого типа документа. | `string` | обязательное | — |
+| `includeIngredients` | Подробности приведены в описании схемы OpenAPI. | `boolean` | необязательное | — |
+| `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` | обязательное | — |
 
 ### Пример тела
 
@@ -1192,28 +1435,41 @@ if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
 result, err := conn.PostInventoryIncomingInvoiceV2(ctx, request, nil)
+if err != nil {
+    return err
+}
+// Здесь можно работать с result.
 ```
 
 ### Ответы
 
-| HTTP | Результат | Модель JSON по OpenAPI |
-| --- | --- | --- |
-| 200 OK | [`*IncomingInvoiceSaveResponse`](../../api.gen.go#L6372) | [`IncomingInvoiceSaveResponse`](../../api.gen.go#L6372) |
-| 400 Bad Request | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 401 Unauthorized | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 405 Method Not Allowed | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 429 Too Many Requests | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 500 Internal Server Error | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-
-При ошибке HTTP SDK возвращает [`APIError`](../client.md#ошибки-и-повторы).
-
-Поля ответа HTTP 200.
-
-| JSON-поле | Тип | Наличие | Ограничения |
+| HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| `documentId` | `string` | необязательное | — |
-| `documentNumber` | `string` | необязательное | — |
-| `message` | `string` | необязательное | — |
+| 200 OK | Запрос обработан. Формат результата указан ниже. | [`IncomingInvoiceSaveResponse`](models-incoming.md#incominginvoicesaveresponse) | [`*IncomingInvoiceSaveResponse`](../../api.gen.go#L6372) |
+| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [405 Method Not Allowed](../errors.md#http-405) | HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+
+Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
+[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+
+#### Тело успешного ответа HTTP 200
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `documentId` | Идентификатор документа. Для изменения существующего документа используйте ID из чтения этого типа документа. | `string` | необязательное | — |
+| `documentNumber` | Номер документа для отображения и поиска. | `string` | необязательное | — |
+| `message` | Текст, которым iiko поясняет результат операции. | `string` | необязательное | — |
+
+Пример структуры JSON. Значения демонстрационные.
+
+```json
+{
+  "message": "example"
+}
+```
 
 ## RestoreInventoryIncomingInvoiceV2
 
@@ -1235,11 +1491,13 @@ RestoreInventoryIncomingInvoiceV2(ctx context.Context, request InventoryV2Incomi
 
 OpenAPI требует JSON-тело.
 
-| JSON-поле | Тип | Наличие | Ограничения |
-| --- | --- | --- | --- |
-| `documentId` | `string` | обязательное | — |
-| `includeIngredients` | `boolean` | необязательное | — |
-| `organizationId` | `string` | обязательное | — |
+Модель JSON — [`GetByIDRequest`](models-get.md#getbyidrequest).
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `documentId` | Идентификатор документа. Для изменения существующего документа используйте ID из чтения этого типа документа. | `string` | обязательное | — |
+| `includeIngredients` | Подробности приведены в описании схемы OpenAPI. | `boolean` | необязательное | — |
+| `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` | обязательное | — |
 
 ### Пример тела
 
@@ -1260,28 +1518,41 @@ if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
 result, err := conn.RestoreInventoryIncomingInvoiceV2(ctx, request, nil)
+if err != nil {
+    return err
+}
+// Здесь можно работать с result.
 ```
 
 ### Ответы
 
-| HTTP | Результат | Модель JSON по OpenAPI |
-| --- | --- | --- |
-| 200 OK | [`*IncomingInvoiceSaveResponse`](../../api.gen.go#L6372) | [`IncomingInvoiceSaveResponse`](../../api.gen.go#L6372) |
-| 400 Bad Request | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 401 Unauthorized | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 405 Method Not Allowed | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 429 Too Many Requests | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 500 Internal Server Error | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-
-При ошибке HTTP SDK возвращает [`APIError`](../client.md#ошибки-и-повторы).
-
-Поля ответа HTTP 200.
-
-| JSON-поле | Тип | Наличие | Ограничения |
+| HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| `documentId` | `string` | необязательное | — |
-| `documentNumber` | `string` | необязательное | — |
-| `message` | `string` | необязательное | — |
+| 200 OK | Запрос обработан. Формат результата указан ниже. | [`IncomingInvoiceSaveResponse`](models-incoming.md#incominginvoicesaveresponse) | [`*IncomingInvoiceSaveResponse`](../../api.gen.go#L6372) |
+| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [405 Method Not Allowed](../errors.md#http-405) | HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+
+Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
+[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+
+#### Тело успешного ответа HTTP 200
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `documentId` | Идентификатор документа. Для изменения существующего документа используйте ID из чтения этого типа документа. | `string` | необязательное | — |
+| `documentNumber` | Номер документа для отображения и поиска. | `string` | необязательное | — |
+| `message` | Текст, которым iiko поясняет результат операции. | `string` | необязательное | — |
+
+Пример структуры JSON. Значения демонстрационные.
+
+```json
+{
+  "message": "example"
+}
+```
 
 ## UnpostInventoryIncomingInvoiceV2
 
@@ -1303,11 +1574,13 @@ UnpostInventoryIncomingInvoiceV2(ctx context.Context, request InventoryV2Incomin
 
 OpenAPI требует JSON-тело.
 
-| JSON-поле | Тип | Наличие | Ограничения |
-| --- | --- | --- | --- |
-| `documentId` | `string` | обязательное | — |
-| `includeIngredients` | `boolean` | необязательное | — |
-| `organizationId` | `string` | обязательное | — |
+Модель JSON — [`GetByIDRequest`](models-get.md#getbyidrequest).
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `documentId` | Идентификатор документа. Для изменения существующего документа используйте ID из чтения этого типа документа. | `string` | обязательное | — |
+| `includeIngredients` | Подробности приведены в описании схемы OpenAPI. | `boolean` | необязательное | — |
+| `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` | обязательное | — |
 
 ### Пример тела
 
@@ -1328,28 +1601,41 @@ if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
 result, err := conn.UnpostInventoryIncomingInvoiceV2(ctx, request, nil)
+if err != nil {
+    return err
+}
+// Здесь можно работать с result.
 ```
 
 ### Ответы
 
-| HTTP | Результат | Модель JSON по OpenAPI |
-| --- | --- | --- |
-| 200 OK | [`*IncomingInvoiceSaveResponse`](../../api.gen.go#L6372) | [`IncomingInvoiceSaveResponse`](../../api.gen.go#L6372) |
-| 400 Bad Request | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 401 Unauthorized | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 405 Method Not Allowed | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 429 Too Many Requests | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 500 Internal Server Error | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-
-При ошибке HTTP SDK возвращает [`APIError`](../client.md#ошибки-и-повторы).
-
-Поля ответа HTTP 200.
-
-| JSON-поле | Тип | Наличие | Ограничения |
+| HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| `documentId` | `string` | необязательное | — |
-| `documentNumber` | `string` | необязательное | — |
-| `message` | `string` | необязательное | — |
+| 200 OK | Запрос обработан. Формат результата указан ниже. | [`IncomingInvoiceSaveResponse`](models-incoming.md#incominginvoicesaveresponse) | [`*IncomingInvoiceSaveResponse`](../../api.gen.go#L6372) |
+| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [405 Method Not Allowed](../errors.md#http-405) | HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+
+Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
+[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+
+#### Тело успешного ответа HTTP 200
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `documentId` | Идентификатор документа. Для изменения существующего документа используйте ID из чтения этого типа документа. | `string` | необязательное | — |
+| `documentNumber` | Номер документа для отображения и поиска. | `string` | необязательное | — |
+| `message` | Текст, которым iiko поясняет результат операции. | `string` | необязательное | — |
+
+Пример структуры JSON. Значения демонстрационные.
+
+```json
+{
+  "message": "example"
+}
+```
 
 ## UpdateInventoryIncomingInvoiceV2
 
@@ -1371,27 +1657,29 @@ UpdateInventoryIncomingInvoiceV2(ctx context.Context, request InventoryV2Incomin
 
 OpenAPI требует JSON-тело.
 
-| JSON-поле | Тип | Наличие | Ограничения |
-| --- | --- | --- | --- |
-| `comment` | `string` | необязательное | — |
-| `conception` | `string` | необязательное | — |
-| `counteragent` | `string` | обязательное | — |
-| `date` | `string` | обязательное | — |
-| `defaultStore` | `string` | необязательное | — |
-| `deliveryOnTime` | `boolean` | необязательное | — |
-| `documentId` | `string` | необязательное | — |
-| `dueDate` | `string` | необязательное | — |
-| `employeePassToAccount` | `string` | необязательное | — |
-| `incomingDate` | `string` | необязательное | — |
-| `incomingDocumentNumber` | `string` | необязательное | — |
-| `internalOutgoingInvoiceId` | `string` | необязательное | — |
-| `invoice` | `string` | необязательное | — |
-| `isAutomatic` | `boolean` | необязательное | — |
-| `isEditable` | `boolean` | необязательное | — |
-| `items` | массив [`IncomingInvoiceRequestItem`](../../api.gen.go#L6330) | обязательное | — |
-| `number` | `string` | необязательное | — |
-| `organizationId` | `string` | обязательное | — |
-| `transportInvoiceNumber` | `string` | необязательное | — |
+Модель JSON — [`IncomingInvoiceRequest`](models-incoming.md#incominginvoicerequest).
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `comment` | Свободный комментарий к записи или операции. | `string` | необязательное | — |
+| `conception` | Концепция, к которой отнесена запись. | `string` | необязательное | — |
+| `counteragent` | Контрагент, участвующий в операции. | `string` | обязательное | — |
+| `date` | Дата, к которой относится запись или операция. | `string` | обязательное | — |
+| `defaultStore` | Склад, используемый по умолчанию. | `string` | необязательное | — |
+| `deliveryOnTime` | Время — доставка / `on`. | `boolean` | необязательное | — |
+| `documentId` | Идентификатор документа. Для изменения существующего документа используйте ID из чтения этого типа документа. | `string` | необязательное | — |
+| `dueDate` | Крайний срок исполнения или оплаты, в зависимости от вида документа. | `string` | необязательное | — |
+| `employeePassToAccount` | Данные — сотрудник / `pass` / конечная граница или получатель / счёт. | `string` | необязательное | — |
+| `incomingDate` | Дата — `incoming`. | `string` | необязательное | — |
+| `incomingDocumentNumber` | Номер — `incoming` / документ. | `string` | необязательное | — |
+| `internalOutgoingInvoiceId` | Идентификатор — `internal` / расходный документ / накладная. | `string` | необязательное | — |
+| `invoice` | Данные — накладная. | `string` | необязательное | — |
+| `isAutomatic` | Признак автоматического формирования записи или выполнения действия. | `boolean` | необязательное | — |
+| `isEditable` | Указывает, разрешено ли редактирование записи. | `boolean` | необязательное | — |
+| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`IncomingInvoiceRequestItem`](models-incoming.md#incominginvoicerequestitem) | обязательное | — |
+| `number` | Номер записи или документа. | `string` | необязательное | — |
+| `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` | обязательное | — |
+| `transportInvoiceNumber` | Номер — `transport` / накладная. | `string` | необязательное | — |
 
 ### Пример тела
 
@@ -1421,25 +1709,38 @@ if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
 result, err := conn.UpdateInventoryIncomingInvoiceV2(ctx, request, nil)
+if err != nil {
+    return err
+}
+// Здесь можно работать с result.
 ```
 
 ### Ответы
 
-| HTTP | Результат | Модель JSON по OpenAPI |
-| --- | --- | --- |
-| 200 OK | [`*IncomingInvoiceSaveResponse`](../../api.gen.go#L6372) | [`IncomingInvoiceSaveResponse`](../../api.gen.go#L6372) |
-| 400 Bad Request | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 401 Unauthorized | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 409 Conflict | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 429 Too Many Requests | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 500 Internal Server Error | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-
-При ошибке HTTP SDK возвращает [`APIError`](../client.md#ошибки-и-повторы).
-
-Поля ответа HTTP 200.
-
-| JSON-поле | Тип | Наличие | Ограничения |
+| HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| `documentId` | `string` | необязательное | — |
-| `documentNumber` | `string` | необязательное | — |
-| `message` | `string` | необязательное | — |
+| 200 OK | Запрос обработан. Формат результата указан ниже. | [`IncomingInvoiceSaveResponse`](models-incoming.md#incominginvoicesaveresponse) | [`*IncomingInvoiceSaveResponse`](../../api.gen.go#L6372) |
+| [400 Bad Request](../errors.md#http-400) | Ошибка валидации, отсутствие или неверный формат JSON либо документ не найден. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [409 Conflict](../errors.md#http-409) | Документ вышел из состояния черновика NEW. Редактирование возможно в состоянии черновика. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+
+Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
+[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+
+#### Тело успешного ответа HTTP 200
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `documentId` | Идентификатор документа. Для изменения существующего документа используйте ID из чтения этого типа документа. | `string` | необязательное | — |
+| `documentNumber` | Номер документа для отображения и поиска. | `string` | необязательное | — |
+| `message` | Текст, которым iiko поясняет результат операции. | `string` | необязательное | — |
+
+Пример структуры JSON. Значения демонстрационные.
+
+```json
+{
+  "message": "example"
+}
+```

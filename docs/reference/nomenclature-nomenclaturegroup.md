@@ -26,32 +26,34 @@ CreateNomenclatureGroupV1(ctx context.Context, request NomenclatureV1GroupCreate
 
 OpenAPI требует JSON-тело.
 
-| JSON-поле | Тип | Наличие | Ограничения |
-| --- | --- | --- | --- |
-| `accountingCategoryId` | `string` (`uuid`) | необязательное | — |
-| `categoryId` | `string` (`uuid`) | необязательное | — |
-| `code` | `string` | обязательное | — |
-| `color` | `allOf` ([`NomenclatureGroupRGBColor`](../../api.gen.go#L8277)) | необязательное | — |
-| `customCategories` | массив [`NomenclatureGroupCustomCategory`](../../api.gen.go#L8211) | необязательное | — |
-| `defaultCourse` | `integer` | необязательное | — |
-| `defaultMaximumStoreBalanceLevel` | `number` | необязательное | — |
-| `defaultMinimumStoreBalanceLevel` | `number` | необязательное | — |
-| `description` | `string` | необязательное | — |
-| `fontColor` | `allOf` ([`NomenclatureGroupRGBColor`](../../api.gen.go#L8277)) | необязательное | — |
-| `frontImageId` | `string` (`uuid`) | необязательное | — |
-| `groupArticle` | `string` | необязательное | — |
-| `groupId` | `string` (`uuid`) | необязательное | — |
-| `includeInReport` | `boolean` | необязательное | — |
-| `isFixedPrice` | `boolean` | необязательное | — |
-| `markupSettings` | массив [`NomenclatureGroupMarkupSetting`](../../api.gen.go#L8259) | необязательное | — |
-| `maximumStoreBalanceLevels` | массив [`NomenclatureGroupStoreBalanceLevel`](../../api.gen.go#L8400) | необязательное | — |
-| `minimumStoreBalanceLevels` | массив [`NomenclatureGroupStoreBalanceLevel`](../../api.gen.go#L8400) | необязательное | — |
-| `name` | `string` | обязательное | — |
-| `parentId` | `string` (`uuid`) | необязательное | — |
-| `position` | `integer` | необязательное | — |
-| `priceMarkupPercent` | `number` | необязательное | — |
-| `taxCategoryId` | `string` (`uuid`) | необязательное | — |
-| `visibilityFilter` | `allOf` ([`NomenclatureGroupOrganizationFilter`](../../api.gen.go#L8268)) | необязательное | — |
+Модель JSON — [`NomenclatureGroupCreateRequest`](models-nomenclature.md#nomenclaturegroupcreaterequest).
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `accountingCategoryId` | Идентификатор категории бухгалтерского учёта. | `string` (`uuid`) | необязательное | — |
+| `categoryId` | Идентификатор — категория. | `string` (`uuid`) | необязательное | — |
+| `code` | Код записи в соответствующем справочнике. Для ошибок назначение указано в модели ошибки. | `string` | обязательное | — |
+| `color` | Цвет записи или элемента интерфейса в формате соответствующей модели. | `allOf` ([`NomenclatureGroupRGBColor`](models-nomenclature.md#nomenclaturegrouprgbcolor)) | необязательное | — |
+| `customCategories` | Пользовательские категории товара. Пустой список или null обозначают отсутствие назначенных категорий. | массив [`NomenclatureGroupCustomCategory`](models-nomenclature.md#nomenclaturegroupcustomcategory) | необязательное | — |
+| `defaultCourse` | Данные — значение по умолчанию / очерёдность подачи. | `integer` | необязательное | — |
+| `defaultMaximumStoreBalanceLevel` | Данные — значение по умолчанию / верхняя граница / склад / остаток или баланс / `level`. | `number` | необязательное | — |
+| `defaultMinimumStoreBalanceLevel` | Данные — значение по умолчанию / нижняя граница / склад / остаток или баланс / `level`. | `number` | необязательное | — |
+| `description` | Текстовое описание записи. | `string` | необязательное | — |
+| `fontColor` | Цвет текста на кнопке позиции в кассовом интерфейсе. | `allOf` ([`NomenclatureGroupRGBColor`](models-nomenclature.md#nomenclaturegrouprgbcolor)) | необязательное | — |
+| `frontImageId` | Идентификатор — `front` / изображение. | `string` (`uuid`) | необязательное | — |
+| `groupArticle` | Данные — группа / артикул. | `string` | необязательное | — |
+| `groupId` | Идентификатор — группа. | `string` (`uuid`) | необязательное | — |
+| `includeInReport` | Включает в выборку — `in` / отчёт. | `boolean` | необязательное | — |
+| `isFixedPrice` | Признак — `fixed` / цена. | `boolean` | необязательное | — |
+| `markupSettings` | Список — `markup` / настройки. | массив [`NomenclatureGroupMarkupSetting`](models-nomenclature.md#nomenclaturegroupmarkupsetting) | необязательное | — |
+| `maximumStoreBalanceLevels` | Список — верхняя граница / склад / остаток или баланс / `levels`. | массив [`NomenclatureGroupStoreBalanceLevel`](models-nomenclature.md#nomenclaturegroupstorebalancelevel) | необязательное | — |
+| `minimumStoreBalanceLevels` | Список — нижняя граница / склад / остаток или баланс / `levels`. | массив [`NomenclatureGroupStoreBalanceLevel`](models-nomenclature.md#nomenclaturegroupstorebalancelevel) | необязательное | — |
+| `name` | Отображаемое наименование записи. | `string` | обязательное | — |
+| `parentId` | Идентификатор родительской записи в иерархии. | `string` (`uuid`) | необязательное | — |
+| `position` | Данные — позиция или должность. | `integer` | необязательное | — |
+| `priceMarkupPercent` | Доля в процентах — цена / `markup`. | `number` | необязательное | — |
+| `taxCategoryId` | Идентификатор — налог / категория. | `string` (`uuid`) | необязательное | — |
+| `visibilityFilter` | Данные — `visibility` / фильтр. | `allOf` ([`NomenclatureGroupOrganizationFilter`](models-nomenclature.md#nomenclaturegrouporganizationfilter)) | необязательное | — |
 
 ### Пример тела
 
@@ -72,28 +74,41 @@ if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
 result, err := conn.CreateNomenclatureGroupV1(ctx, request, nil)
+if err != nil {
+    return err
+}
+// Здесь можно работать с result.
 ```
 
 ### Ответы
 
-| HTTP | Результат | Модель JSON по OpenAPI |
-| --- | --- | --- |
-| 201 Created | [`*NomenclatureGroupCreateResponse`](../../api.gen.go#L8202) | [`NomenclatureGroupCreateResponse`](../../api.gen.go#L8202) |
-| 400 Bad Request | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 401 Unauthorized | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 403 Forbidden | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 429 Too Many Requests | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 500 Internal Server Error | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 502 Bad Gateway | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-
-При ошибке HTTP SDK возвращает [`APIError`](../client.md#ошибки-и-повторы).
-
-Поля ответа HTTP 201.
-
-| JSON-поле | Тип | Наличие | Ограничения |
+| HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| `groupId` | `string` (`uuid`) | необязательное | — |
-| `message` | `string` | необязательное | — |
+| 201 Created | iiko сообщает о создании объекта. | [`NomenclatureGroupCreateResponse`](models-nomenclature.md#nomenclaturegroupcreateresponse) | [`*NomenclatureGroupCreateResponse`](../../api.gen.go#L8202) |
+| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [403 Forbidden](../errors.md#http-403) | Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [502 Bad Gateway](../errors.md#http-502) | Ошибка шлюза или внутреннего сервиса iiko. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+
+Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
+[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+
+#### Тело успешного ответа HTTP 201
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `groupId` | Идентификатор — группа. | `string` (`uuid`) | необязательное | — |
+| `message` | Текст, которым iiko поясняет результат операции. | `string` | необязательное | — |
+
+Пример структуры JSON. Значения демонстрационные.
+
+```json
+{
+  "message": "example"
+}
+```
 
 ## DeleteNomenclatureGroupV1
 
@@ -117,9 +132,11 @@ DeleteNomenclatureGroupV1(ctx context.Context, request NomenclatureV1GroupDelete
 
 OpenAPI требует JSON-тело.
 
-| JSON-поле | Тип | Наличие | Ограничения |
-| --- | --- | --- | --- |
-| `groupIds` | массив `string` (`uuid`) | обязательное | — |
+Модель JSON — [`NomenclatureGroupDeleteRequest`](models-nomenclature.md#nomenclaturegroupdeleterequest).
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `groupIds` | Список идентификаторов — группа. | массив `string` (`uuid`) | обязательное | — |
 
 ### Пример тела
 
@@ -141,27 +158,40 @@ if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
 result, err := conn.DeleteNomenclatureGroupV1(ctx, request, nil)
+if err != nil {
+    return err
+}
+// Здесь можно работать с result.
 ```
 
 ### Ответы
 
-| HTTP | Результат | Модель JSON по OpenAPI |
-| --- | --- | --- |
-| 200 OK | [`*NomenclatureGroupDeleteResponse`](../../api.gen.go#L8226) | [`NomenclatureGroupDeleteResponse`](../../api.gen.go#L8226) |
-| 400 Bad Request | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 401 Unauthorized | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 403 Forbidden | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 429 Too Many Requests | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 500 Internal Server Error | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 502 Bad Gateway | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-
-При ошибке HTTP SDK возвращает [`APIError`](../client.md#ошибки-и-повторы).
-
-Поля ответа HTTP 200.
-
-| JSON-поле | Тип | Наличие | Ограничения |
+| HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| `message` | `string` | необязательное | — |
+| 200 OK | Запрос обработан. Формат результата указан ниже. | [`NomenclatureGroupDeleteResponse`](models-nomenclature.md#nomenclaturegroupdeleteresponse) | [`*NomenclatureGroupDeleteResponse`](../../api.gen.go#L8226) |
+| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [403 Forbidden](../errors.md#http-403) | Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [502 Bad Gateway](../errors.md#http-502) | Ошибка шлюза или внутреннего сервиса iiko. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+
+Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
+[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+
+#### Тело успешного ответа HTTP 200
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `message` | Текст, которым iiko поясняет результат операции. | `string` | необязательное | — |
+
+Пример структуры JSON. Значения демонстрационные.
+
+```json
+{
+  "message": "example"
+}
+```
 
 ## ListNomenclatureGroupsV1
 
@@ -185,11 +215,13 @@ ListNomenclatureGroupsV1(ctx context.Context, request NomenclatureV1GroupListJSO
 
 OpenAPI требует JSON-тело.
 
-| JSON-поле | Тип | Наличие | Ограничения |
-| --- | --- | --- | --- |
-| `filters` | массив [`InternalDocumentNomenclatureGroupV2Filter`](../../api.gen.go#L23727) | обязательное | — |
-| `limit` | `integer` | обязательное | — |
-| `offset` | `integer` | обязательное | — |
+Модель JSON — [`NomenclatureGroupListRequest`](models-nomenclature.md#nomenclaturegrouplistrequest).
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `filters` | Условия, по которым отбираются записи. | массив [`InternalDocumentNomenclatureGroupV2Filter`](models-internal-document-nomenclature-group-v2.md#internal-document-nomenclature-group-v2-filter) | обязательное | — |
+| `limit` | Верхняя граница числа элементов в одной странице выдачи. Допустимые значения от 1 до 1000. | `integer` | обязательное | — |
+| `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | обязательное | — |
 
 ### Пример тела
 
@@ -213,26 +245,37 @@ if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
 result, err := conn.ListNomenclatureGroupsV1(ctx, request, nil)
+if err != nil {
+    return err
+}
+// Здесь можно работать с result.
 ```
 
 ### Ответы
 
-| HTTP | Результат | Модель JSON по OpenAPI |
-| --- | --- | --- |
-| 200 OK | [`*NomenclatureGroupListResponse`](../../api.gen.go#L8253) | [`NomenclatureGroupListResponse`](../../api.gen.go#L8253) |
-| 400 Bad Request | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 401 Unauthorized | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 403 Forbidden | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 429 Too Many Requests | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 500 Internal Server Error | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-
-При ошибке HTTP SDK возвращает [`APIError`](../client.md#ошибки-и-повторы).
-
-Поля ответа HTTP 200.
-
-| JSON-поле | Тип | Наличие | Ограничения |
+| HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| `groups` | массив [`NomenclatureGroupResponse`](../../api.gen.go#L8289) | необязательное | — |
+| 200 OK | Запрос обработан. Формат результата указан ниже. | [`NomenclatureGroupListResponse`](models-nomenclature.md#nomenclaturegrouplistresponse) | [`*NomenclatureGroupListResponse`](../../api.gen.go#L8253) |
+| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [403 Forbidden](../errors.md#http-403) | Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+
+Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
+[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+
+#### Тело успешного ответа HTTP 200
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `groups` | Группы, входящие в результат или конфигурацию. | массив [`NomenclatureGroupResponse`](models-nomenclature.md#nomenclaturegroupresponse) | необязательное | — |
+
+Пример структуры JSON. Значения демонстрационные.
+
+```json
+{}
+```
 
 ## RestoreNomenclatureGroupV1
 
@@ -256,10 +299,12 @@ RestoreNomenclatureGroupV1(ctx context.Context, request NomenclatureV1GroupResto
 
 OpenAPI требует JSON-тело.
 
-| JSON-поле | Тип | Наличие | Ограничения |
-| --- | --- | --- | --- |
-| `groupIds` | массив `string` (`uuid`) | обязательное | — |
-| `recursively` | `boolean` | необязательное | — |
+Модель JSON — [`NomenclatureGroupUndeleteRequest`](models-nomenclature.md#nomenclaturegroupundeleterequest).
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `groupIds` | Список идентификаторов — группа. | массив `string` (`uuid`) | обязательное | — |
+| `recursively` | Подробности приведены в описании схемы OpenAPI. | `boolean` | необязательное | — |
 
 ### Пример тела
 
@@ -281,27 +326,40 @@ if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
 result, err := conn.RestoreNomenclatureGroupV1(ctx, request, nil)
+if err != nil {
+    return err
+}
+// Здесь можно работать с result.
 ```
 
 ### Ответы
 
-| HTTP | Результат | Модель JSON по OpenAPI |
-| --- | --- | --- |
-| 200 OK | [`*NomenclatureGroupUndeleteResponse`](../../api.gen.go#L8421) | [`NomenclatureGroupUndeleteResponse`](../../api.gen.go#L8421) |
-| 400 Bad Request | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 401 Unauthorized | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 403 Forbidden | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 429 Too Many Requests | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 500 Internal Server Error | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 502 Bad Gateway | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-
-При ошибке HTTP SDK возвращает [`APIError`](../client.md#ошибки-и-повторы).
-
-Поля ответа HTTP 200.
-
-| JSON-поле | Тип | Наличие | Ограничения |
+| HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| `message` | `string` | необязательное | — |
+| 200 OK | Запрос обработан. Формат результата указан ниже. | [`NomenclatureGroupUndeleteResponse`](models-nomenclature.md#nomenclaturegroupundeleteresponse) | [`*NomenclatureGroupUndeleteResponse`](../../api.gen.go#L8421) |
+| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [403 Forbidden](../errors.md#http-403) | Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [502 Bad Gateway](../errors.md#http-502) | Ошибка шлюза или внутреннего сервиса iiko. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+
+Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
+[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+
+#### Тело успешного ответа HTTP 200
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `message` | Текст, которым iiko поясняет результат операции. | `string` | необязательное | — |
+
+Пример структуры JSON. Значения демонстрационные.
+
+```json
+{
+  "message": "example"
+}
+```
 
 ## UpdateNomenclatureGroupV1
 
@@ -325,31 +383,33 @@ UpdateNomenclatureGroupV1(ctx context.Context, request NomenclatureV1GroupUpdate
 
 OpenAPI требует JSON-тело.
 
-| JSON-поле | Тип | Наличие | Ограничения |
-| --- | --- | --- | --- |
-| `accountingCategoryId` | `string` (`uuid`) | необязательное | — |
-| `categoryId` | `string` (`uuid`) | необязательное | — |
-| `code` | `string` | обязательное | — |
-| `color` | `allOf` ([`NomenclatureGroupRGBColor`](../../api.gen.go#L8277)) | необязательное | — |
-| `customCategories` | массив [`NomenclatureGroupCustomCategory`](../../api.gen.go#L8211) | необязательное | — |
-| `defaultCourse` | `integer` | необязательное | — |
-| `defaultMaximumStoreBalanceLevel` | `number` | необязательное | — |
-| `defaultMinimumStoreBalanceLevel` | `number` | необязательное | — |
-| `description` | `string` | необязательное | — |
-| `fontColor` | `allOf` ([`NomenclatureGroupRGBColor`](../../api.gen.go#L8277)) | необязательное | — |
-| `frontImageId` | `string` (`uuid`) | необязательное | — |
-| `groupArticle` | `string` | необязательное | — |
-| `groupId` | `string` (`uuid`) | обязательное | — |
-| `includeInReport` | `boolean` | необязательное | — |
-| `isFixedPrice` | `boolean` | необязательное | — |
-| `markupSettings` | массив [`NomenclatureGroupMarkupSetting`](../../api.gen.go#L8259) | необязательное | — |
-| `maximumStoreBalanceLevels` | массив [`NomenclatureGroupStoreBalanceLevel`](../../api.gen.go#L8400) | необязательное | — |
-| `minimumStoreBalanceLevels` | массив [`NomenclatureGroupStoreBalanceLevel`](../../api.gen.go#L8400) | необязательное | — |
-| `name` | `string` | обязательное | — |
-| `parentId` | `string` (`uuid`) | необязательное | — |
-| `priceMarkupPercent` | `number` | необязательное | — |
-| `taxCategoryId` | `string` (`uuid`) | необязательное | — |
-| `visibilityFilter` | `allOf` ([`NomenclatureGroupOrganizationFilter`](../../api.gen.go#L8268)) | необязательное | — |
+Модель JSON — [`NomenclatureGroupUpdateRequest`](models-nomenclature.md#nomenclaturegroupupdaterequest).
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `accountingCategoryId` | Идентификатор категории бухгалтерского учёта. | `string` (`uuid`) | необязательное | — |
+| `categoryId` | Идентификатор — категория. | `string` (`uuid`) | необязательное | — |
+| `code` | Код записи в соответствующем справочнике. Для ошибок назначение указано в модели ошибки. | `string` | обязательное | — |
+| `color` | Цвет записи или элемента интерфейса в формате соответствующей модели. | `allOf` ([`NomenclatureGroupRGBColor`](models-nomenclature.md#nomenclaturegrouprgbcolor)) | необязательное | — |
+| `customCategories` | Пользовательские категории товара. Пустой список или null обозначают отсутствие назначенных категорий. | массив [`NomenclatureGroupCustomCategory`](models-nomenclature.md#nomenclaturegroupcustomcategory) | необязательное | — |
+| `defaultCourse` | Данные — значение по умолчанию / очерёдность подачи. | `integer` | необязательное | — |
+| `defaultMaximumStoreBalanceLevel` | Данные — значение по умолчанию / верхняя граница / склад / остаток или баланс / `level`. | `number` | необязательное | — |
+| `defaultMinimumStoreBalanceLevel` | Данные — значение по умолчанию / нижняя граница / склад / остаток или баланс / `level`. | `number` | необязательное | — |
+| `description` | Текстовое описание записи. | `string` | необязательное | — |
+| `fontColor` | Цвет текста на кнопке позиции в кассовом интерфейсе. | `allOf` ([`NomenclatureGroupRGBColor`](models-nomenclature.md#nomenclaturegrouprgbcolor)) | необязательное | — |
+| `frontImageId` | Идентификатор — `front` / изображение. | `string` (`uuid`) | необязательное | — |
+| `groupArticle` | Данные — группа / артикул. | `string` | необязательное | — |
+| `groupId` | Идентификатор — группа. | `string` (`uuid`) | обязательное | — |
+| `includeInReport` | Включает в выборку — `in` / отчёт. | `boolean` | необязательное | — |
+| `isFixedPrice` | Признак — `fixed` / цена. | `boolean` | необязательное | — |
+| `markupSettings` | Список — `markup` / настройки. | массив [`NomenclatureGroupMarkupSetting`](models-nomenclature.md#nomenclaturegroupmarkupsetting) | необязательное | — |
+| `maximumStoreBalanceLevels` | Список — верхняя граница / склад / остаток или баланс / `levels`. | массив [`NomenclatureGroupStoreBalanceLevel`](models-nomenclature.md#nomenclaturegroupstorebalancelevel) | необязательное | — |
+| `minimumStoreBalanceLevels` | Список — нижняя граница / склад / остаток или баланс / `levels`. | массив [`NomenclatureGroupStoreBalanceLevel`](models-nomenclature.md#nomenclaturegroupstorebalancelevel) | необязательное | — |
+| `name` | Отображаемое наименование записи. | `string` | обязательное | — |
+| `parentId` | Идентификатор родительской записи в иерархии. | `string` (`uuid`) | необязательное | — |
+| `priceMarkupPercent` | Доля в процентах — цена / `markup`. | `number` | необязательное | — |
+| `taxCategoryId` | Идентификатор — налог / категория. | `string` (`uuid`) | необязательное | — |
+| `visibilityFilter` | Данные — `visibility` / фильтр. | `allOf` ([`NomenclatureGroupOrganizationFilter`](models-nomenclature.md#nomenclaturegrouporganizationfilter)) | необязательное | — |
 
 ### Пример тела
 
@@ -371,28 +431,41 @@ if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
 result, err := conn.UpdateNomenclatureGroupV1(ctx, request, nil)
+if err != nil {
+    return err
+}
+// Здесь можно работать с result.
 ```
 
 ### Ответы
 
-| HTTP | Результат | Модель JSON по OpenAPI |
-| --- | --- | --- |
-| 200 OK | [`*NomenclatureGroupUpdateResponse`](../../api.gen.go#L8499) | [`NomenclatureGroupUpdateResponse`](../../api.gen.go#L8499) |
-| 400 Bad Request | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 401 Unauthorized | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 403 Forbidden | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 429 Too Many Requests | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 500 Internal Server Error | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 502 Bad Gateway | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-
-При ошибке HTTP SDK возвращает [`APIError`](../client.md#ошибки-и-повторы).
-
-Поля ответа HTTP 200.
-
-| JSON-поле | Тип | Наличие | Ограничения |
+| HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| `groupId` | `string` (`uuid`) | необязательное | — |
-| `message` | `string` | необязательное | — |
+| 200 OK | Запрос обработан. Формат результата указан ниже. | [`NomenclatureGroupUpdateResponse`](models-nomenclature.md#nomenclaturegroupupdateresponse) | [`*NomenclatureGroupUpdateResponse`](../../api.gen.go#L8499) |
+| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [403 Forbidden](../errors.md#http-403) | Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [502 Bad Gateway](../errors.md#http-502) | Ошибка шлюза или внутреннего сервиса iiko. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+
+Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
+[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+
+#### Тело успешного ответа HTTP 200
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `groupId` | Идентификатор — группа. | `string` (`uuid`) | необязательное | — |
+| `message` | Текст, которым iiko поясняет результат операции. | `string` | необязательное | — |
+
+Пример структуры JSON. Значения демонстрационные.
+
+```json
+{
+  "message": "example"
+}
+```
 
 ## CreateNomenclatureGroupV2
 
@@ -414,32 +487,34 @@ CreateNomenclatureGroupV2(ctx context.Context, request NomenclatureV2GroupCreate
 
 OpenAPI требует JSON-тело.
 
-| JSON-поле | Тип | Наличие | Ограничения |
-| --- | --- | --- | --- |
-| `accountingCategoryId` | `string` (`uuid`) | необязательное | — |
-| `categoryId` | `string` (`uuid`) | необязательное | — |
-| `code` | `string` | обязательное | — |
-| `color` | `allOf` ([`NomenclatureGroupRGBColor`](../../api.gen.go#L8277)) | необязательное | — |
-| `customCategories` | массив [`NomenclatureGroupCustomCategory`](../../api.gen.go#L8211) | необязательное | — |
-| `defaultCourse` | `integer` | необязательное | — |
-| `defaultMaximumStoreBalanceLevel` | `number` | необязательное | — |
-| `defaultMinimumStoreBalanceLevel` | `number` | необязательное | — |
-| `description` | `string` | необязательное | — |
-| `fontColor` | `allOf` ([`NomenclatureGroupRGBColor`](../../api.gen.go#L8277)) | необязательное | — |
-| `frontImageId` | `string` (`uuid`) | необязательное | — |
-| `groupArticle` | `string` | необязательное | — |
-| `groupId` | `string` (`uuid`) | необязательное | — |
-| `includeInReport` | `boolean` | необязательное | — |
-| `isFixedPrice` | `boolean` | необязательное | — |
-| `markupSettings` | массив [`NomenclatureGroupMarkupSetting`](../../api.gen.go#L8259) | необязательное | — |
-| `maximumStoreBalanceLevels` | массив [`NomenclatureGroupStoreBalanceLevel`](../../api.gen.go#L8400) | необязательное | — |
-| `minimumStoreBalanceLevels` | массив [`NomenclatureGroupStoreBalanceLevel`](../../api.gen.go#L8400) | необязательное | — |
-| `name` | `string` | обязательное | — |
-| `parentId` | `string` (`uuid`) | необязательное | — |
-| `position` | `integer` | необязательное | — |
-| `priceMarkupPercent` | `number` | необязательное | — |
-| `taxCategoryId` | `string` (`uuid`) | необязательное | — |
-| `visibilityFilter` | `allOf` ([`NomenclatureGroupOrganizationFilter`](../../api.gen.go#L8268)) | необязательное | — |
+Модель JSON — [`NomenclatureGroupCreateRequest`](models-nomenclature.md#nomenclaturegroupcreaterequest).
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `accountingCategoryId` | Идентификатор категории бухгалтерского учёта. | `string` (`uuid`) | необязательное | — |
+| `categoryId` | Идентификатор — категория. | `string` (`uuid`) | необязательное | — |
+| `code` | Код записи в соответствующем справочнике. Для ошибок назначение указано в модели ошибки. | `string` | обязательное | — |
+| `color` | Цвет записи или элемента интерфейса в формате соответствующей модели. | `allOf` ([`NomenclatureGroupRGBColor`](models-nomenclature.md#nomenclaturegrouprgbcolor)) | необязательное | — |
+| `customCategories` | Пользовательские категории товара. Пустой список или null обозначают отсутствие назначенных категорий. | массив [`NomenclatureGroupCustomCategory`](models-nomenclature.md#nomenclaturegroupcustomcategory) | необязательное | — |
+| `defaultCourse` | Данные — значение по умолчанию / очерёдность подачи. | `integer` | необязательное | — |
+| `defaultMaximumStoreBalanceLevel` | Данные — значение по умолчанию / верхняя граница / склад / остаток или баланс / `level`. | `number` | необязательное | — |
+| `defaultMinimumStoreBalanceLevel` | Данные — значение по умолчанию / нижняя граница / склад / остаток или баланс / `level`. | `number` | необязательное | — |
+| `description` | Текстовое описание записи. | `string` | необязательное | — |
+| `fontColor` | Цвет текста на кнопке позиции в кассовом интерфейсе. | `allOf` ([`NomenclatureGroupRGBColor`](models-nomenclature.md#nomenclaturegrouprgbcolor)) | необязательное | — |
+| `frontImageId` | Идентификатор — `front` / изображение. | `string` (`uuid`) | необязательное | — |
+| `groupArticle` | Данные — группа / артикул. | `string` | необязательное | — |
+| `groupId` | Идентификатор — группа. | `string` (`uuid`) | необязательное | — |
+| `includeInReport` | Включает в выборку — `in` / отчёт. | `boolean` | необязательное | — |
+| `isFixedPrice` | Признак — `fixed` / цена. | `boolean` | необязательное | — |
+| `markupSettings` | Список — `markup` / настройки. | массив [`NomenclatureGroupMarkupSetting`](models-nomenclature.md#nomenclaturegroupmarkupsetting) | необязательное | — |
+| `maximumStoreBalanceLevels` | Список — верхняя граница / склад / остаток или баланс / `levels`. | массив [`NomenclatureGroupStoreBalanceLevel`](models-nomenclature.md#nomenclaturegroupstorebalancelevel) | необязательное | — |
+| `minimumStoreBalanceLevels` | Список — нижняя граница / склад / остаток или баланс / `levels`. | массив [`NomenclatureGroupStoreBalanceLevel`](models-nomenclature.md#nomenclaturegroupstorebalancelevel) | необязательное | — |
+| `name` | Отображаемое наименование записи. | `string` | обязательное | — |
+| `parentId` | Идентификатор родительской записи в иерархии. | `string` (`uuid`) | необязательное | — |
+| `position` | Данные — позиция или должность. | `integer` | необязательное | — |
+| `priceMarkupPercent` | Доля в процентах — цена / `markup`. | `number` | необязательное | — |
+| `taxCategoryId` | Идентификатор — налог / категория. | `string` (`uuid`) | необязательное | — |
+| `visibilityFilter` | Данные — `visibility` / фильтр. | `allOf` ([`NomenclatureGroupOrganizationFilter`](models-nomenclature.md#nomenclaturegrouporganizationfilter)) | необязательное | — |
 
 ### Пример тела
 
@@ -460,28 +535,41 @@ if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
 result, err := conn.CreateNomenclatureGroupV2(ctx, request, nil)
+if err != nil {
+    return err
+}
+// Здесь можно работать с result.
 ```
 
 ### Ответы
 
-| HTTP | Результат | Модель JSON по OpenAPI |
-| --- | --- | --- |
-| 201 Created | [`*NomenclatureGroupCreateResponse`](../../api.gen.go#L8202) | [`NomenclatureGroupCreateResponse`](../../api.gen.go#L8202) |
-| 400 Bad Request | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 401 Unauthorized | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 403 Forbidden | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 429 Too Many Requests | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 500 Internal Server Error | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 502 Bad Gateway | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-
-При ошибке HTTP SDK возвращает [`APIError`](../client.md#ошибки-и-повторы).
-
-Поля ответа HTTP 201.
-
-| JSON-поле | Тип | Наличие | Ограничения |
+| HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| `groupId` | `string` (`uuid`) | необязательное | — |
-| `message` | `string` | необязательное | — |
+| 201 Created | iiko сообщает о создании объекта. | [`NomenclatureGroupCreateResponse`](models-nomenclature.md#nomenclaturegroupcreateresponse) | [`*NomenclatureGroupCreateResponse`](../../api.gen.go#L8202) |
+| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [403 Forbidden](../errors.md#http-403) | Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [502 Bad Gateway](../errors.md#http-502) | Ошибка шлюза или внутреннего сервиса iiko. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+
+Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
+[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+
+#### Тело успешного ответа HTTP 201
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `groupId` | Идентификатор — группа. | `string` (`uuid`) | необязательное | — |
+| `message` | Текст, которым iiko поясняет результат операции. | `string` | необязательное | — |
+
+Пример структуры JSON. Значения демонстрационные.
+
+```json
+{
+  "message": "example"
+}
+```
 
 ## DeleteNomenclatureGroupV2
 
@@ -503,9 +591,11 @@ DeleteNomenclatureGroupV2(ctx context.Context, request NomenclatureV2GroupDelete
 
 OpenAPI требует JSON-тело.
 
-| JSON-поле | Тип | Наличие | Ограничения |
-| --- | --- | --- | --- |
-| `groupIds` | массив `string` (`uuid`) | обязательное | — |
+Модель JSON — [`NomenclatureGroupDeleteRequest`](models-nomenclature.md#nomenclaturegroupdeleterequest).
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `groupIds` | Список идентификаторов — группа. | массив `string` (`uuid`) | обязательное | — |
 
 ### Пример тела
 
@@ -527,27 +617,40 @@ if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
 result, err := conn.DeleteNomenclatureGroupV2(ctx, request, nil)
+if err != nil {
+    return err
+}
+// Здесь можно работать с result.
 ```
 
 ### Ответы
 
-| HTTP | Результат | Модель JSON по OpenAPI |
-| --- | --- | --- |
-| 200 OK | [`*NomenclatureGroupDeleteResponse`](../../api.gen.go#L8226) | [`NomenclatureGroupDeleteResponse`](../../api.gen.go#L8226) |
-| 400 Bad Request | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 401 Unauthorized | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 403 Forbidden | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 429 Too Many Requests | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 500 Internal Server Error | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 502 Bad Gateway | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-
-При ошибке HTTP SDK возвращает [`APIError`](../client.md#ошибки-и-повторы).
-
-Поля ответа HTTP 200.
-
-| JSON-поле | Тип | Наличие | Ограничения |
+| HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| `message` | `string` | необязательное | — |
+| 200 OK | Запрос обработан. Формат результата указан ниже. | [`NomenclatureGroupDeleteResponse`](models-nomenclature.md#nomenclaturegroupdeleteresponse) | [`*NomenclatureGroupDeleteResponse`](../../api.gen.go#L8226) |
+| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [403 Forbidden](../errors.md#http-403) | Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [502 Bad Gateway](../errors.md#http-502) | Ошибка шлюза или внутреннего сервиса iiko. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+
+Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
+[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+
+#### Тело успешного ответа HTTP 200
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `message` | Текст, которым iiko поясняет результат операции. | `string` | необязательное | — |
+
+Пример структуры JSON. Значения демонстрационные.
+
+```json
+{
+  "message": "example"
+}
+```
 
 ## ListNomenclatureGroupsV2
 
@@ -569,11 +672,13 @@ ListNomenclatureGroupsV2(ctx context.Context, request NomenclatureV2GroupListJSO
 
 OpenAPI требует JSON-тело.
 
-| JSON-поле | Тип | Наличие | Ограничения |
-| --- | --- | --- | --- |
-| `filters` | массив [`InternalDocumentNomenclatureGroupV2Filter`](../../api.gen.go#L23727) | обязательное | — |
-| `limit` | `integer` | обязательное | — |
-| `offset` | `integer` | обязательное | — |
+Модель JSON — [`NomenclatureGroupListRequest`](models-nomenclature.md#nomenclaturegrouplistrequest).
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `filters` | Условия, по которым отбираются записи. | массив [`InternalDocumentNomenclatureGroupV2Filter`](models-internal-document-nomenclature-group-v2.md#internal-document-nomenclature-group-v2-filter) | обязательное | — |
+| `limit` | Верхняя граница числа элементов в одной странице выдачи. Допустимые значения от 1 до 1000. | `integer` | обязательное | — |
+| `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | обязательное | — |
 
 ### Пример тела
 
@@ -597,26 +702,37 @@ if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
 result, err := conn.ListNomenclatureGroupsV2(ctx, request, nil)
+if err != nil {
+    return err
+}
+// Здесь можно работать с result.
 ```
 
 ### Ответы
 
-| HTTP | Результат | Модель JSON по OpenAPI |
-| --- | --- | --- |
-| 200 OK | [`*NomenclatureGroupListResponse`](../../api.gen.go#L8253) | [`NomenclatureGroupListResponse`](../../api.gen.go#L8253) |
-| 400 Bad Request | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 401 Unauthorized | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 403 Forbidden | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 429 Too Many Requests | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 500 Internal Server Error | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-
-При ошибке HTTP SDK возвращает [`APIError`](../client.md#ошибки-и-повторы).
-
-Поля ответа HTTP 200.
-
-| JSON-поле | Тип | Наличие | Ограничения |
+| HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| `groups` | массив [`NomenclatureGroupResponse`](../../api.gen.go#L8289) | необязательное | — |
+| 200 OK | Запрос обработан. Формат результата указан ниже. | [`NomenclatureGroupListResponse`](models-nomenclature.md#nomenclaturegrouplistresponse) | [`*NomenclatureGroupListResponse`](../../api.gen.go#L8253) |
+| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [403 Forbidden](../errors.md#http-403) | Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+
+Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
+[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+
+#### Тело успешного ответа HTTP 200
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `groups` | Группы, входящие в результат или конфигурацию. | массив [`NomenclatureGroupResponse`](models-nomenclature.md#nomenclaturegroupresponse) | необязательное | — |
+
+Пример структуры JSON. Значения демонстрационные.
+
+```json
+{}
+```
 
 ## RestoreNomenclatureGroupV2
 
@@ -638,10 +754,12 @@ RestoreNomenclatureGroupV2(ctx context.Context, request NomenclatureV2GroupResto
 
 OpenAPI требует JSON-тело.
 
-| JSON-поле | Тип | Наличие | Ограничения |
-| --- | --- | --- | --- |
-| `groupIds` | массив `string` (`uuid`) | обязательное | — |
-| `recursively` | `boolean` | необязательное | — |
+Модель JSON — [`NomenclatureGroupUndeleteRequest`](models-nomenclature.md#nomenclaturegroupundeleterequest).
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `groupIds` | Список идентификаторов — группа. | массив `string` (`uuid`) | обязательное | — |
+| `recursively` | Подробности приведены в описании схемы OpenAPI. | `boolean` | необязательное | — |
 
 ### Пример тела
 
@@ -663,27 +781,40 @@ if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
 result, err := conn.RestoreNomenclatureGroupV2(ctx, request, nil)
+if err != nil {
+    return err
+}
+// Здесь можно работать с result.
 ```
 
 ### Ответы
 
-| HTTP | Результат | Модель JSON по OpenAPI |
-| --- | --- | --- |
-| 200 OK | [`*NomenclatureGroupUndeleteResponse`](../../api.gen.go#L8421) | [`NomenclatureGroupUndeleteResponse`](../../api.gen.go#L8421) |
-| 400 Bad Request | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 401 Unauthorized | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 403 Forbidden | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 429 Too Many Requests | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 500 Internal Server Error | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 502 Bad Gateway | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-
-При ошибке HTTP SDK возвращает [`APIError`](../client.md#ошибки-и-повторы).
-
-Поля ответа HTTP 200.
-
-| JSON-поле | Тип | Наличие | Ограничения |
+| HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| `message` | `string` | необязательное | — |
+| 200 OK | Запрос обработан. Формат результата указан ниже. | [`NomenclatureGroupUndeleteResponse`](models-nomenclature.md#nomenclaturegroupundeleteresponse) | [`*NomenclatureGroupUndeleteResponse`](../../api.gen.go#L8421) |
+| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [403 Forbidden](../errors.md#http-403) | Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [502 Bad Gateway](../errors.md#http-502) | Ошибка шлюза или внутреннего сервиса iiko. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+
+Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
+[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+
+#### Тело успешного ответа HTTP 200
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `message` | Текст, которым iiko поясняет результат операции. | `string` | необязательное | — |
+
+Пример структуры JSON. Значения демонстрационные.
+
+```json
+{
+  "message": "example"
+}
+```
 
 ## UpdateNomenclatureGroupV2
 
@@ -705,31 +836,33 @@ UpdateNomenclatureGroupV2(ctx context.Context, request NomenclatureV2GroupUpdate
 
 OpenAPI требует JSON-тело.
 
-| JSON-поле | Тип | Наличие | Ограничения |
-| --- | --- | --- | --- |
-| `accountingCategoryId` | `string` (`uuid`) | необязательное | — |
-| `categoryId` | `string` (`uuid`) | необязательное | — |
-| `code` | `string` | обязательное | — |
-| `color` | `allOf` ([`NomenclatureGroupRGBColor`](../../api.gen.go#L8277)) | необязательное | — |
-| `customCategories` | массив [`NomenclatureGroupCustomCategory`](../../api.gen.go#L8211) | необязательное | — |
-| `defaultCourse` | `integer` | необязательное | — |
-| `defaultMaximumStoreBalanceLevel` | `number` | необязательное | — |
-| `defaultMinimumStoreBalanceLevel` | `number` | необязательное | — |
-| `description` | `string` | необязательное | — |
-| `fontColor` | `allOf` ([`NomenclatureGroupRGBColor`](../../api.gen.go#L8277)) | необязательное | — |
-| `frontImageId` | `string` (`uuid`) | необязательное | — |
-| `groupArticle` | `string` | необязательное | — |
-| `groupId` | `string` (`uuid`) | обязательное | — |
-| `includeInReport` | `boolean` | необязательное | — |
-| `isFixedPrice` | `boolean` | необязательное | — |
-| `markupSettings` | массив [`NomenclatureGroupMarkupSetting`](../../api.gen.go#L8259) | необязательное | — |
-| `maximumStoreBalanceLevels` | массив [`NomenclatureGroupStoreBalanceLevel`](../../api.gen.go#L8400) | необязательное | — |
-| `minimumStoreBalanceLevels` | массив [`NomenclatureGroupStoreBalanceLevel`](../../api.gen.go#L8400) | необязательное | — |
-| `name` | `string` | обязательное | — |
-| `parentId` | `string` (`uuid`) | необязательное | — |
-| `priceMarkupPercent` | `number` | необязательное | — |
-| `taxCategoryId` | `string` (`uuid`) | необязательное | — |
-| `visibilityFilter` | `allOf` ([`NomenclatureGroupOrganizationFilter`](../../api.gen.go#L8268)) | необязательное | — |
+Модель JSON — [`NomenclatureGroupUpdateRequest`](models-nomenclature.md#nomenclaturegroupupdaterequest).
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `accountingCategoryId` | Идентификатор категории бухгалтерского учёта. | `string` (`uuid`) | необязательное | — |
+| `categoryId` | Идентификатор — категория. | `string` (`uuid`) | необязательное | — |
+| `code` | Код записи в соответствующем справочнике. Для ошибок назначение указано в модели ошибки. | `string` | обязательное | — |
+| `color` | Цвет записи или элемента интерфейса в формате соответствующей модели. | `allOf` ([`NomenclatureGroupRGBColor`](models-nomenclature.md#nomenclaturegrouprgbcolor)) | необязательное | — |
+| `customCategories` | Пользовательские категории товара. Пустой список или null обозначают отсутствие назначенных категорий. | массив [`NomenclatureGroupCustomCategory`](models-nomenclature.md#nomenclaturegroupcustomcategory) | необязательное | — |
+| `defaultCourse` | Данные — значение по умолчанию / очерёдность подачи. | `integer` | необязательное | — |
+| `defaultMaximumStoreBalanceLevel` | Данные — значение по умолчанию / верхняя граница / склад / остаток или баланс / `level`. | `number` | необязательное | — |
+| `defaultMinimumStoreBalanceLevel` | Данные — значение по умолчанию / нижняя граница / склад / остаток или баланс / `level`. | `number` | необязательное | — |
+| `description` | Текстовое описание записи. | `string` | необязательное | — |
+| `fontColor` | Цвет текста на кнопке позиции в кассовом интерфейсе. | `allOf` ([`NomenclatureGroupRGBColor`](models-nomenclature.md#nomenclaturegrouprgbcolor)) | необязательное | — |
+| `frontImageId` | Идентификатор — `front` / изображение. | `string` (`uuid`) | необязательное | — |
+| `groupArticle` | Данные — группа / артикул. | `string` | необязательное | — |
+| `groupId` | Идентификатор — группа. | `string` (`uuid`) | обязательное | — |
+| `includeInReport` | Включает в выборку — `in` / отчёт. | `boolean` | необязательное | — |
+| `isFixedPrice` | Признак — `fixed` / цена. | `boolean` | необязательное | — |
+| `markupSettings` | Список — `markup` / настройки. | массив [`NomenclatureGroupMarkupSetting`](models-nomenclature.md#nomenclaturegroupmarkupsetting) | необязательное | — |
+| `maximumStoreBalanceLevels` | Список — верхняя граница / склад / остаток или баланс / `levels`. | массив [`NomenclatureGroupStoreBalanceLevel`](models-nomenclature.md#nomenclaturegroupstorebalancelevel) | необязательное | — |
+| `minimumStoreBalanceLevels` | Список — нижняя граница / склад / остаток или баланс / `levels`. | массив [`NomenclatureGroupStoreBalanceLevel`](models-nomenclature.md#nomenclaturegroupstorebalancelevel) | необязательное | — |
+| `name` | Отображаемое наименование записи. | `string` | обязательное | — |
+| `parentId` | Идентификатор родительской записи в иерархии. | `string` (`uuid`) | необязательное | — |
+| `priceMarkupPercent` | Доля в процентах — цена / `markup`. | `number` | необязательное | — |
+| `taxCategoryId` | Идентификатор — налог / категория. | `string` (`uuid`) | необязательное | — |
+| `visibilityFilter` | Данные — `visibility` / фильтр. | `allOf` ([`NomenclatureGroupOrganizationFilter`](models-nomenclature.md#nomenclaturegrouporganizationfilter)) | необязательное | — |
 
 ### Пример тела
 
@@ -751,25 +884,38 @@ if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
 result, err := conn.UpdateNomenclatureGroupV2(ctx, request, nil)
+if err != nil {
+    return err
+}
+// Здесь можно работать с result.
 ```
 
 ### Ответы
 
-| HTTP | Результат | Модель JSON по OpenAPI |
-| --- | --- | --- |
-| 200 OK | [`*NomenclatureGroupUpdateResponse`](../../api.gen.go#L8499) | [`NomenclatureGroupUpdateResponse`](../../api.gen.go#L8499) |
-| 400 Bad Request | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 401 Unauthorized | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 403 Forbidden | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 429 Too Many Requests | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 500 Internal Server Error | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 502 Bad Gateway | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-
-При ошибке HTTP SDK возвращает [`APIError`](../client.md#ошибки-и-повторы).
-
-Поля ответа HTTP 200.
-
-| JSON-поле | Тип | Наличие | Ограничения |
+| HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| `groupId` | `string` (`uuid`) | необязательное | — |
-| `message` | `string` | необязательное | — |
+| 200 OK | Запрос обработан. Формат результата указан ниже. | [`NomenclatureGroupUpdateResponse`](models-nomenclature.md#nomenclaturegroupupdateresponse) | [`*NomenclatureGroupUpdateResponse`](../../api.gen.go#L8499) |
+| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [403 Forbidden](../errors.md#http-403) | Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [502 Bad Gateway](../errors.md#http-502) | Ошибка шлюза или внутреннего сервиса iiko. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+
+Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
+[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+
+#### Тело успешного ответа HTTP 200
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `groupId` | Идентификатор — группа. | `string` (`uuid`) | необязательное | — |
+| `message` | Текст, которым iiko поясняет результат операции. | `string` | необязательное | — |
+
+Пример структуры JSON. Значения демонстрационные.
+
+```json
+{
+  "message": "example"
+}
+```

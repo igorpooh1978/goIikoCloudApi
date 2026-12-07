@@ -26,27 +26,29 @@ CreateNomenclatureAssemblyChartV1(ctx context.Context, request NomenclatureV1Ass
 
 OpenAPI требует JSON-тело.
 
-| JSON-поле | Тип | Наличие | Ограничения |
-| --- | --- | --- | --- |
-| `appearance` | `string` | необязательное | — |
-| `assembledQuantity` | `number` | необязательное | — |
-| `dateFrom` | `string` | необязательное | — |
-| `dateTo` | `string` | обязательное | — |
-| `description` | `string` | необязательное | — |
-| `directWriteoffStoreSpecification` | `allOf` ([`StoreSpecification`](../../api.gen.go#L13039)) | необязательное | — |
-| `franchiseMasterId` | `string` (`uuid`) | необязательное | — |
-| `franchiseOriginalId` | `string` (`uuid`) | необязательное | — |
-| `franchiseUniqueId` | `string` (`uuid`) | необязательное | — |
-| `id` | `string` (`uuid`) | необязательное | — |
-| `items` | массив [`AssemblyChartItem`](../../api.gen.go#L2647) | необязательное | — |
-| `organoleptic` | `string` | необязательное | — |
-| `outputComment` | `string` | необязательное | — |
-| `picture` | `string` | необязательное | — |
-| `productId` | `string` (`uuid`) | необязательное | — |
-| `productSizeAssemblyStrategy` | `string` | необязательное | — |
-| `technologyDescription` | `string` | необязательное | — |
-| `versionCompatibility` | `string` | необязательное | — |
-| `writeoffStrategy` | `string` | необязательное | — |
+Модель JSON — [`CreateRequest`](models-create.md#createrequest).
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `appearance` | Требования к внешнему виду, оформлению и подаче блюда. | `string` | необязательное | — |
+| `assembledQuantity` | Количество — `assembled`. | `number` | необязательное | — |
+| `dateFrom` | Начальная граница периода. | `string` | необязательное | — |
+| `dateTo` | Конечная граница периода. | `string` | обязательное | — |
+| `description` | Текстовое описание записи. | `string` | необязательное | — |
+| `directWriteoffStoreSpecification` | Данные — `direct` / списание / склад / `specification`. | `allOf` ([`StoreSpecification`](models-store.md#storespecification)) | необязательное | — |
+| `franchiseMasterId` | Идентификатор — `franchisemaster`. | `string` (`uuid`) | необязательное | — |
+| `franchiseOriginalId` | Идентификатор — `franchiseoriginal`. | `string` (`uuid`) | необязательное | — |
+| `franchiseUniqueId` | Идентификатор — `franchiseunique`. | `string` (`uuid`) | необязательное | — |
+| `id` | Идентификатор этой записи в iikoCloud. | `string` (`uuid`) | необязательное | — |
+| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`AssemblyChartItem`](models-assembly.md#assemblychartitem) | необязательное | — |
+| `organoleptic` | Органолептические характеристики качества готового блюда. | `string` | необязательное | — |
+| `outputComment` | Данные — `output` / комментарий. | `string` | необязательное | — |
+| `picture` | Изображение записи или его идентификатор. Формат зависит от модели. | `string` | необязательное | — |
+| `productId` | Идентификатор карточки товара в номенклатуре. См. [ListNomenclatureProductsV2](nomenclature-nomenclatureproduct.md#listnomenclatureproductsv2). | `string` (`uuid`) | необязательное | — |
+| `productSizeAssemblyStrategy` | Данные — товар / размер / сборка / правило обработки. | `string` | необязательное | — |
+| `technologyDescription` | Данные — `technology` / описание. | `string` | необязательное | — |
+| `versionCompatibility` | Данные — версия / `compatibility`. | `string` | необязательное | — |
+| `writeoffStrategy` | Данные — списание / правило обработки. | `string` | необязательное | — |
 
 ### Пример тела
 
@@ -66,27 +68,40 @@ if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
 result, err := conn.CreateNomenclatureAssemblyChartV1(ctx, request, nil)
+if err != nil {
+    return err
+}
+// Здесь можно работать с result.
 ```
 
 ### Ответы
 
-| HTTP | Результат | Модель JSON по OpenAPI |
-| --- | --- | --- |
-| 201 Created | [`*AssemblyChartCommonResponse`](../../api.gen.go#L2635) | [`AssemblyChartCommonResponse`](../../api.gen.go#L2635) |
-| 400 Bad Request | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 401 Unauthorized | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 403 Forbidden | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 429 Too Many Requests | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 500 Internal Server Error | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 502 Bad Gateway | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-
-При ошибке HTTP SDK возвращает [`APIError`](../client.md#ошибки-и-повторы).
-
-Поля ответа HTTP 201.
-
-| JSON-поле | Тип | Наличие | Ограничения |
+| HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| `id` | `string` (`uuid`) | необязательное | — |
+| 201 Created | iiko сообщает о создании объекта. | [`AssemblyChartCommonResponse`](models-assembly.md#assemblychartcommonresponse) | [`*AssemblyChartCommonResponse`](../../api.gen.go#L2635) |
+| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [403 Forbidden](../errors.md#http-403) | Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [502 Bad Gateway](../errors.md#http-502) | Ошибка шлюза или внутреннего сервиса iiko. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+
+Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
+[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+
+#### Тело успешного ответа HTTP 201
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `id` | Идентификатор этой записи в iikoCloud. | `string` (`uuid`) | необязательное | — |
+
+Пример структуры JSON. Значения демонстрационные.
+
+```json
+{
+  "id": "00000000-0000-4000-8000-000000000001"
+}
+```
 
 ## DeleteNomenclatureAssemblyChartV1
 
@@ -110,9 +125,11 @@ DeleteNomenclatureAssemblyChartV1(ctx context.Context, request NomenclatureV1Ass
 
 OpenAPI требует JSON-тело.
 
-| JSON-поле | Тип | Наличие | Ограничения |
-| --- | --- | --- | --- |
-| `id` | `string` (`uuid`) | необязательное | — |
+Модель JSON — [`DeleteRequest`](models-delete.md#deleterequest).
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `id` | Идентификатор этой записи в iikoCloud. | `string` (`uuid`) | необязательное | — |
 
 ### Пример тела
 
@@ -130,27 +147,40 @@ if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
 result, err := conn.DeleteNomenclatureAssemblyChartV1(ctx, request, nil)
+if err != nil {
+    return err
+}
+// Здесь можно работать с result.
 ```
 
 ### Ответы
 
-| HTTP | Результат | Модель JSON по OpenAPI |
-| --- | --- | --- |
-| 200 OK | [`*AssemblyChartCommonResponse`](../../api.gen.go#L2635) | [`AssemblyChartCommonResponse`](../../api.gen.go#L2635) |
-| 400 Bad Request | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 401 Unauthorized | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 403 Forbidden | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 429 Too Many Requests | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 500 Internal Server Error | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 502 Bad Gateway | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-
-При ошибке HTTP SDK возвращает [`APIError`](../client.md#ошибки-и-повторы).
-
-Поля ответа HTTP 200.
-
-| JSON-поле | Тип | Наличие | Ограничения |
+| HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| `id` | `string` (`uuid`) | необязательное | — |
+| 200 OK | Запрос обработан. Формат результата указан ниже. | [`AssemblyChartCommonResponse`](models-assembly.md#assemblychartcommonresponse) | [`*AssemblyChartCommonResponse`](../../api.gen.go#L2635) |
+| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [403 Forbidden](../errors.md#http-403) | Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [502 Bad Gateway](../errors.md#http-502) | Ошибка шлюза или внутреннего сервиса iiko. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+
+Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
+[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+
+#### Тело успешного ответа HTTP 200
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `id` | Идентификатор этой записи в iikoCloud. | `string` (`uuid`) | необязательное | — |
+
+Пример структуры JSON. Значения демонстрационные.
+
+```json
+{
+  "id": "00000000-0000-4000-8000-000000000001"
+}
+```
 
 ## GetNomenclatureAssemblyChartV1
 
@@ -174,9 +204,11 @@ GetNomenclatureAssemblyChartV1(ctx context.Context, request NomenclatureV1Assemb
 
 OpenAPI требует JSON-тело.
 
-| JSON-поле | Тип | Наличие | Ограничения |
-| --- | --- | --- | --- |
-| `id` | `string` (`uuid`) | необязательное | — |
+Модель JSON — [`GetRequest`](models-get.md#getrequest).
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `id` | Идентификатор этой записи в iikoCloud. | `string` (`uuid`) | необязательное | — |
 
 ### Пример тела
 
@@ -194,40 +226,60 @@ if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
 result, err := conn.GetNomenclatureAssemblyChartV1(ctx, request, nil)
+if err != nil {
+    return err
+}
+// Здесь можно работать с result.
 ```
 
 ### Ответы
 
-| HTTP | Результат | Модель JSON по OpenAPI |
-| --- | --- | --- |
-| 200 OK | [`*AssemblyChartResponse`](../../api.gen.go#L2938) | [`AssemblyChartResponse`](../../api.gen.go#L2938) |
-| 400 Bad Request | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 401 Unauthorized | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 403 Forbidden | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 429 Too Many Requests | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 500 Internal Server Error | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 502 Bad Gateway | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-
-При ошибке HTTP SDK возвращает [`APIError`](../client.md#ошибки-и-повторы).
-
-Поля ответа HTTP 200.
-
-| JSON-поле | Тип | Наличие | Ограничения |
+| HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| `appearance` | `string` | необязательное | — |
-| `assembledQuantity` | `number` | необязательное | — |
-| `dateFrom` | `string` | необязательное | — |
-| `dateTo` | `string` | необязательное | — |
-| `description` | `string` | необязательное | — |
-| `directWriteoffStoreSpecification` | `allOf` ([`StoreSpecification`](../../api.gen.go#L13039)) | необязательное | — |
-| `id` | `string` (`uuid`) | необязательное | — |
-| `items` | массив [`AssemblyChartItemResponse`](../../api.gen.go#L2698) | необязательное | — |
-| `organoleptic` | `string` | необязательное | — |
-| `outputComment` | `string` | необязательное | — |
-| `productId` | `string` (`uuid`) | необязательное | — |
-| `productSizeAssemblyStrategy` | `string` | необязательное | — |
-| `technologyDescription` | `string` | необязательное | — |
-| `writeoffStrategy` | `string` | необязательное | — |
+| 200 OK | Запрос обработан. Формат результата указан ниже. | [`AssemblyChartResponse`](models-assembly.md#assemblychartresponse) | [`*AssemblyChartResponse`](../../api.gen.go#L2938) |
+| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [403 Forbidden](../errors.md#http-403) | Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [502 Bad Gateway](../errors.md#http-502) | Ошибка шлюза или внутреннего сервиса iiko. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+
+Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
+[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+
+#### Тело успешного ответа HTTP 200
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `appearance` | Требования к внешнему виду, оформлению и подаче блюда. | `string` | необязательное | — |
+| `assembledQuantity` | Количество — `assembled`. | `number` | необязательное | — |
+| `dateFrom` | Начальная граница периода. | `string` | необязательное | — |
+| `dateTo` | Конечная граница периода. | `string` | необязательное | — |
+| `description` | Текстовое описание записи. | `string` | необязательное | — |
+| `directWriteoffStoreSpecification` | Данные — `direct` / списание / склад / `specification`. | `allOf` ([`StoreSpecification`](models-store.md#storespecification)) | необязательное | — |
+| `id` | Идентификатор этой записи в iikoCloud. | `string` (`uuid`) | необязательное | — |
+| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`AssemblyChartItemResponse`](models-assembly.md#assemblychartitemresponse) | необязательное | — |
+| `organoleptic` | Органолептические характеристики качества готового блюда. | `string` | необязательное | — |
+| `outputComment` | Данные — `output` / комментарий. | `string` | необязательное | — |
+| `productId` | Идентификатор карточки товара в номенклатуре. См. [ListNomenclatureProductsV2](nomenclature-nomenclatureproduct.md#listnomenclatureproductsv2). | `string` (`uuid`) | необязательное | — |
+| `productSizeAssemblyStrategy` | Данные — товар / размер / сборка / правило обработки. | `string` | необязательное | — |
+| `technologyDescription` | Данные — `technology` / описание. | `string` | необязательное | — |
+| `writeoffStrategy` | Данные — списание / правило обработки. | `string` | необязательное | — |
+
+Пример структуры JSON. Значения демонстрационные.
+
+```json
+{
+  "id": "00000000-0000-4000-8000-000000000001",
+  "items": [
+    {
+      "id": "00000000-0000-4000-8000-000000000001",
+      "productId": "00000000-0000-4000-8000-000000000001"
+    }
+  ],
+  "productId": "00000000-0000-4000-8000-000000000001"
+}
+```
 
 ## ListNomenclatureAssemblyChartsV1
 
@@ -251,15 +303,17 @@ ListNomenclatureAssemblyChartsV1(ctx context.Context, request NomenclatureV1Asse
 
 OpenAPI требует JSON-тело.
 
-| JSON-поле | Тип | Наличие | Ограничения |
-| --- | --- | --- | --- |
-| `from` | `string` | обязательное | — |
-| `includeIngredients` | `boolean` | необязательное | — |
-| `organizationId` | `string` | обязательное | — |
-| `returnFullDetails` | `boolean` | необязательное | — |
-| `revision` | `integer` | необязательное | — |
-| `storeIds` | массив `string` (`uuid`) | необязательное | — |
-| `to` | `string` | обязательное | — |
+Модель JSON — [`ListRequest`](models-list.md#listrequest).
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `from` | Данные — начальная граница или источник. | `string` | обязательное | — |
+| `includeIngredients` | Подробности приведены в описании схемы OpenAPI. | `boolean` | необязательное | — |
+| `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` | обязательное | — |
+| `returnFullDetails` | Признак — возврат / `full` / `details`. | `boolean` | необязательное | — |
+| `revision` | Версия записи для выгрузки изменений и синхронизации. | `integer` | необязательное | — |
+| `storeIds` | Список идентификаторов — склад. | массив `string` (`uuid`) | необязательное | — |
+| `to` | Данные — конечная граница или получатель. | `string` | обязательное | — |
 
 ### Пример тела
 
@@ -281,28 +335,49 @@ if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
 result, err := conn.ListNomenclatureAssemblyChartsV1(ctx, request, nil)
+if err != nil {
+    return err
+}
+// Здесь можно работать с result.
 ```
 
 ### Ответы
 
-| HTTP | Результат | Модель JSON по OpenAPI |
-| --- | --- | --- |
-| 200 OK | [`*ListResponse`](../../api.gen.go#L7875) | [`ListResponse`](../../api.gen.go#L7875) |
-| 400 Bad Request | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 401 Unauthorized | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 403 Forbidden | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 429 Too Many Requests | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 500 Internal Server Error | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 502 Bad Gateway | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-
-При ошибке HTTP SDK возвращает [`APIError`](../client.md#ошибки-и-повторы).
-
-Поля ответа HTTP 200.
-
-| JSON-поле | Тип | Наличие | Ограничения |
+| HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| `count` | `integer` | необязательное | — |
-| `items` | массив [`AssemblyChartResponse`](../../api.gen.go#L2938) | необязательное | — |
+| 200 OK | Запрос обработан. Формат результата указан ниже. | [`ListResponse`](models-list.md#listresponse) | [`*ListResponse`](../../api.gen.go#L7875) |
+| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [403 Forbidden](../errors.md#http-403) | Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [502 Bad Gateway](../errors.md#http-502) | Ошибка шлюза или внутреннего сервиса iiko. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+
+Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
+[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+
+#### Тело успешного ответа HTTP 200
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `count` | Количество записей или элементов. В ответе списка сопоставьте его с limit и offset. | `integer` | необязательное | — |
+| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`AssemblyChartResponse`](models-assembly.md#assemblychartresponse) | необязательное | — |
+
+Пример структуры JSON. Значения демонстрационные.
+
+```json
+{
+  "items": [
+    {
+      "id": "00000000-0000-4000-8000-000000000001",
+      "items": [
+        {}
+      ],
+      "productId": "00000000-0000-4000-8000-000000000001"
+    }
+  ]
+}
+```
 
 ## UpdateNomenclatureAssemblyChartV1
 
@@ -326,27 +401,29 @@ UpdateNomenclatureAssemblyChartV1(ctx context.Context, request NomenclatureV1Ass
 
 OpenAPI требует JSON-тело.
 
-| JSON-поле | Тип | Наличие | Ограничения |
-| --- | --- | --- | --- |
-| `appearance` | `string` | необязательное | — |
-| `assembledAmount` | `number` | необязательное | — |
-| `dateFrom` | `string` | необязательное | — |
-| `dateTo` | `string` | обязательное | — |
-| `description` | `string` | необязательное | — |
-| `directWriteoffStoreSpecification` | `allOf` ([`StoreSpecification`](../../api.gen.go#L13039)) | необязательное | — |
-| `franchiseMasterId` | `string` | необязательное | — |
-| `franchiseOriginalId` | `string` | необязательное | — |
-| `franchiseUniqueId` | `string` | необязательное | — |
-| `id` | `string` | необязательное | — |
-| `items` | массив [`AssemblyChartItem`](../../api.gen.go#L2647) | необязательное | — |
-| `organoleptic` | `string` | необязательное | — |
-| `outputComment` | `string` | необязательное | — |
-| `picture` | `string` | необязательное | — |
-| `product` | `string` | необязательное | — |
-| `productSizeAssemblyStrategy` | `string` | необязательное | — |
-| `technologyDescription` | `string` | необязательное | — |
-| `versionCompatibility` | `string` | необязательное | — |
-| `writeoffStrategy` | `string` | необязательное | — |
+Модель JSON — [`InternalDocumentAssemblyChartV1SaveRequest`](models-internal-document-assembly-chart-v1.md#internal-document-assembly-chart-v1-saverequest).
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `appearance` | Требования к внешнему виду, оформлению и подаче блюда. | `string` | необязательное | — |
+| `assembledAmount` | Данные — `assembled` / количество. | `number` | необязательное | — |
+| `dateFrom` | Начальная граница периода. | `string` | необязательное | — |
+| `dateTo` | Конечная граница периода. | `string` | обязательное | — |
+| `description` | Текстовое описание записи. | `string` | необязательное | — |
+| `directWriteoffStoreSpecification` | Данные — `direct` / списание / склад / `specification`. | `allOf` ([`StoreSpecification`](models-store.md#storespecification)) | необязательное | — |
+| `franchiseMasterId` | Идентификатор — `franchisemaster`. | `string` | необязательное | — |
+| `franchiseOriginalId` | Идентификатор — `franchiseoriginal`. | `string` | необязательное | — |
+| `franchiseUniqueId` | Идентификатор — `franchiseunique`. | `string` | необязательное | — |
+| `id` | Идентификатор этой записи в iikoCloud. | `string` | необязательное | — |
+| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`AssemblyChartItem`](models-assembly.md#assemblychartitem) | необязательное | — |
+| `organoleptic` | Органолептические характеристики качества готового блюда. | `string` | необязательное | — |
+| `outputComment` | Данные — `output` / комментарий. | `string` | необязательное | — |
+| `picture` | Изображение записи или его идентификатор. Формат зависит от модели. | `string` | необязательное | — |
+| `product` | Товар, к которому относится позиция. | `string` | необязательное | — |
+| `productSizeAssemblyStrategy` | Данные — товар / размер / сборка / правило обработки. | `string` | необязательное | — |
+| `technologyDescription` | Данные — `technology` / описание. | `string` | необязательное | — |
+| `versionCompatibility` | Данные — версия / `compatibility`. | `string` | необязательное | — |
+| `writeoffStrategy` | Данные — списание / правило обработки. | `string` | необязательное | — |
 
 ### Пример тела
 
@@ -366,27 +443,40 @@ if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
 result, err := conn.UpdateNomenclatureAssemblyChartV1(ctx, request, nil)
+if err != nil {
+    return err
+}
+// Здесь можно работать с result.
 ```
 
 ### Ответы
 
-| HTTP | Результат | Модель JSON по OpenAPI |
-| --- | --- | --- |
-| 200 OK | [`*AssemblyChartCommonResponse`](../../api.gen.go#L2635) | [`AssemblyChartCommonResponse`](../../api.gen.go#L2635) |
-| 400 Bad Request | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 401 Unauthorized | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 403 Forbidden | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 429 Too Many Requests | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 500 Internal Server Error | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 502 Bad Gateway | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-
-При ошибке HTTP SDK возвращает [`APIError`](../client.md#ошибки-и-повторы).
-
-Поля ответа HTTP 200.
-
-| JSON-поле | Тип | Наличие | Ограничения |
+| HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| `id` | `string` (`uuid`) | необязательное | — |
+| 200 OK | Запрос обработан. Формат результата указан ниже. | [`AssemblyChartCommonResponse`](models-assembly.md#assemblychartcommonresponse) | [`*AssemblyChartCommonResponse`](../../api.gen.go#L2635) |
+| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [403 Forbidden](../errors.md#http-403) | Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [502 Bad Gateway](../errors.md#http-502) | Ошибка шлюза или внутреннего сервиса iiko. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+
+Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
+[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+
+#### Тело успешного ответа HTTP 200
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `id` | Идентификатор этой записи в iikoCloud. | `string` (`uuid`) | необязательное | — |
+
+Пример структуры JSON. Значения демонстрационные.
+
+```json
+{
+  "id": "00000000-0000-4000-8000-000000000001"
+}
+```
 
 ## GetNomenclatureAssemblyChartAssembledV2
 
@@ -408,11 +498,13 @@ GetNomenclatureAssemblyChartAssembledV2(ctx context.Context, request Nomenclatur
 
 OpenAPI требует JSON-тело.
 
-| JSON-поле | Тип | Наличие | Ограничения |
-| --- | --- | --- | --- |
-| `dateFrom` | `string` | необязательное | — |
-| `organizationId` | `string` (`uuid`) | необязательное | — |
-| `productId` | `string` (`uuid`) | необязательное | — |
+Модель JSON — [`AssembledRequest`](models-assembled.md#assembledrequest).
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `dateFrom` | Начальная граница периода. | `string` | необязательное | — |
+| `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | необязательное | — |
+| `productId` | Идентификатор карточки товара в номенклатуре. См. [ListNomenclatureProductsV2](nomenclature-nomenclatureproduct.md#listnomenclatureproductsv2). | `string` (`uuid`) | необязательное | — |
 
 ### Пример тела
 
@@ -432,40 +524,60 @@ if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
 result, err := conn.GetNomenclatureAssemblyChartAssembledV2(ctx, request, nil)
+if err != nil {
+    return err
+}
+// Здесь можно работать с result.
 ```
 
 ### Ответы
 
-| HTTP | Результат | Модель JSON по OpenAPI |
-| --- | --- | --- |
-| 200 OK | [`*AssemblyChartResponse`](../../api.gen.go#L2938) | [`AssemblyChartResponse`](../../api.gen.go#L2938) |
-| 400 Bad Request | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 401 Unauthorized | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 403 Forbidden | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 429 Too Many Requests | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 500 Internal Server Error | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 502 Bad Gateway | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-
-При ошибке HTTP SDK возвращает [`APIError`](../client.md#ошибки-и-повторы).
-
-Поля ответа HTTP 200.
-
-| JSON-поле | Тип | Наличие | Ограничения |
+| HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| `appearance` | `string` | необязательное | — |
-| `assembledQuantity` | `number` | необязательное | — |
-| `dateFrom` | `string` | необязательное | — |
-| `dateTo` | `string` | необязательное | — |
-| `description` | `string` | необязательное | — |
-| `directWriteoffStoreSpecification` | `allOf` ([`StoreSpecification`](../../api.gen.go#L13039)) | необязательное | — |
-| `id` | `string` (`uuid`) | необязательное | — |
-| `items` | массив [`AssemblyChartItemResponse`](../../api.gen.go#L2698) | необязательное | — |
-| `organoleptic` | `string` | необязательное | — |
-| `outputComment` | `string` | необязательное | — |
-| `productId` | `string` (`uuid`) | необязательное | — |
-| `productSizeAssemblyStrategy` | `string` | необязательное | — |
-| `technologyDescription` | `string` | необязательное | — |
-| `writeoffStrategy` | `string` | необязательное | — |
+| 200 OK | Запрос обработан. Формат результата указан ниже. | [`AssemblyChartResponse`](models-assembly.md#assemblychartresponse) | [`*AssemblyChartResponse`](../../api.gen.go#L2938) |
+| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [403 Forbidden](../errors.md#http-403) | Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [502 Bad Gateway](../errors.md#http-502) | Ошибка шлюза или внутреннего сервиса iiko. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+
+Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
+[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+
+#### Тело успешного ответа HTTP 200
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `appearance` | Требования к внешнему виду, оформлению и подаче блюда. | `string` | необязательное | — |
+| `assembledQuantity` | Количество — `assembled`. | `number` | необязательное | — |
+| `dateFrom` | Начальная граница периода. | `string` | необязательное | — |
+| `dateTo` | Конечная граница периода. | `string` | необязательное | — |
+| `description` | Текстовое описание записи. | `string` | необязательное | — |
+| `directWriteoffStoreSpecification` | Данные — `direct` / списание / склад / `specification`. | `allOf` ([`StoreSpecification`](models-store.md#storespecification)) | необязательное | — |
+| `id` | Идентификатор этой записи в iikoCloud. | `string` (`uuid`) | необязательное | — |
+| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`AssemblyChartItemResponse`](models-assembly.md#assemblychartitemresponse) | необязательное | — |
+| `organoleptic` | Органолептические характеристики качества готового блюда. | `string` | необязательное | — |
+| `outputComment` | Данные — `output` / комментарий. | `string` | необязательное | — |
+| `productId` | Идентификатор карточки товара в номенклатуре. См. [ListNomenclatureProductsV2](nomenclature-nomenclatureproduct.md#listnomenclatureproductsv2). | `string` (`uuid`) | необязательное | — |
+| `productSizeAssemblyStrategy` | Данные — товар / размер / сборка / правило обработки. | `string` | необязательное | — |
+| `technologyDescription` | Данные — `technology` / описание. | `string` | необязательное | — |
+| `writeoffStrategy` | Данные — списание / правило обработки. | `string` | необязательное | — |
+
+Пример структуры JSON. Значения демонстрационные.
+
+```json
+{
+  "id": "00000000-0000-4000-8000-000000000001",
+  "items": [
+    {
+      "id": "00000000-0000-4000-8000-000000000001",
+      "productId": "00000000-0000-4000-8000-000000000001"
+    }
+  ],
+  "productId": "00000000-0000-4000-8000-000000000001"
+}
+```
 
 ## CreateNomenclatureAssemblyChartV2
 
@@ -487,27 +599,29 @@ CreateNomenclatureAssemblyChartV2(ctx context.Context, request NomenclatureV2Ass
 
 OpenAPI требует JSON-тело.
 
-| JSON-поле | Тип | Наличие | Ограничения |
-| --- | --- | --- | --- |
-| `appearance` | `string` | необязательное | — |
-| `assembledQuantity` | `number` | необязательное | — |
-| `dateFrom` | `string` | необязательное | — |
-| `dateTo` | `string` | обязательное | — |
-| `description` | `string` | необязательное | — |
-| `directWriteoffStoreSpecification` | `allOf` ([`StoreSpecification`](../../api.gen.go#L13039)) | необязательное | — |
-| `franchiseMasterId` | `string` (`uuid`) | необязательное | — |
-| `franchiseOriginalId` | `string` (`uuid`) | необязательное | — |
-| `franchiseUniqueId` | `string` (`uuid`) | необязательное | — |
-| `id` | `string` (`uuid`) | необязательное | — |
-| `items` | массив [`AssemblyChartItem`](../../api.gen.go#L2647) | необязательное | — |
-| `organoleptic` | `string` | необязательное | — |
-| `outputComment` | `string` | необязательное | — |
-| `picture` | `string` | необязательное | — |
-| `productId` | `string` (`uuid`) | необязательное | — |
-| `productSizeAssemblyStrategy` | `string` | необязательное | — |
-| `technologyDescription` | `string` | необязательное | — |
-| `versionCompatibility` | `string` | необязательное | — |
-| `writeoffStrategy` | `string` | необязательное | — |
+Модель JSON — [`CreateRequest`](models-create.md#createrequest).
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `appearance` | Требования к внешнему виду, оформлению и подаче блюда. | `string` | необязательное | — |
+| `assembledQuantity` | Количество — `assembled`. | `number` | необязательное | — |
+| `dateFrom` | Начальная граница периода. | `string` | необязательное | — |
+| `dateTo` | Конечная граница периода. | `string` | обязательное | — |
+| `description` | Текстовое описание записи. | `string` | необязательное | — |
+| `directWriteoffStoreSpecification` | Данные — `direct` / списание / склад / `specification`. | `allOf` ([`StoreSpecification`](models-store.md#storespecification)) | необязательное | — |
+| `franchiseMasterId` | Идентификатор — `franchisemaster`. | `string` (`uuid`) | необязательное | — |
+| `franchiseOriginalId` | Идентификатор — `franchiseoriginal`. | `string` (`uuid`) | необязательное | — |
+| `franchiseUniqueId` | Идентификатор — `franchiseunique`. | `string` (`uuid`) | необязательное | — |
+| `id` | Идентификатор этой записи в iikoCloud. | `string` (`uuid`) | необязательное | — |
+| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`AssemblyChartItem`](models-assembly.md#assemblychartitem) | необязательное | — |
+| `organoleptic` | Органолептические характеристики качества готового блюда. | `string` | необязательное | — |
+| `outputComment` | Данные — `output` / комментарий. | `string` | необязательное | — |
+| `picture` | Изображение записи или его идентификатор. Формат зависит от модели. | `string` | необязательное | — |
+| `productId` | Идентификатор карточки товара в номенклатуре. См. [ListNomenclatureProductsV2](nomenclature-nomenclatureproduct.md#listnomenclatureproductsv2). | `string` (`uuid`) | необязательное | — |
+| `productSizeAssemblyStrategy` | Данные — товар / размер / сборка / правило обработки. | `string` | необязательное | — |
+| `technologyDescription` | Данные — `technology` / описание. | `string` | необязательное | — |
+| `versionCompatibility` | Данные — версия / `compatibility`. | `string` | необязательное | — |
+| `writeoffStrategy` | Данные — списание / правило обработки. | `string` | необязательное | — |
 
 ### Пример тела
 
@@ -527,27 +641,40 @@ if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
 result, err := conn.CreateNomenclatureAssemblyChartV2(ctx, request, nil)
+if err != nil {
+    return err
+}
+// Здесь можно работать с result.
 ```
 
 ### Ответы
 
-| HTTP | Результат | Модель JSON по OpenAPI |
-| --- | --- | --- |
-| 201 Created | [`*AssemblyChartCommonResponse`](../../api.gen.go#L2635) | [`AssemblyChartCommonResponse`](../../api.gen.go#L2635) |
-| 400 Bad Request | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 401 Unauthorized | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 403 Forbidden | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 429 Too Many Requests | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 500 Internal Server Error | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 502 Bad Gateway | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-
-При ошибке HTTP SDK возвращает [`APIError`](../client.md#ошибки-и-повторы).
-
-Поля ответа HTTP 201.
-
-| JSON-поле | Тип | Наличие | Ограничения |
+| HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| `id` | `string` (`uuid`) | необязательное | — |
+| 201 Created | iiko сообщает о создании объекта. | [`AssemblyChartCommonResponse`](models-assembly.md#assemblychartcommonresponse) | [`*AssemblyChartCommonResponse`](../../api.gen.go#L2635) |
+| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [403 Forbidden](../errors.md#http-403) | Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [502 Bad Gateway](../errors.md#http-502) | Ошибка шлюза или внутреннего сервиса iiko. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+
+Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
+[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+
+#### Тело успешного ответа HTTP 201
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `id` | Идентификатор этой записи в iikoCloud. | `string` (`uuid`) | необязательное | — |
+
+Пример структуры JSON. Значения демонстрационные.
+
+```json
+{
+  "id": "00000000-0000-4000-8000-000000000001"
+}
+```
 
 ## DeleteNomenclatureAssemblyChartV2
 
@@ -569,9 +696,11 @@ DeleteNomenclatureAssemblyChartV2(ctx context.Context, request NomenclatureV2Ass
 
 OpenAPI требует JSON-тело.
 
-| JSON-поле | Тип | Наличие | Ограничения |
-| --- | --- | --- | --- |
-| `id` | `string` (`uuid`) | необязательное | — |
+Модель JSON — [`DeleteRequest`](models-delete.md#deleterequest).
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `id` | Идентификатор этой записи в iikoCloud. | `string` (`uuid`) | необязательное | — |
 
 ### Пример тела
 
@@ -589,27 +718,40 @@ if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
 result, err := conn.DeleteNomenclatureAssemblyChartV2(ctx, request, nil)
+if err != nil {
+    return err
+}
+// Здесь можно работать с result.
 ```
 
 ### Ответы
 
-| HTTP | Результат | Модель JSON по OpenAPI |
-| --- | --- | --- |
-| 200 OK | [`*AssemblyChartCommonResponse`](../../api.gen.go#L2635) | [`AssemblyChartCommonResponse`](../../api.gen.go#L2635) |
-| 400 Bad Request | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 401 Unauthorized | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 403 Forbidden | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 429 Too Many Requests | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 500 Internal Server Error | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 502 Bad Gateway | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-
-При ошибке HTTP SDK возвращает [`APIError`](../client.md#ошибки-и-повторы).
-
-Поля ответа HTTP 200.
-
-| JSON-поле | Тип | Наличие | Ограничения |
+| HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| `id` | `string` (`uuid`) | необязательное | — |
+| 200 OK | Запрос обработан. Формат результата указан ниже. | [`AssemblyChartCommonResponse`](models-assembly.md#assemblychartcommonresponse) | [`*AssemblyChartCommonResponse`](../../api.gen.go#L2635) |
+| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [403 Forbidden](../errors.md#http-403) | Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [502 Bad Gateway](../errors.md#http-502) | Ошибка шлюза или внутреннего сервиса iiko. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+
+Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
+[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+
+#### Тело успешного ответа HTTP 200
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `id` | Идентификатор этой записи в iikoCloud. | `string` (`uuid`) | необязательное | — |
+
+Пример структуры JSON. Значения демонстрационные.
+
+```json
+{
+  "id": "00000000-0000-4000-8000-000000000001"
+}
+```
 
 ## GetNomenclatureAssemblyChartV2
 
@@ -631,9 +773,11 @@ GetNomenclatureAssemblyChartV2(ctx context.Context, request NomenclatureV2Assemb
 
 OpenAPI требует JSON-тело.
 
-| JSON-поле | Тип | Наличие | Ограничения |
-| --- | --- | --- | --- |
-| `id` | `string` (`uuid`) | необязательное | — |
+Модель JSON — [`GetRequest`](models-get.md#getrequest).
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `id` | Идентификатор этой записи в iikoCloud. | `string` (`uuid`) | необязательное | — |
 
 ### Пример тела
 
@@ -651,40 +795,60 @@ if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
 result, err := conn.GetNomenclatureAssemblyChartV2(ctx, request, nil)
+if err != nil {
+    return err
+}
+// Здесь можно работать с result.
 ```
 
 ### Ответы
 
-| HTTP | Результат | Модель JSON по OpenAPI |
-| --- | --- | --- |
-| 200 OK | [`*AssemblyChartResponse`](../../api.gen.go#L2938) | [`AssemblyChartResponse`](../../api.gen.go#L2938) |
-| 400 Bad Request | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 401 Unauthorized | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 403 Forbidden | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 429 Too Many Requests | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 500 Internal Server Error | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 502 Bad Gateway | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-
-При ошибке HTTP SDK возвращает [`APIError`](../client.md#ошибки-и-повторы).
-
-Поля ответа HTTP 200.
-
-| JSON-поле | Тип | Наличие | Ограничения |
+| HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| `appearance` | `string` | необязательное | — |
-| `assembledQuantity` | `number` | необязательное | — |
-| `dateFrom` | `string` | необязательное | — |
-| `dateTo` | `string` | необязательное | — |
-| `description` | `string` | необязательное | — |
-| `directWriteoffStoreSpecification` | `allOf` ([`StoreSpecification`](../../api.gen.go#L13039)) | необязательное | — |
-| `id` | `string` (`uuid`) | необязательное | — |
-| `items` | массив [`AssemblyChartItemResponse`](../../api.gen.go#L2698) | необязательное | — |
-| `organoleptic` | `string` | необязательное | — |
-| `outputComment` | `string` | необязательное | — |
-| `productId` | `string` (`uuid`) | необязательное | — |
-| `productSizeAssemblyStrategy` | `string` | необязательное | — |
-| `technologyDescription` | `string` | необязательное | — |
-| `writeoffStrategy` | `string` | необязательное | — |
+| 200 OK | Запрос обработан. Формат результата указан ниже. | [`AssemblyChartResponse`](models-assembly.md#assemblychartresponse) | [`*AssemblyChartResponse`](../../api.gen.go#L2938) |
+| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [403 Forbidden](../errors.md#http-403) | Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [502 Bad Gateway](../errors.md#http-502) | Ошибка шлюза или внутреннего сервиса iiko. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+
+Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
+[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+
+#### Тело успешного ответа HTTP 200
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `appearance` | Требования к внешнему виду, оформлению и подаче блюда. | `string` | необязательное | — |
+| `assembledQuantity` | Количество — `assembled`. | `number` | необязательное | — |
+| `dateFrom` | Начальная граница периода. | `string` | необязательное | — |
+| `dateTo` | Конечная граница периода. | `string` | необязательное | — |
+| `description` | Текстовое описание записи. | `string` | необязательное | — |
+| `directWriteoffStoreSpecification` | Данные — `direct` / списание / склад / `specification`. | `allOf` ([`StoreSpecification`](models-store.md#storespecification)) | необязательное | — |
+| `id` | Идентификатор этой записи в iikoCloud. | `string` (`uuid`) | необязательное | — |
+| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`AssemblyChartItemResponse`](models-assembly.md#assemblychartitemresponse) | необязательное | — |
+| `organoleptic` | Органолептические характеристики качества готового блюда. | `string` | необязательное | — |
+| `outputComment` | Данные — `output` / комментарий. | `string` | необязательное | — |
+| `productId` | Идентификатор карточки товара в номенклатуре. См. [ListNomenclatureProductsV2](nomenclature-nomenclatureproduct.md#listnomenclatureproductsv2). | `string` (`uuid`) | необязательное | — |
+| `productSizeAssemblyStrategy` | Данные — товар / размер / сборка / правило обработки. | `string` | необязательное | — |
+| `technologyDescription` | Данные — `technology` / описание. | `string` | необязательное | — |
+| `writeoffStrategy` | Данные — списание / правило обработки. | `string` | необязательное | — |
+
+Пример структуры JSON. Значения демонстрационные.
+
+```json
+{
+  "id": "00000000-0000-4000-8000-000000000001",
+  "items": [
+    {
+      "id": "00000000-0000-4000-8000-000000000001",
+      "productId": "00000000-0000-4000-8000-000000000001"
+    }
+  ],
+  "productId": "00000000-0000-4000-8000-000000000001"
+}
+```
 
 ## ListNomenclatureAssemblyChartsV2
 
@@ -706,14 +870,16 @@ ListNomenclatureAssemblyChartsV2(ctx context.Context, request NomenclatureV2Asse
 
 OpenAPI требует JSON-тело.
 
-| JSON-поле | Тип | Наличие | Ограничения |
-| --- | --- | --- | --- |
-| `dateFrom` | `string` | необязательное | — |
-| `dateTo` | `string` | необязательное | — |
-| `includeDeletedProducts` | `boolean` | необязательное | — |
-| `includePreparedCharts` | `boolean` | необязательное | — |
-| `knownRevision` | `integer` | необязательное | — |
-| `productId` | `string` (`uuid`) | необязательное | — |
+Модель JSON — [`AssemblyChartListRequest`](models-assembly.md#assemblychartlistrequest).
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `dateFrom` | Начальная граница периода. | `string` | необязательное | — |
+| `dateTo` | Конечная граница периода. | `string` | необязательное | — |
+| `includeDeletedProducts` | Включает в выборку — удаление / `products`. | `boolean` | необязательное | — |
+| `includePreparedCharts` | Подробности приведены в описании схемы OpenAPI. | `boolean` | необязательное | — |
+| `knownRevision` | Ревизия — `known`. | `integer` | необязательное | — |
+| `productId` | Идентификатор карточки товара в номенклатуре. См. [ListNomenclatureProductsV2](nomenclature-nomenclatureproduct.md#listnomenclatureproductsv2). | `string` (`uuid`) | необязательное | — |
 
 ### Пример тела
 
@@ -731,32 +897,54 @@ if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
 result, err := conn.ListNomenclatureAssemblyChartsV2(ctx, request, nil)
+if err != nil {
+    return err
+}
+// Здесь можно работать с result.
 ```
 
 ### Ответы
 
-| HTTP | Результат | Модель JSON по OpenAPI |
-| --- | --- | --- |
-| 200 OK | [`*AssemblyChartListResponse`](../../api.gen.go#L2899) | [`AssemblyChartListResponse`](../../api.gen.go#L2899) |
-| 400 Bad Request | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 401 Unauthorized | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 403 Forbidden | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 429 Too Many Requests | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 500 Internal Server Error | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 502 Bad Gateway | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-
-При ошибке HTTP SDK возвращает [`APIError`](../client.md#ошибки-и-повторы).
-
-Поля ответа HTTP 200.
-
-| JSON-поле | Тип | Наличие | Ограничения |
+| HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| `deletedAssemblyChartIds` | массив `string` | необязательное | — |
-| `deletedPreparedChartIds` | массив `string` | необязательное | — |
-| `items` | массив [`AssemblyChartResponse`](../../api.gen.go#L2938) | необязательное | — |
-| `knownRevision` | `integer` | необязательное | — |
-| `preparedCharts` | массив [`PreparedChartDto`](../../api.gen.go#L10965) | необязательное | — |
-| `totalCount` | `integer` | необязательное | — |
+| 200 OK | Запрос обработан. Формат результата указан ниже. | [`AssemblyChartListResponse`](models-assembly.md#assemblychartlistresponse) | [`*AssemblyChartListResponse`](../../api.gen.go#L2899) |
+| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [403 Forbidden](../errors.md#http-403) | Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [502 Bad Gateway](../errors.md#http-502) | Ошибка шлюза или внутреннего сервиса iiko. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+
+Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
+[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+
+#### Тело успешного ответа HTTP 200
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `deletedAssemblyChartIds` | Список идентификаторов — удаление / сборка / `chart`. | массив `string` | необязательное | — |
+| `deletedPreparedChartIds` | Список идентификаторов — удаление / `prepared` / `chart`. | массив `string` | необязательное | — |
+| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`AssemblyChartResponse`](models-assembly.md#assemblychartresponse) | необязательное | — |
+| `knownRevision` | Ревизия — `known`. | `integer` | необязательное | — |
+| `preparedCharts` | Подробности приведены в описании схемы OpenAPI. | массив [`PreparedChartDto`](models-prepared.md#preparedchartdto) | необязательное | — |
+| `totalCount` | Общее число записей, удовлетворяющих запросу, до разбиения на страницы. | `integer` | необязательное | — |
+
+Пример структуры JSON. Значения демонстрационные.
+
+```json
+{
+  "items": [
+    {
+      "id": "00000000-0000-4000-8000-000000000001",
+      "items": [
+        {}
+      ],
+      "productId": "00000000-0000-4000-8000-000000000001"
+    }
+  ],
+  "totalCount": 1
+}
+```
 
 ## GetNomenclatureAssemblyChartPreparedV2
 
@@ -778,11 +966,13 @@ GetNomenclatureAssemblyChartPreparedV2(ctx context.Context, request Nomenclature
 
 OpenAPI требует JSON-тело.
 
-| JSON-поле | Тип | Наличие | Ограничения |
-| --- | --- | --- | --- |
-| `dateFrom` | `string` | необязательное | — |
-| `organizationId` | `string` (`uuid`) | необязательное | — |
-| `productId` | `string` (`uuid`) | необязательное | — |
+Модель JSON — [`PreparedRequest`](models-prepared.md#preparedrequest).
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `dateFrom` | Начальная граница периода. | `string` | необязательное | — |
+| `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | необязательное | — |
+| `productId` | Идентификатор карточки товара в номенклатуре. См. [ListNomenclatureProductsV2](nomenclature-nomenclatureproduct.md#listnomenclatureproductsv2). | `string` (`uuid`) | необязательное | — |
 
 ### Пример тела
 
@@ -802,34 +992,54 @@ if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
 result, err := conn.GetNomenclatureAssemblyChartPreparedV2(ctx, request, nil)
+if err != nil {
+    return err
+}
+// Здесь можно работать с result.
 ```
 
 ### Ответы
 
-| HTTP | Результат | Модель JSON по OpenAPI |
-| --- | --- | --- |
-| 200 OK | [`*PreparedChartDto`](../../api.gen.go#L10965) | [`PreparedChartDto`](../../api.gen.go#L10965) |
-| 400 Bad Request | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 401 Unauthorized | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 403 Forbidden | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 429 Too Many Requests | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 500 Internal Server Error | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 502 Bad Gateway | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-
-При ошибке HTTP SDK возвращает [`APIError`](../client.md#ошибки-и-повторы).
-
-Поля ответа HTTP 200.
-
-| JSON-поле | Тип | Наличие | Ограничения |
+| HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| `assembledQuantity` | `number` | необязательное | — |
-| `dateFrom` | `string` | необязательное | — |
-| `dateTo` | `string` | необязательное | — |
-| `directWriteoffStoreSpecification` | `allOf` ([`StoreSpecification`](../../api.gen.go#L13039)) | необязательное | — |
-| `id` | `string` (`uuid`) | необязательное | — |
-| `items` | массив [`PreparedChartItemDto`](../../api.gen.go#L11016) | необязательное | — |
-| `productId` | `string` (`uuid`) | необязательное | — |
-| `productSizeAssemblyStrategy` | `string` | необязательное | — |
+| 200 OK | Запрос обработан. Формат результата указан ниже. | [`PreparedChartDto`](models-prepared.md#preparedchartdto) | [`*PreparedChartDto`](../../api.gen.go#L10965) |
+| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [403 Forbidden](../errors.md#http-403) | Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [502 Bad Gateway](../errors.md#http-502) | Ошибка шлюза или внутреннего сервиса iiko. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+
+Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
+[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+
+#### Тело успешного ответа HTTP 200
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `assembledQuantity` | Количество — `assembled`. | `number` | необязательное | — |
+| `dateFrom` | Начальная граница периода. | `string` | необязательное | — |
+| `dateTo` | Конечная граница периода. | `string` | необязательное | — |
+| `directWriteoffStoreSpecification` | Данные — `direct` / списание / склад / `specification`. | `allOf` ([`StoreSpecification`](models-store.md#storespecification)) | необязательное | — |
+| `id` | Идентификатор этой записи в iikoCloud. | `string` (`uuid`) | необязательное | — |
+| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`PreparedChartItemDto`](models-prepared.md#preparedchartitemdto) | необязательное | — |
+| `productId` | Идентификатор карточки товара в номенклатуре. См. [ListNomenclatureProductsV2](nomenclature-nomenclatureproduct.md#listnomenclatureproductsv2). | `string` (`uuid`) | необязательное | — |
+| `productSizeAssemblyStrategy` | Данные — товар / размер / сборка / правило обработки. | `string` | необязательное | — |
+
+Пример структуры JSON. Значения демонстрационные.
+
+```json
+{
+  "id": "00000000-0000-4000-8000-000000000001",
+  "items": [
+    {
+      "id": "00000000-0000-4000-8000-000000000001",
+      "productId": "00000000-0000-4000-8000-000000000001"
+    }
+  ],
+  "productId": "00000000-0000-4000-8000-000000000001"
+}
+```
 
 ## GetNomenclatureAssemblyChartTreeV2
 
@@ -851,11 +1061,13 @@ GetNomenclatureAssemblyChartTreeV2(ctx context.Context, request NomenclatureV2As
 
 OpenAPI требует JSON-тело.
 
-| JSON-поле | Тип | Наличие | Ограничения |
-| --- | --- | --- | --- |
-| `dateFrom` | `string` | необязательное | — |
-| `organizationId` | `string` (`uuid`) | необязательное | — |
-| `productId` | `string` (`uuid`) | необязательное | — |
+Модель JSON — [`TreeRequest`](models-tree.md#treerequest).
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `dateFrom` | Начальная граница периода. | `string` | необязательное | — |
+| `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | необязательное | — |
+| `productId` | Идентификатор карточки товара в номенклатуре. См. [ListNomenclatureProductsV2](nomenclature-nomenclatureproduct.md#listnomenclatureproductsv2). | `string` (`uuid`) | необязательное | — |
 
 ### Пример тела
 
@@ -875,38 +1087,55 @@ if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
 result, err := conn.GetNomenclatureAssemblyChartTreeV2(ctx, request, nil)
+if err != nil {
+    return err
+}
+// Здесь можно работать с result.
 ```
 
 ### Ответы
 
-| HTTP | Результат | Модель JSON по OpenAPI |
-| --- | --- | --- |
-| 200 OK | [`*ChartTreeNodeDto`](../../api.gen.go#L3163) | [`ChartTreeNodeDto`](../../api.gen.go#L3163) |
-| 400 Bad Request | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 401 Unauthorized | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 403 Forbidden | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 429 Too Many Requests | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 500 Internal Server Error | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 502 Bad Gateway | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-
-При ошибке HTTP SDK возвращает [`APIError`](../client.md#ошибки-и-повторы).
-
-Поля ответа HTTP 200.
-
-| JSON-поле | Тип | Наличие | Ограничения |
+| HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| `assembledQuantity` | `number` | необязательное | — |
-| `hasChart` | `boolean` | необязательное | — |
-| `id` | `string` (`uuid`) | необязательное | — |
-| `items` | массив [`ChartTreeNodeDto`](../../api.gen.go#L3163) | необязательное | — |
-| `packageCount` | `number` | необязательное | — |
-| `packageTypeId` | `string` (`uuid`) | необязательное | — |
-| `productId` | `string` (`uuid`) | необязательное | — |
-| `productSizeAssemblyStrategy` | `string` | необязательное | — |
-| `quantityIn` | `number` | необязательное | — |
-| `quantityMiddle` | `number` | необязательное | — |
-| `quantityOut` | `number` | необязательное | — |
-| `writeoffStrategy` | `string` | необязательное | — |
+| 200 OK | Запрос обработан. Формат результата указан ниже. | [`ChartTreeNodeDto`](models-chart.md#charttreenodedto) | [`*ChartTreeNodeDto`](../../api.gen.go#L3163) |
+| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [403 Forbidden](../errors.md#http-403) | Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [502 Bad Gateway](../errors.md#http-502) | Ошибка шлюза или внутреннего сервиса iiko. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+
+Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
+[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+
+#### Тело успешного ответа HTTP 200
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `assembledQuantity` | Количество — `assembled`. | `number` | необязательное | — |
+| `hasChart` | Подробности приведены в описании схемы OpenAPI. | `boolean` | необязательное | — |
+| `id` | Идентификатор этой записи в iikoCloud. | `string` (`uuid`) | необязательное | — |
+| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`ChartTreeNodeDto`](models-chart.md#charttreenodedto) | необязательное | — |
+| `packageCount` | Количество — `package`. | `number` | необязательное | — |
+| `packageTypeId` | Идентификатор — `package` / вид. | `string` (`uuid`) | необязательное | — |
+| `productId` | Идентификатор карточки товара в номенклатуре. См. [ListNomenclatureProductsV2](nomenclature-nomenclatureproduct.md#listnomenclatureproductsv2). | `string` (`uuid`) | необязательное | — |
+| `productSizeAssemblyStrategy` | Данные — товар / размер / сборка / правило обработки. | `string` | необязательное | — |
+| `quantityIn` | Данные — количество / `in`. | `number` | необязательное | — |
+| `quantityMiddle` | Данные — количество / `middle`. | `number` | необязательное | — |
+| `quantityOut` | Данные — количество / `out`. | `number` | необязательное | — |
+| `writeoffStrategy` | Данные — списание / правило обработки. | `string` | необязательное | — |
+
+Пример структуры JSON. Значения демонстрационные.
+
+```json
+{
+  "id": "00000000-0000-4000-8000-000000000001",
+  "items": [
+    null
+  ],
+  "productId": "00000000-0000-4000-8000-000000000001"
+}
+```
 
 ## UpdateNomenclatureAssemblyChartV2
 
@@ -928,27 +1157,29 @@ UpdateNomenclatureAssemblyChartV2(ctx context.Context, request NomenclatureV2Ass
 
 OpenAPI требует JSON-тело.
 
-| JSON-поле | Тип | Наличие | Ограничения |
-| --- | --- | --- | --- |
-| `appearance` | `string` | необязательное | — |
-| `assembledQuantity` | `number` | необязательное | — |
-| `dateFrom` | `string` | необязательное | — |
-| `dateTo` | `string` | обязательное | — |
-| `description` | `string` | необязательное | — |
-| `directWriteoffStoreSpecification` | `allOf` ([`StoreSpecification`](../../api.gen.go#L13039)) | необязательное | — |
-| `franchiseMasterId` | `string` (`uuid`) | необязательное | — |
-| `franchiseOriginalId` | `string` (`uuid`) | необязательное | — |
-| `franchiseUniqueId` | `string` (`uuid`) | необязательное | — |
-| `id` | `string` (`uuid`) | необязательное | — |
-| `items` | массив [`AssemblyChartItem`](../../api.gen.go#L2647) | необязательное | — |
-| `organoleptic` | `string` | необязательное | — |
-| `outputComment` | `string` | необязательное | — |
-| `picture` | `string` | необязательное | — |
-| `productId` | `string` (`uuid`) | необязательное | — |
-| `productSizeAssemblyStrategy` | `string` | необязательное | — |
-| `technologyDescription` | `string` | необязательное | — |
-| `versionCompatibility` | `string` | необязательное | — |
-| `writeoffStrategy` | `string` | необязательное | — |
+Модель JSON — [`InternalDocumentAssemblyChartV2SaveRequest`](models-internal-document-assembly-chart-v2.md#internal-document-assembly-chart-v2-saverequest).
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `appearance` | Требования к внешнему виду, оформлению и подаче блюда. | `string` | необязательное | — |
+| `assembledQuantity` | Количество — `assembled`. | `number` | необязательное | — |
+| `dateFrom` | Начальная граница периода. | `string` | необязательное | — |
+| `dateTo` | Конечная граница периода. | `string` | обязательное | — |
+| `description` | Текстовое описание записи. | `string` | необязательное | — |
+| `directWriteoffStoreSpecification` | Данные — `direct` / списание / склад / `specification`. | `allOf` ([`StoreSpecification`](models-store.md#storespecification)) | необязательное | — |
+| `franchiseMasterId` | Идентификатор — `franchisemaster`. | `string` (`uuid`) | необязательное | — |
+| `franchiseOriginalId` | Идентификатор — `franchiseoriginal`. | `string` (`uuid`) | необязательное | — |
+| `franchiseUniqueId` | Идентификатор — `franchiseunique`. | `string` (`uuid`) | необязательное | — |
+| `id` | Идентификатор этой записи в iikoCloud. | `string` (`uuid`) | необязательное | — |
+| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`AssemblyChartItem`](models-assembly.md#assemblychartitem) | необязательное | — |
+| `organoleptic` | Органолептические характеристики качества готового блюда. | `string` | необязательное | — |
+| `outputComment` | Данные — `output` / комментарий. | `string` | необязательное | — |
+| `picture` | Изображение записи или его идентификатор. Формат зависит от модели. | `string` | необязательное | — |
+| `productId` | Идентификатор карточки товара в номенклатуре. См. [ListNomenclatureProductsV2](nomenclature-nomenclatureproduct.md#listnomenclatureproductsv2). | `string` (`uuid`) | необязательное | — |
+| `productSizeAssemblyStrategy` | Данные — товар / размер / сборка / правило обработки. | `string` | необязательное | — |
+| `technologyDescription` | Данные — `technology` / описание. | `string` | необязательное | — |
+| `versionCompatibility` | Данные — версия / `compatibility`. | `string` | необязательное | — |
+| `writeoffStrategy` | Данные — списание / правило обработки. | `string` | необязательное | — |
 
 ### Пример тела
 
@@ -968,27 +1199,40 @@ if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
 result, err := conn.UpdateNomenclatureAssemblyChartV2(ctx, request, nil)
+if err != nil {
+    return err
+}
+// Здесь можно работать с result.
 ```
 
 ### Ответы
 
-| HTTP | Результат | Модель JSON по OpenAPI |
-| --- | --- | --- |
-| 200 OK | [`*AssemblyChartCommonResponse`](../../api.gen.go#L2635) | [`AssemblyChartCommonResponse`](../../api.gen.go#L2635) |
-| 400 Bad Request | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 401 Unauthorized | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 403 Forbidden | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 429 Too Many Requests | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 500 Internal Server Error | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 502 Bad Gateway | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-
-При ошибке HTTP SDK возвращает [`APIError`](../client.md#ошибки-и-повторы).
-
-Поля ответа HTTP 200.
-
-| JSON-поле | Тип | Наличие | Ограничения |
+| HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| `id` | `string` (`uuid`) | необязательное | — |
+| 200 OK | Запрос обработан. Формат результата указан ниже. | [`AssemblyChartCommonResponse`](models-assembly.md#assemblychartcommonresponse) | [`*AssemblyChartCommonResponse`](../../api.gen.go#L2635) |
+| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [403 Forbidden](../errors.md#http-403) | Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [502 Bad Gateway](../errors.md#http-502) | Ошибка шлюза или внутреннего сервиса iiko. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+
+Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
+[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+
+#### Тело успешного ответа HTTP 200
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `id` | Идентификатор этой записи в iikoCloud. | `string` (`uuid`) | необязательное | — |
+
+Пример структуры JSON. Значения демонстрационные.
+
+```json
+{
+  "id": "00000000-0000-4000-8000-000000000001"
+}
+```
 
 ## CreateNomenclatureAssemblyChartV3
 
@@ -1010,27 +1254,29 @@ CreateNomenclatureAssemblyChartV3(ctx context.Context, request NomenclatureV3Ass
 
 OpenAPI требует JSON-тело.
 
-| JSON-поле | Тип | Наличие | Ограничения |
-| --- | --- | --- | --- |
-| `appearance` | `string` | необязательное | — |
-| `assembledQuantity` | `number` | необязательное | — |
-| `dateFrom` | `string` | необязательное | — |
-| `dateTo` | `string` | обязательное | — |
-| `description` | `string` | необязательное | — |
-| `directWriteoffStoreSpecification` | `allOf` ([`StoreSpecificationV3`](../../api.gen.go#L13048)) | необязательное | — |
-| `franchiseMasterId` | `string` (`uuid`) | необязательное | — |
-| `franchiseOriginalId` | `string` (`uuid`) | необязательное | — |
-| `franchiseUniqueId` | `string` (`uuid`) | необязательное | — |
-| `id` | `string` (`uuid`) | необязательное | — |
-| `items` | массив [`AssemblyChartItemV3`](../../api.gen.go#L2800) | необязательное | — |
-| `organoleptic` | `string` | необязательное | — |
-| `outputComment` | `string` | необязательное | — |
-| `picture` | `string` | необязательное | — |
-| `productId` | `string` (`uuid`) | необязательное | — |
-| `productSizeAssemblyStrategy` | `string` | необязательное | — |
-| `technologyDescription` | `string` | необязательное | — |
-| `versionCompatibility` | `string` | необязательное | — |
-| `writeoffStrategy` | `string` | необязательное | — |
+Модель JSON — [`CreateRequestV3`](models-create.md#createrequestv3).
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `appearance` | Требования к внешнему виду, оформлению и подаче блюда. | `string` | необязательное | — |
+| `assembledQuantity` | Количество — `assembled`. | `number` | необязательное | — |
+| `dateFrom` | Начальная граница периода. | `string` | необязательное | — |
+| `dateTo` | Конечная граница периода. | `string` | обязательное | — |
+| `description` | Текстовое описание записи. | `string` | необязательное | — |
+| `directWriteoffStoreSpecification` | Данные — `direct` / списание / склад / `specification`. | `allOf` ([`StoreSpecificationV3`](models-store.md#storespecificationv3)) | необязательное | — |
+| `franchiseMasterId` | Идентификатор — `franchisemaster`. | `string` (`uuid`) | необязательное | — |
+| `franchiseOriginalId` | Идентификатор — `franchiseoriginal`. | `string` (`uuid`) | необязательное | — |
+| `franchiseUniqueId` | Идентификатор — `franchiseunique`. | `string` (`uuid`) | необязательное | — |
+| `id` | Идентификатор этой записи в iikoCloud. | `string` (`uuid`) | необязательное | — |
+| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`AssemblyChartItemV3`](models-assembly.md#assemblychartitemv3) | необязательное | — |
+| `organoleptic` | Органолептические характеристики качества готового блюда. | `string` | необязательное | — |
+| `outputComment` | Данные — `output` / комментарий. | `string` | необязательное | — |
+| `picture` | Изображение записи или его идентификатор. Формат зависит от модели. | `string` | необязательное | — |
+| `productId` | Идентификатор карточки товара в номенклатуре. См. [ListNomenclatureProductsV2](nomenclature-nomenclatureproduct.md#listnomenclatureproductsv2). | `string` (`uuid`) | необязательное | — |
+| `productSizeAssemblyStrategy` | Данные — товар / размер / сборка / правило обработки. | `string` | необязательное | — |
+| `technologyDescription` | Данные — `technology` / описание. | `string` | необязательное | — |
+| `versionCompatibility` | Данные — версия / `compatibility`. | `string` | необязательное | — |
+| `writeoffStrategy` | Данные — списание / правило обработки. | `string` | необязательное | — |
 
 ### Пример тела
 
@@ -1050,27 +1296,40 @@ if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
 result, err := conn.CreateNomenclatureAssemblyChartV3(ctx, request, nil)
+if err != nil {
+    return err
+}
+// Здесь можно работать с result.
 ```
 
 ### Ответы
 
-| HTTP | Результат | Модель JSON по OpenAPI |
-| --- | --- | --- |
-| 201 Created | [`*AssemblyChartCommonResponseV3`](../../api.gen.go#L2641) | [`AssemblyChartCommonResponseV3`](../../api.gen.go#L2641) |
-| 400 Bad Request | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 401 Unauthorized | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 403 Forbidden | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 429 Too Many Requests | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 500 Internal Server Error | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 502 Bad Gateway | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-
-При ошибке HTTP SDK возвращает [`APIError`](../client.md#ошибки-и-повторы).
-
-Поля ответа HTTP 201.
-
-| JSON-поле | Тип | Наличие | Ограничения |
+| HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| `id` | `string` (`uuid`) | необязательное | — |
+| 201 Created | iiko сообщает о создании объекта. | [`AssemblyChartCommonResponseV3`](models-assembly.md#assemblychartcommonresponsev3) | [`*AssemblyChartCommonResponseV3`](../../api.gen.go#L2641) |
+| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [403 Forbidden](../errors.md#http-403) | Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [502 Bad Gateway](../errors.md#http-502) | Ошибка шлюза или внутреннего сервиса iiko. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+
+Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
+[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+
+#### Тело успешного ответа HTTP 201
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `id` | Идентификатор этой записи в iikoCloud. | `string` (`uuid`) | необязательное | — |
+
+Пример структуры JSON. Значения демонстрационные.
+
+```json
+{
+  "id": "00000000-0000-4000-8000-000000000001"
+}
+```
 
 ## DeleteNomenclatureAssemblyChartV3
 
@@ -1092,9 +1351,11 @@ DeleteNomenclatureAssemblyChartV3(ctx context.Context, request NomenclatureV3Ass
 
 OpenAPI требует JSON-тело.
 
-| JSON-поле | Тип | Наличие | Ограничения |
-| --- | --- | --- | --- |
-| `id` | `string` (`uuid`) | необязательное | — |
+Модель JSON — [`DeleteRequestV3`](models-delete.md#deleterequestv3).
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `id` | Идентификатор этой записи в iikoCloud. | `string` (`uuid`) | необязательное | — |
 
 ### Пример тела
 
@@ -1112,27 +1373,40 @@ if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
 result, err := conn.DeleteNomenclatureAssemblyChartV3(ctx, request, nil)
+if err != nil {
+    return err
+}
+// Здесь можно работать с result.
 ```
 
 ### Ответы
 
-| HTTP | Результат | Модель JSON по OpenAPI |
-| --- | --- | --- |
-| 200 OK | [`*AssemblyChartCommonResponseV3`](../../api.gen.go#L2641) | [`AssemblyChartCommonResponseV3`](../../api.gen.go#L2641) |
-| 400 Bad Request | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 401 Unauthorized | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 403 Forbidden | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 429 Too Many Requests | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 500 Internal Server Error | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 502 Bad Gateway | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-
-При ошибке HTTP SDK возвращает [`APIError`](../client.md#ошибки-и-повторы).
-
-Поля ответа HTTP 200.
-
-| JSON-поле | Тип | Наличие | Ограничения |
+| HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| `id` | `string` (`uuid`) | необязательное | — |
+| 200 OK | Запрос обработан. Формат результата указан ниже. | [`AssemblyChartCommonResponseV3`](models-assembly.md#assemblychartcommonresponsev3) | [`*AssemblyChartCommonResponseV3`](../../api.gen.go#L2641) |
+| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [403 Forbidden](../errors.md#http-403) | Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [502 Bad Gateway](../errors.md#http-502) | Ошибка шлюза или внутреннего сервиса iiko. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+
+Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
+[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+
+#### Тело успешного ответа HTTP 200
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `id` | Идентификатор этой записи в iikoCloud. | `string` (`uuid`) | необязательное | — |
+
+Пример структуры JSON. Значения демонстрационные.
+
+```json
+{
+  "id": "00000000-0000-4000-8000-000000000001"
+}
+```
 
 ## GetNomenclatureAssemblyChartV3
 
@@ -1154,9 +1428,11 @@ GetNomenclatureAssemblyChartV3(ctx context.Context, request NomenclatureV3Assemb
 
 OpenAPI требует JSON-тело.
 
-| JSON-поле | Тип | Наличие | Ограничения |
-| --- | --- | --- | --- |
-| `id` | `string` (`uuid`) | необязательное | — |
+Модель JSON — [`GetRequestV3`](models-get.md#getrequestv3).
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `id` | Идентификатор этой записи в iikoCloud. | `string` (`uuid`) | необязательное | — |
 
 ### Пример тела
 
@@ -1174,40 +1450,60 @@ if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
 result, err := conn.GetNomenclatureAssemblyChartV3(ctx, request, nil)
+if err != nil {
+    return err
+}
+// Здесь можно работать с result.
 ```
 
 ### Ответы
 
-| HTTP | Результат | Модель JSON по OpenAPI |
-| --- | --- | --- |
-| 200 OK | [`*AssemblyChartResponseV3`](../../api.gen.go#L2983) | [`AssemblyChartResponseV3`](../../api.gen.go#L2983) |
-| 400 Bad Request | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 401 Unauthorized | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 403 Forbidden | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 429 Too Many Requests | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 500 Internal Server Error | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 502 Bad Gateway | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-
-При ошибке HTTP SDK возвращает [`APIError`](../client.md#ошибки-и-повторы).
-
-Поля ответа HTTP 200.
-
-| JSON-поле | Тип | Наличие | Ограничения |
+| HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| `appearance` | `string` | необязательное | — |
-| `assembledQuantity` | `number` | необязательное | — |
-| `dateFrom` | `string` | необязательное | — |
-| `dateTo` | `string` | необязательное | — |
-| `description` | `string` | необязательное | — |
-| `directWriteoffStoreSpecification` | `allOf` ([`StoreSpecificationV3`](../../api.gen.go#L13048)) | необязательное | — |
-| `id` | `string` (`uuid`) | необязательное | — |
-| `items` | массив [`AssemblyChartItemResponseV3`](../../api.gen.go#L2749) | необязательное | — |
-| `organoleptic` | `string` | необязательное | — |
-| `outputComment` | `string` | необязательное | — |
-| `productId` | `string` (`uuid`) | необязательное | — |
-| `productSizeAssemblyStrategy` | `string` | необязательное | — |
-| `technologyDescription` | `string` | необязательное | — |
-| `writeoffStrategy` | `string` | необязательное | — |
+| 200 OK | Запрос обработан. Формат результата указан ниже. | [`AssemblyChartResponseV3`](models-assembly.md#assemblychartresponsev3) | [`*AssemblyChartResponseV3`](../../api.gen.go#L2983) |
+| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [403 Forbidden](../errors.md#http-403) | Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [502 Bad Gateway](../errors.md#http-502) | Ошибка шлюза или внутреннего сервиса iiko. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+
+Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
+[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+
+#### Тело успешного ответа HTTP 200
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `appearance` | Требования к внешнему виду, оформлению и подаче блюда. | `string` | необязательное | — |
+| `assembledQuantity` | Количество — `assembled`. | `number` | необязательное | — |
+| `dateFrom` | Начальная граница периода. | `string` | необязательное | — |
+| `dateTo` | Конечная граница периода. | `string` | необязательное | — |
+| `description` | Текстовое описание записи. | `string` | необязательное | — |
+| `directWriteoffStoreSpecification` | Данные — `direct` / списание / склад / `specification`. | `allOf` ([`StoreSpecificationV3`](models-store.md#storespecificationv3)) | необязательное | — |
+| `id` | Идентификатор этой записи в iikoCloud. | `string` (`uuid`) | необязательное | — |
+| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`AssemblyChartItemResponseV3`](models-assembly.md#assemblychartitemresponsev3) | необязательное | — |
+| `organoleptic` | Органолептические характеристики качества готового блюда. | `string` | необязательное | — |
+| `outputComment` | Данные — `output` / комментарий. | `string` | необязательное | — |
+| `productId` | Идентификатор карточки товара в номенклатуре. См. [ListNomenclatureProductsV2](nomenclature-nomenclatureproduct.md#listnomenclatureproductsv2). | `string` (`uuid`) | необязательное | — |
+| `productSizeAssemblyStrategy` | Данные — товар / размер / сборка / правило обработки. | `string` | необязательное | — |
+| `technologyDescription` | Данные — `technology` / описание. | `string` | необязательное | — |
+| `writeoffStrategy` | Данные — списание / правило обработки. | `string` | необязательное | — |
+
+Пример структуры JSON. Значения демонстрационные.
+
+```json
+{
+  "id": "00000000-0000-4000-8000-000000000001",
+  "items": [
+    {
+      "id": "00000000-0000-4000-8000-000000000001",
+      "productId": "00000000-0000-4000-8000-000000000001"
+    }
+  ],
+  "productId": "00000000-0000-4000-8000-000000000001"
+}
+```
 
 ## ListNomenclatureAssemblyChartsV3
 
@@ -1229,16 +1525,18 @@ ListNomenclatureAssemblyChartsV3(ctx context.Context, request NomenclatureV3Asse
 
 OpenAPI требует JSON-тело.
 
-| JSON-поле | Тип | Наличие | Ограничения |
-| --- | --- | --- | --- |
-| `dateFrom` | `string` | необязательное | — |
-| `dateTo` | `string` | необязательное | — |
-| `filters` | массив [`InternalDocumentAssemblyChartV3Filter`](../../api.gen.go#L23637) | необязательное | — |
-| `includeDeletedProducts` | `boolean` | необязательное | — |
-| `includePreparedCharts` | `boolean` | необязательное | — |
-| `knownRevision` | `integer` | необязательное | — |
-| `limit` | `integer` | необязательное | — |
-| `offset` | `integer` | необязательное | — |
+Модель JSON — [`AssemblyChartListRequestV3`](models-assembly.md#assemblychartlistrequestv3).
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `dateFrom` | Начальная граница периода. | `string` | необязательное | — |
+| `dateTo` | Конечная граница периода. | `string` | необязательное | — |
+| `filters` | Условия, по которым отбираются записи. | массив [`InternalDocumentAssemblyChartV3Filter`](models-internal-document-assembly-chart-v3.md#internal-document-assembly-chart-v3-filter) | необязательное | — |
+| `includeDeletedProducts` | Включает в выборку — удаление / `products`. | `boolean` | необязательное | — |
+| `includePreparedCharts` | Подробности приведены в описании схемы OpenAPI. | `boolean` | необязательное | — |
+| `knownRevision` | Ревизия — `known`. | `integer` | необязательное | — |
+| `limit` | Верхняя граница числа элементов в одной странице выдачи. | `integer` | необязательное | — |
+| `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
 
 ### Пример тела
 
@@ -1258,31 +1556,52 @@ if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
 result, err := conn.ListNomenclatureAssemblyChartsV3(ctx, request, nil)
+if err != nil {
+    return err
+}
+// Здесь можно работать с result.
 ```
 
 ### Ответы
 
-| HTTP | Результат | Модель JSON по OpenAPI |
-| --- | --- | --- |
-| 200 OK | [`*AssemblyChartListResponseV3`](../../api.gen.go#L2920) | [`AssemblyChartListResponseV3`](../../api.gen.go#L2920) |
-| 400 Bad Request | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 401 Unauthorized | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 403 Forbidden | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 429 Too Many Requests | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 500 Internal Server Error | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 502 Bad Gateway | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-
-При ошибке HTTP SDK возвращает [`APIError`](../client.md#ошибки-и-повторы).
-
-Поля ответа HTTP 200.
-
-| JSON-поле | Тип | Наличие | Ограничения |
+| HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| `count` | `integer` | необязательное | — |
-| `deletedAssemblyChartIds` | массив `string` | необязательное | — |
-| `items` | массив [`AssemblyChartResponseV3`](../../api.gen.go#L2983) | необязательное | — |
-| `knownRevision` | `integer` | необязательное | — |
-| `preparedCharts` | массив [`PreparedChartDtoV3`](../../api.gen.go#L10992) | необязательное | — |
+| 200 OK | Запрос обработан. Формат результата указан ниже. | [`AssemblyChartListResponseV3`](models-assembly.md#assemblychartlistresponsev3) | [`*AssemblyChartListResponseV3`](../../api.gen.go#L2920) |
+| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [403 Forbidden](../errors.md#http-403) | Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [502 Bad Gateway](../errors.md#http-502) | Ошибка шлюза или внутреннего сервиса iiko. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+
+Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
+[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+
+#### Тело успешного ответа HTTP 200
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `count` | Количество записей или элементов. В ответе списка сопоставьте его с limit и offset. | `integer` | необязательное | — |
+| `deletedAssemblyChartIds` | Список идентификаторов — удаление / сборка / `chart`. | массив `string` | необязательное | — |
+| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`AssemblyChartResponseV3`](models-assembly.md#assemblychartresponsev3) | необязательное | — |
+| `knownRevision` | Ревизия — `known`. | `integer` | необязательное | — |
+| `preparedCharts` | Подробности приведены в описании схемы OpenAPI. | массив [`PreparedChartDtoV3`](models-prepared.md#preparedchartdtov3) | необязательное | — |
+
+Пример структуры JSON. Значения демонстрационные.
+
+```json
+{
+  "items": [
+    {
+      "id": "00000000-0000-4000-8000-000000000001",
+      "items": [
+        {}
+      ],
+      "productId": "00000000-0000-4000-8000-000000000001"
+    }
+  ]
+}
+```
 
 ## GetNomenclatureAssemblyChartResolveV3
 
@@ -1304,12 +1623,14 @@ GetNomenclatureAssemblyChartResolveV3(ctx context.Context, request NomenclatureV
 
 OpenAPI требует JSON-тело.
 
-| JSON-поле | Тип | Наличие | Ограничения |
-| --- | --- | --- | --- |
-| `date` | `string` | необязательное | — |
-| `organizationId` | `string` (`uuid`) | необязательное | — |
-| `productId` | `string` (`uuid`) | необязательное | — |
-| `view` | `string` | необязательное | — |
+Модель JSON — [`ResolveRequestV3`](models-resolve.md#resolverequestv3).
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `date` | Дата, к которой относится запись или операция. | `string` | необязательное | — |
+| `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | необязательное | — |
+| `productId` | Идентификатор карточки товара в номенклатуре. См. [ListNomenclatureProductsV2](nomenclature-nomenclatureproduct.md#listnomenclatureproductsv2). | `string` (`uuid`) | необязательное | — |
+| `view` | Подробности приведены в описании схемы OpenAPI. | `string` | необязательное | — |
 
 ### Пример тела
 
@@ -1329,31 +1650,42 @@ if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
 result, err := conn.GetNomenclatureAssemblyChartResolveV3(ctx, request, nil)
+if err != nil {
+    return err
+}
+// Здесь можно работать с result.
 ```
 
 ### Ответы
 
-| HTTP | Результат | Модель JSON по OpenAPI |
-| --- | --- | --- |
-| 200 OK | [`*ResolveResponseV3`](../../api.gen.go#L11904) | [`ResolveResponseV3`](../../api.gen.go#L11904) |
-| 400 Bad Request | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 401 Unauthorized | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 403 Forbidden | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 404 Not Found | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 429 Too Many Requests | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 500 Internal Server Error | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 502 Bad Gateway | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-
-При ошибке HTTP SDK возвращает [`APIError`](../client.md#ошибки-и-повторы).
-
-Поля ответа HTTP 200.
-
-| JSON-поле | Тип | Наличие | Ограничения |
+| HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| `assembled` | `allOf` ([`AssemblyChartResponseV3`](../../api.gen.go#L2983)) | необязательное | — |
-| `prepared` | `allOf` ([`PreparedChartDtoV3`](../../api.gen.go#L10992)) | необязательное | — |
-| `tree` | `allOf` ([`ChartTreeNodeDtoV3`](../../api.gen.go#L3202)) | необязательное | — |
-| `view` | `string` | необязательное | — |
+| 200 OK | Запрос обработан. Формат результата указан ниже. | [`ResolveResponseV3`](models-resolve.md#resolveresponsev3) | [`*ResolveResponseV3`](../../api.gen.go#L11904) |
+| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [403 Forbidden](../errors.md#http-403) | Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [404 Not Found](../errors.md#http-404) | Ресурс не найден. Что именно отсутствует, уточняет ответ iiko. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [502 Bad Gateway](../errors.md#http-502) | Ошибка шлюза или внутреннего сервиса iiko. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+
+Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
+[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+
+#### Тело успешного ответа HTTP 200
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `assembled` | Подробности приведены в описании схемы OpenAPI. | `allOf` ([`AssemblyChartResponseV3`](models-assembly.md#assemblychartresponsev3)) | необязательное | — |
+| `prepared` | Подробности приведены в описании схемы OpenAPI. | `allOf` ([`PreparedChartDtoV3`](models-prepared.md#preparedchartdtov3)) | необязательное | — |
+| `tree` | Подробности приведены в описании схемы OpenAPI. | `allOf` ([`ChartTreeNodeDtoV3`](models-chart.md#charttreenodedtov3)) | необязательное | — |
+| `view` | Подробности приведены в описании схемы OpenAPI. | `string` | необязательное | — |
+
+Пример структуры JSON. Значения демонстрационные.
+
+```json
+{}
+```
 
 ## UpdateNomenclatureAssemblyChartV3
 
@@ -1375,27 +1707,29 @@ UpdateNomenclatureAssemblyChartV3(ctx context.Context, request NomenclatureV3Ass
 
 OpenAPI требует JSON-тело.
 
-| JSON-поле | Тип | Наличие | Ограничения |
-| --- | --- | --- | --- |
-| `appearance` | `string` | необязательное | — |
-| `assembledQuantity` | `number` | необязательное | — |
-| `dateFrom` | `string` | необязательное | — |
-| `dateTo` | `string` | обязательное | — |
-| `description` | `string` | необязательное | — |
-| `directWriteoffStoreSpecification` | `allOf` ([`StoreSpecificationV3`](../../api.gen.go#L13048)) | необязательное | — |
-| `franchiseMasterId` | `string` (`uuid`) | необязательное | — |
-| `franchiseOriginalId` | `string` (`uuid`) | необязательное | — |
-| `franchiseUniqueId` | `string` (`uuid`) | необязательное | — |
-| `id` | `string` (`uuid`) | необязательное | — |
-| `items` | массив [`AssemblyChartItemV3`](../../api.gen.go#L2800) | необязательное | — |
-| `organoleptic` | `string` | необязательное | — |
-| `outputComment` | `string` | необязательное | — |
-| `picture` | `string` | необязательное | — |
-| `productId` | `string` (`uuid`) | необязательное | — |
-| `productSizeAssemblyStrategy` | `string` | необязательное | — |
-| `technologyDescription` | `string` | необязательное | — |
-| `versionCompatibility` | `string` | необязательное | — |
-| `writeoffStrategy` | `string` | необязательное | — |
+Модель JSON — [`InternalDocumentAssemblyChartV3SaveRequestV3`](models-internal-document-assembly-chart-v3.md#internal-document-assembly-chart-v3-saverequestv3).
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `appearance` | Требования к внешнему виду, оформлению и подаче блюда. | `string` | необязательное | — |
+| `assembledQuantity` | Количество — `assembled`. | `number` | необязательное | — |
+| `dateFrom` | Начальная граница периода. | `string` | необязательное | — |
+| `dateTo` | Конечная граница периода. | `string` | обязательное | — |
+| `description` | Текстовое описание записи. | `string` | необязательное | — |
+| `directWriteoffStoreSpecification` | Данные — `direct` / списание / склад / `specification`. | `allOf` ([`StoreSpecificationV3`](models-store.md#storespecificationv3)) | необязательное | — |
+| `franchiseMasterId` | Идентификатор — `franchisemaster`. | `string` (`uuid`) | необязательное | — |
+| `franchiseOriginalId` | Идентификатор — `franchiseoriginal`. | `string` (`uuid`) | необязательное | — |
+| `franchiseUniqueId` | Идентификатор — `franchiseunique`. | `string` (`uuid`) | необязательное | — |
+| `id` | Идентификатор этой записи в iikoCloud. | `string` (`uuid`) | необязательное | — |
+| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`AssemblyChartItemV3`](models-assembly.md#assemblychartitemv3) | необязательное | — |
+| `organoleptic` | Органолептические характеристики качества готового блюда. | `string` | необязательное | — |
+| `outputComment` | Данные — `output` / комментарий. | `string` | необязательное | — |
+| `picture` | Изображение записи или его идентификатор. Формат зависит от модели. | `string` | необязательное | — |
+| `productId` | Идентификатор карточки товара в номенклатуре. См. [ListNomenclatureProductsV2](nomenclature-nomenclatureproduct.md#listnomenclatureproductsv2). | `string` (`uuid`) | необязательное | — |
+| `productSizeAssemblyStrategy` | Данные — товар / размер / сборка / правило обработки. | `string` | необязательное | — |
+| `technologyDescription` | Данные — `technology` / описание. | `string` | необязательное | — |
+| `versionCompatibility` | Данные — версия / `compatibility`. | `string` | необязательное | — |
+| `writeoffStrategy` | Данные — списание / правило обработки. | `string` | необязательное | — |
 
 ### Пример тела
 
@@ -1415,24 +1749,37 @@ if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
 result, err := conn.UpdateNomenclatureAssemblyChartV3(ctx, request, nil)
+if err != nil {
+    return err
+}
+// Здесь можно работать с result.
 ```
 
 ### Ответы
 
-| HTTP | Результат | Модель JSON по OpenAPI |
-| --- | --- | --- |
-| 200 OK | [`*AssemblyChartCommonResponseV3`](../../api.gen.go#L2641) | [`AssemblyChartCommonResponseV3`](../../api.gen.go#L2641) |
-| 400 Bad Request | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 401 Unauthorized | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 403 Forbidden | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 429 Too Many Requests | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 500 Internal Server Error | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 502 Bad Gateway | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-
-При ошибке HTTP SDK возвращает [`APIError`](../client.md#ошибки-и-повторы).
-
-Поля ответа HTTP 200.
-
-| JSON-поле | Тип | Наличие | Ограничения |
+| HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| `id` | `string` (`uuid`) | необязательное | — |
+| 200 OK | Запрос обработан. Формат результата указан ниже. | [`AssemblyChartCommonResponseV3`](models-assembly.md#assemblychartcommonresponsev3) | [`*AssemblyChartCommonResponseV3`](../../api.gen.go#L2641) |
+| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [403 Forbidden](../errors.md#http-403) | Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [502 Bad Gateway](../errors.md#http-502) | Ошибка шлюза или внутреннего сервиса iiko. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+
+Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
+[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+
+#### Тело успешного ответа HTTP 200
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `id` | Идентификатор этой записи в iikoCloud. | `string` (`uuid`) | необязательное | — |
+
+Пример структуры JSON. Значения демонстрационные.
+
+```json
+{
+  "id": "00000000-0000-4000-8000-000000000001"
+}
+```
