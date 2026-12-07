@@ -50,3 +50,7 @@ products, err := conn.ListNomenclatureProductsV2(ctx,
 [В работе](https://github.com/igorpooh1978/goIikoCloudApi/issues?q=is%3Aissue+is%3Aopen+label%3A%22status%3Aactive%22) · [Запланировано](https://github.com/igorpooh1978/goIikoCloudApi/issues?q=is%3Aissue+is%3Aopen+label%3A%22status%3Aplanned%22+sort%3Acreated-asc) · [Завершено](https://github.com/igorpooh1978/goIikoCloudApi/issues?q=is%3Aissue+is%3Aclosed+reason%3Acompleted)
 
 Тесты поднимают локальный HTTPS-сервер. Для запуска примера с iiko задайте `IIKO_APP_ID`, `IIKO_CLIENT_SECRET`, `IIKO_API_KEY` и выполните `go run ./examples/organizations`. Для другого доверенного регионального адреса задайте `IIKO_BASE_URL`.
+
+## Лицензия
+
+[MIT](LICENSE)
