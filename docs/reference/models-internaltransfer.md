@@ -34,6 +34,10 @@ OpenAPI `InternalTransferCreateRequest`. Go [`InternalTransferCreateRequest`](..
 | `storeFrom` | Склад-источник перемещения. | `string` | обязательное | — |
 | `storeTo` | Склад-получатель перемещения. | `string` | обязательное | — |
 
+Используется в операциях
+
+- [`CreateInventoryInternalTransferV1` Request](inventory-internaltransfer.md#createinventoryinternaltransferv1-request)
+
 ## internaltransfercreaterequestv2
 
 OpenAPI `InternalTransferCreateRequestV2`. Go [`InternalTransferCreateRequestV2`](../../api.gen.go#L7257).
@@ -51,6 +55,10 @@ OpenAPI `InternalTransferCreateRequestV2`. Go [`InternalTransferCreateRequestV2`
 | `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` | обязательное | — |
 | `storageFrom` | Склад, с которого списывается или перемещается товар. | `string` | обязательное | — |
 | `storageTo` | Склад, на который поступает товар. | `string` | обязательное | — |
+
+Используется в операциях
+
+- [`CreateInventoryInternalTransferV2` Request](inventory-internaltransfer.md#createinventoryinternaltransferv2-request)
 
 ## internaltransfergetitem
 
@@ -87,6 +95,10 @@ OpenAPI `InternalTransferGetResponse`. Go [`InternalTransferGetResponse`](../../
 | `userCreated` | Пользователь, создавший запись. | `string` | необязательное | — |
 | `userModified` | Пользователь, изменивший запись последним. | `string` | необязательное | — |
 
+Используется в операциях
+
+- [`GetInventoryInternalTransferV1` HTTP 200](inventory-internaltransfer.md#getinventoryinternaltransferv1-http-200)
+
 ## internaltransfergetresponsev2
 
 OpenAPI `InternalTransferGetResponseV2`. Go [`InternalTransferGetResponseV2`](../../api.gen.go#L7362).
@@ -109,6 +121,10 @@ OpenAPI `InternalTransferGetResponseV2`. Go [`InternalTransferGetResponseV2`](..
 | `storageTo` | Склад, на который поступает товар. | `string` | необязательное | — |
 | `userCreated` | Пользователь, создавший запись. | `string` | необязательное | — |
 | `userModified` | Пользователь, изменивший запись последним. | `string` | необязательное | — |
+
+Используется в операциях
+
+- [`GetInventoryInternalTransferV2` HTTP 200](inventory-internaltransfer.md#getinventoryinternaltransferv2-http-200)
 
 ## internaltransferlistitem
 
@@ -135,6 +151,10 @@ OpenAPI `InternalTransferListItem`. Go [`InternalTransferListItem`](../../api.ge
 | `userCreated` | Пользователь, создавший запись. | `string` | необязательное | — |
 | `userModified` | Пользователь, изменивший запись последним. | `string` | необязательное | — |
 
+Используется в операциях
+
+- [`ListInventoryInternalTransfersV1` HTTP 200](inventory-internaltransfer.md#listinventoryinternaltransfersv1-http-200)
+
 ## internaltransferlistitemv2
 
 OpenAPI `InternalTransferListItemV2`. Go [`InternalTransferListItemV2`](../../api.gen.go#L7470).
@@ -160,6 +180,10 @@ OpenAPI `InternalTransferListItemV2`. Go [`InternalTransferListItemV2`](../../ap
 | `userCreated` | Пользователь, создавший запись. | `string` | необязательное | — |
 | `userModified` | Пользователь, изменивший запись последним. | `string` | необязательное | — |
 
+Используется в операциях
+
+- [`ListInventoryInternalTransfersV2` HTTP 200](inventory-internaltransfer.md#listinventoryinternaltransfersv2-http-200)
+
 ## internaltransfersaveresponse
 
 OpenAPI `InternalTransferSaveResponse`. Go [`InternalTransferSaveResponse`](../../api.gen.go#L7527).
@@ -169,6 +193,18 @@ OpenAPI `InternalTransferSaveResponse`. Go [`InternalTransferSaveResponse`](../.
 | `documentId` | Идентификатор документа. Для изменения существующего документа используйте ID из чтения этого типа документа. | `string` | необязательное | — |
 | `documentNumber` | Номер документа для отображения и поиска. | `string` | необязательное | — |
 | `message` | Текст, которым iiko поясняет результат операции. | `string` | необязательное | — |
+
+Используется в операциях
+
+- [`CancelInventoryInternalTransferV1` HTTP 200](inventory-internaltransfer.md#cancelinventoryinternaltransferv1-http-200)
+- [`CreateInventoryInternalTransferV1` HTTP 201](inventory-internaltransfer.md#createinventoryinternaltransferv1-http-201)
+- [`PostInventoryInternalTransferV1` HTTP 200](inventory-internaltransfer.md#postinventoryinternaltransferv1-http-200)
+- [`UnpostInventoryInternalTransferV1` HTTP 200](inventory-internaltransfer.md#unpostinventoryinternaltransferv1-http-200)
+- [`UpdateInventoryInternalTransferV1` HTTP 200](inventory-internaltransfer.md#updateinventoryinternaltransferv1-http-200)
+- [`CreateInventoryInternalTransferV2` HTTP 201](inventory-internaltransfer.md#createinventoryinternaltransferv2-http-201)
+- [`DeleteInventoryInternalTransferV2` HTTP 200](inventory-internaltransfer.md#deleteinventoryinternaltransferv2-http-200)
+- [`RestoreInventoryInternalTransferV2` HTTP 200](inventory-internaltransfer.md#restoreinventoryinternaltransferv2-http-200)
+- [`UpdateInventoryInternalTransferV2` HTTP 200](inventory-internaltransfer.md#updateinventoryinternaltransferv2-http-200)
 
 ## internaltransferupdaterequest
 
@@ -188,6 +224,10 @@ OpenAPI `InternalTransferUpdateRequest`. Go [`InternalTransferUpdateRequest`](..
 | `storeFrom` | Склад-источник перемещения. | `string` | обязательное | — |
 | `storeTo` | Склад-получатель перемещения. | `string` | обязательное | — |
 
+Используется в операциях
+
+- [`UpdateInventoryInternalTransferV1` Request](inventory-internaltransfer.md#updateinventoryinternaltransferv1-request)
+
 ## internaltransferupdaterequestv2
 
 OpenAPI `InternalTransferUpdateRequestV2`. Go [`InternalTransferUpdateRequestV2`](../../api.gen.go#L7575).
@@ -205,3 +245,7 @@ OpenAPI `InternalTransferUpdateRequestV2`. Go [`InternalTransferUpdateRequestV2`
 | `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` | обязательное | — |
 | `storageFrom` | Склад, с которого списывается или перемещается товар. | `string` | обязательное | — |
 | `storageTo` | Склад, на который поступает товар. | `string` | обязательное | — |
+
+Используется в операциях
+
+- [`UpdateInventoryInternalTransferV2` Request](inventory-internaltransfer.md#updateinventoryinternaltransferv2-request)

@@ -2,9 +2,17 @@
 
 # Inventory.StockBalance
 
-[Все операции](../operations.md)
+[Все группы](../operations.md)
+
+## Таблица операций
+
+| HTTP | Метод Connection | Request | Response | Успех | Ошибки по OpenAPI |
+| --- | --- | --- | --- | --- | --- |
+| <a name="index-listinventorystockbalancesv1"></a> `POST /api/inventory/v1/stock_balance/list` | [`ListInventoryStockBalancesV1`](#listinventorystockbalancesv1) | [`InventoryV1StockBalanceListJSONRequestBody`](models-stock.md#stockbalancelistrequest) | [`*StockBalanceListResponse`](models-stock.md#stockbalancelistresponse) | [200](#listinventorystockbalancesv1-http-200) — Поля `balanceAt`, `currencyCode`, `generatedAt` и ещё 2 | [400](#listinventorystockbalancesv1-http-400), [401](#listinventorystockbalancesv1-http-401), [403](#listinventorystockbalancesv1-http-403), [429](#listinventorystockbalancesv1-http-429), [500](#listinventorystockbalancesv1-http-500), [502](#listinventorystockbalancesv1-http-502), [504](#listinventorystockbalancesv1-http-504) |
 
 ## ListInventoryStockBalancesV1
+
+[К строке в таблице](#index-listinventorystockbalancesv1)
 
 `POST /api/inventory/v1/stock_balance/list`
 
@@ -17,6 +25,8 @@ ListInventoryStockBalancesV1(ctx context.Context, request InventoryV1StockBalanc
 `Authorization: Bearer …` добавляет `Connection`.
 
 `Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+
+<a name="listinventorystockbalancesv1-request"></a>
 
 ### Тело запроса
 
@@ -67,13 +77,13 @@ if err != nil {
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
 | [200 OK](#listinventorystockbalancesv1-http-200) | Поля `balanceAt`, `currencyCode`, `generatedAt` и ещё 2 | [`StockBalanceListResponse`](models-stock.md#stockbalancelistresponse) | [`*StockBalanceListResponse`](../../api.gen.go#L12760) |
-| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [502 Bad Gateway](../errors.md#http-502) | iiko описывает этот ответ как технический сбой RMS. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [504 Gateway Timeout](../errors.md#http-504) | iiko не получила ответ от RMS за отведённое время. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [400 Bad Request](../errors.md#http-400) | <a name="listinventorystockbalancesv1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="listinventorystockbalancesv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [403 Forbidden](../errors.md#http-403) | <a name="listinventorystockbalancesv1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="listinventorystockbalancesv1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="listinventorystockbalancesv1-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [502 Bad Gateway](../errors.md#http-502) | <a name="listinventorystockbalancesv1-http-502"></a> iiko описывает этот ответ как технический сбой RMS. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [504 Gateway Timeout](../errors.md#http-504) | <a name="listinventorystockbalancesv1-http-504"></a> iiko не получила ответ от RMS за отведённое время. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).

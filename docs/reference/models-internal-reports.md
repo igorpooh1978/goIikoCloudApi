@@ -30,6 +30,10 @@ OpenAPI `internal_reports.PersonalReportRequest`. Go [`InternalReportsPersonalRe
 | `includeTransactions` | Подробности приведены в описании схемы OpenAPI. | `boolean` | необязательное | — |
 | `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | обязательное | — |
 
+Используется в операциях
+
+- [`GetEmployeesReportsPersonalV1` Request](employees-reports.md#getemployeesreportspersonalv1-request)
+
 ## internal-reports-personalreportresponse
 
 OpenAPI `internal_reports.PersonalReportResponse`. Go [`InternalReportsPersonalReportResponse`](../../api.gen.go#L25002).
@@ -42,6 +46,10 @@ OpenAPI `internal_reports.PersonalReportResponse`. Go [`InternalReportsPersonalR
 | `employeeName` | Название — сотрудник. | `string` | необязательное | — |
 | `rows` | Подробности приведены в описании схемы OpenAPI. | массив [`InternalReportsPersonalReportRow`](models-internal-reports.md#internal-reports-personalreportrow) | необязательное | — |
 | `totals` | Подробности приведены в описании схемы OpenAPI. | `allOf` ([`InternalReportsPersonalReportTotals`](models-internal-reports.md#internal-reports-personalreporttotals)) | необязательное | — |
+
+Используется в операциях
+
+- [`GetEmployeesReportsPersonalV1` HTTP 200](employees-reports.md#getemployeesreportspersonalv1-http-200)
 
 ## internal-reports-personalreportrow
 
@@ -94,6 +102,10 @@ OpenAPI `internal_reports.TransactionTotalsRequest`. Go [`InternalReportsTransac
 | `employeeId` | Идентификатор — сотрудник. | `string` (`uuid`) | обязательное | — |
 | `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | обязательное | — |
 
+Используется в операциях
+
+- [`GetEmployeesReportsTransactionTotalsV1` Request](employees-reports.md#getemployeesreportstransactiontotalsv1-request)
+
 ## internal-reports-transactiontotalsresponse
 
 OpenAPI `internal_reports.TransactionTotalsResponse`. Go [`InternalReportsTransactionTotalsResponse`](../../api.gen.go#L25122).
@@ -111,3 +123,7 @@ OpenAPI `internal_reports.TransactionTotalsResponse`. Go [`InternalReportsTransa
 | `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | необязательное | — |
 | `payoutsSum` | Денежная сумма — `payouts`. | `number` | необязательное | — |
 | `transactions` | Транзакции, относящиеся к запросу. | массив [`InternalReportsEmployeeTransaction`](models-internal-reports.md#internal-reports-employeetransaction) | необязательное | — |
+
+Используется в операциях
+
+- [`GetEmployeesReportsTransactionTotalsV1` HTTP 200](employees-reports.md#getemployeesreportstransactiontotalsv1-http-200)

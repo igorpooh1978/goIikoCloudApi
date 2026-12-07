@@ -2,9 +2,35 @@
 
 # Nomenclature.AssemblyChart
 
-[Все операции](../operations.md)
+[Все группы](../operations.md)
+
+## Таблица операций
+
+| HTTP | Метод Connection | Request | Response | Успех | Ошибки по OpenAPI |
+| --- | --- | --- | --- | --- | --- |
+| <a name="index-createnomenclatureassemblychartv1"></a> `POST /api/nomenclature/v1/assembly-chart/create` | [`CreateNomenclatureAssemblyChartV1`](#createnomenclatureassemblychartv1) · deprecated | [`NomenclatureV1AssemblyChartCreateJSONRequestBody`](models-create.md#createrequest) | [`*AssemblyChartCommonResponse`](models-assembly.md#assemblychartcommonresponse) | [201](#createnomenclatureassemblychartv1-http-201) — Объект создан, поля `id` | [400](#createnomenclatureassemblychartv1-http-400), [401](#createnomenclatureassemblychartv1-http-401), [403](#createnomenclatureassemblychartv1-http-403), [429](#createnomenclatureassemblychartv1-http-429), [500](#createnomenclatureassemblychartv1-http-500), [502](#createnomenclatureassemblychartv1-http-502) |
+| <a name="index-deletenomenclatureassemblychartv1"></a> `POST /api/nomenclature/v1/assembly-chart/delete` | [`DeleteNomenclatureAssemblyChartV1`](#deletenomenclatureassemblychartv1) · deprecated | [`NomenclatureV1AssemblyChartDeleteJSONRequestBody`](models-delete.md#deleterequest) | [`*AssemblyChartCommonResponse`](models-assembly.md#assemblychartcommonresponse) | [200](#deletenomenclatureassemblychartv1-http-200) — Поля `id` | [400](#deletenomenclatureassemblychartv1-http-400), [401](#deletenomenclatureassemblychartv1-http-401), [403](#deletenomenclatureassemblychartv1-http-403), [429](#deletenomenclatureassemblychartv1-http-429), [500](#deletenomenclatureassemblychartv1-http-500), [502](#deletenomenclatureassemblychartv1-http-502) |
+| <a name="index-getnomenclatureassemblychartv1"></a> `POST /api/nomenclature/v1/assembly-chart/get` | [`GetNomenclatureAssemblyChartV1`](#getnomenclatureassemblychartv1) · deprecated | [`NomenclatureV1AssemblyChartGetJSONRequestBody`](models-get.md#getrequest) | [`*AssemblyChartResponse`](models-assembly.md#assemblychartresponse) | [200](#getnomenclatureassemblychartv1-http-200) — Поля `appearance`, `assembledQuantity`, `dateFrom` и ещё 11 | [400](#getnomenclatureassemblychartv1-http-400), [401](#getnomenclatureassemblychartv1-http-401), [403](#getnomenclatureassemblychartv1-http-403), [429](#getnomenclatureassemblychartv1-http-429), [500](#getnomenclatureassemblychartv1-http-500), [502](#getnomenclatureassemblychartv1-http-502) |
+| <a name="index-listnomenclatureassemblychartsv1"></a> `POST /api/nomenclature/v1/assembly-chart/list` | [`ListNomenclatureAssemblyChartsV1`](#listnomenclatureassemblychartsv1) · deprecated | [`NomenclatureV1AssemblyChartListJSONRequestBody`](models-list.md#listrequest) | [`*ListResponse`](models-list.md#listresponse) | [200](#listnomenclatureassemblychartsv1-http-200) — Поля `count`, `items` | [400](#listnomenclatureassemblychartsv1-http-400), [401](#listnomenclatureassemblychartsv1-http-401), [403](#listnomenclatureassemblychartsv1-http-403), [429](#listnomenclatureassemblychartsv1-http-429), [500](#listnomenclatureassemblychartsv1-http-500), [502](#listnomenclatureassemblychartsv1-http-502) |
+| <a name="index-updatenomenclatureassemblychartv1"></a> `POST /api/nomenclature/v1/assembly-chart/update` | [`UpdateNomenclatureAssemblyChartV1`](#updatenomenclatureassemblychartv1) · deprecated | [`NomenclatureV1AssemblyChartUpdateJSONRequestBody`](models-internal-document-assembly-chart-v1.md#internal-document-assembly-chart-v1-saverequest) | [`*AssemblyChartCommonResponse`](models-assembly.md#assemblychartcommonresponse) | [200](#updatenomenclatureassemblychartv1-http-200) — Поля `id` | [400](#updatenomenclatureassemblychartv1-http-400), [401](#updatenomenclatureassemblychartv1-http-401), [403](#updatenomenclatureassemblychartv1-http-403), [429](#updatenomenclatureassemblychartv1-http-429), [500](#updatenomenclatureassemblychartv1-http-500), [502](#updatenomenclatureassemblychartv1-http-502) |
+| <a name="index-getnomenclatureassemblychartassembledv2"></a> `POST /api/nomenclature/v2/assembly-chart/assembled` | [`GetNomenclatureAssemblyChartAssembledV2`](#getnomenclatureassemblychartassembledv2) | [`NomenclatureV2AssemblyChartAssembledJSONRequestBody`](models-assembled.md#assembledrequest) | [`*AssemblyChartResponse`](models-assembly.md#assemblychartresponse) | [200](#getnomenclatureassemblychartassembledv2-http-200) — Поля `appearance`, `assembledQuantity`, `dateFrom` и ещё 11 | [400](#getnomenclatureassemblychartassembledv2-http-400), [401](#getnomenclatureassemblychartassembledv2-http-401), [403](#getnomenclatureassemblychartassembledv2-http-403), [429](#getnomenclatureassemblychartassembledv2-http-429), [500](#getnomenclatureassemblychartassembledv2-http-500), [502](#getnomenclatureassemblychartassembledv2-http-502) |
+| <a name="index-createnomenclatureassemblychartv2"></a> `POST /api/nomenclature/v2/assembly-chart/create` | [`CreateNomenclatureAssemblyChartV2`](#createnomenclatureassemblychartv2) | [`NomenclatureV2AssemblyChartCreateJSONRequestBody`](models-create.md#createrequest) | [`*AssemblyChartCommonResponse`](models-assembly.md#assemblychartcommonresponse) | [201](#createnomenclatureassemblychartv2-http-201) — Объект создан, поля `id` | [400](#createnomenclatureassemblychartv2-http-400), [401](#createnomenclatureassemblychartv2-http-401), [403](#createnomenclatureassemblychartv2-http-403), [429](#createnomenclatureassemblychartv2-http-429), [500](#createnomenclatureassemblychartv2-http-500), [502](#createnomenclatureassemblychartv2-http-502) |
+| <a name="index-deletenomenclatureassemblychartv2"></a> `POST /api/nomenclature/v2/assembly-chart/delete` | [`DeleteNomenclatureAssemblyChartV2`](#deletenomenclatureassemblychartv2) | [`NomenclatureV2AssemblyChartDeleteJSONRequestBody`](models-delete.md#deleterequest) | [`*AssemblyChartCommonResponse`](models-assembly.md#assemblychartcommonresponse) | [200](#deletenomenclatureassemblychartv2-http-200) — Поля `id` | [400](#deletenomenclatureassemblychartv2-http-400), [401](#deletenomenclatureassemblychartv2-http-401), [403](#deletenomenclatureassemblychartv2-http-403), [429](#deletenomenclatureassemblychartv2-http-429), [500](#deletenomenclatureassemblychartv2-http-500), [502](#deletenomenclatureassemblychartv2-http-502) |
+| <a name="index-getnomenclatureassemblychartv2"></a> `POST /api/nomenclature/v2/assembly-chart/get` | [`GetNomenclatureAssemblyChartV2`](#getnomenclatureassemblychartv2) | [`NomenclatureV2AssemblyChartGetJSONRequestBody`](models-get.md#getrequest) | [`*AssemblyChartResponse`](models-assembly.md#assemblychartresponse) | [200](#getnomenclatureassemblychartv2-http-200) — Поля `appearance`, `assembledQuantity`, `dateFrom` и ещё 11 | [400](#getnomenclatureassemblychartv2-http-400), [401](#getnomenclatureassemblychartv2-http-401), [403](#getnomenclatureassemblychartv2-http-403), [429](#getnomenclatureassemblychartv2-http-429), [500](#getnomenclatureassemblychartv2-http-500), [502](#getnomenclatureassemblychartv2-http-502) |
+| <a name="index-listnomenclatureassemblychartsv2"></a> `POST /api/nomenclature/v2/assembly-chart/list` | [`ListNomenclatureAssemblyChartsV2`](#listnomenclatureassemblychartsv2) | [`NomenclatureV2AssemblyChartListJSONRequestBody`](models-assembly.md#assemblychartlistrequest) | [`*AssemblyChartListResponse`](models-assembly.md#assemblychartlistresponse) | [200](#listnomenclatureassemblychartsv2-http-200) — Поля `deletedAssemblyChartIds`, `deletedPreparedChartIds`, `items` и ещё 2 | [400](#listnomenclatureassemblychartsv2-http-400), [401](#listnomenclatureassemblychartsv2-http-401), [403](#listnomenclatureassemblychartsv2-http-403), [429](#listnomenclatureassemblychartsv2-http-429), [500](#listnomenclatureassemblychartsv2-http-500), [502](#listnomenclatureassemblychartsv2-http-502) |
+| <a name="index-getnomenclatureassemblychartpreparedv2"></a> `POST /api/nomenclature/v2/assembly-chart/prepared` | [`GetNomenclatureAssemblyChartPreparedV2`](#getnomenclatureassemblychartpreparedv2) | [`NomenclatureV2AssemblyChartPreparedJSONRequestBody`](models-prepared.md#preparedrequest) | [`*PreparedChartDto`](models-prepared.md#preparedchartdto) | [200](#getnomenclatureassemblychartpreparedv2-http-200) — Поля `assembledQuantity`, `dateFrom`, `dateTo` и ещё 5 | [400](#getnomenclatureassemblychartpreparedv2-http-400), [401](#getnomenclatureassemblychartpreparedv2-http-401), [403](#getnomenclatureassemblychartpreparedv2-http-403), [429](#getnomenclatureassemblychartpreparedv2-http-429), [500](#getnomenclatureassemblychartpreparedv2-http-500), [502](#getnomenclatureassemblychartpreparedv2-http-502) |
+| <a name="index-getnomenclatureassemblycharttreev2"></a> `POST /api/nomenclature/v2/assembly-chart/tree` | [`GetNomenclatureAssemblyChartTreeV2`](#getnomenclatureassemblycharttreev2) | [`NomenclatureV2AssemblyChartTreeJSONRequestBody`](models-tree.md#treerequest) | [`*ChartTreeNodeDto`](models-chart.md#charttreenodedto) | [200](#getnomenclatureassemblycharttreev2-http-200) — Поля `assembledQuantity`, `hasChart`, `id` и ещё 9 | [400](#getnomenclatureassemblycharttreev2-http-400), [401](#getnomenclatureassemblycharttreev2-http-401), [403](#getnomenclatureassemblycharttreev2-http-403), [429](#getnomenclatureassemblycharttreev2-http-429), [500](#getnomenclatureassemblycharttreev2-http-500), [502](#getnomenclatureassemblycharttreev2-http-502) |
+| <a name="index-updatenomenclatureassemblychartv2"></a> `POST /api/nomenclature/v2/assembly-chart/update` | [`UpdateNomenclatureAssemblyChartV2`](#updatenomenclatureassemblychartv2) | [`NomenclatureV2AssemblyChartUpdateJSONRequestBody`](models-internal-document-assembly-chart-v2.md#internal-document-assembly-chart-v2-saverequest) | [`*AssemblyChartCommonResponse`](models-assembly.md#assemblychartcommonresponse) | [200](#updatenomenclatureassemblychartv2-http-200) — Поля `id` | [400](#updatenomenclatureassemblychartv2-http-400), [401](#updatenomenclatureassemblychartv2-http-401), [403](#updatenomenclatureassemblychartv2-http-403), [429](#updatenomenclatureassemblychartv2-http-429), [500](#updatenomenclatureassemblychartv2-http-500), [502](#updatenomenclatureassemblychartv2-http-502) |
+| <a name="index-createnomenclatureassemblychartv3"></a> `POST /api/nomenclature/v3/assembly-chart/create` | [`CreateNomenclatureAssemblyChartV3`](#createnomenclatureassemblychartv3) | [`NomenclatureV3AssemblyChartCreateJSONRequestBody`](models-create.md#createrequestv3) | [`*AssemblyChartCommonResponseV3`](models-assembly.md#assemblychartcommonresponsev3) | [201](#createnomenclatureassemblychartv3-http-201) — Объект создан, поля `id` | [400](#createnomenclatureassemblychartv3-http-400), [401](#createnomenclatureassemblychartv3-http-401), [403](#createnomenclatureassemblychartv3-http-403), [429](#createnomenclatureassemblychartv3-http-429), [500](#createnomenclatureassemblychartv3-http-500), [502](#createnomenclatureassemblychartv3-http-502) |
+| <a name="index-deletenomenclatureassemblychartv3"></a> `POST /api/nomenclature/v3/assembly-chart/delete` | [`DeleteNomenclatureAssemblyChartV3`](#deletenomenclatureassemblychartv3) | [`NomenclatureV3AssemblyChartDeleteJSONRequestBody`](models-delete.md#deleterequestv3) | [`*AssemblyChartCommonResponseV3`](models-assembly.md#assemblychartcommonresponsev3) | [200](#deletenomenclatureassemblychartv3-http-200) — Поля `id` | [400](#deletenomenclatureassemblychartv3-http-400), [401](#deletenomenclatureassemblychartv3-http-401), [403](#deletenomenclatureassemblychartv3-http-403), [429](#deletenomenclatureassemblychartv3-http-429), [500](#deletenomenclatureassemblychartv3-http-500), [502](#deletenomenclatureassemblychartv3-http-502) |
+| <a name="index-getnomenclatureassemblychartv3"></a> `POST /api/nomenclature/v3/assembly-chart/get` | [`GetNomenclatureAssemblyChartV3`](#getnomenclatureassemblychartv3) | [`NomenclatureV3AssemblyChartGetJSONRequestBody`](models-get.md#getrequestv3) | [`*AssemblyChartResponseV3`](models-assembly.md#assemblychartresponsev3) | [200](#getnomenclatureassemblychartv3-http-200) — Поля `appearance`, `assembledQuantity`, `dateFrom` и ещё 11 | [400](#getnomenclatureassemblychartv3-http-400), [401](#getnomenclatureassemblychartv3-http-401), [403](#getnomenclatureassemblychartv3-http-403), [429](#getnomenclatureassemblychartv3-http-429), [500](#getnomenclatureassemblychartv3-http-500), [502](#getnomenclatureassemblychartv3-http-502) |
+| <a name="index-listnomenclatureassemblychartsv3"></a> `POST /api/nomenclature/v3/assembly-chart/list` | [`ListNomenclatureAssemblyChartsV3`](#listnomenclatureassemblychartsv3) | [`NomenclatureV3AssemblyChartListJSONRequestBody`](models-assembly.md#assemblychartlistrequestv3) | [`*AssemblyChartListResponseV3`](models-assembly.md#assemblychartlistresponsev3) | [200](#listnomenclatureassemblychartsv3-http-200) — Поля `count`, `deletedAssemblyChartIds`, `items` и ещё 2 | [400](#listnomenclatureassemblychartsv3-http-400), [401](#listnomenclatureassemblychartsv3-http-401), [403](#listnomenclatureassemblychartsv3-http-403), [429](#listnomenclatureassemblychartsv3-http-429), [500](#listnomenclatureassemblychartsv3-http-500), [502](#listnomenclatureassemblychartsv3-http-502) |
+| <a name="index-getnomenclatureassemblychartresolvev3"></a> `POST /api/nomenclature/v3/assembly-chart/resolve` | [`GetNomenclatureAssemblyChartResolveV3`](#getnomenclatureassemblychartresolvev3) | [`NomenclatureV3AssemblyChartResolveJSONRequestBody`](models-resolve.md#resolverequestv3) | [`*ResolveResponseV3`](models-resolve.md#resolveresponsev3) | [200](#getnomenclatureassemblychartresolvev3-http-200) — Поля `assembled`, `prepared`, `tree` и ещё 1 | [400](#getnomenclatureassemblychartresolvev3-http-400), [401](#getnomenclatureassemblychartresolvev3-http-401), [403](#getnomenclatureassemblychartresolvev3-http-403), [404](#getnomenclatureassemblychartresolvev3-http-404), [429](#getnomenclatureassemblychartresolvev3-http-429), [500](#getnomenclatureassemblychartresolvev3-http-500), [502](#getnomenclatureassemblychartresolvev3-http-502) |
+| <a name="index-updatenomenclatureassemblychartv3"></a> `POST /api/nomenclature/v3/assembly-chart/update` | [`UpdateNomenclatureAssemblyChartV3`](#updatenomenclatureassemblychartv3) | [`NomenclatureV3AssemblyChartUpdateJSONRequestBody`](models-internal-document-assembly-chart-v3.md#internal-document-assembly-chart-v3-saverequestv3) | [`*AssemblyChartCommonResponseV3`](models-assembly.md#assemblychartcommonresponsev3) | [200](#updatenomenclatureassemblychartv3-http-200) — Поля `id` | [400](#updatenomenclatureassemblychartv3-http-400), [401](#updatenomenclatureassemblychartv3-http-401), [403](#updatenomenclatureassemblychartv3-http-403), [429](#updatenomenclatureassemblychartv3-http-429), [500](#updatenomenclatureassemblychartv3-http-500), [502](#updatenomenclatureassemblychartv3-http-502) |
 
 ## CreateNomenclatureAssemblyChartV1
+
+[К строке в таблице](#index-createnomenclatureassemblychartv1)
 
 `POST /api/nomenclature/v1/assembly-chart/create`
 
@@ -19,6 +45,8 @@ CreateNomenclatureAssemblyChartV1(ctx context.Context, request NomenclatureV1Ass
 `Authorization: Bearer …` добавляет `Connection`.
 
 `Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+
+<a name="createnomenclatureassemblychartv1-request"></a>
 
 ### Тело запроса
 
@@ -79,12 +107,12 @@ if err != nil {
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
 | [201 Created](#createnomenclatureassemblychartv1-http-201) | Объект создан, поля `id` | [`AssemblyChartCommonResponse`](models-assembly.md#assemblychartcommonresponse) | [`*AssemblyChartCommonResponse`](../../api.gen.go#L2635) |
-| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [502 Bad Gateway](../errors.md#http-502) | Ошибка шлюза или внутреннего сервиса iiko. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [400 Bad Request](../errors.md#http-400) | <a name="createnomenclatureassemblychartv1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="createnomenclatureassemblychartv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [403 Forbidden](../errors.md#http-403) | <a name="createnomenclatureassemblychartv1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="createnomenclatureassemblychartv1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="createnomenclatureassemblychartv1-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [502 Bad Gateway](../errors.md#http-502) | <a name="createnomenclatureassemblychartv1-http-502"></a> Ошибка шлюза или внутреннего сервиса iiko. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
@@ -107,6 +135,8 @@ if err != nil {
 
 ## DeleteNomenclatureAssemblyChartV1
 
+[К строке в таблице](#index-deletenomenclatureassemblychartv1)
+
 `POST /api/nomenclature/v1/assembly-chart/delete`
 
 Удаляет данные ресурса `assembly-chart` в группе «Nomenclature.AssemblyChart».
@@ -120,6 +150,8 @@ DeleteNomenclatureAssemblyChartV1(ctx context.Context, request NomenclatureV1Ass
 `Authorization: Bearer …` добавляет `Connection`.
 
 `Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+
+<a name="deletenomenclatureassemblychartv1-request"></a>
 
 ### Тело запроса
 
@@ -160,12 +192,12 @@ if err != nil {
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
 | [200 OK](#deletenomenclatureassemblychartv1-http-200) | Поля `id` | [`AssemblyChartCommonResponse`](models-assembly.md#assemblychartcommonresponse) | [`*AssemblyChartCommonResponse`](../../api.gen.go#L2635) |
-| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [502 Bad Gateway](../errors.md#http-502) | Ошибка шлюза или внутреннего сервиса iiko. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [400 Bad Request](../errors.md#http-400) | <a name="deletenomenclatureassemblychartv1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="deletenomenclatureassemblychartv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [403 Forbidden](../errors.md#http-403) | <a name="deletenomenclatureassemblychartv1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="deletenomenclatureassemblychartv1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="deletenomenclatureassemblychartv1-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [502 Bad Gateway](../errors.md#http-502) | <a name="deletenomenclatureassemblychartv1-http-502"></a> Ошибка шлюза или внутреннего сервиса iiko. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
@@ -188,6 +220,8 @@ if err != nil {
 
 ## GetNomenclatureAssemblyChartV1
 
+[К строке в таблице](#index-getnomenclatureassemblychartv1)
+
 `POST /api/nomenclature/v1/assembly-chart/get`
 
 Читает данные ресурса `assembly-chart` в группе «Nomenclature.AssemblyChart».
@@ -201,6 +235,8 @@ GetNomenclatureAssemblyChartV1(ctx context.Context, request NomenclatureV1Assemb
 `Authorization: Bearer …` добавляет `Connection`.
 
 `Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+
+<a name="getnomenclatureassemblychartv1-request"></a>
 
 ### Тело запроса
 
@@ -241,12 +277,12 @@ if err != nil {
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
 | [200 OK](#getnomenclatureassemblychartv1-http-200) | Поля `appearance`, `assembledQuantity`, `dateFrom` и ещё 11 | [`AssemblyChartResponse`](models-assembly.md#assemblychartresponse) | [`*AssemblyChartResponse`](../../api.gen.go#L2938) |
-| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [502 Bad Gateway](../errors.md#http-502) | Ошибка шлюза или внутреннего сервиса iiko. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [400 Bad Request](../errors.md#http-400) | <a name="getnomenclatureassemblychartv1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="getnomenclatureassemblychartv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [403 Forbidden](../errors.md#http-403) | <a name="getnomenclatureassemblychartv1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="getnomenclatureassemblychartv1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="getnomenclatureassemblychartv1-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [502 Bad Gateway](../errors.md#http-502) | <a name="getnomenclatureassemblychartv1-http-502"></a> Ошибка шлюза или внутреннего сервиса iiko. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
@@ -289,6 +325,8 @@ if err != nil {
 
 ## ListNomenclatureAssemblyChartsV1
 
+[К строке в таблице](#index-listnomenclatureassemblychartsv1)
+
 `POST /api/nomenclature/v1/assembly-chart/list`
 
 Получает список данные ресурса `assembly-chart` в группе «Nomenclature.AssemblyChart».
@@ -302,6 +340,8 @@ ListNomenclatureAssemblyChartsV1(ctx context.Context, request NomenclatureV1Asse
 `Authorization: Bearer …` добавляет `Connection`.
 
 `Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+
+<a name="listnomenclatureassemblychartsv1-request"></a>
 
 ### Тело запроса
 
@@ -352,12 +392,12 @@ if err != nil {
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
 | [200 OK](#listnomenclatureassemblychartsv1-http-200) | Поля `count`, `items` | [`ListResponse`](models-list.md#listresponse) | [`*ListResponse`](../../api.gen.go#L7875) |
-| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [502 Bad Gateway](../errors.md#http-502) | Ошибка шлюза или внутреннего сервиса iiko. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [400 Bad Request](../errors.md#http-400) | <a name="listnomenclatureassemblychartsv1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="listnomenclatureassemblychartsv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [403 Forbidden](../errors.md#http-403) | <a name="listnomenclatureassemblychartsv1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="listnomenclatureassemblychartsv1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="listnomenclatureassemblychartsv1-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [502 Bad Gateway](../errors.md#http-502) | <a name="listnomenclatureassemblychartsv1-http-502"></a> Ошибка шлюза или внутреннего сервиса iiko. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
@@ -389,6 +429,8 @@ if err != nil {
 
 ## UpdateNomenclatureAssemblyChartV1
 
+[К строке в таблице](#index-updatenomenclatureassemblychartv1)
+
 `POST /api/nomenclature/v1/assembly-chart/update`
 
 Обновляет данные ресурса `assembly-chart` в группе «Nomenclature.AssemblyChart».
@@ -402,6 +444,8 @@ UpdateNomenclatureAssemblyChartV1(ctx context.Context, request NomenclatureV1Ass
 `Authorization: Bearer …` добавляет `Connection`.
 
 `Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+
+<a name="updatenomenclatureassemblychartv1-request"></a>
 
 ### Тело запроса
 
@@ -462,12 +506,12 @@ if err != nil {
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
 | [200 OK](#updatenomenclatureassemblychartv1-http-200) | Поля `id` | [`AssemblyChartCommonResponse`](models-assembly.md#assemblychartcommonresponse) | [`*AssemblyChartCommonResponse`](../../api.gen.go#L2635) |
-| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [502 Bad Gateway](../errors.md#http-502) | Ошибка шлюза или внутреннего сервиса iiko. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [400 Bad Request](../errors.md#http-400) | <a name="updatenomenclatureassemblychartv1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="updatenomenclatureassemblychartv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [403 Forbidden](../errors.md#http-403) | <a name="updatenomenclatureassemblychartv1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="updatenomenclatureassemblychartv1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="updatenomenclatureassemblychartv1-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [502 Bad Gateway](../errors.md#http-502) | <a name="updatenomenclatureassemblychartv1-http-502"></a> Ошибка шлюза или внутреннего сервиса iiko. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
@@ -490,6 +534,8 @@ if err != nil {
 
 ## GetNomenclatureAssemblyChartAssembledV2
 
+[К строке в таблице](#index-getnomenclatureassemblychartassembledv2)
+
 `POST /api/nomenclature/v2/assembly-chart/assembled`
 
 Получает данные для `assembly-chart/assembled` в группе «Nomenclature.AssemblyChart».
@@ -501,6 +547,8 @@ GetNomenclatureAssemblyChartAssembledV2(ctx context.Context, request Nomenclatur
 `Authorization: Bearer …` добавляет `Connection`.
 
 `Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+
+<a name="getnomenclatureassemblychartassembledv2-request"></a>
 
 ### Тело запроса
 
@@ -545,12 +593,12 @@ if err != nil {
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
 | [200 OK](#getnomenclatureassemblychartassembledv2-http-200) | Поля `appearance`, `assembledQuantity`, `dateFrom` и ещё 11 | [`AssemblyChartResponse`](models-assembly.md#assemblychartresponse) | [`*AssemblyChartResponse`](../../api.gen.go#L2938) |
-| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [502 Bad Gateway](../errors.md#http-502) | Ошибка шлюза или внутреннего сервиса iiko. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [400 Bad Request](../errors.md#http-400) | <a name="getnomenclatureassemblychartassembledv2-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="getnomenclatureassemblychartassembledv2-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [403 Forbidden](../errors.md#http-403) | <a name="getnomenclatureassemblychartassembledv2-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="getnomenclatureassemblychartassembledv2-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="getnomenclatureassemblychartassembledv2-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [502 Bad Gateway](../errors.md#http-502) | <a name="getnomenclatureassemblychartassembledv2-http-502"></a> Ошибка шлюза или внутреннего сервиса iiko. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
@@ -593,6 +641,8 @@ if err != nil {
 
 ## CreateNomenclatureAssemblyChartV2
 
+[К строке в таблице](#index-createnomenclatureassemblychartv2)
+
 `POST /api/nomenclature/v2/assembly-chart/create`
 
 Создаёт данные ресурса `assembly-chart` в группе «Nomenclature.AssemblyChart».
@@ -604,6 +654,8 @@ CreateNomenclatureAssemblyChartV2(ctx context.Context, request NomenclatureV2Ass
 `Authorization: Bearer …` добавляет `Connection`.
 
 `Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+
+<a name="createnomenclatureassemblychartv2-request"></a>
 
 ### Тело запроса
 
@@ -664,12 +716,12 @@ if err != nil {
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
 | [201 Created](#createnomenclatureassemblychartv2-http-201) | Объект создан, поля `id` | [`AssemblyChartCommonResponse`](models-assembly.md#assemblychartcommonresponse) | [`*AssemblyChartCommonResponse`](../../api.gen.go#L2635) |
-| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [502 Bad Gateway](../errors.md#http-502) | Ошибка шлюза или внутреннего сервиса iiko. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [400 Bad Request](../errors.md#http-400) | <a name="createnomenclatureassemblychartv2-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="createnomenclatureassemblychartv2-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [403 Forbidden](../errors.md#http-403) | <a name="createnomenclatureassemblychartv2-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="createnomenclatureassemblychartv2-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="createnomenclatureassemblychartv2-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [502 Bad Gateway](../errors.md#http-502) | <a name="createnomenclatureassemblychartv2-http-502"></a> Ошибка шлюза или внутреннего сервиса iiko. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
@@ -692,6 +744,8 @@ if err != nil {
 
 ## DeleteNomenclatureAssemblyChartV2
 
+[К строке в таблице](#index-deletenomenclatureassemblychartv2)
+
 `POST /api/nomenclature/v2/assembly-chart/delete`
 
 Удаляет данные ресурса `assembly-chart` в группе «Nomenclature.AssemblyChart».
@@ -703,6 +757,8 @@ DeleteNomenclatureAssemblyChartV2(ctx context.Context, request NomenclatureV2Ass
 `Authorization: Bearer …` добавляет `Connection`.
 
 `Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+
+<a name="deletenomenclatureassemblychartv2-request"></a>
 
 ### Тело запроса
 
@@ -743,12 +799,12 @@ if err != nil {
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
 | [200 OK](#deletenomenclatureassemblychartv2-http-200) | Поля `id` | [`AssemblyChartCommonResponse`](models-assembly.md#assemblychartcommonresponse) | [`*AssemblyChartCommonResponse`](../../api.gen.go#L2635) |
-| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [502 Bad Gateway](../errors.md#http-502) | Ошибка шлюза или внутреннего сервиса iiko. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [400 Bad Request](../errors.md#http-400) | <a name="deletenomenclatureassemblychartv2-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="deletenomenclatureassemblychartv2-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [403 Forbidden](../errors.md#http-403) | <a name="deletenomenclatureassemblychartv2-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="deletenomenclatureassemblychartv2-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="deletenomenclatureassemblychartv2-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [502 Bad Gateway](../errors.md#http-502) | <a name="deletenomenclatureassemblychartv2-http-502"></a> Ошибка шлюза или внутреннего сервиса iiko. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
@@ -771,6 +827,8 @@ if err != nil {
 
 ## GetNomenclatureAssemblyChartV2
 
+[К строке в таблице](#index-getnomenclatureassemblychartv2)
+
 `POST /api/nomenclature/v2/assembly-chart/get`
 
 Читает данные ресурса `assembly-chart` в группе «Nomenclature.AssemblyChart».
@@ -782,6 +840,8 @@ GetNomenclatureAssemblyChartV2(ctx context.Context, request NomenclatureV2Assemb
 `Authorization: Bearer …` добавляет `Connection`.
 
 `Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+
+<a name="getnomenclatureassemblychartv2-request"></a>
 
 ### Тело запроса
 
@@ -822,12 +882,12 @@ if err != nil {
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
 | [200 OK](#getnomenclatureassemblychartv2-http-200) | Поля `appearance`, `assembledQuantity`, `dateFrom` и ещё 11 | [`AssemblyChartResponse`](models-assembly.md#assemblychartresponse) | [`*AssemblyChartResponse`](../../api.gen.go#L2938) |
-| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [502 Bad Gateway](../errors.md#http-502) | Ошибка шлюза или внутреннего сервиса iiko. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [400 Bad Request](../errors.md#http-400) | <a name="getnomenclatureassemblychartv2-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="getnomenclatureassemblychartv2-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [403 Forbidden](../errors.md#http-403) | <a name="getnomenclatureassemblychartv2-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="getnomenclatureassemblychartv2-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="getnomenclatureassemblychartv2-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [502 Bad Gateway](../errors.md#http-502) | <a name="getnomenclatureassemblychartv2-http-502"></a> Ошибка шлюза или внутреннего сервиса iiko. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
@@ -870,6 +930,8 @@ if err != nil {
 
 ## ListNomenclatureAssemblyChartsV2
 
+[К строке в таблице](#index-listnomenclatureassemblychartsv2)
+
 `POST /api/nomenclature/v2/assembly-chart/list`
 
 Получает список данные ресурса `assembly-chart` в группе «Nomenclature.AssemblyChart».
@@ -881,6 +943,8 @@ ListNomenclatureAssemblyChartsV2(ctx context.Context, request NomenclatureV2Asse
 `Authorization: Bearer …` добавляет `Connection`.
 
 `Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+
+<a name="listnomenclatureassemblychartsv2-request"></a>
 
 ### Тело запроса
 
@@ -926,12 +990,12 @@ if err != nil {
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
 | [200 OK](#listnomenclatureassemblychartsv2-http-200) | Поля `deletedAssemblyChartIds`, `deletedPreparedChartIds`, `items` и ещё 2 | [`AssemblyChartListResponse`](models-assembly.md#assemblychartlistresponse) | [`*AssemblyChartListResponse`](../../api.gen.go#L2899) |
-| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [502 Bad Gateway](../errors.md#http-502) | Ошибка шлюза или внутреннего сервиса iiko. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [400 Bad Request](../errors.md#http-400) | <a name="listnomenclatureassemblychartsv2-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="listnomenclatureassemblychartsv2-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [403 Forbidden](../errors.md#http-403) | <a name="listnomenclatureassemblychartsv2-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="listnomenclatureassemblychartsv2-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="listnomenclatureassemblychartsv2-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [502 Bad Gateway](../errors.md#http-502) | <a name="listnomenclatureassemblychartsv2-http-502"></a> Ошибка шлюза или внутреннего сервиса iiko. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
@@ -968,6 +1032,8 @@ if err != nil {
 
 ## GetNomenclatureAssemblyChartPreparedV2
 
+[К строке в таблице](#index-getnomenclatureassemblychartpreparedv2)
+
 `POST /api/nomenclature/v2/assembly-chart/prepared`
 
 Получает данные для `assembly-chart/prepared` в группе «Nomenclature.AssemblyChart».
@@ -979,6 +1045,8 @@ GetNomenclatureAssemblyChartPreparedV2(ctx context.Context, request Nomenclature
 `Authorization: Bearer …` добавляет `Connection`.
 
 `Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+
+<a name="getnomenclatureassemblychartpreparedv2-request"></a>
 
 ### Тело запроса
 
@@ -1023,12 +1091,12 @@ if err != nil {
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
 | [200 OK](#getnomenclatureassemblychartpreparedv2-http-200) | Поля `assembledQuantity`, `dateFrom`, `dateTo` и ещё 5 | [`PreparedChartDto`](models-prepared.md#preparedchartdto) | [`*PreparedChartDto`](../../api.gen.go#L10965) |
-| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [502 Bad Gateway](../errors.md#http-502) | Ошибка шлюза или внутреннего сервиса iiko. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [400 Bad Request](../errors.md#http-400) | <a name="getnomenclatureassemblychartpreparedv2-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="getnomenclatureassemblychartpreparedv2-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [403 Forbidden](../errors.md#http-403) | <a name="getnomenclatureassemblychartpreparedv2-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="getnomenclatureassemblychartpreparedv2-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="getnomenclatureassemblychartpreparedv2-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [502 Bad Gateway](../errors.md#http-502) | <a name="getnomenclatureassemblychartpreparedv2-http-502"></a> Ошибка шлюза или внутреннего сервиса iiko. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
@@ -1065,6 +1133,8 @@ if err != nil {
 
 ## GetNomenclatureAssemblyChartTreeV2
 
+[К строке в таблице](#index-getnomenclatureassemblycharttreev2)
+
 `POST /api/nomenclature/v2/assembly-chart/tree`
 
 Получает данные для `assembly-chart/tree` в группе «Nomenclature.AssemblyChart».
@@ -1076,6 +1146,8 @@ GetNomenclatureAssemblyChartTreeV2(ctx context.Context, request NomenclatureV2As
 `Authorization: Bearer …` добавляет `Connection`.
 
 `Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+
+<a name="getnomenclatureassemblycharttreev2-request"></a>
 
 ### Тело запроса
 
@@ -1120,12 +1192,12 @@ if err != nil {
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
 | [200 OK](#getnomenclatureassemblycharttreev2-http-200) | Поля `assembledQuantity`, `hasChart`, `id` и ещё 9 | [`ChartTreeNodeDto`](models-chart.md#charttreenodedto) | [`*ChartTreeNodeDto`](../../api.gen.go#L3163) |
-| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [502 Bad Gateway](../errors.md#http-502) | Ошибка шлюза или внутреннего сервиса iiko. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [400 Bad Request](../errors.md#http-400) | <a name="getnomenclatureassemblycharttreev2-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="getnomenclatureassemblycharttreev2-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [403 Forbidden](../errors.md#http-403) | <a name="getnomenclatureassemblycharttreev2-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="getnomenclatureassemblycharttreev2-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="getnomenclatureassemblycharttreev2-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [502 Bad Gateway](../errors.md#http-502) | <a name="getnomenclatureassemblycharttreev2-http-502"></a> Ошибка шлюза или внутреннего сервиса iiko. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
@@ -1163,6 +1235,8 @@ if err != nil {
 
 ## UpdateNomenclatureAssemblyChartV2
 
+[К строке в таблице](#index-updatenomenclatureassemblychartv2)
+
 `POST /api/nomenclature/v2/assembly-chart/update`
 
 Обновляет данные ресурса `assembly-chart` в группе «Nomenclature.AssemblyChart».
@@ -1174,6 +1248,8 @@ UpdateNomenclatureAssemblyChartV2(ctx context.Context, request NomenclatureV2Ass
 `Authorization: Bearer …` добавляет `Connection`.
 
 `Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+
+<a name="updatenomenclatureassemblychartv2-request"></a>
 
 ### Тело запроса
 
@@ -1234,12 +1310,12 @@ if err != nil {
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
 | [200 OK](#updatenomenclatureassemblychartv2-http-200) | Поля `id` | [`AssemblyChartCommonResponse`](models-assembly.md#assemblychartcommonresponse) | [`*AssemblyChartCommonResponse`](../../api.gen.go#L2635) |
-| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [502 Bad Gateway](../errors.md#http-502) | Ошибка шлюза или внутреннего сервиса iiko. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [400 Bad Request](../errors.md#http-400) | <a name="updatenomenclatureassemblychartv2-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="updatenomenclatureassemblychartv2-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [403 Forbidden](../errors.md#http-403) | <a name="updatenomenclatureassemblychartv2-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="updatenomenclatureassemblychartv2-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="updatenomenclatureassemblychartv2-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [502 Bad Gateway](../errors.md#http-502) | <a name="updatenomenclatureassemblychartv2-http-502"></a> Ошибка шлюза или внутреннего сервиса iiko. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
@@ -1262,6 +1338,8 @@ if err != nil {
 
 ## CreateNomenclatureAssemblyChartV3
 
+[К строке в таблице](#index-createnomenclatureassemblychartv3)
+
 `POST /api/nomenclature/v3/assembly-chart/create`
 
 Создаёт данные ресурса `assembly-chart` в группе «Nomenclature.AssemblyChart».
@@ -1273,6 +1351,8 @@ CreateNomenclatureAssemblyChartV3(ctx context.Context, request NomenclatureV3Ass
 `Authorization: Bearer …` добавляет `Connection`.
 
 `Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+
+<a name="createnomenclatureassemblychartv3-request"></a>
 
 ### Тело запроса
 
@@ -1333,12 +1413,12 @@ if err != nil {
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
 | [201 Created](#createnomenclatureassemblychartv3-http-201) | Объект создан, поля `id` | [`AssemblyChartCommonResponseV3`](models-assembly.md#assemblychartcommonresponsev3) | [`*AssemblyChartCommonResponseV3`](../../api.gen.go#L2641) |
-| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [502 Bad Gateway](../errors.md#http-502) | Ошибка шлюза или внутреннего сервиса iiko. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [400 Bad Request](../errors.md#http-400) | <a name="createnomenclatureassemblychartv3-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="createnomenclatureassemblychartv3-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [403 Forbidden](../errors.md#http-403) | <a name="createnomenclatureassemblychartv3-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="createnomenclatureassemblychartv3-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="createnomenclatureassemblychartv3-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [502 Bad Gateway](../errors.md#http-502) | <a name="createnomenclatureassemblychartv3-http-502"></a> Ошибка шлюза или внутреннего сервиса iiko. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
@@ -1361,6 +1441,8 @@ if err != nil {
 
 ## DeleteNomenclatureAssemblyChartV3
 
+[К строке в таблице](#index-deletenomenclatureassemblychartv3)
+
 `POST /api/nomenclature/v3/assembly-chart/delete`
 
 Удаляет данные ресурса `assembly-chart` в группе «Nomenclature.AssemblyChart».
@@ -1372,6 +1454,8 @@ DeleteNomenclatureAssemblyChartV3(ctx context.Context, request NomenclatureV3Ass
 `Authorization: Bearer …` добавляет `Connection`.
 
 `Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+
+<a name="deletenomenclatureassemblychartv3-request"></a>
 
 ### Тело запроса
 
@@ -1412,12 +1496,12 @@ if err != nil {
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
 | [200 OK](#deletenomenclatureassemblychartv3-http-200) | Поля `id` | [`AssemblyChartCommonResponseV3`](models-assembly.md#assemblychartcommonresponsev3) | [`*AssemblyChartCommonResponseV3`](../../api.gen.go#L2641) |
-| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [502 Bad Gateway](../errors.md#http-502) | Ошибка шлюза или внутреннего сервиса iiko. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [400 Bad Request](../errors.md#http-400) | <a name="deletenomenclatureassemblychartv3-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="deletenomenclatureassemblychartv3-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [403 Forbidden](../errors.md#http-403) | <a name="deletenomenclatureassemblychartv3-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="deletenomenclatureassemblychartv3-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="deletenomenclatureassemblychartv3-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [502 Bad Gateway](../errors.md#http-502) | <a name="deletenomenclatureassemblychartv3-http-502"></a> Ошибка шлюза или внутреннего сервиса iiko. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
@@ -1440,6 +1524,8 @@ if err != nil {
 
 ## GetNomenclatureAssemblyChartV3
 
+[К строке в таблице](#index-getnomenclatureassemblychartv3)
+
 `POST /api/nomenclature/v3/assembly-chart/get`
 
 Читает данные ресурса `assembly-chart` в группе «Nomenclature.AssemblyChart».
@@ -1451,6 +1537,8 @@ GetNomenclatureAssemblyChartV3(ctx context.Context, request NomenclatureV3Assemb
 `Authorization: Bearer …` добавляет `Connection`.
 
 `Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+
+<a name="getnomenclatureassemblychartv3-request"></a>
 
 ### Тело запроса
 
@@ -1491,12 +1579,12 @@ if err != nil {
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
 | [200 OK](#getnomenclatureassemblychartv3-http-200) | Поля `appearance`, `assembledQuantity`, `dateFrom` и ещё 11 | [`AssemblyChartResponseV3`](models-assembly.md#assemblychartresponsev3) | [`*AssemblyChartResponseV3`](../../api.gen.go#L2983) |
-| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [502 Bad Gateway](../errors.md#http-502) | Ошибка шлюза или внутреннего сервиса iiko. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [400 Bad Request](../errors.md#http-400) | <a name="getnomenclatureassemblychartv3-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="getnomenclatureassemblychartv3-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [403 Forbidden](../errors.md#http-403) | <a name="getnomenclatureassemblychartv3-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="getnomenclatureassemblychartv3-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="getnomenclatureassemblychartv3-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [502 Bad Gateway](../errors.md#http-502) | <a name="getnomenclatureassemblychartv3-http-502"></a> Ошибка шлюза или внутреннего сервиса iiko. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
@@ -1539,6 +1627,8 @@ if err != nil {
 
 ## ListNomenclatureAssemblyChartsV3
 
+[К строке в таблице](#index-listnomenclatureassemblychartsv3)
+
 `POST /api/nomenclature/v3/assembly-chart/list`
 
 Получает список данные ресурса `assembly-chart` в группе «Nomenclature.AssemblyChart».
@@ -1550,6 +1640,8 @@ ListNomenclatureAssemblyChartsV3(ctx context.Context, request NomenclatureV3Asse
 `Authorization: Bearer …` добавляет `Connection`.
 
 `Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+
+<a name="listnomenclatureassemblychartsv3-request"></a>
 
 ### Тело запроса
 
@@ -1599,12 +1691,12 @@ if err != nil {
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
 | [200 OK](#listnomenclatureassemblychartsv3-http-200) | Поля `count`, `deletedAssemblyChartIds`, `items` и ещё 2 | [`AssemblyChartListResponseV3`](models-assembly.md#assemblychartlistresponsev3) | [`*AssemblyChartListResponseV3`](../../api.gen.go#L2920) |
-| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [502 Bad Gateway](../errors.md#http-502) | Ошибка шлюза или внутреннего сервиса iiko. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [400 Bad Request](../errors.md#http-400) | <a name="listnomenclatureassemblychartsv3-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="listnomenclatureassemblychartsv3-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [403 Forbidden](../errors.md#http-403) | <a name="listnomenclatureassemblychartsv3-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="listnomenclatureassemblychartsv3-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="listnomenclatureassemblychartsv3-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [502 Bad Gateway](../errors.md#http-502) | <a name="listnomenclatureassemblychartsv3-http-502"></a> Ошибка шлюза или внутреннего сервиса iiko. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
@@ -1639,6 +1731,8 @@ if err != nil {
 
 ## GetNomenclatureAssemblyChartResolveV3
 
+[К строке в таблице](#index-getnomenclatureassemblychartresolvev3)
+
 `POST /api/nomenclature/v3/assembly-chart/resolve`
 
 Получает данные для `assembly-chart/resolve` в группе «Nomenclature.AssemblyChart».
@@ -1650,6 +1744,8 @@ GetNomenclatureAssemblyChartResolveV3(ctx context.Context, request NomenclatureV
 `Authorization: Bearer …` добавляет `Connection`.
 
 `Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+
+<a name="getnomenclatureassemblychartresolvev3-request"></a>
 
 ### Тело запроса
 
@@ -1695,13 +1791,13 @@ if err != nil {
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
 | [200 OK](#getnomenclatureassemblychartresolvev3-http-200) | Поля `assembled`, `prepared`, `tree` и ещё 1 | [`ResolveResponseV3`](models-resolve.md#resolveresponsev3) | [`*ResolveResponseV3`](../../api.gen.go#L11904) |
-| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [404 Not Found](../errors.md#http-404) | Ресурс не найден. Что именно отсутствует, уточняет ответ iiko. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [502 Bad Gateway](../errors.md#http-502) | Ошибка шлюза или внутреннего сервиса iiko. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [400 Bad Request](../errors.md#http-400) | <a name="getnomenclatureassemblychartresolvev3-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="getnomenclatureassemblychartresolvev3-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [403 Forbidden](../errors.md#http-403) | <a name="getnomenclatureassemblychartresolvev3-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [404 Not Found](../errors.md#http-404) | <a name="getnomenclatureassemblychartresolvev3-http-404"></a> Ресурс не найден. Что именно отсутствует, уточняет ответ iiko. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="getnomenclatureassemblychartresolvev3-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="getnomenclatureassemblychartresolvev3-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [502 Bad Gateway](../errors.md#http-502) | <a name="getnomenclatureassemblychartresolvev3-http-502"></a> Ошибка шлюза или внутреннего сервиса iiko. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
@@ -1725,6 +1821,8 @@ if err != nil {
 
 ## UpdateNomenclatureAssemblyChartV3
 
+[К строке в таблице](#index-updatenomenclatureassemblychartv3)
+
 `POST /api/nomenclature/v3/assembly-chart/update`
 
 Обновляет данные ресурса `assembly-chart` в группе «Nomenclature.AssemblyChart».
@@ -1736,6 +1834,8 @@ UpdateNomenclatureAssemblyChartV3(ctx context.Context, request NomenclatureV3Ass
 `Authorization: Bearer …` добавляет `Connection`.
 
 `Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+
+<a name="updatenomenclatureassemblychartv3-request"></a>
 
 ### Тело запроса
 
@@ -1796,12 +1896,12 @@ if err != nil {
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
 | [200 OK](#updatenomenclatureassemblychartv3-http-200) | Поля `id` | [`AssemblyChartCommonResponseV3`](models-assembly.md#assemblychartcommonresponsev3) | [`*AssemblyChartCommonResponseV3`](../../api.gen.go#L2641) |
-| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [502 Bad Gateway](../errors.md#http-502) | Ошибка шлюза или внутреннего сервиса iiko. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [400 Bad Request](../errors.md#http-400) | <a name="updatenomenclatureassemblychartv3-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="updatenomenclatureassemblychartv3-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [403 Forbidden](../errors.md#http-403) | <a name="updatenomenclatureassemblychartv3-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="updatenomenclatureassemblychartv3-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="updatenomenclatureassemblychartv3-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [502 Bad Gateway](../errors.md#http-502) | <a name="updatenomenclatureassemblychartv3-http-502"></a> Ошибка шлюза или внутреннего сервиса iiko. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).

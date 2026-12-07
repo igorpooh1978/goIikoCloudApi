@@ -14,6 +14,108 @@ OpenAPI `GetByIDRequest`. Go [`GetByIDRequest`](../../api.gen.go#L5472).
 | `includeIngredients` | Подробности приведены в описании схемы OpenAPI. | `boolean` | необязательное | — |
 | `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` | обязательное | — |
 
+Используется в операциях
+
+- [`CancelFinanceIncomingServiceV1` Request](finance-incomingservice.md#cancelfinanceincomingservicev1-request)
+- [`GetFinanceIncomingServiceV1` Request](finance-incomingservice.md#getfinanceincomingservicev1-request)
+- [`PostFinanceIncomingServiceV1` Request](finance-incomingservice.md#postfinanceincomingservicev1-request)
+- [`UnpostFinanceIncomingServiceV1` Request](finance-incomingservice.md#unpostfinanceincomingservicev1-request)
+- [`CancelFinanceOutgoingServiceV1` Request](finance-outgoingservice.md#cancelfinanceoutgoingservicev1-request)
+- [`GetFinanceOutgoingServiceV1` Request](finance-outgoingservice.md#getfinanceoutgoingservicev1-request)
+- [`PostFinanceOutgoingServiceV1` Request](finance-outgoingservice.md#postfinanceoutgoingservicev1-request)
+- [`UnpostFinanceOutgoingServiceV1` Request](finance-outgoingservice.md#unpostfinanceoutgoingservicev1-request)
+- [`CancelInventoryDisassembleDocumentV1` Request](inventory-disassembledocument.md#cancelinventorydisassembledocumentv1-request)
+- [`GetInventoryDisassembleDocumentV1` Request](inventory-disassembledocument.md#getinventorydisassembledocumentv1-request)
+- [`PostInventoryDisassembleDocumentV1` Request](inventory-disassembledocument.md#postinventorydisassembledocumentv1-request)
+- [`UnpostInventoryDisassembleDocumentV1` Request](inventory-disassembledocument.md#unpostinventorydisassembledocumentv1-request)
+- [`CancelInventoryIncomingInventoryV1` Request](inventory-incominginventory.md#cancelinventoryincominginventoryv1-request)
+- [`GetInventoryIncomingInventoryV1` Request](inventory-incominginventory.md#getinventoryincominginventoryv1-request)
+- [`PostInventoryIncomingInventoryV1` Request](inventory-incominginventory.md#postinventoryincominginventoryv1-request)
+- [`UnpostInventoryIncomingInventoryV1` Request](inventory-incominginventory.md#unpostinventoryincominginventoryv1-request)
+- [`CancelInventoryIncomingInvoiceV1` Request](inventory-incominginvoices.md#cancelinventoryincominginvoicev1-request)
+- [`GetInventoryIncomingInvoiceV1` Request](inventory-incominginvoices.md#getinventoryincominginvoicev1-request)
+- [`PostInventoryIncomingInvoiceV1` Request](inventory-incominginvoices.md#postinventoryincominginvoicev1-request)
+- [`UnpostInventoryIncomingInvoiceV1` Request](inventory-incominginvoices.md#unpostinventoryincominginvoicev1-request)
+- [`CancelInventoryIncomingReturnedInvoiceV1` Request](inventory-incomingreturnedinvoice.md#cancelinventoryincomingreturnedinvoicev1-request)
+- [`GetInventoryIncomingReturnedInvoiceV1` Request](inventory-incomingreturnedinvoice.md#getinventoryincomingreturnedinvoicev1-request)
+- [`PostInventoryIncomingReturnedInvoiceV1` Request](inventory-incomingreturnedinvoice.md#postinventoryincomingreturnedinvoicev1-request)
+- [`UnpostInventoryIncomingReturnedInvoiceV1` Request](inventory-incomingreturnedinvoice.md#unpostinventoryincomingreturnedinvoicev1-request)
+- [`CancelInventoryInternalTransferV1` Request](inventory-internaltransfer.md#cancelinventoryinternaltransferv1-request)
+- [`GetInventoryInternalTransferV1` Request](inventory-internaltransfer.md#getinventoryinternaltransferv1-request)
+- [`PostInventoryInternalTransferV1` Request](inventory-internaltransfer.md#postinventoryinternaltransferv1-request)
+- [`UnpostInventoryInternalTransferV1` Request](inventory-internaltransfer.md#unpostinventoryinternaltransferv1-request)
+- [`CancelInventoryOutgoingInvoiceV1` Request](inventory-outgoinginvoices.md#cancelinventoryoutgoinginvoicev1-request)
+- [`GetInventoryOutgoingInvoiceV1` Request](inventory-outgoinginvoices.md#getinventoryoutgoinginvoicev1-request)
+- [`PostInventoryOutgoingInvoiceV1` Request](inventory-outgoinginvoices.md#postinventoryoutgoinginvoicev1-request)
+- [`UnpostInventoryOutgoingInvoiceV1` Request](inventory-outgoinginvoices.md#unpostinventoryoutgoinginvoicev1-request)
+- [`CancelInventoryProductionDocumentV1` Request](inventory-productiondocument.md#cancelinventoryproductiondocumentv1-request)
+- [`GetInventoryProductionDocumentV1` Request](inventory-productiondocument.md#getinventoryproductiondocumentv1-request)
+- [`PostInventoryProductionDocumentV1` Request](inventory-productiondocument.md#postinventoryproductiondocumentv1-request)
+- [`UnpostInventoryProductionDocumentV1` Request](inventory-productiondocument.md#unpostinventoryproductiondocumentv1-request)
+- [`CancelInventoryReturnedInvoiceV1` Request](inventory-returnedinvoice.md#cancelinventoryreturnedinvoicev1-request)
+- [`GetInventoryReturnedInvoiceV1` Request](inventory-returnedinvoice.md#getinventoryreturnedinvoicev1-request)
+- [`PostInventoryReturnedInvoiceV1` Request](inventory-returnedinvoice.md#postinventoryreturnedinvoicev1-request)
+- [`UnpostInventoryReturnedInvoiceV1` Request](inventory-returnedinvoice.md#unpostinventoryreturnedinvoicev1-request)
+- [`CancelInventorySalesDocumentV1` Request](inventory-salesdocument.md#cancelinventorysalesdocumentv1-request)
+- [`GetInventorySalesDocumentV1` Request](inventory-salesdocument.md#getinventorysalesdocumentv1-request)
+- [`PostInventorySalesDocumentV1` Request](inventory-salesdocument.md#postinventorysalesdocumentv1-request)
+- [`UnpostInventorySalesDocumentV1` Request](inventory-salesdocument.md#unpostinventorysalesdocumentv1-request)
+- [`CancelInventoryTransformationDocumentV1` Request](inventory-transformationdocument.md#cancelinventorytransformationdocumentv1-request)
+- [`GetInventoryTransformationDocumentV1` Request](inventory-transformationdocument.md#getinventorytransformationdocumentv1-request)
+- [`PostInventoryTransformationDocumentV1` Request](inventory-transformationdocument.md#postinventorytransformationdocumentv1-request)
+- [`UnpostInventoryTransformationDocumentV1` Request](inventory-transformationdocument.md#unpostinventorytransformationdocumentv1-request)
+- [`CancelInventoryWriteoffDocumentV1` Request](inventory-writeoffdocument.md#cancelinventorywriteoffdocumentv1-request)
+- [`GetInventoryWriteoffDocumentV1` Request](inventory-writeoffdocument.md#getinventorywriteoffdocumentv1-request)
+- [`PostInventoryWriteoffDocumentV1` Request](inventory-writeoffdocument.md#postinventorywriteoffdocumentv1-request)
+- [`UnpostInventoryWriteoffDocumentV1` Request](inventory-writeoffdocument.md#unpostinventorywriteoffdocumentv1-request)
+- [`DeleteInventoryDisassembleDocumentV2` Request](inventory-disassembledocument.md#deleteinventorydisassembledocumentv2-request)
+- [`GetInventoryDisassembleDocumentV2` Request](inventory-disassembledocument.md#getinventorydisassembledocumentv2-request)
+- [`RestoreInventoryDisassembleDocumentV2` Request](inventory-disassembledocument.md#restoreinventorydisassembledocumentv2-request)
+- [`DeleteInventoryIncomingInventoryV2` Request](inventory-incominginventory.md#deleteinventoryincominginventoryv2-request)
+- [`GetInventoryIncomingInventoryV2` Request](inventory-incominginventory.md#getinventoryincominginventoryv2-request)
+- [`PostInventoryIncomingInventoryV2` Request](inventory-incominginventory.md#postinventoryincominginventoryv2-request)
+- [`RestoreInventoryIncomingInventoryV2` Request](inventory-incominginventory.md#restoreinventoryincominginventoryv2-request)
+- [`UnpostInventoryIncomingInventoryV2` Request](inventory-incominginventory.md#unpostinventoryincominginventoryv2-request)
+- [`DeleteInventoryIncomingInvoiceV2` Request](inventory-incominginvoices.md#deleteinventoryincominginvoicev2-request)
+- [`GetInventoryIncomingInvoiceV2` Request](inventory-incominginvoices.md#getinventoryincominginvoicev2-request)
+- [`PostInventoryIncomingInvoiceV2` Request](inventory-incominginvoices.md#postinventoryincominginvoicev2-request)
+- [`RestoreInventoryIncomingInvoiceV2` Request](inventory-incominginvoices.md#restoreinventoryincominginvoicev2-request)
+- [`UnpostInventoryIncomingInvoiceV2` Request](inventory-incominginvoices.md#unpostinventoryincominginvoicev2-request)
+- [`DeleteInventoryIncomingReturnedInvoiceV2` Request](inventory-incomingreturnedinvoice.md#deleteinventoryincomingreturnedinvoicev2-request)
+- [`GetInventoryIncomingReturnedInvoiceV2` Request](inventory-incomingreturnedinvoice.md#getinventoryincomingreturnedinvoicev2-request)
+- [`PostInventoryIncomingReturnedInvoiceV2` Request](inventory-incomingreturnedinvoice.md#postinventoryincomingreturnedinvoicev2-request)
+- [`RestoreInventoryIncomingReturnedInvoiceV2` Request](inventory-incomingreturnedinvoice.md#restoreinventoryincomingreturnedinvoicev2-request)
+- [`UnpostInventoryIncomingReturnedInvoiceV2` Request](inventory-incomingreturnedinvoice.md#unpostinventoryincomingreturnedinvoicev2-request)
+- [`DeleteInventoryInternalTransferV2` Request](inventory-internaltransfer.md#deleteinventoryinternaltransferv2-request)
+- [`GetInventoryInternalTransferV2` Request](inventory-internaltransfer.md#getinventoryinternaltransferv2-request)
+- [`RestoreInventoryInternalTransferV2` Request](inventory-internaltransfer.md#restoreinventoryinternaltransferv2-request)
+- [`DeleteInventoryOutgoingInvoiceV2` Request](inventory-outgoinginvoices.md#deleteinventoryoutgoinginvoicev2-request)
+- [`GetInventoryOutgoingInvoiceV2` Request](inventory-outgoinginvoices.md#getinventoryoutgoinginvoicev2-request)
+- [`PostInventoryOutgoingInvoiceV2` Request](inventory-outgoinginvoices.md#postinventoryoutgoinginvoicev2-request)
+- [`RestoreInventoryOutgoingInvoiceV2` Request](inventory-outgoinginvoices.md#restoreinventoryoutgoinginvoicev2-request)
+- [`UnpostInventoryOutgoingInvoiceV2` Request](inventory-outgoinginvoices.md#unpostinventoryoutgoinginvoicev2-request)
+- [`DeleteInventoryProductionDocumentV2` Request](inventory-productiondocument.md#deleteinventoryproductiondocumentv2-request)
+- [`GetInventoryProductionDocumentV2` Request](inventory-productiondocument.md#getinventoryproductiondocumentv2-request)
+- [`RestoreInventoryProductionDocumentV2` Request](inventory-productiondocument.md#restoreinventoryproductiondocumentv2-request)
+- [`DeleteInventoryReturnedInvoiceV2` Request](inventory-returnedinvoice.md#deleteinventoryreturnedinvoicev2-request)
+- [`GetInventoryReturnedInvoiceV2` Request](inventory-returnedinvoice.md#getinventoryreturnedinvoicev2-request)
+- [`PostInventoryReturnedInvoiceV2` Request](inventory-returnedinvoice.md#postinventoryreturnedinvoicev2-request)
+- [`RestoreInventoryReturnedInvoiceV2` Request](inventory-returnedinvoice.md#restoreinventoryreturnedinvoicev2-request)
+- [`UnpostInventoryReturnedInvoiceV2` Request](inventory-returnedinvoice.md#unpostinventoryreturnedinvoicev2-request)
+- [`DeleteInventorySalesDocumentV2` Request](inventory-salesdocument.md#deleteinventorysalesdocumentv2-request)
+- [`GetInventorySalesDocumentV2` Request](inventory-salesdocument.md#getinventorysalesdocumentv2-request)
+- [`PostInventorySalesDocumentV2` Request](inventory-salesdocument.md#postinventorysalesdocumentv2-request)
+- [`RestoreInventorySalesDocumentV2` Request](inventory-salesdocument.md#restoreinventorysalesdocumentv2-request)
+- [`UnpostInventorySalesDocumentV2` Request](inventory-salesdocument.md#unpostinventorysalesdocumentv2-request)
+- [`DeleteInventoryTransformationDocumentV2` Request](inventory-transformationdocument.md#deleteinventorytransformationdocumentv2-request)
+- [`GetInventoryTransformationDocumentV2` Request](inventory-transformationdocument.md#getinventorytransformationdocumentv2-request)
+- [`PostInventoryTransformationDocumentV2` Request](inventory-transformationdocument.md#postinventorytransformationdocumentv2-request)
+- [`RestoreInventoryTransformationDocumentV2` Request](inventory-transformationdocument.md#restoreinventorytransformationdocumentv2-request)
+- [`UnpostInventoryTransformationDocumentV2` Request](inventory-transformationdocument.md#unpostinventorytransformationdocumentv2-request)
+- [`DeleteInventoryWriteoffDocumentV2` Request](inventory-writeoffdocument.md#deleteinventorywriteoffdocumentv2-request)
+- [`GetInventoryWriteoffDocumentV2` Request](inventory-writeoffdocument.md#getinventorywriteoffdocumentv2-request)
+- [`RestoreInventoryWriteoffDocumentV2` Request](inventory-writeoffdocument.md#restoreinventorywriteoffdocumentv2-request)
+
 ## getcostpricesrequest
 
 OpenAPI `GetCostPricesRequest`. Go [`GetCostPricesRequest`](../../api.gen.go#L5484).
@@ -23,6 +125,10 @@ OpenAPI `GetCostPricesRequest`. Go [`GetCostPricesRequest`](../../api.gen.go#L54
 | `dateIncoming` | Данные — дата / `incoming`. | `string` | обязательное | — |
 | `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`PriceItem`](models-price.md#priceitem) | обязательное | — |
 | `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | обязательное | — |
+
+Используется в операциях
+
+- [`CalculateInventoryCostingsV1` Request](inventory-costprices.md#calculateinventorycostingsv1-request)
 
 ## getcostpricesrequestv2
 
@@ -34,6 +140,10 @@ OpenAPI `GetCostPricesRequestV2`. Go [`GetCostPricesRequestV2`](../../api.gen.go
 | `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`PriceItemV2`](models-price.md#priceitemv2) | обязательное | — |
 | `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | обязательное | — |
 
+Используется в операциях
+
+- [`CalculateInventoryCostingsV2` Request](inventory-costprices.md#calculateinventorycostingsv2-request)
+
 ## getcostpricesresponse
 
 OpenAPI `GetCostPricesResponse`. Go [`GetCostPricesResponse`](../../api.gen.go#L5508).
@@ -42,6 +152,10 @@ OpenAPI `GetCostPricesResponse`. Go [`GetCostPricesResponse`](../../api.gen.go#L
 | --- | --- | --- | --- | --- |
 | `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`CostPriceItem`](models-cost.md#costpriceitem) | необязательное | — |
 | `problemItems` | Подробности приведены в описании схемы OpenAPI. | массив [`PriceItem`](models-price.md#priceitem) | необязательное | — |
+
+Используется в операциях
+
+- [`CalculateInventoryCostingsV1` HTTP 200](inventory-costprices.md#calculateinventorycostingsv1-http-200)
 
 ## getcostpricesresponsev2
 
@@ -52,6 +166,10 @@ OpenAPI `GetCostPricesResponseV2`. Go [`GetCostPricesResponseV2`](../../api.gen.
 | `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`CostPriceItemV2`](models-cost.md#costpriceitemv2) | необязательное | — |
 | `problemItems` | Подробности приведены в описании схемы OpenAPI. | массив [`PriceItemV2`](models-price.md#priceitemv2) | необязательное | — |
 
+Используется в операциях
+
+- [`CalculateInventoryCostingsV2` HTTP 200](inventory-costprices.md#calculateinventorycostingsv2-http-200)
+
 ## getcounteragentrequest
 
 OpenAPI `GetCounteragentRequest`. Go [`GetCounteragentRequest`](../../api.gen.go#L5526).
@@ -60,6 +178,10 @@ OpenAPI `GetCounteragentRequest`. Go [`GetCounteragentRequest`](../../api.gen.go
 | --- | --- | --- | --- | --- |
 | `counteragentId` | Идентификатор — контрагент. См. [ListInventoryCounteragentsV1](inventory-counteragents.md#listinventorycounteragentsv1). | `string` (`uuid`) | обязательное | — |
 | `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | обязательное | — |
+
+Используется в операциях
+
+- [`GetInventoryCounteragentsV1` Request](inventory-counteragents.md#getinventorycounteragentsv1-request)
 
 ## getcounteragentsrequest
 
@@ -73,6 +195,10 @@ OpenAPI `GetCounteragentsRequest`. Go [`GetCounteragentsRequest`](../../api.gen.
 | `revision` | Версия записи для выгрузки изменений и синхронизации. | `integer` | необязательное | — |
 | `type` | Вид записи или операции. Его значение выбирает допустимую модель либо вариант обработки. | массив `string` | необязательное | — |
 
+Используется в операциях
+
+- [`ListInventoryCounteragentsV1` Request](inventory-counteragents.md#listinventorycounteragentsv1-request)
+
 ## getcounteragentsresponse
 
 OpenAPI `GetCounteragentsResponse`. Go [`GetCounteragentsResponse`](../../api.gen.go#L5553).
@@ -81,6 +207,10 @@ OpenAPI `GetCounteragentsResponse`. Go [`GetCounteragentsResponse`](../../api.ge
 | --- | --- | --- | --- | --- |
 | `counteragents` | Подробности приведены в описании схемы OpenAPI. | массив [`Counteragent`](models-counteragent.md#counteragent) | необязательное | — |
 | `totalCount` | Общее число записей, удовлетворяющих запросу, до разбиения на страницы. | `integer` | необязательное | — |
+
+Используется в операциях
+
+- [`ListInventoryCounteragentsV1` HTTP 200](inventory-counteragents.md#listinventorycounteragentsv1-http-200)
 
 ## getincomeplanrequest
 
@@ -92,6 +222,10 @@ OpenAPI `GetIncomePlanRequest`. Go [`GetIncomePlanRequest`](../../api.gen.go#L55
 | `dateTo` | Конечная граница периода. | `string` (`date`) | обязательное | — |
 | `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | обязательное | — |
 
+Используется в операциях
+
+- [`ListReportingIncomePlansV1` Request](reporting-incomeplan.md#listreportingincomeplansv1-request)
+
 ## getincomeplanresponse
 
 OpenAPI `GetIncomePlanResponse`. Go [`GetIncomePlanResponse`](../../api.gen.go#L5574).
@@ -100,6 +234,10 @@ OpenAPI `GetIncomePlanResponse`. Go [`GetIncomePlanResponse`](../../api.gen.go#L
 | --- | --- | --- | --- | --- |
 | `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`IncomePlanItem`](models-income.md#incomeplanitem) | необязательное | — |
 
+Используется в операциях
+
+- [`ListReportingIncomePlansV1` HTTP 200](reporting-incomeplan.md#listreportingincomeplansv1-http-200)
+
 ## getolapcolumnsrequest
 
 OpenAPI `GetOlapColumnsRequest`. Go [`GetOlapColumnsRequest`](../../api.gen.go#L5580).
@@ -107,6 +245,10 @@ OpenAPI `GetOlapColumnsRequest`. Go [`GetOlapColumnsRequest`](../../api.gen.go#L
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
 | `reportType` | Вид — отчёт. | `string` | обязательное | — |
+
+Используется в операциях
+
+- [`GetReportingOLAPColumnsV1` Request](reporting-olap.md#getreportingolapcolumnsv1-request)
 
 ## getolapreportrequest
 
@@ -121,6 +263,10 @@ OpenAPI `GetOlapReportRequest`. Go [`GetOlapReportRequest`](../../api.gen.go#L55
 | `groupByRowFields` | Список — группа / `by` / `row` / `fields`. | массив `string` | необязательное | — |
 | `reportType` | Вид — отчёт. | `string` | обязательное | — |
 
+Используется в операциях
+
+- [`GetReportingOLAPV1` Request](reporting-olap.md#getreportingolapv1-request)
+
 ## getolapreportresponse
 
 OpenAPI `GetOlapReportResponse`. Go [`GetOlapReportResponse`](../../api.gen.go#L5607).
@@ -129,6 +275,11 @@ OpenAPI `GetOlapReportResponse`. Go [`GetOlapReportResponse`](../../api.gen.go#L
 | --- | --- | --- | --- | --- |
 | `data` | Список — данные. | массив `object` | необязательное | — |
 | `summary` | Подробности приведены в описании схемы OpenAPI. | массив произвольный JSON | необязательное | — |
+
+Используется в операциях
+
+- [`GetReportingOLAPV1` HTTP 200](reporting-olap.md#getreportingolapv1-http-200)
+- [`GetReportingOLAPPresetsV1` HTTP 200](reporting-olap.md#getreportingolappresetsv1-http-200)
 
 ## getpositionrequest
 
@@ -139,6 +290,10 @@ OpenAPI `GetPositionRequest`. Go [`GetPositionRequest`](../../api.gen.go#L5616).
 | `id` | Идентификатор этой записи в iikoCloud. | `string` | необязательное | — |
 | `revisionFrom` | Данные — ревизия / начальная граница или источник. | `integer` | необязательное | — |
 
+Используется в операциях
+
+- [`GetEmployeesPositionsV1` Request](employees-positions.md#getemployeespositionsv1-request)
+
 ## getpricelistrequest
 
 OpenAPI `GetPriceListRequest`. Go [`GetPriceListRequest`](../../api.gen.go#L5625).
@@ -146,6 +301,10 @@ OpenAPI `GetPriceListRequest`. Go [`GetPriceListRequest`](../../api.gen.go#L5625
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
 | `counteragentId` | Идентификатор — контрагент. | `string` | обязательное | — |
+
+Используется в операциях
+
+- [`ListInventoryCounteragentsPricelistsV1` Request](inventory-counteragents.md#listinventorycounteragentspricelistsv1-request)
 
 ## getpricelistresponse
 
@@ -155,6 +314,10 @@ OpenAPI `GetPriceListResponse`. Go [`GetPriceListResponse`](../../api.gen.go#L56
 | --- | --- | --- | --- | --- |
 | `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`PriceListItem`](models-price.md#pricelistitem) | необязательное | — |
 
+Используется в операциях
+
+- [`ListInventoryCounteragentsPricelistsV1` HTTP 200](inventory-counteragents.md#listinventorycounteragentspricelistsv1-http-200)
+
 ## getrequest
 
 OpenAPI `GetRequest`. Go [`GetRequest`](../../api.gen.go#L5637).
@@ -163,6 +326,11 @@ OpenAPI `GetRequest`. Go [`GetRequest`](../../api.gen.go#L5637).
 | --- | --- | --- | --- | --- |
 | `id` | Идентификатор этой записи в iikoCloud. | `string` (`uuid`) | необязательное | — |
 
+Используется в операциях
+
+- [`GetNomenclatureAssemblyChartV1` Request](nomenclature-assemblychart.md#getnomenclatureassemblychartv1-request)
+- [`GetNomenclatureAssemblyChartV2` Request](nomenclature-assemblychart.md#getnomenclatureassemblychartv2-request)
+
 ## getrequestv3
 
 OpenAPI `GetRequestV3`. Go [`GetRequestV3`](../../api.gen.go#L5643).
@@ -170,3 +338,7 @@ OpenAPI `GetRequestV3`. Go [`GetRequestV3`](../../api.gen.go#L5643).
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
 | `id` | Идентификатор этой записи в iikoCloud. | `string` (`uuid`) | необязательное | — |
+
+Используется в операциях
+
+- [`GetNomenclatureAssemblyChartV3` Request](nomenclature-assemblychart.md#getnomenclatureassemblychartv3-request)

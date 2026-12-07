@@ -25,6 +25,10 @@ OpenAPI `ProductScaleListResponse`. Go [`ProductScaleListResponse`](../../api.ge
 | `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
 | `totalCount` | Общее число записей, удовлетворяющих запросу, до разбиения на страницы. | `integer` | необязательное | — |
 
+Используется в операциях
+
+- [`ListNomenclatureProductScalesV1` HTTP 200](nomenclature-nomenclatureproductscale.md#listnomenclatureproductscalesv1-http-200)
+
 ## productscaleresponse
 
 OpenAPI `ProductScaleResponse`. Go [`ProductScaleResponse`](../../api.gen.go#L11292).
@@ -35,6 +39,13 @@ OpenAPI `ProductScaleResponse`. Go [`ProductScaleResponse`](../../api.gen.go#L11
 | `isDeleted` | Указывает, помечена ли запись как удалённая. | `boolean` | необязательное | — |
 | `name` | Отображаемое наименование записи. | `string` | необязательное | — |
 | `productSizes` | Список — товар / `sizes`. | массив [`ProductSizeResponse`](models-product.md#productsizeresponse) | необязательное | — |
+
+Используется в операциях
+
+- [`CreateNomenclatureProductScaleV1` HTTP 200](nomenclature-nomenclatureproductscale.md#createnomenclatureproductscalev1-http-200)
+- [`DeleteNomenclatureProductScaleV1` HTTP 200](nomenclature-nomenclatureproductscale.md#deletenomenclatureproductscalev1-http-200)
+- [`GetNomenclatureProductScaleV1` HTTP 200](nomenclature-nomenclatureproductscale.md#getnomenclatureproductscalev1-http-200)
+- [`UpdateNomenclatureProductScaleV1` HTTP 200](nomenclature-nomenclatureproductscale.md#updatenomenclatureproductscalev1-http-200)
 
 ## productsize
 
@@ -66,6 +77,10 @@ OpenAPI `ProductSizeCreateRequest`. Go [`ProductSizeCreateRequest`](../../api.ge
 | `name` | Отображаемое наименование записи. | `string` | необязательное | — |
 | `productSizes` | Список — товар / `sizes`. | массив [`ProductSizeCreateFields`](models-product.md#productsizecreatefields) | необязательное | — |
 
+Используется в операциях
+
+- [`CreateNomenclatureProductScaleV1` Request](nomenclature-nomenclatureproductscale.md#createnomenclatureproductscalev1-request)
+
 ## productsizedeleterequest
 
 OpenAPI `ProductSizeDeleteRequest`. Go [`ProductSizeDeleteRequest`](../../api.gen.go#L11343).
@@ -74,6 +89,10 @@ OpenAPI `ProductSizeDeleteRequest`. Go [`ProductSizeDeleteRequest`](../../api.ge
 | --- | --- | --- | --- | --- |
 | `id` | Идентификатор этой записи в iikoCloud. | `string` (`uuid`) | необязательное | — |
 
+Используется в операциях
+
+- [`DeleteNomenclatureProductScaleV1` Request](nomenclature-nomenclatureproductscale.md#deletenomenclatureproductscalev1-request)
+
 ## productsizegetrequest
 
 OpenAPI `ProductSizeGetRequest`. Go [`ProductSizeGetRequest`](../../api.gen.go#L11349).
@@ -81,6 +100,10 @@ OpenAPI `ProductSizeGetRequest`. Go [`ProductSizeGetRequest`](../../api.gen.go#L
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
 | `id` | Идентификатор этой записи в iikoCloud. | `string` (`uuid`) | необязательное | — |
+
+Используется в операциях
+
+- [`GetNomenclatureProductScaleV1` Request](nomenclature-nomenclatureproductscale.md#getnomenclatureproductscalev1-request)
 
 ## productsizelistrequest
 
@@ -92,6 +115,11 @@ OpenAPI `ProductSizeListRequest`. Go [`ProductSizeListRequest`](../../api.gen.go
 | `limit` | Верхняя граница числа элементов в одной странице выдачи. Допустимые значения от 1 до 1000. | `integer` | необязательное | — |
 | `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
 
+Используется в операциях
+
+- [`ListNomenclatureProductScalesV1` Request](nomenclature-nomenclatureproductscale.md#listnomenclatureproductscalesv1-request)
+- [`ListNomenclatureProductSizesV1` Request](nomenclature-directories.md#listnomenclatureproductsizesv1-request)
+
 ## productsizelistresponse
 
 OpenAPI `ProductSizeListResponse`. Go [`ProductSizeListResponse`](../../api.gen.go#L11367).
@@ -102,6 +130,10 @@ OpenAPI `ProductSizeListResponse`. Go [`ProductSizeListResponse`](../../api.gen.
 | `limit` | Верхняя граница числа элементов в одной странице выдачи. Допустимые значения от 1 до 1000. | `integer` | необязательное | — |
 | `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
 | `totalCount` | Общее число записей, удовлетворяющих запросу, до разбиения на страницы. | `integer` | необязательное | — |
+
+Используется в операциях
+
+- [`ListNomenclatureProductSizesV1` HTTP 200](nomenclature-directories.md#listnomenclatureproductsizesv1-http-200)
 
 ## productsizeresponse
 
@@ -138,6 +170,10 @@ OpenAPI `ProductSizeUpdateRequest`. Go [`ProductSizeUpdateRequest`](../../api.ge
 | `name` | Отображаемое наименование записи. | `string` | необязательное | — |
 | `productSizes` | Список — товар / `sizes`. | массив [`ProductSizeUpdateFields`](models-product.md#productsizeupdatefields) | необязательное | — |
 
+Используется в операциях
+
+- [`UpdateNomenclatureProductScaleV1` Request](nomenclature-nomenclatureproductscale.md#updatenomenclatureproductscalev1-request)
+
 ## producttag
 
 OpenAPI `ProductTag`. Go [`ProductTag`](../../api.gen.go#L11433).
@@ -158,6 +194,10 @@ OpenAPI `ProductTagListRequest`. Go [`ProductTagListRequest`](../../api.gen.go#L
 | `limit` | Верхняя граница числа элементов в одной странице выдачи. Допустимые значения от 1 до 1000. | `integer` | необязательное | — |
 | `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
 
+Используется в операциях
+
+- [`ListNomenclatureProductTagsV1` Request](nomenclature-directories.md#listnomenclatureproducttagsv1-request)
+
 ## producttaglistresponse
 
 OpenAPI `ProductTagListResponse`. Go [`ProductTagListResponse`](../../api.gen.go#L11457).
@@ -168,3 +208,7 @@ OpenAPI `ProductTagListResponse`. Go [`ProductTagListResponse`](../../api.gen.go
 | `limit` | Верхняя граница числа элементов в одной странице выдачи. Допустимые значения от 1 до 1000. | `integer` | необязательное | — |
 | `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
 | `totalCount` | Общее число записей, удовлетворяющих запросу, до разбиения на страницы. | `integer` | необязательное | — |
+
+Используется в операциях
+
+- [`ListNomenclatureProductTagsV1` HTTP 200](nomenclature-directories.md#listnomenclatureproducttagsv1-http-200)

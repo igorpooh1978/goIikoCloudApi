@@ -59,6 +59,10 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Nomenclature.MenuRequest`. Go [`IikoT
 | `startRevision` | Ревизия, от которой запрашиваются изменения. | `integer` (`int64`) | необязательное, допускает `null` | — |
 | `version` | Версия структуры ответа внешнего меню. | `integer` (`int32`) | необязательное, допускает `null` | — |
 
+Используется в операциях
+
+- [`GetExternalMenuByIDV2` Request](menu.md#getexternalmenubyidv2-request)
+
 ## iikotransport-publicapi-contracts-nomenclature-menusdataresponse
 
 OpenAPI `iikoTransport.PublicApi.Contracts.Nomenclature.MenusDataResponse`. Go [`IikoTransportPublicApiContractsNomenclatureMenusDataResponse`](../../api.gen.go#L20232).
@@ -68,6 +72,10 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Nomenclature.MenusDataResponse`. Go [
 | `correlationId` | Идентификатор вызова для диагностики и обращения в поддержку. | `string` (`uuid`) | обязательное | — |
 | `externalMenus` | Список — внешняя система / `menus`. | массив [`IikoTransportPublicApiContractsNomenclatureExternalMenu`](models-nomenclature.md#iikotransport-publicapi-contracts-nomenclature-externalmenu) | необязательное, допускает `null` | — |
 | `priceCategories` | Список — цена / `categories`. | массив [`IikoTransportPublicApiContractsNomenclaturePriceCategory`](models-nomenclature.md#iikotransport-publicapi-contracts-nomenclature-pricecategory) | необязательное, допускает `null` | — |
+
+Используется в операциях
+
+- [`ListExternalMenusV2` HTTP 200](menu.md#listexternalmenusv2-http-200)
 
 ## iikotransport-publicapi-contracts-nomenclature-nomenclaturerequest
 
@@ -242,6 +250,10 @@ OpenAPI `NomenclatureCategoryCreateRequest`. Go [`NomenclatureCategoryCreateRequ
 | --- | --- | --- | --- | --- |
 | `name` | Отображаемое наименование записи. | `string` | необязательное | — |
 
+Используется в операциях
+
+- [`CreateNomenclatureCategoryV1` Request](nomenclature-nomenclaturecategory.md#createnomenclaturecategoryv1-request)
+
 ## nomenclaturecategorydeleterequest
 
 OpenAPI `NomenclatureCategoryDeleteRequest`. Go [`NomenclatureCategoryDeleteRequest`](../../api.gen.go#L8058).
@@ -249,6 +261,10 @@ OpenAPI `NomenclatureCategoryDeleteRequest`. Go [`NomenclatureCategoryDeleteRequ
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
 | `id` | Идентификатор этой записи в iikoCloud. | `string` (`uuid`) | необязательное | — |
+
+Используется в операциях
+
+- [`DeleteNomenclatureCategoryV1` Request](nomenclature-nomenclaturecategory.md#deletenomenclaturecategoryv1-request)
 
 ## nomenclaturecategorylistrequest
 
@@ -261,6 +277,10 @@ OpenAPI `NomenclatureCategoryListRequest`. Go [`NomenclatureCategoryListRequest`
 | `limit` | Верхняя граница числа элементов в одной странице выдачи. | `integer` | необязательное | — |
 | `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
 
+Используется в операциях
+
+- [`ListNomenclatureCategoriesV1` Request](nomenclature-nomenclaturecategory.md#listnomenclaturecategoriesv1-request)
+
 ## nomenclaturecategorylistresponse
 
 OpenAPI `NomenclatureCategoryListResponse`. Go [`NomenclatureCategoryListResponse`](../../api.gen.go#L8079).
@@ -271,6 +291,10 @@ OpenAPI `NomenclatureCategoryListResponse`. Go [`NomenclatureCategoryListRespons
 | `limit` | Верхняя граница числа элементов в одной странице выдачи. | `integer` | необязательное | — |
 | `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
 | `totalCount` | Общее число записей, удовлетворяющих запросу, до разбиения на страницы. | `integer` | необязательное | — |
+
+Используется в операциях
+
+- [`ListNomenclatureCategoriesV1` HTTP 200](nomenclature-nomenclaturecategory.md#listnomenclaturecategoriesv1-http-200)
 
 ## nomenclaturecategoryresponse
 
@@ -290,6 +314,10 @@ OpenAPI `NomenclatureCategoryRestoreRequest`. Go [`NomenclatureCategoryRestoreRe
 | --- | --- | --- | --- | --- |
 | `id` | Идентификатор этой записи в iikoCloud. | `string` (`uuid`) | необязательное | — |
 
+Используется в операциях
+
+- [`RestoreNomenclatureCategoryV1` Request](nomenclature-nomenclaturecategory.md#restorenomenclaturecategoryv1-request)
+
 ## nomenclaturecategoryupdaterequest
 
 OpenAPI `NomenclatureCategoryUpdateRequest`. Go [`NomenclatureCategoryUpdateRequest`](../../api.gen.go#L8112).
@@ -299,6 +327,10 @@ OpenAPI `NomenclatureCategoryUpdateRequest`. Go [`NomenclatureCategoryUpdateRequ
 | `id` | Идентификатор этой записи в iikoCloud. | `string` (`uuid`) | необязательное | — |
 | `name` | Отображаемое наименование записи. | `string` | необязательное | — |
 
+Используется в операциях
+
+- [`UpdateNomenclatureCategoryV1` Request](nomenclature-nomenclaturecategory.md#updatenomenclaturecategoryv1-request)
+
 ## nomenclaturecategorywriteresponse
 
 OpenAPI `NomenclatureCategoryWriteResponse`. Go [`NomenclatureCategoryWriteResponse`](../../api.gen.go#L8121).
@@ -306,6 +338,13 @@ OpenAPI `NomenclatureCategoryWriteResponse`. Go [`NomenclatureCategoryWriteRespo
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
 | `id` | Идентификатор этой записи в iikoCloud. | `string` (`uuid`) | необязательное | — |
+
+Используется в операциях
+
+- [`CreateNomenclatureCategoryV1` HTTP 201](nomenclature-nomenclaturecategory.md#createnomenclaturecategoryv1-http-201)
+- [`DeleteNomenclatureCategoryV1` HTTP 200](nomenclature-nomenclaturecategory.md#deletenomenclaturecategoryv1-http-200)
+- [`RestoreNomenclatureCategoryV1` HTTP 200](nomenclature-nomenclaturecategory.md#restorenomenclaturecategoryv1-http-200)
+- [`UpdateNomenclatureCategoryV1` HTTP 200](nomenclature-nomenclaturecategory.md#updatenomenclaturecategoryv1-http-200)
 
 ## nomenclaturegroupcreaterequest
 
@@ -338,6 +377,11 @@ OpenAPI `NomenclatureGroupCreateRequest`. Go [`NomenclatureGroupCreateRequest`](
 | `taxCategoryId` | Идентификатор — налог / категория. | `string` (`uuid`) | необязательное | — |
 | `visibilityFilter` | Данные — `visibility` / фильтр. | `allOf` ([`NomenclatureGroupOrganizationFilter`](models-nomenclature.md#nomenclaturegrouporganizationfilter)) | необязательное | — |
 
+Используется в операциях
+
+- [`CreateNomenclatureGroupV1` Request](nomenclature-nomenclaturegroup.md#createnomenclaturegroupv1-request)
+- [`CreateNomenclatureGroupV2` Request](nomenclature-nomenclaturegroup.md#createnomenclaturegroupv2-request)
+
 ## nomenclaturegroupcreateresponse
 
 OpenAPI `NomenclatureGroupCreateResponse`. Go [`NomenclatureGroupCreateResponse`](../../api.gen.go#L8202).
@@ -346,6 +390,11 @@ OpenAPI `NomenclatureGroupCreateResponse`. Go [`NomenclatureGroupCreateResponse`
 | --- | --- | --- | --- | --- |
 | `groupId` | Идентификатор — группа. | `string` (`uuid`) | необязательное | — |
 | `message` | Текст, которым iiko поясняет результат операции. | `string` | необязательное | — |
+
+Используется в операциях
+
+- [`CreateNomenclatureGroupV1` HTTP 201](nomenclature-nomenclaturegroup.md#createnomenclaturegroupv1-http-201)
+- [`CreateNomenclatureGroupV2` HTTP 201](nomenclature-nomenclaturegroup.md#createnomenclaturegroupv2-http-201)
 
 ## nomenclaturegroupcustomcategory
 
@@ -364,6 +413,11 @@ OpenAPI `NomenclatureGroupDeleteRequest`. Go [`NomenclatureGroupDeleteRequest`](
 | --- | --- | --- | --- | --- |
 | `groupIds` | Список идентификаторов — группа. | массив `string` (`uuid`) | обязательное | — |
 
+Используется в операциях
+
+- [`DeleteNomenclatureGroupV1` Request](nomenclature-nomenclaturegroup.md#deletenomenclaturegroupv1-request)
+- [`DeleteNomenclatureGroupV2` Request](nomenclature-nomenclaturegroup.md#deletenomenclaturegroupv2-request)
+
 ## nomenclaturegroupdeleteresponse
 
 OpenAPI `NomenclatureGroupDeleteResponse`. Go [`NomenclatureGroupDeleteResponse`](../../api.gen.go#L8226).
@@ -371,6 +425,11 @@ OpenAPI `NomenclatureGroupDeleteResponse`. Go [`NomenclatureGroupDeleteResponse`
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
 | `message` | Текст, которым iiko поясняет результат операции. | `string` | необязательное | — |
+
+Используется в операциях
+
+- [`DeleteNomenclatureGroupV1` HTTP 200](nomenclature-nomenclaturegroup.md#deletenomenclaturegroupv1-http-200)
+- [`DeleteNomenclatureGroupV2` HTTP 200](nomenclature-nomenclaturegroup.md#deletenomenclaturegroupv2-http-200)
 
 ## nomenclaturegroupdepartmentfilter
 
@@ -391,6 +450,11 @@ OpenAPI `NomenclatureGroupListRequest`. Go [`NomenclatureGroupListRequest`](../.
 | `limit` | Верхняя граница числа элементов в одной странице выдачи. Допустимые значения от 1 до 1000. | `integer` | обязательное | — |
 | `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | обязательное | — |
 
+Используется в операциях
+
+- [`ListNomenclatureGroupsV1` Request](nomenclature-nomenclaturegroup.md#listnomenclaturegroupsv1-request)
+- [`ListNomenclatureGroupsV2` Request](nomenclature-nomenclaturegroup.md#listnomenclaturegroupsv2-request)
+
 ## nomenclaturegrouplistresponse
 
 OpenAPI `NomenclatureGroupListResponse`. Go [`NomenclatureGroupListResponse`](../../api.gen.go#L8253).
@@ -398,6 +462,11 @@ OpenAPI `NomenclatureGroupListResponse`. Go [`NomenclatureGroupListResponse`](..
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
 | `groups` | Группы, входящие в результат или конфигурацию. | массив [`NomenclatureGroupResponse`](models-nomenclature.md#nomenclaturegroupresponse) | необязательное | — |
+
+Используется в операциях
+
+- [`ListNomenclatureGroupsV1` HTTP 200](nomenclature-nomenclaturegroup.md#listnomenclaturegroupsv1-http-200)
+- [`ListNomenclatureGroupsV2` HTTP 200](nomenclature-nomenclaturegroup.md#listnomenclaturegroupsv2-http-200)
 
 ## nomenclaturegroupmarkupsetting
 
@@ -489,6 +558,11 @@ OpenAPI `NomenclatureGroupUndeleteRequest`. Go [`NomenclatureGroupUndeleteReques
 | `groupIds` | Список идентификаторов — группа. | массив `string` (`uuid`) | обязательное | — |
 | `recursively` | Подробности приведены в описании схемы OpenAPI. | `boolean` | необязательное | — |
 
+Используется в операциях
+
+- [`RestoreNomenclatureGroupV1` Request](nomenclature-nomenclaturegroup.md#restorenomenclaturegroupv1-request)
+- [`RestoreNomenclatureGroupV2` Request](nomenclature-nomenclaturegroup.md#restorenomenclaturegroupv2-request)
+
 ## nomenclaturegroupundeleteresponse
 
 OpenAPI `NomenclatureGroupUndeleteResponse`. Go [`NomenclatureGroupUndeleteResponse`](../../api.gen.go#L8421).
@@ -496,6 +570,11 @@ OpenAPI `NomenclatureGroupUndeleteResponse`. Go [`NomenclatureGroupUndeleteRespo
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
 | `message` | Текст, которым iiko поясняет результат операции. | `string` | необязательное | — |
+
+Используется в операциях
+
+- [`RestoreNomenclatureGroupV1` HTTP 200](nomenclature-nomenclaturegroup.md#restorenomenclaturegroupv1-http-200)
+- [`RestoreNomenclatureGroupV2` HTTP 200](nomenclature-nomenclaturegroup.md#restorenomenclaturegroupv2-http-200)
 
 ## nomenclaturegroupupdaterequest
 
@@ -527,6 +606,11 @@ OpenAPI `NomenclatureGroupUpdateRequest`. Go [`NomenclatureGroupUpdateRequest`](
 | `taxCategoryId` | Идентификатор — налог / категория. | `string` (`uuid`) | необязательное | — |
 | `visibilityFilter` | Данные — `visibility` / фильтр. | `allOf` ([`NomenclatureGroupOrganizationFilter`](models-nomenclature.md#nomenclaturegrouporganizationfilter)) | необязательное | — |
 
+Используется в операциях
+
+- [`UpdateNomenclatureGroupV1` Request](nomenclature-nomenclaturegroup.md#updatenomenclaturegroupv1-request)
+- [`UpdateNomenclatureGroupV2` Request](nomenclature-nomenclaturegroup.md#updatenomenclaturegroupv2-request)
+
 ## nomenclaturegroupupdateresponse
 
 OpenAPI `NomenclatureGroupUpdateResponse`. Go [`NomenclatureGroupUpdateResponse`](../../api.gen.go#L8499).
@@ -535,6 +619,11 @@ OpenAPI `NomenclatureGroupUpdateResponse`. Go [`NomenclatureGroupUpdateResponse`
 | --- | --- | --- | --- | --- |
 | `groupId` | Идентификатор — группа. | `string` (`uuid`) | необязательное | — |
 | `message` | Текст, которым iiko поясняет результат операции. | `string` | необязательное | — |
+
+Используется в операциях
+
+- [`UpdateNomenclatureGroupV1` HTTP 200](nomenclature-nomenclaturegroup.md#updatenomenclaturegroupv1-http-200)
+- [`UpdateNomenclatureGroupV2` HTTP 200](nomenclature-nomenclaturegroup.md#updatenomenclaturegroupv2-http-200)
 
 ## nomenclatureproductbarcode
 
@@ -679,6 +768,11 @@ OpenAPI `NomenclatureProductCreateRequest`. Go [`NomenclatureProductCreateReques
 | `useRangeForInvoices` | Подробности приведены в описании схемы OpenAPI. | `boolean` | необязательное | — |
 | `uzFiscalCode` | Код — `uz` / фискальные данные. | `string` | необязательное | — |
 
+Используется в операциях
+
+- [`CreateNomenclatureProductV1` Request](nomenclature-nomenclatureproduct.md#createnomenclatureproductv1-request)
+- [`CreateNomenclatureProductV2` Request](nomenclature-nomenclatureproduct.md#createnomenclatureproductv2-request)
+
 ## nomenclatureproductcreateresponse
 
 OpenAPI `NomenclatureProductCreateResponse`. Go [`NomenclatureProductCreateResponse`](../../api.gen.go#L8865).
@@ -688,6 +782,11 @@ OpenAPI `NomenclatureProductCreateResponse`. Go [`NomenclatureProductCreateRespo
 | `message` | Сообщение iiko об успешном создании карточки. | `string` | необязательное | — |
 | `productArticle` | Артикул созданного товара. | `string` | необязательное | — |
 | `productId` | Идентификатор созданной карточки. Используйте его при чтении или обновлении товара. См. [ListNomenclatureProductsV2](nomenclature-nomenclatureproduct.md#listnomenclatureproductsv2). | `string` (`uuid`) | необязательное | — |
+
+Используется в операциях
+
+- [`CreateNomenclatureProductV1` HTTP 201](nomenclature-nomenclatureproduct.md#createnomenclatureproductv1-http-201)
+- [`CreateNomenclatureProductV2` HTTP 201](nomenclature-nomenclatureproduct.md#createnomenclatureproductv2-http-201)
 
 ## nomenclatureproductcustomcategory
 
@@ -714,6 +813,11 @@ OpenAPI `NomenclatureProductDeleteRequest`. Go [`NomenclatureProductDeleteReques
 | --- | --- | --- | --- | --- |
 | `productIds` | Список идентификаторов — товар. | массив `string` (`uuid`) | обязательное | — |
 
+Используется в операциях
+
+- [`DeleteNomenclatureProductV1` Request](nomenclature-nomenclatureproduct.md#deletenomenclatureproductv1-request)
+- [`DeleteNomenclatureProductV2` Request](nomenclature-nomenclatureproduct.md#deletenomenclatureproductv2-request)
+
 ## nomenclatureproductdeleteresponse
 
 OpenAPI `NomenclatureProductDeleteResponse`. Go [`NomenclatureProductDeleteResponse`](../../api.gen.go#L8898).
@@ -721,6 +825,11 @@ OpenAPI `NomenclatureProductDeleteResponse`. Go [`NomenclatureProductDeleteRespo
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
 | `message` | Текст, которым iiko поясняет результат операции. | `string` | необязательное | — |
+
+Используется в операциях
+
+- [`DeleteNomenclatureProductV1` HTTP 200](nomenclature-nomenclatureproduct.md#deletenomenclatureproductv1-http-200)
+- [`DeleteNomenclatureProductV2` HTTP 200](nomenclature-nomenclatureproduct.md#deletenomenclatureproductv2-http-200)
 
 ## nomenclatureproductimage
 
@@ -743,6 +852,11 @@ OpenAPI `NomenclatureProductListRequest`. Go [`NomenclatureProductListRequest`](
 | `limit` | Верхняя граница числа элементов в одной странице выдачи. Допустимые значения от 1 до 1000. | `integer` | необязательное | — |
 | `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
 
+Используется в операциях
+
+- [`ListNomenclatureProductsV1` Request](nomenclature-nomenclatureproduct.md#listnomenclatureproductsv1-request)
+- [`ListNomenclatureProductsV2` Request](nomenclature-nomenclatureproduct.md#listnomenclatureproductsv2-request)
+
 ## nomenclatureproductlistresponse
 
 OpenAPI `NomenclatureProductListResponse`. Go [`NomenclatureProductListResponse`](../../api.gen.go#L8931).
@@ -753,6 +867,11 @@ OpenAPI `NomenclatureProductListResponse`. Go [`NomenclatureProductListResponse`
 | `limit` | Верхняя граница числа элементов в одной странице выдачи. Допустимые значения от 1 до 1000. | `integer` | необязательное | — |
 | `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
 | `totalCount` | Общее число записей, удовлетворяющих запросу, до разбиения на страницы. | `integer` | необязательное | — |
+
+Используется в операциях
+
+- [`ListNomenclatureProductsV1` HTTP 200](nomenclature-nomenclatureproduct.md#listnomenclatureproductsv1-http-200)
+- [`ListNomenclatureProductsV2` HTTP 200](nomenclature-nomenclatureproduct.md#listnomenclatureproductsv2-http-200)
 
 ## nomenclatureproductmarkupsetting
 
@@ -980,6 +1099,11 @@ OpenAPI `NomenclatureProductUndeleteRequest`. Go [`NomenclatureProductUndeleteRe
 | --- | --- | --- | --- | --- |
 | `productIds` | Список идентификаторов — товар. | массив `string` (`uuid`) | обязательное | — |
 
+Используется в операциях
+
+- [`RestoreNomenclatureProductV1` Request](nomenclature-nomenclatureproduct.md#restorenomenclatureproductv1-request)
+- [`RestoreNomenclatureProductV2` Request](nomenclature-nomenclatureproduct.md#restorenomenclatureproductv2-request)
+
 ## nomenclatureproductundeleteresponse
 
 OpenAPI `NomenclatureProductUndeleteResponse`. Go [`NomenclatureProductUndeleteResponse`](../../api.gen.go#L9408).
@@ -987,6 +1111,11 @@ OpenAPI `NomenclatureProductUndeleteResponse`. Go [`NomenclatureProductUndeleteR
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
 | `message` | Текст, которым iiko поясняет результат операции. | `string` | необязательное | — |
+
+Используется в операциях
+
+- [`RestoreNomenclatureProductV1` HTTP 200](nomenclature-nomenclatureproduct.md#restorenomenclatureproductv1-http-200)
+- [`RestoreNomenclatureProductV2` HTTP 200](nomenclature-nomenclatureproduct.md#restorenomenclatureproductv2-http-200)
 
 ## nomenclatureproductupdatebarcodesrequest
 
@@ -997,6 +1126,11 @@ OpenAPI `NomenclatureProductUpdateBarcodesRequest`. Go [`NomenclatureProductUpda
 | `barcodes` | Штрихкоды, закреплённые за товаром. | массив [`NomenclatureProductBarcode`](models-nomenclature.md#nomenclatureproductbarcode) | обязательное | — |
 | `productId` | Идентификатор карточки товара в номенклатуре. См. [ListNomenclatureProductsV2](nomenclature-nomenclatureproduct.md#listnomenclatureproductsv2). | `string` (`uuid`) | обязательное | — |
 
+Используется в операциях
+
+- [`UpdateNomenclatureProductBarcodesV1` Request](nomenclature-nomenclatureproduct.md#updatenomenclatureproductbarcodesv1-request)
+- [`UpdateNomenclatureProductBarcodesV2` Request](nomenclature-nomenclatureproduct.md#updatenomenclatureproductbarcodesv2-request)
+
 ## nomenclatureproductupdatebarcodesresponse
 
 OpenAPI `NomenclatureProductUpdateBarcodesResponse`. Go [`NomenclatureProductUpdateBarcodesResponse`](../../api.gen.go#L9423).
@@ -1005,6 +1139,11 @@ OpenAPI `NomenclatureProductUpdateBarcodesResponse`. Go [`NomenclatureProductUpd
 | --- | --- | --- | --- | --- |
 | `message` | Текст, которым iiko поясняет результат операции. | `string` | необязательное | — |
 | `productId` | Идентификатор карточки товара в номенклатуре. См. [ListNomenclatureProductsV2](nomenclature-nomenclatureproduct.md#listnomenclatureproductsv2). | `string` (`uuid`) | необязательное | — |
+
+Используется в операциях
+
+- [`UpdateNomenclatureProductBarcodesV1` HTTP 200](nomenclature-nomenclatureproduct.md#updatenomenclatureproductbarcodesv1-http-200)
+- [`UpdateNomenclatureProductBarcodesV2` HTTP 200](nomenclature-nomenclatureproduct.md#updatenomenclatureproductbarcodesv2-http-200)
 
 ## nomenclatureproductupdaterequest
 
@@ -1103,6 +1242,11 @@ OpenAPI `NomenclatureProductUpdateRequest`. Go [`NomenclatureProductUpdateReques
 | `useRangeForInvoices` | Подробности приведены в описании схемы OpenAPI. | `boolean` | необязательное | — |
 | `uzFiscalCode` | Код — `uz` / фискальные данные. | `string` | необязательное | — |
 
+Используется в операциях
+
+- [`UpdateNomenclatureProductV1` Request](nomenclature-nomenclatureproduct.md#updatenomenclatureproductv1-request)
+- [`UpdateNomenclatureProductV2` Request](nomenclature-nomenclatureproduct.md#updatenomenclatureproductv2-request)
+
 ## nomenclatureproductupdateresponse
 
 OpenAPI `NomenclatureProductUpdateResponse`. Go [`NomenclatureProductUpdateResponse`](../../api.gen.go#L9705).
@@ -1112,3 +1256,8 @@ OpenAPI `NomenclatureProductUpdateResponse`. Go [`NomenclatureProductUpdateRespo
 | `message` | Текст, которым iiko поясняет результат операции. | `string` | необязательное | — |
 | `productArticle` | Артикул товара для сопоставления и поиска. | `string` | необязательное | — |
 | `productId` | Идентификатор карточки товара в номенклатуре. См. [ListNomenclatureProductsV2](nomenclature-nomenclatureproduct.md#listnomenclatureproductsv2). | `string` (`uuid`) | необязательное | — |
+
+Используется в операциях
+
+- [`UpdateNomenclatureProductV1` HTTP 200](nomenclature-nomenclatureproduct.md#updatenomenclatureproductv1-http-200)
+- [`UpdateNomenclatureProductV2` HTTP 200](nomenclature-nomenclatureproduct.md#updatenomenclatureproductv2-http-200)

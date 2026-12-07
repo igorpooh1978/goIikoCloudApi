@@ -29,3 +29,7 @@ OpenAPI `internal_document_assembly_chart_v2.SaveRequest`. Go [`InternalDocument
 | `technologyDescription` | Данные — `technology` / описание. | `string` | необязательное | — |
 | `versionCompatibility` | Данные — версия / `compatibility`. | `string` | необязательное | — |
 | `writeoffStrategy` | Данные — списание / правило обработки. | `string` | необязательное | — |
+
+Используется в операциях
+
+- [`UpdateNomenclatureAssemblyChartV2` Request](nomenclature-assemblychart.md#updatenomenclatureassemblychartv2-request)

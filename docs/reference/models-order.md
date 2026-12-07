@@ -38,6 +38,10 @@ OpenAPI `Order`. Go [`Order`](../../api.gen.go#L9861).
 | `workflowId` | Идентификатор — `workflow`. | `integer` | необязательное | — |
 | `workflowStage` | Подробности приведены в описании схемы OpenAPI. | `string` | необязательное | — |
 
+Используется в операциях
+
+- [`GetPurchasingOrdersV1` HTTP 200](publicapipurchasing-order.md#getpurchasingordersv1-http-200)
+
 ## ordercontents
 
 OpenAPI `OrderContents`. Go [`OrderContents`](../../api.gen.go#L9945).

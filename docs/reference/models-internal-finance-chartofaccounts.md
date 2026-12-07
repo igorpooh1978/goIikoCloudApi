@@ -30,6 +30,10 @@ OpenAPI `internal_finance_chartofaccounts.ChartOfAccountsListRequest`. Go [`Inte
 | `accountType` | Вид — счёт. | `string` | необязательное | — |
 | `isDeleted` | Указывает, помечена ли запись как удалённая. | `boolean` | необязательное | — |
 
+Используется в операциях
+
+- [`ListFinanceChartOfAccountsV1` Request](finance-chartofaccounts.md#listfinancechartofaccountsv1-request)
+
 ## internal-finance-chartofaccounts-chartofaccountslistresponse
 
 OpenAPI `internal_finance_chartofaccounts.ChartOfAccountsListResponse`. Go [`InternalFinanceChartofaccountsChartOfAccountsListResponse`](../../api.gen.go#L24813).
@@ -37,3 +41,7 @@ OpenAPI `internal_finance_chartofaccounts.ChartOfAccountsListResponse`. Go [`Int
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
 | `accounts` | Подробности приведены в описании схемы OpenAPI. | массив [`InternalFinanceChartofaccountsChartOfAccount`](models-internal-finance-chartofaccounts.md#internal-finance-chartofaccounts-chartofaccount) | необязательное | — |
+
+Используется в операциях
+
+- [`ListFinanceChartOfAccountsV1` HTTP 200](finance-chartofaccounts.md#listfinancechartofaccountsv1-http-200)

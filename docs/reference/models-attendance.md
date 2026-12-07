@@ -14,6 +14,10 @@ OpenAPI `AttendanceTypeListRequest`. Go [`AttendanceTypeListRequest`](../../api.
 | `limit` | Верхняя граница числа элементов в одной странице выдачи. | `integer` | необязательное | — |
 | `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
 
+Используется в операциях
+
+- [`ListEmployeesAttendanceTypesV1` Request](employees-attendance.md#listemployeesattendancetypesv1-request)
+
 ## attendanceupdaterequest
 
 OpenAPI `AttendanceUpdateRequest`. Go [`AttendanceUpdateRequest`](../../api.gen.go#L3040).
@@ -31,3 +35,7 @@ OpenAPI `AttendanceUpdateRequest`. Go [`AttendanceUpdateRequest`](../../api.gen.
 | `personalStartAt` | Данные — `personal` / начало / `at`. | `string` | необязательное | — |
 | `roleId` | Идентификатор — роль. | `string` (`uuid`) | обязательное | — |
 | `startAt` | Данные — начало / `at`. | `string` | обязательное | — |
+
+Используется в операциях
+
+- [`UpdateEmployeesAttendanceV1` Request](employees-attendance.md#updateemployeesattendancev1-request)

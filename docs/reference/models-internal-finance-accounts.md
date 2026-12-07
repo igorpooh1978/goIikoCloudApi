@@ -41,6 +41,10 @@ OpenAPI `internal_finance_accounts.AccountCreateRequest`. Go [`InternalFinanceAc
 | `startBalanceSum` | Денежная сумма — начало / остаток или баланс. | `number` | обязательное | — |
 | `type` | Вид записи или операции. Его значение выбирает допустимую модель либо вариант обработки. | `string` | обязательное | — |
 
+Используется в операциях
+
+- [`CreateFinanceAccountV1` Request](finance-account.md#createfinanceaccountv1-request)
+
 ## internal-finance-accounts-accountdeleterequest
 
 OpenAPI `internal_finance_accounts.AccountDeleteRequest`. Go [`InternalFinanceAccountsAccountDeleteRequest`](../../api.gen.go#L24411).
@@ -48,6 +52,10 @@ OpenAPI `internal_finance_accounts.AccountDeleteRequest`. Go [`InternalFinanceAc
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
 | `id` | Идентификатор этой записи в iikoCloud. | `string` | обязательное | — |
+
+Используется в операциях
+
+- [`DeleteFinanceAccountV1` Request](finance-account.md#deletefinanceaccountv1-request)
 
 ## internal-finance-accounts-accountdeleteresponse
 
@@ -58,6 +66,10 @@ OpenAPI `internal_finance_accounts.AccountDeleteResponse`. Go [`InternalFinanceA
 | `id` | Идентификатор этой записи в iikoCloud. | `string` | необязательное | — |
 | `isDeleted` | Указывает, помечена ли запись как удалённая. | `boolean` | необязательное | — |
 
+Используется в операциях
+
+- [`DeleteFinanceAccountV1` HTTP 200](finance-account.md#deletefinanceaccountv1-http-200)
+
 ## internal-finance-accounts-accountgetrequest
 
 OpenAPI `internal_finance_accounts.AccountGetRequest`. Go [`InternalFinanceAccountsAccountGetRequest`](../../api.gen.go#L24426).
@@ -65,6 +77,10 @@ OpenAPI `internal_finance_accounts.AccountGetRequest`. Go [`InternalFinanceAccou
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
 | `id` | Идентификатор этой записи в iikoCloud. | `string` | обязательное | — |
+
+Используется в операциях
+
+- [`GetFinanceAccountV1` Request](finance-account.md#getfinanceaccountv1-request)
 
 ## internal-finance-accounts-accountlistrequest
 
@@ -76,6 +92,10 @@ OpenAPI `internal_finance_accounts.AccountListRequest`. Go [`InternalFinanceAcco
 | `limit` | Верхняя граница числа элементов в одной странице выдачи. | `integer` | обязательное | — |
 | `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | обязательное | — |
 
+Используется в операциях
+
+- [`ListFinanceAccountsV1` Request](finance-account.md#listfinanceaccountsv1-request)
+
 ## internal-finance-accounts-accountlistresponse
 
 OpenAPI `internal_finance_accounts.AccountListResponse`. Go [`InternalFinanceAccountsAccountListResponse`](../../api.gen.go#L24444).
@@ -86,6 +106,10 @@ OpenAPI `internal_finance_accounts.AccountListResponse`. Go [`InternalFinanceAcc
 | `count` | Количество записей или элементов. В ответе списка сопоставьте его с limit и offset. | `integer` | необязательное | — |
 | `limit` | Верхняя граница числа элементов в одной странице выдачи. | `integer` | необязательное | — |
 | `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
+
+Используется в операциях
+
+- [`ListFinanceAccountsV1` HTTP 200](finance-account.md#listfinanceaccountsv1-http-200)
 
 ## internal-finance-accounts-accountresponse
 
@@ -109,6 +133,12 @@ OpenAPI `internal_finance_accounts.AccountResponse`. Go [`InternalFinanceAccount
 | `startBalanceSum` | Денежная сумма — начало / остаток или баланс. | `number` | необязательное | — |
 | `type` | Вид записи или операции. Его значение выбирает допустимую модель либо вариант обработки. | `string` | необязательное | — |
 
+Используется в операциях
+
+- [`CreateFinanceAccountV1` HTTP 201](finance-account.md#createfinanceaccountv1-http-201)
+- [`GetFinanceAccountV1` HTTP 200](finance-account.md#getfinanceaccountv1-http-200)
+- [`UpdateFinanceAccountV1` HTTP 200](finance-account.md#updatefinanceaccountv1-http-200)
+
 ## internal-finance-accounts-accountrestorerequest
 
 OpenAPI `internal_finance_accounts.AccountRestoreRequest`. Go [`InternalFinanceAccountsAccountRestoreRequest`](../../api.gen.go#L24507).
@@ -117,6 +147,10 @@ OpenAPI `internal_finance_accounts.AccountRestoreRequest`. Go [`InternalFinanceA
 | --- | --- | --- | --- | --- |
 | `id` | Идентификатор этой записи в iikoCloud. | `string` | обязательное | — |
 | `restoreDescendants` | Подробности приведены в описании схемы OpenAPI. | `boolean` | обязательное | — |
+
+Используется в операциях
+
+- [`RestoreFinanceAccountV1` Request](finance-account.md#restorefinanceaccountv1-request)
 
 ## internal-finance-accounts-accountrestoreresponse
 
@@ -127,6 +161,10 @@ OpenAPI `internal_finance_accounts.AccountRestoreResponse`. Go [`InternalFinance
 | `id` | Идентификатор этой записи в iikoCloud. | `string` | необязательное | — |
 | `isDeleted` | Указывает, помечена ли запись как удалённая. | `boolean` | необязательное | — |
 | `restoreDescendants` | Подробности приведены в описании схемы OpenAPI. | `boolean` | необязательное | — |
+
+Используется в операциях
+
+- [`RestoreFinanceAccountV1` HTTP 200](finance-account.md#restorefinanceaccountv1-http-200)
 
 ## internal-finance-accounts-accountupdaterequest
 
@@ -142,6 +180,10 @@ OpenAPI `internal_finance_accounts.AccountUpdateRequest`. Go [`InternalFinanceAc
 | `startBalanceDate` | Дата — начало / остаток или баланс. | `string` | обязательное | — |
 | `startBalanceSum` | Денежная сумма — начало / остаток или баланс. | `number` | обязательное | — |
 | `type` | Вид записи или операции. Его значение выбирает допустимую модель либо вариант обработки. | `string` | обязательное | — |
+
+Используется в операциях
+
+- [`UpdateFinanceAccountV1` Request](finance-account.md#updatefinanceaccountv1-request)
 
 ## internal-finance-accounts-filter
 

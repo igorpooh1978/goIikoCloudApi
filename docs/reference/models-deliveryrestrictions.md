@@ -48,6 +48,10 @@ OpenAPI `iikoTransport.PublicApi.Contracts.DeliveryRestrictions.AllowedRestricti
 | `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | необязательное, допускает `null` | — |
 | `organizationIds` | Организации, по которым запрашиваются данные. См. [GetOrganizations](organizations.md#getorganizations). | массив `string` (`uuid`) | необязательное | — |
 
+Используется в операциях
+
+- [`AllowedDeliveryRestrictionsV1` Request](delivery-restrictions.md#alloweddeliveryrestrictionsv1-request)
+
 ## iikotransport-publicapi-contracts-deliveryrestrictions-allowedrestrictions-getallowedrestrictionsresponse
 
 OpenAPI `iikoTransport.PublicApi.Contracts.DeliveryRestrictions.AllowedRestrictions.GetAllowedRestrictionsResponse`. Go [`IikoTransportPublicApiContractsDeliveryRestrictionsAllowedRestrictionsGetAllowedRestrictionsResponse`](../../api.gen.go#L18944).
@@ -61,6 +65,10 @@ OpenAPI `iikoTransport.PublicApi.Contracts.DeliveryRestrictions.AllowedRestricti
 | `location` | Подробности приведены в описании схемы OpenAPI. | `allOf` ([`IikoTransportPublicApiContractsDeliveryRestrictionsAllowedRestrictionsOrderLocation`](models-deliveryrestrictions.md#iikotransport-publicapi-contracts-deliveryrestrictions-allowedrestrictions-orderlocation)) | обязательное, допускает `null` | — |
 | `rejectCause` | Подробности приведены в описании схемы OpenAPI. | `string` | обязательное, допускает `null` | — |
 | `rejectedItems` | Подробности приведены в описании схемы OpenAPI. | массив [`IikoTransportPublicApiContractsDeliveryRestrictionsAllowedRestrictionsRejectItem`](models-deliveryrestrictions.md#iikotransport-publicapi-contracts-deliveryrestrictions-allowedrestrictions-rejectitem) | обязательное | — |
+
+Используется в операциях
+
+- [`AllowedDeliveryRestrictionsV1` HTTP 200](delivery-restrictions.md#alloweddeliveryrestrictionsv1-http-200)
 
 ## iikotransport-publicapi-contracts-deliveryrestrictions-allowedrestrictions-orderlocation
 
@@ -233,6 +241,10 @@ OpenAPI `iikoTransport.PublicApi.Contracts.DeliveryRestrictions.GetDeliveryRestr
 | --- | --- | --- | --- | --- |
 | `organizationIds` | Организации, по которым запрашиваются данные. См. [GetOrganizations](organizations.md#getorganizations). | массив `string` (`uuid`) | обязательное | — |
 
+Используется в операциях
+
+- [`GetDeliveryRestrictionsV1` Request](delivery-restrictions.md#getdeliveryrestrictionsv1-request)
+
 ## iikotransport-publicapi-contracts-deliveryrestrictions-getdeliveryrestrictionsresponse
 
 OpenAPI `iikoTransport.PublicApi.Contracts.DeliveryRestrictions.GetDeliveryRestrictionsResponse`. Go [`IikoTransportPublicApiContractsDeliveryRestrictionsGetDeliveryRestrictionsResponse`](../../api.gen.go#L19224).
@@ -241,6 +253,10 @@ OpenAPI `iikoTransport.PublicApi.Contracts.DeliveryRestrictions.GetDeliveryRestr
 | --- | --- | --- | --- | --- |
 | `correlationId` | Идентификатор вызова для диагностики и обращения в поддержку. | `string` (`uuid`) | обязательное | — |
 | `deliveryRestrictions` | Список — доставка / `restrictions`. | массив [`IikoTransportPublicApiContractsDeliveryRestrictionsDeliveryRestrictions`](models-deliveryrestrictions.md#iikotransport-publicapi-contracts-deliveryrestrictions-deliveryrestrictions) | обязательное | — |
+
+Используется в операциях
+
+- [`GetDeliveryRestrictionsV1` HTTP 200](delivery-restrictions.md#getdeliveryrestrictionsv1-http-200)
 
 ## iikotransport-publicapi-contracts-deliveryrestrictions-housesrange
 

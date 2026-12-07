@@ -35,6 +35,10 @@ OpenAPI `WriteoffDocumentCreateRequest`. Go [`WriteoffDocumentCreateRequest`](..
 | `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` | обязательное | — |
 | `storeFrom` | Склад-источник перемещения. | `string` | обязательное | — |
 
+Используется в операциях
+
+- [`CreateInventoryWriteoffDocumentV1` Request](inventory-writeoffdocument.md#createinventorywriteoffdocumentv1-request)
+
 ## writeoffdocumentcreaterequestv2
 
 OpenAPI `WriteoffDocumentCreateRequestV2`. Go [`WriteoffDocumentCreateRequestV2`](../../api.gen.go#L14101).
@@ -52,6 +56,10 @@ OpenAPI `WriteoffDocumentCreateRequestV2`. Go [`WriteoffDocumentCreateRequestV2`
 | `number` | Номер записи или документа. | `string` | необязательное | — |
 | `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` | обязательное | — |
 | `storageFrom` | Склад, с которого списывается или перемещается товар. | `string` | обязательное | — |
+
+Используется в операциях
+
+- [`CreateInventoryWriteoffDocumentV2` Request](inventory-writeoffdocument.md#createinventorywriteoffdocumentv2-request)
 
 ## writeoffdocumentgetitem
 
@@ -90,6 +98,10 @@ OpenAPI `WriteoffDocumentGetResponse`. Go [`WriteoffDocumentGetResponse`](../../
 | `userCreated` | Пользователь, создавший запись. | `string` | необязательное | — |
 | `userModified` | Пользователь, изменивший запись последним. | `string` | необязательное | — |
 
+Используется в операциях
+
+- [`GetInventoryWriteoffDocumentV1` HTTP 200](inventory-writeoffdocument.md#getinventorywriteoffdocumentv1-http-200)
+
 ## writeoffdocumentgetresponsev2
 
 OpenAPI `WriteoffDocumentGetResponseV2`. Go [`WriteoffDocumentGetResponseV2`](../../api.gen.go#L14212).
@@ -112,6 +124,10 @@ OpenAPI `WriteoffDocumentGetResponseV2`. Go [`WriteoffDocumentGetResponseV2`](..
 | `storageFrom` | Склад, с которого списывается или перемещается товар. | `string` | необязательное | — |
 | `userCreated` | Пользователь, создавший запись. | `string` | необязательное | — |
 | `userModified` | Пользователь, изменивший запись последним. | `string` | необязательное | — |
+
+Используется в операциях
+
+- [`GetInventoryWriteoffDocumentV2` HTTP 200](inventory-writeoffdocument.md#getinventorywriteoffdocumentv2-http-200)
 
 ## writeoffdocumentlistitem
 
@@ -138,6 +154,10 @@ OpenAPI `WriteoffDocumentListItem`. Go [`WriteoffDocumentListItem`](../../api.ge
 | `userCreated` | Пользователь, создавший запись. | `string` | необязательное | — |
 | `userModified` | Пользователь, изменивший запись последним. | `string` | необязательное | — |
 
+Используется в операциях
+
+- [`ListInventoryWriteoffDocumentsV1` HTTP 200](inventory-writeoffdocument.md#listinventorywriteoffdocumentsv1-http-200)
+
 ## writeoffdocumentlistitemv2
 
 OpenAPI `WriteoffDocumentListItemV2`. Go [`WriteoffDocumentListItemV2`](../../api.gen.go#L14320).
@@ -163,6 +183,10 @@ OpenAPI `WriteoffDocumentListItemV2`. Go [`WriteoffDocumentListItemV2`](../../ap
 | `userCreated` | Пользователь, создавший запись. | `string` | необязательное | — |
 | `userModified` | Пользователь, изменивший запись последним. | `string` | необязательное | — |
 
+Используется в операциях
+
+- [`ListInventoryWriteoffDocumentsV2` HTTP 200](inventory-writeoffdocument.md#listinventorywriteoffdocumentsv2-http-200)
+
 ## writeoffdocumentsaveresponse
 
 OpenAPI `WriteoffDocumentSaveResponse`. Go [`WriteoffDocumentSaveResponse`](../../api.gen.go#L14377).
@@ -172,6 +196,18 @@ OpenAPI `WriteoffDocumentSaveResponse`. Go [`WriteoffDocumentSaveResponse`](../.
 | `documentId` | Идентификатор документа. Для изменения существующего документа используйте ID из чтения этого типа документа. | `string` | необязательное | — |
 | `documentNumber` | Номер документа для отображения и поиска. | `string` | необязательное | — |
 | `message` | Текст, которым iiko поясняет результат операции. | `string` | необязательное | — |
+
+Используется в операциях
+
+- [`CancelInventoryWriteoffDocumentV1` HTTP 200](inventory-writeoffdocument.md#cancelinventorywriteoffdocumentv1-http-200)
+- [`CreateInventoryWriteoffDocumentV1` HTTP 201](inventory-writeoffdocument.md#createinventorywriteoffdocumentv1-http-201)
+- [`PostInventoryWriteoffDocumentV1` HTTP 200](inventory-writeoffdocument.md#postinventorywriteoffdocumentv1-http-200)
+- [`UnpostInventoryWriteoffDocumentV1` HTTP 200](inventory-writeoffdocument.md#unpostinventorywriteoffdocumentv1-http-200)
+- [`UpdateInventoryWriteoffDocumentV1` HTTP 200](inventory-writeoffdocument.md#updateinventorywriteoffdocumentv1-http-200)
+- [`CreateInventoryWriteoffDocumentV2` HTTP 201](inventory-writeoffdocument.md#createinventorywriteoffdocumentv2-http-201)
+- [`DeleteInventoryWriteoffDocumentV2` HTTP 200](inventory-writeoffdocument.md#deleteinventorywriteoffdocumentv2-http-200)
+- [`RestoreInventoryWriteoffDocumentV2` HTTP 200](inventory-writeoffdocument.md#restoreinventorywriteoffdocumentv2-http-200)
+- [`UpdateInventoryWriteoffDocumentV2` HTTP 200](inventory-writeoffdocument.md#updateinventorywriteoffdocumentv2-http-200)
 
 ## writeoffdocumentupdaterequest
 
@@ -191,6 +227,10 @@ OpenAPI `WriteoffDocumentUpdateRequest`. Go [`WriteoffDocumentUpdateRequest`](..
 | `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` | обязательное | — |
 | `storeFrom` | Склад-источник перемещения. | `string` | обязательное | — |
 
+Используется в операциях
+
+- [`UpdateInventoryWriteoffDocumentV1` Request](inventory-writeoffdocument.md#updateinventorywriteoffdocumentv1-request)
+
 ## writeoffdocumentupdaterequestv2
 
 OpenAPI `WriteoffDocumentUpdateRequestV2`. Go [`WriteoffDocumentUpdateRequestV2`](../../api.gen.go#L14425).
@@ -208,3 +248,7 @@ OpenAPI `WriteoffDocumentUpdateRequestV2`. Go [`WriteoffDocumentUpdateRequestV2`
 | `number` | Номер записи или документа. | `string` | обязательное | — |
 | `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` | обязательное | — |
 | `storageFrom` | Склад, с которого списывается или перемещается товар. | `string` | обязательное | — |
+
+Используется в операциях
+
+- [`UpdateInventoryWriteoffDocumentV2` Request](inventory-writeoffdocument.md#updateinventorywriteoffdocumentv2-request)

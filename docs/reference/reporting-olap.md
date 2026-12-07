@@ -2,9 +2,20 @@
 
 # Reporting.Olap
 
-[Все операции](../operations.md)
+[Все группы](../operations.md)
+
+## Таблица операций
+
+| HTTP | Метод Connection | Request | Response | Успех | Ошибки по OpenAPI |
+| --- | --- | --- | --- | --- | --- |
+| <a name="index-getreportingolapcolumnsv1"></a> `POST /api/reporting/v1/olap/columns/get` | [`GetReportingOLAPColumnsV1`](#getreportingolapcolumnsv1) | [`ReportingV1OlapColumnsGetJSONRequestBody`](models-get.md#getolapcolumnsrequest) | [`*[]OlapColumn`](models-olap.md#olapcolumn) | [200](#getreportingolapcolumnsv1-http-200) — Массив элементов `OlapColumn` | [400](#getreportingolapcolumnsv1-http-400), [401](#getreportingolapcolumnsv1-http-401), [403](#getreportingolapcolumnsv1-http-403), [429](#getreportingolapcolumnsv1-http-429), [500](#getreportingolapcolumnsv1-http-500), [502](#getreportingolapcolumnsv1-http-502), [504](#getreportingolapcolumnsv1-http-504) |
+| <a name="index-getreportingolapv1"></a> `POST /api/reporting/v1/olap/get` | [`GetReportingOLAPV1`](#getreportingolapv1) | [`ReportingV1OlapGetJSONRequestBody`](models-get.md#getolapreportrequest) | [`*GetOlapReportResponse`](models-get.md#getolapreportresponse) | [200](#getreportingolapv1-http-200) — Поля `data`, `summary` | [400](#getreportingolapv1-http-400), [401](#getreportingolapv1-http-401), [403](#getreportingolapv1-http-403), [429](#getreportingolapv1-http-429), [500](#getreportingolapv1-http-500), [502](#getreportingolapv1-http-502), [504](#getreportingolapv1-http-504) |
+| <a name="index-getreportingolappresetsv1"></a> `POST /api/reporting/v1/olap/presets/get` | [`GetReportingOLAPPresetsV1`](#getreportingolappresetsv1) | [`ReportingV1OlapPresetsGetJSONRequestBody`](models-olap.md#olappresetreportrequest) | [`*GetOlapReportResponse`](models-get.md#getolapreportresponse) | [200](#getreportingolappresetsv1-http-200) — Поля `data`, `summary` | [400](#getreportingolappresetsv1-http-400), [401](#getreportingolappresetsv1-http-401), [403](#getreportingolappresetsv1-http-403), [404](#getreportingolappresetsv1-http-404), [429](#getreportingolappresetsv1-http-429), [500](#getreportingolappresetsv1-http-500), [502](#getreportingolappresetsv1-http-502), [504](#getreportingolappresetsv1-http-504) |
+| <a name="index-listreportingolappresetsv1"></a> `POST /api/reporting/v1/olap/presets/list` | [`ListReportingOLAPPresetsV1`](#listreportingolappresetsv1) | [`ReportingV1OlapPresetsListJSONRequestBody`](models-olap.md#olappresetslistrequest) | [`*[]OlapPreset`](models-olap.md#olappreset) | [200](#listreportingolappresetsv1-http-200) — Массив элементов `OlapPreset` | [400](#listreportingolappresetsv1-http-400), [401](#listreportingolappresetsv1-http-401), [403](#listreportingolappresetsv1-http-403), [429](#listreportingolappresetsv1-http-429), [500](#listreportingolappresetsv1-http-500), [502](#listreportingolappresetsv1-http-502), [504](#listreportingolappresetsv1-http-504) |
 
 ## GetReportingOLAPColumnsV1
+
+[К строке в таблице](#index-getreportingolapcolumnsv1)
 
 `POST /api/reporting/v1/olap/columns/get`
 
@@ -17,6 +28,8 @@ GetReportingOLAPColumnsV1(ctx context.Context, request ReportingV1OlapColumnsGet
 `Authorization: Bearer …` добавляет `Connection`.
 
 `Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+
+<a name="getreportingolapcolumnsv1-request"></a>
 
 ### Тело запроса
 
@@ -59,13 +72,13 @@ if err != nil {
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
 | [200 OK](#getreportingolapcolumnsv1-http-200) | Массив элементов `OlapColumn` | массив [`OlapColumn`](models-olap.md#olapcolumn) | `*[]OlapColumn` |
-| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [502 Bad Gateway](../errors.md#http-502) | iiko описывает этот ответ как технический сбой RMS. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [504 Gateway Timeout](../errors.md#http-504) | iiko не получила ответ от RMS за отведённое время. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [400 Bad Request](../errors.md#http-400) | <a name="getreportingolapcolumnsv1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="getreportingolapcolumnsv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [403 Forbidden](../errors.md#http-403) | <a name="getreportingolapcolumnsv1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="getreportingolapcolumnsv1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="getreportingolapcolumnsv1-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [502 Bad Gateway](../errors.md#http-502) | <a name="getreportingolapcolumnsv1-http-502"></a> iiko описывает этот ответ как технический сбой RMS. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [504 Gateway Timeout](../errors.md#http-504) | <a name="getreportingolapcolumnsv1-http-504"></a> iiko не получила ответ от RMS за отведённое время. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
@@ -86,6 +99,8 @@ if err != nil {
 
 ## GetReportingOLAPV1
 
+[К строке в таблице](#index-getreportingolapv1)
+
 `POST /api/reporting/v1/olap/get`
 
 Строит OLAP-отчёт. Тело запроса задаёт тип отчёта, группировки, показатели и фильтры.
@@ -97,6 +112,8 @@ GetReportingOLAPV1(ctx context.Context, request ReportingV1OlapGetJSONRequestBod
 `Authorization: Bearer …` добавляет `Connection`.
 
 `Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+
+<a name="getreportingolapv1-request"></a>
 
 ### Тело запроса
 
@@ -153,13 +170,13 @@ if err != nil {
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
 | [200 OK](#getreportingolapv1-http-200) | Поля `data`, `summary` | [`GetOlapReportResponse`](models-get.md#getolapreportresponse) | [`*GetOlapReportResponse`](../../api.gen.go#L5607) |
-| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [502 Bad Gateway](../errors.md#http-502) | iiko описывает этот ответ как технический сбой RMS. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [504 Gateway Timeout](../errors.md#http-504) | iiko не получила ответ от RMS за отведённое время. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [400 Bad Request](../errors.md#http-400) | <a name="getreportingolapv1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="getreportingolapv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [403 Forbidden](../errors.md#http-403) | <a name="getreportingolapv1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="getreportingolapv1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="getreportingolapv1-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [502 Bad Gateway](../errors.md#http-502) | <a name="getreportingolapv1-http-502"></a> iiko описывает этот ответ как технический сбой RMS. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [504 Gateway Timeout](../errors.md#http-504) | <a name="getreportingolapv1-http-504"></a> iiko не получила ответ от RMS за отведённое время. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
@@ -181,6 +198,8 @@ if err != nil {
 
 ## GetReportingOLAPPresetsV1
 
+[К строке в таблице](#index-getreportingolappresetsv1)
+
 `POST /api/reporting/v1/olap/presets/get`
 
 Читает данные ресурса `presets` в группе «Reporting.Olap».
@@ -192,6 +211,8 @@ GetReportingOLAPPresetsV1(ctx context.Context, request ReportingV1OlapPresetsGet
 `Authorization: Bearer …` добавляет `Connection`.
 
 `Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+
+<a name="getreportingolappresetsv1-request"></a>
 
 ### Тело запроса
 
@@ -238,14 +259,14 @@ if err != nil {
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
 | [200 OK](#getreportingolappresetsv1-http-200) | Поля `data`, `summary` | [`GetOlapReportResponse`](models-get.md#getolapreportresponse) | [`*GetOlapReportResponse`](../../api.gen.go#L5607) |
-| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [404 Not Found](../errors.md#http-404) | Не найдена сущность «настройка отчёта». Проверьте идентификатор и организацию. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [502 Bad Gateway](../errors.md#http-502) | iiko описывает этот ответ как технический сбой RMS. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [504 Gateway Timeout](../errors.md#http-504) | iiko не получила ответ от RMS за отведённое время. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [400 Bad Request](../errors.md#http-400) | <a name="getreportingolappresetsv1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="getreportingolappresetsv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [403 Forbidden](../errors.md#http-403) | <a name="getreportingolappresetsv1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [404 Not Found](../errors.md#http-404) | <a name="getreportingolappresetsv1-http-404"></a> Не найдена сущность «настройка отчёта». Проверьте идентификатор и организацию. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="getreportingolappresetsv1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="getreportingolappresetsv1-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [502 Bad Gateway](../errors.md#http-502) | <a name="getreportingolappresetsv1-http-502"></a> iiko описывает этот ответ как технический сбой RMS. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [504 Gateway Timeout](../errors.md#http-504) | <a name="getreportingolappresetsv1-http-504"></a> iiko не получила ответ от RMS за отведённое время. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
@@ -267,6 +288,8 @@ if err != nil {
 
 ## ListReportingOLAPPresetsV1
 
+[К строке в таблице](#index-listreportingolappresetsv1)
+
 `POST /api/reporting/v1/olap/presets/list`
 
 Получает список данные ресурса `presets` в группе «Reporting.Olap».
@@ -278,6 +301,8 @@ ListReportingOLAPPresetsV1(ctx context.Context, request ReportingV1OlapPresetsLi
 `Authorization: Bearer …` добавляет `Connection`.
 
 `Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+
+<a name="listreportingolappresetsv1-request"></a>
 
 ### Тело запроса
 
@@ -316,13 +341,13 @@ if err != nil {
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
 | [200 OK](#listreportingolappresetsv1-http-200) | Массив элементов `OlapPreset` | массив [`OlapPreset`](models-olap.md#olappreset) | `*[]OlapPreset` |
-| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [502 Bad Gateway](../errors.md#http-502) | iiko описывает этот ответ как технический сбой RMS. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [504 Gateway Timeout](../errors.md#http-504) | iiko не получила ответ от RMS за отведённое время. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [400 Bad Request](../errors.md#http-400) | <a name="listreportingolappresetsv1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="listreportingolappresetsv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [403 Forbidden](../errors.md#http-403) | <a name="listreportingolappresetsv1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="listreportingolappresetsv1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="listreportingolappresetsv1-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [502 Bad Gateway](../errors.md#http-502) | <a name="listreportingolappresetsv1-http-502"></a> iiko описывает этот ответ как технический сбой RMS. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [504 Gateway Timeout](../errors.md#http-504) | <a name="listreportingolappresetsv1-http-504"></a> iiko не получила ответ от RMS за отведённое время. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).

@@ -61,3 +61,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Notifications.SendNotificationRequest
 | --- | --- | --- | --- | --- |
 | `messageType` | Вид — сообщение. | `string` | обязательное | — |
 | `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | обязательное | — |
+
+Используется в операциях
+
+- [`SendNotificationsV1` Request](notifications.md#sendnotificationsv1-request)

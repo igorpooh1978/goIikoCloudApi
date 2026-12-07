@@ -2,9 +2,20 @@
 
 # Messages
 
-[Все операции](../operations.md)
+[Все группы](../operations.md)
+
+## Таблица операций
+
+| HTTP | Метод Connection | Request | Response | Успех | Ошибки по OpenAPI |
+| --- | --- | --- | --- | --- | --- |
+| <a name="index-checkloyaltyiikosmssendingpossibilityv1"></a> `POST /api/1/loyalty/iiko/check_sms_sending_possibility` | [`CheckLoyaltyIikoSmsSendingPossibilityV1`](#checkloyaltyiikosmssendingpossibilityv1) | [`*V1LoyaltyIikoCheckSmsSendingPossibilityJSONRequestBody`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-notification-smssendingpossibilityrequest) | [`*IikoNetServiceContractsApiIikoTransportNotificationSmsSendingPossibilityResponse`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-notification-smssendingpossibilityresponse) | [200](#checkloyaltyiikosmssendingpossibilityv1-http-200) — Поля `availableSmsCount`, `status` | [400](#checkloyaltyiikosmssendingpossibilityv1-http-400), [401](#checkloyaltyiikosmssendingpossibilityv1-http-401), [408](#checkloyaltyiikosmssendingpossibilityv1-http-408), [500](#checkloyaltyiikosmssendingpossibilityv1-http-500) |
+| <a name="index-checkloyaltyiikosmsstatusv1"></a> `POST /api/1/loyalty/iiko/check_sms_status` | [`CheckLoyaltyIikoSmsStatusV1`](#checkloyaltyiikosmsstatusv1) | [`*V1LoyaltyIikoCheckSmsStatusJSONRequestBody`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-notification-checksmsstatusrequest) | [`*IikoNetServiceContractsApiIikoTransportNotificationCheckSmsStatusResponse`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-notification-checksmsstatusresponse) | [200](#checkloyaltyiikosmsstatusv1-http-200) — Список в `statuses` | [400](#checkloyaltyiikosmsstatusv1-http-400), [401](#checkloyaltyiikosmsstatusv1-http-401), [408](#checkloyaltyiikosmsstatusv1-http-408), [500](#checkloyaltyiikosmsstatusv1-http-500) |
+| <a name="index-sendloyaltyiikomessageemailv1"></a> `POST /api/1/loyalty/iiko/message/send_email` | [`SendLoyaltyIikoMessageEmailV1`](#sendloyaltyiikomessageemailv1) | [`*V1LoyaltyIikoMessageSendEmailJSONRequestBody`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-notification-sendemailrequest) | [`*IikoNetServiceContractsApiIikoTransportNotificationSendEmailResponse`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-notification-sendemailresponse) | [200](#sendloyaltyiikomessageemailv1-http-200) — JSON-объект без объявленных полей | [400](#sendloyaltyiikomessageemailv1-http-400), [401](#sendloyaltyiikomessageemailv1-http-401), [408](#sendloyaltyiikomessageemailv1-http-408), [500](#sendloyaltyiikomessageemailv1-http-500) |
+| <a name="index-sendloyaltyiikomessagesmsv1"></a> `POST /api/1/loyalty/iiko/message/send_sms` | [`SendLoyaltyIikoMessageSmsV1`](#sendloyaltyiikomessagesmsv1) | [`*V1LoyaltyIikoMessageSendSmsJSONRequestBody`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-notification-sendsmsrequest) | [`*IikoNetServiceContractsApiIikoTransportNotificationSendSmsResponse`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-notification-sendsmsresponse) | [200](#sendloyaltyiikomessagesmsv1-http-200) — Поля `smsId` | [400](#sendloyaltyiikomessagesmsv1-http-400), [401](#sendloyaltyiikomessagesmsv1-http-401), [408](#sendloyaltyiikomessagesmsv1-http-408), [500](#sendloyaltyiikomessagesmsv1-http-500) |
 
 ## CheckLoyaltyIikoSmsSendingPossibilityV1
+
+[К строке в таблице](#index-checkloyaltyiikosmssendingpossibilityv1)
 
 `POST /api/1/loyalty/iiko/check_sms_sending_possibility`
 
@@ -17,6 +28,8 @@ CheckLoyaltyIikoSmsSendingPossibilityV1(ctx context.Context, request *V1LoyaltyI
 `Authorization: Bearer …` добавляет `Connection`.
 
 `Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+
+<a name="checkloyaltyiikosmssendingpossibilityv1-request"></a>
 
 ### Тело запроса
 
@@ -59,10 +72,10 @@ if err != nil {
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
 | [200 OK](#checkloyaltyiikosmssendingpossibilityv1-http-200) | Поля `availableSmsCount`, `status` | [`IikoNetServiceContractsApiIikoTransportNotificationSmsSendingPossibilityResponse`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-notification-smssendingpossibilityresponse) | [`*IikoNetServiceContractsApiIikoTransportNotificationSmsSendingPossibilityResponse`](../../api.gen.go#L15512) |
-| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [408 Request Timeout](../errors.md#http-408) | Истекло время, отведённое на обработку запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [400 Bad Request](../errors.md#http-400) | <a name="checkloyaltyiikosmssendingpossibilityv1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="checkloyaltyiikosmssendingpossibilityv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [408 Request Timeout](../errors.md#http-408) | <a name="checkloyaltyiikosmssendingpossibilityv1-http-408"></a> Истекло время, отведённое на обработку запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="checkloyaltyiikosmssendingpossibilityv1-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
@@ -84,6 +97,8 @@ if err != nil {
 
 ## CheckLoyaltyIikoSmsStatusV1
 
+[К строке в таблице](#index-checkloyaltyiikosmsstatusv1)
+
 `POST /api/1/loyalty/iiko/check_sms_status`
 
 Проверяет данные ресурса `iiko` в группе «Messages». Поля операции `check_sms_status` указаны ниже.
@@ -95,6 +110,8 @@ CheckLoyaltyIikoSmsStatusV1(ctx context.Context, request *V1LoyaltyIikoCheckSmsS
 `Authorization: Bearer …` добавляет `Connection`.
 
 `Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+
+<a name="checkloyaltyiikosmsstatusv1-request"></a>
 
 ### Тело запроса
 
@@ -141,10 +158,10 @@ if err != nil {
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
 | [200 OK](#checkloyaltyiikosmsstatusv1-http-200) | Список в `statuses` | [`IikoNetServiceContractsApiIikoTransportNotificationCheckSmsStatusResponse`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-notification-checksmsstatusresponse) | [`*IikoNetServiceContractsApiIikoTransportNotificationCheckSmsStatusResponse`](../../api.gen.go#L15461) |
-| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [408 Request Timeout](../errors.md#http-408) | Истекло время, отведённое на обработку запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [400 Bad Request](../errors.md#http-400) | <a name="checkloyaltyiikosmsstatusv1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="checkloyaltyiikosmsstatusv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [408 Request Timeout](../errors.md#http-408) | <a name="checkloyaltyiikosmsstatusv1-http-408"></a> Истекло время, отведённое на обработку запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="checkloyaltyiikosmsstatusv1-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
@@ -172,6 +189,8 @@ if err != nil {
 
 ## SendLoyaltyIikoMessageEmailV1
 
+[К строке в таблице](#index-sendloyaltyiikomessageemailv1)
+
 `POST /api/1/loyalty/iiko/message/send_email`
 
 Отправляет данные ресурса `message` в группе «Messages». Поля операции `send_email` указаны ниже.
@@ -183,6 +202,8 @@ SendLoyaltyIikoMessageEmailV1(ctx context.Context, request *V1LoyaltyIikoMessage
 `Authorization: Bearer …` добавляет `Connection`.
 
 `Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+
+<a name="sendloyaltyiikomessageemailv1-request"></a>
 
 ### Тело запроса
 
@@ -231,10 +252,10 @@ if err != nil {
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
 | [200 OK](#sendloyaltyiikomessageemailv1-http-200) | JSON-объект без объявленных полей | [`IikoNetServiceContractsApiIikoTransportNotificationSendEmailResponse`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-notification-sendemailresponse) | [`*IikoNetServiceContractsApiIikoTransportNotificationSendEmailResponse`](../../api.gen.go#L15485) |
-| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [408 Request Timeout](../errors.md#http-408) | Истекло время, отведённое на обработку запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [400 Bad Request](../errors.md#http-400) | <a name="sendloyaltyiikomessageemailv1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="sendloyaltyiikomessageemailv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [408 Request Timeout](../errors.md#http-408) | <a name="sendloyaltyiikomessageemailv1-http-408"></a> Истекло время, отведённое на обработку запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="sendloyaltyiikomessageemailv1-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
@@ -251,6 +272,8 @@ JSON-объект без объявленных полей.
 
 ## SendLoyaltyIikoMessageSmsV1
 
+[К строке в таблице](#index-sendloyaltyiikomessagesmsv1)
+
 `POST /api/1/loyalty/iiko/message/send_sms`
 
 Отправляет данные ресурса `message` в группе «Messages». Поля операции `send_sms` указаны ниже.
@@ -262,6 +285,8 @@ SendLoyaltyIikoMessageSmsV1(ctx context.Context, request *V1LoyaltyIikoMessageSe
 `Authorization: Bearer …` добавляет `Connection`.
 
 `Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+
+<a name="sendloyaltyiikomessagesmsv1-request"></a>
 
 ### Тело запроса
 
@@ -308,10 +333,10 @@ if err != nil {
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
 | [200 OK](#sendloyaltyiikomessagesmsv1-http-200) | Поля `smsId` | [`IikoNetServiceContractsApiIikoTransportNotificationSendSmsResponse`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-notification-sendsmsresponse) | [`*IikoNetServiceContractsApiIikoTransportNotificationSendSmsResponse`](../../api.gen.go#L15500) |
-| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [408 Request Timeout](../errors.md#http-408) | Истекло время, отведённое на обработку запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [400 Bad Request](../errors.md#http-400) | <a name="sendloyaltyiikomessagesmsv1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="sendloyaltyiikomessagesmsv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [408 Request Timeout](../errors.md#http-408) | <a name="sendloyaltyiikomessagesmsv1-http-408"></a> Истекло время, отведённое на обработку запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="sendloyaltyiikomessagesmsv1-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).

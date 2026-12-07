@@ -14,6 +14,10 @@ OpenAPI `internal_salary.SalaryGetRequest`. Go [`InternalSalarySalaryGetRequest`
 | `employeeId` | Идентификатор — сотрудник. | `string` (`uuid`) | обязательное | — |
 | `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | обязательное | — |
 
+Используется в операциях
+
+- [`GetEmployeesSalaryV1` Request](employees-salary.md#getemployeessalaryv1-request)
+
 ## internal-salary-salarylistrequest
 
 OpenAPI `internal_salary.SalaryListRequest`. Go [`InternalSalarySalaryListRequest`](../../api.gen.go#L25170).
@@ -27,6 +31,10 @@ OpenAPI `internal_salary.SalaryListRequest`. Go [`InternalSalarySalaryListReques
 | `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
 | `organizationIds` | Организации, по которым запрашиваются данные. См. [GetOrganizations](organizations.md#getorganizations). | массив `string` (`uuid`) | необязательное | — |
 
+Используется в операциях
+
+- [`ListEmployeesSalariesV1` Request](employees-salary.md#listemployeessalariesv1-request)
+
 ## internal-salary-salarylistresponse
 
 OpenAPI `internal_salary.SalaryListResponse`. Go [`InternalSalarySalaryListResponse`](../../api.gen.go#L25191).
@@ -37,6 +45,10 @@ OpenAPI `internal_salary.SalaryListResponse`. Go [`InternalSalarySalaryListRespo
 | `limit` | Верхняя граница числа элементов в одной странице выдачи. | `integer` | необязательное | — |
 | `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
 | `totalCount` | Общее число записей, удовлетворяющих запросу, до разбиения на страницы. | `integer` | необязательное | — |
+
+Используется в операциях
+
+- [`ListEmployeesSalariesV1` HTTP 200](employees-salary.md#listemployeessalariesv1-http-200)
 
 ## internal-salary-salaryresponse
 
@@ -57,6 +69,11 @@ OpenAPI `internal_salary.SalaryResponse`. Go [`InternalSalarySalaryResponse`](..
 | `payment` | Данные — оплата. | `number` | необязательное | — |
 | `userModified` | Пользователь, изменивший запись последним. | `string` (`uuid`) | необязательное | — |
 
+Используется в операциях
+
+- [`GetEmployeesSalaryV1` HTTP 200](employees-salary.md#getemployeessalaryv1-http-200)
+- [`SetEmployeesSalaryV1` HTTP 200](employees-salary.md#setemployeessalaryv1-http-200)
+
 ## internal-salary-salarysetrequest
 
 OpenAPI `internal_salary.SalarySetRequest`. Go [`InternalSalarySalarySetRequest`](../../api.gen.go#L25245).
@@ -68,3 +85,7 @@ OpenAPI `internal_salary.SalarySetRequest`. Go [`InternalSalarySalarySetRequest`
 | `employeeId` | Идентификатор — сотрудник. | `string` (`uuid`) | обязательное | — |
 | `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | обязательное | — |
 | `payment` | Данные — оплата. | `number` | обязательное | — |
+
+Используется в операциях
+
+- [`SetEmployeesSalaryV1` Request](employees-salary.md#setemployeessalaryv1-request)

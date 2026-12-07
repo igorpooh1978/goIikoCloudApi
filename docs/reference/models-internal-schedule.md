@@ -18,6 +18,10 @@ OpenAPI `internal_schedule.ScheduleCreateRequest`. Go [`InternalScheduleSchedule
 | `roleId` | Идентификатор — роль. | `string` (`uuid`) | необязательное | — |
 | `scheduleTypeId` | Идентификатор — график / вид. | `string` (`uuid`) | обязательное | — |
 
+Используется в операциях
+
+- [`CreateEmployeesScheduleV1` Request](employees-schedule.md#createemployeesschedulev1-request)
+
 ## internal-schedule-scheduledeleterequest
 
 OpenAPI `internal_schedule.ScheduleDeleteRequest`. Go [`InternalScheduleScheduleDeleteRequest`](../../api.gen.go#L25287).
@@ -27,6 +31,10 @@ OpenAPI `internal_schedule.ScheduleDeleteRequest`. Go [`InternalScheduleSchedule
 | `id` | Идентификатор этой записи в iikoCloud. | `string` (`uuid`) | обязательное | — |
 | `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | обязательное | — |
 
+Используется в операциях
+
+- [`DeleteEmployeesScheduleV1` Request](employees-schedule.md#deleteemployeesschedulev1-request)
+
 ## internal-schedule-scheduledeleteresponse
 
 OpenAPI `internal_schedule.ScheduleDeleteResponse`. Go [`InternalScheduleScheduleDeleteResponse`](../../api.gen.go#L25296).
@@ -35,6 +43,10 @@ OpenAPI `internal_schedule.ScheduleDeleteResponse`. Go [`InternalScheduleSchedul
 | --- | --- | --- | --- | --- |
 | `deleted` | Указывает, помечена ли запись как удалённая. | `boolean` | необязательное | — |
 | `id` | Идентификатор этой записи в iikoCloud. | `string` (`uuid`) | необязательное | — |
+
+Используется в операциях
+
+- [`DeleteEmployeesScheduleV1` HTTP 200](employees-schedule.md#deleteemployeesschedulev1-http-200)
 
 ## internal-schedule-schedulelistrequest
 
@@ -50,6 +62,10 @@ OpenAPI `internal_schedule.ScheduleListRequest`. Go [`InternalScheduleScheduleLi
 | `organizationIds` | Организации, по которым запрашиваются данные. См. [GetOrganizations](organizations.md#getorganizations). | массив `string` (`uuid`) | необязательное | — |
 | `withPaymentDetails` | Признак — `with` / оплата / `details`. | `boolean` | необязательное | — |
 
+Используется в операциях
+
+- [`ListEmployeesSchedulesV1` Request](employees-schedule.md#listemployeesschedulesv1-request)
+
 ## internal-schedule-schedulelistresponse
 
 OpenAPI `internal_schedule.ScheduleListResponse`. Go [`InternalScheduleScheduleListResponse`](../../api.gen.go#L25329).
@@ -60,6 +76,10 @@ OpenAPI `internal_schedule.ScheduleListResponse`. Go [`InternalScheduleScheduleL
 | `limit` | Верхняя граница числа элементов в одной странице выдачи. | `integer` | необязательное | — |
 | `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
 | `totalCount` | Общее число записей, удовлетворяющих запросу, до разбиения на страницы. | `integer` | необязательное | — |
+
+Используется в операциях
+
+- [`ListEmployeesSchedulesV1` HTTP 200](employees-schedule.md#listemployeesschedulesv1-http-200)
 
 ## internal-schedule-schedulepaymentdetails
 
@@ -98,6 +118,11 @@ OpenAPI `internal_schedule.ScheduleResponse`. Go [`InternalScheduleScheduleRespo
 | `scheduleTypeId` | Идентификатор — график / вид. | `string` (`uuid`) | необязательное | — |
 | `scheduleTypeName` | Название — график / вид. | `string` | необязательное | — |
 
+Используется в операциях
+
+- [`CreateEmployeesScheduleV1` HTTP 200](employees-schedule.md#createemployeesschedulev1-http-200)
+- [`UpdateEmployeesScheduleV1` HTTP 200](employees-schedule.md#updateemployeesschedulev1-http-200)
+
 ## internal-schedule-scheduletypelistrequest
 
 OpenAPI `internal_schedule.ScheduleTypeListRequest`. Go [`InternalScheduleScheduleTypeListRequest`](../../api.gen.go#L25419).
@@ -107,6 +132,10 @@ OpenAPI `internal_schedule.ScheduleTypeListRequest`. Go [`InternalScheduleSchedu
 | `limit` | Верхняя граница числа элементов в одной странице выдачи. | `integer` | необязательное | — |
 | `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
 | `organizationIds` | Организации, по которым запрашиваются данные. См. [GetOrganizations](organizations.md#getorganizations). | массив `string` (`uuid`) | необязательное | — |
+
+Используется в операциях
+
+- [`ListEmployeesScheduleScheduleTypesV1` Request](employees-schedule.md#listemployeesschedulescheduletypesv1-request)
 
 ## internal-schedule-scheduletypelistresponse
 
@@ -118,6 +147,10 @@ OpenAPI `internal_schedule.ScheduleTypeListResponse`. Go [`InternalScheduleSched
 | `limit` | Верхняя граница числа элементов в одной странице выдачи. | `integer` | необязательное | — |
 | `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
 | `totalCount` | Общее число записей, удовлетворяющих запросу, до разбиения на страницы. | `integer` | необязательное | — |
+
+Используется в операциях
+
+- [`ListEmployeesScheduleScheduleTypesV1` HTTP 200](employees-schedule.md#listemployeesschedulescheduletypesv1-http-200)
 
 ## internal-schedule-scheduletyperesponse
 
@@ -149,3 +182,7 @@ OpenAPI `internal_schedule.ScheduleUpdateRequest`. Go [`InternalScheduleSchedule
 | `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | обязательное | — |
 | `roleId` | Идентификатор — роль. | `string` (`uuid`) | необязательное | — |
 | `scheduleTypeId` | Идентификатор — график / вид. | `string` (`uuid`) | необязательное | — |
+
+Используется в операциях
+
+- [`UpdateEmployeesScheduleV1` Request](employees-schedule.md#updateemployeesschedulev1-request)

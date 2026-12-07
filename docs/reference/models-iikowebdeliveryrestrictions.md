@@ -69,6 +69,10 @@ OpenAPI `iikoTransport.PublicApi.Contracts.IikoWebDeliveryRestrictions.GetDelive
 | --- | --- | --- | --- | --- |
 | `organizationIds` | Организации, по которым запрашиваются данные. См. [GetOrganizations](organizations.md#getorganizations). | массив `string` (`uuid`) | необязательное, допускает `null` | — |
 
+Используется в операциях
+
+- [`ListBusinessHoursAndMappingsV2` Request](delivery-restrictions.md#listbusinesshoursandmappingsv2-request)
+
 ## iikotransport-publicapi-contracts-iikowebdeliveryrestrictions-getdeliveryrestrictionsv2response
 
 OpenAPI `iikoTransport.PublicApi.Contracts.IikoWebDeliveryRestrictions.GetDeliveryRestrictionsV2Response`. Go [`IikoTransportPublicApiContractsIikoWebDeliveryRestrictionsGetDeliveryRestrictionsV2Response`](../../api.gen.go#L19847).
@@ -79,6 +83,10 @@ OpenAPI `iikoTransport.PublicApi.Contracts.IikoWebDeliveryRestrictions.GetDelive
 | `deliveryZoneType` | Вид — доставка / зона. | `string` | необязательное, допускает `null` | — |
 | `enabled` | Признак — включение. | `boolean` | обязательное | — |
 | `organizationSettings` | Список — организация / настройки. | массив [`IikoTransportPublicApiContractsIikoWebDeliveryRestrictionsSettingsV2`](models-iikowebdeliveryrestrictions.md#iikotransport-publicapi-contracts-iikowebdeliveryrestrictions-settingsv2) | обязательное | — |
+
+Используется в операциях
+
+- [`ListBusinessHoursAndMappingsV2` HTTP 200](delivery-restrictions.md#listbusinesshoursandmappingsv2-http-200)
 
 ## iikotransport-publicapi-contracts-iikowebdeliveryrestrictions-organizationtgdeliverysettings
 

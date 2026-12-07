@@ -11,3 +11,8 @@ OpenAPI `SaveCounteragentResponse`. Go [`SaveCounteragentResponse`](../../api.ge
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
 | `counteragentId` | Идентификатор — контрагент. См. [GetInventoryCounteragentsV1](inventory-counteragents.md#getinventorycounteragentsv1). | `string` (`uuid`) | необязательное | — |
+
+Используется в операциях
+
+- [`CreateInventoryCounteragentsV1` HTTP 201](inventory-counteragents.md#createinventorycounteragentsv1-http-201)
+- [`UpdateInventoryCounteragentsV1` HTTP 200](inventory-counteragents.md#updateinventorycounteragentsv1-http-200)

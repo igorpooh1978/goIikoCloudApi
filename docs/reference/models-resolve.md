@@ -15,6 +15,10 @@ OpenAPI `ResolveRequestV3`. Go [`ResolveRequestV3`](../../api.gen.go#L11889).
 | `productId` | Идентификатор карточки товара в номенклатуре. См. [ListNomenclatureProductsV2](nomenclature-nomenclatureproduct.md#listnomenclatureproductsv2). | `string` (`uuid`) | необязательное | — |
 | `view` | Подробности приведены в описании схемы OpenAPI. | `string` | необязательное | — |
 
+Используется в операциях
+
+- [`GetNomenclatureAssemblyChartResolveV3` Request](nomenclature-assemblychart.md#getnomenclatureassemblychartresolvev3-request)
+
 ## resolveresponsev3
 
 OpenAPI `ResolveResponseV3`. Go [`ResolveResponseV3`](../../api.gen.go#L11904).
@@ -25,3 +29,7 @@ OpenAPI `ResolveResponseV3`. Go [`ResolveResponseV3`](../../api.gen.go#L11904).
 | `prepared` | Подробности приведены в описании схемы OpenAPI. | `allOf` ([`PreparedChartDtoV3`](models-prepared.md#preparedchartdtov3)) | необязательное | — |
 | `tree` | Подробности приведены в описании схемы OpenAPI. | `allOf` ([`ChartTreeNodeDtoV3`](models-chart.md#charttreenodedtov3)) | необязательное | — |
 | `view` | Подробности приведены в описании схемы OpenAPI. | `string` | необязательное | — |
+
+Используется в операциях
+
+- [`GetNomenclatureAssemblyChartResolveV3` HTTP 200](nomenclature-assemblychart.md#getnomenclatureassemblychartresolvev3-http-200)

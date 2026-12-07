@@ -2,9 +2,23 @@
 
 # PublicApiPurchasing.Order
 
-[Все операции](../operations.md)
+[Все группы](../operations.md)
+
+## Таблица операций
+
+| HTTP | Метод Connection | Request | Response | Успех | Ошибки по OpenAPI |
+| --- | --- | --- | --- | --- | --- |
+| <a name="index-createpurchasingordersv1"></a> `POST /api/purchasing/v1/orders/create` | [`CreatePurchasingOrdersV1`](#createpurchasingordersv1) | [`PurchasingV1OrdersCreateJSONRequestBody`](models-internal-orders.md#internal-orders-createorderrequest) | [`*InternalOrdersCreateOrderResponse`](models-internal-orders.md#internal-orders-createorderresponse) | [200](#createpurchasingordersv1-http-200) — Поля `taskId` | [400](#createpurchasingordersv1-http-400), [403](#createpurchasingordersv1-http-403), [429](#createpurchasingordersv1-http-429), [500](#createpurchasingordersv1-http-500) |
+| <a name="index-getpurchasingordersv1"></a> `POST /api/purchasing/v1/orders/get` | [`GetPurchasingOrdersV1`](#getpurchasingordersv1) | [`PurchasingV1OrdersGetJSONRequestBody`](models-internal-orders.md#internal-orders-ordergetrequest) | [`*Order`](models-order.md#order) | [200](#getpurchasingordersv1-http-200) — Поля `actualDeliveryDate`, `childOrderId`, `createdAt` и ещё 24 | [400](#getpurchasingordersv1-http-400), [403](#getpurchasingordersv1-http-403), [404](#getpurchasingordersv1-http-404), [429](#getpurchasingordersv1-http-429), [500](#getpurchasingordersv1-http-500) |
+| <a name="index-listpurchasingordersv1"></a> `POST /api/purchasing/v1/orders/list` | [`ListPurchasingOrdersV1`](#listpurchasingordersv1) | [`PurchasingV1OrdersListJSONRequestBody`](models-internal-orders.md#internal-orders-orderlistrequest) | [`*InternalOrdersOrderListResponse`](models-internal-orders.md#internal-orders-orderlistresponse) | [200](#listpurchasingordersv1-http-200) — Список в `orders` | [400](#listpurchasingordersv1-http-400), [403](#listpurchasingordersv1-http-403), [429](#listpurchasingordersv1-http-429), [500](#listpurchasingordersv1-http-500) |
+| <a name="index-addpurchasingordersproductsv1"></a> `POST /api/purchasing/v1/orders/products/add` | [`AddPurchasingOrdersProductsV1`](#addpurchasingordersproductsv1) | [`PurchasingV1OrdersProductsAddJSONRequestBody`](models-internal-orders.md#internal-orders-orderproductsaddrequest) | [`*InternalOrdersCreateOrderResponse`](models-internal-orders.md#internal-orders-createorderresponse) | [200](#addpurchasingordersproductsv1-http-200) — Поля `taskId` | [400](#addpurchasingordersproductsv1-http-400), [403](#addpurchasingordersproductsv1-http-403), [429](#addpurchasingordersproductsv1-http-429), [500](#addpurchasingordersproductsv1-http-500) |
+| <a name="index-selectpurchasingorderssupplierv1"></a> `POST /api/purchasing/v1/orders/supplier/select` | [`SelectPurchasingOrdersSupplierV1`](#selectpurchasingorderssupplierv1) | [`PurchasingV1OrdersSupplierSelectJSONRequestBody`](models-internal-orders.md#internal-orders-ordersupplierselectrequest) | [`*InternalOrdersCreateOrderResponse`](models-internal-orders.md#internal-orders-createorderresponse) | [200](#selectpurchasingorderssupplierv1-http-200) — Поля `taskId` | [400](#selectpurchasingorderssupplierv1-http-400), [403](#selectpurchasingorderssupplierv1-http-403), [429](#selectpurchasingorderssupplierv1-http-429), [500](#selectpurchasingorderssupplierv1-http-500) |
+| <a name="index-getpurchasingorderstaskstatusv1"></a> `POST /api/purchasing/v1/orders/task_status` | [`GetPurchasingOrdersTaskStatusV1`](#getpurchasingorderstaskstatusv1) | [`PurchasingV1OrdersTaskStatusJSONRequestBody`](models-internal-orders.md#internal-orders-taskstatusrequest) | [`*InternalOrdersTaskStatusResponse`](models-internal-orders.md#internal-orders-taskstatusresponse) | [200](#getpurchasingorderstaskstatusv1-http-200) — Поля `error`, `order_id`, `status` и ещё 1 | [400](#getpurchasingorderstaskstatusv1-http-400), [403](#getpurchasingorderstaskstatusv1-http-403), [429](#getpurchasingorderstaskstatusv1-http-429), [500](#getpurchasingorderstaskstatusv1-http-500) |
+| <a name="index-selectpurchasingordersunitsv1"></a> `POST /api/purchasing/v1/orders/units/select` | [`SelectPurchasingOrdersUnitsV1`](#selectpurchasingordersunitsv1) | [`PurchasingV1OrdersUnitsSelectJSONRequestBody`](models-internal-orders.md#internal-orders-orderunitsselectrequest) | [`*InternalOrdersCreateOrderResponse`](models-internal-orders.md#internal-orders-createorderresponse) | [200](#selectpurchasingordersunitsv1-http-200) — Поля `taskId` | [400](#selectpurchasingordersunitsv1-http-400), [403](#selectpurchasingordersunitsv1-http-403), [429](#selectpurchasingordersunitsv1-http-429), [500](#selectpurchasingordersunitsv1-http-500) |
 
 ## CreatePurchasingOrdersV1
+
+[К строке в таблице](#index-createpurchasingordersv1)
 
 `POST /api/purchasing/v1/orders/create`
 
@@ -15,6 +29,8 @@ CreatePurchasingOrdersV1(ctx context.Context, request PurchasingV1OrdersCreateJS
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
+
+<a name="createpurchasingordersv1-request"></a>
 
 ### Тело запроса
 
@@ -58,10 +74,10 @@ if err != nil {
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
 | [200 OK](#createpurchasingordersv1-http-200) | Поля `taskId` | [`InternalOrdersCreateOrderResponse`](models-internal-orders.md#internal-orders-createorderresponse) | [`*InternalOrdersCreateOrderResponse`](../../api.gen.go#L24834) |
-| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | Вызов запрещён для текущего ключа или организации. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [400 Bad Request](../errors.md#http-400) | <a name="createpurchasingordersv1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [403 Forbidden](../errors.md#http-403) | <a name="createpurchasingordersv1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="createpurchasingordersv1-http-429"></a> Превышен лимит частоты вызовов. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="createpurchasingordersv1-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
@@ -82,6 +98,8 @@ if err != nil {
 
 ## GetPurchasingOrdersV1
 
+[К строке в таблице](#index-getpurchasingordersv1)
+
 `POST /api/purchasing/v1/orders/get`
 
 Читает данные ресурса `orders` в группе «PublicApiPurchasing.Order».
@@ -91,6 +109,8 @@ GetPurchasingOrdersV1(ctx context.Context, request PurchasingV1OrdersGetJSONRequ
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
+
+<a name="getpurchasingordersv1-request"></a>
 
 ### Тело запроса
 
@@ -132,11 +152,11 @@ if err != nil {
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
 | [200 OK](#getpurchasingordersv1-http-200) | Поля `actualDeliveryDate`, `childOrderId`, `createdAt` и ещё 24 | [`Order`](models-order.md#order) | [`*Order`](../../api.gen.go#L9861) |
-| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | Вызов запрещён для текущего ключа или организации. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [404 Not Found](../errors.md#http-404) | Ресурс не найден. Что именно отсутствует, уточняет ответ iiko. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [400 Bad Request](../errors.md#http-400) | <a name="getpurchasingordersv1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [403 Forbidden](../errors.md#http-403) | <a name="getpurchasingordersv1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [404 Not Found](../errors.md#http-404) | <a name="getpurchasingordersv1-http-404"></a> Ресурс не найден. Что именно отсутствует, уточняет ответ iiko. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="getpurchasingordersv1-http-429"></a> Превышен лимит частоты вызовов. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="getpurchasingordersv1-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
@@ -185,6 +205,8 @@ if err != nil {
 
 ## ListPurchasingOrdersV1
 
+[К строке в таблице](#index-listpurchasingordersv1)
+
 `POST /api/purchasing/v1/orders/list`
 
 Получает список данные ресурса `orders` в группе «PublicApiPurchasing.Order».
@@ -194,6 +216,8 @@ ListPurchasingOrdersV1(ctx context.Context, request PurchasingV1OrdersListJSONRe
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
+
+<a name="listpurchasingordersv1-request"></a>
 
 ### Тело запроса
 
@@ -239,10 +263,10 @@ if err != nil {
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
 | [200 OK](#listpurchasingordersv1-http-200) | Список в `orders` | [`InternalOrdersOrderListResponse`](models-internal-orders.md#internal-orders-orderlistresponse) | [`*InternalOrdersOrderListResponse`](../../api.gen.go#L24891) |
-| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | Вызов запрещён для текущего ключа или организации. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [400 Bad Request](../errors.md#http-400) | <a name="listpurchasingordersv1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [403 Forbidden](../errors.md#http-403) | <a name="listpurchasingordersv1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="listpurchasingordersv1-http-429"></a> Превышен лимит частоты вызовов. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="listpurchasingordersv1-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
@@ -263,6 +287,8 @@ if err != nil {
 
 ## AddPurchasingOrdersProductsV1
 
+[К строке в таблице](#index-addpurchasingordersproductsv1)
+
 `POST /api/purchasing/v1/orders/products/add`
 
 Добавляет данные ресурса `products` в группе «PublicApiPurchasing.Order».
@@ -272,6 +298,8 @@ AddPurchasingOrdersProductsV1(ctx context.Context, request PurchasingV1OrdersPro
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
+
+<a name="addpurchasingordersproductsv1-request"></a>
 
 ### Тело запроса
 
@@ -313,10 +341,10 @@ if err != nil {
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
 | [200 OK](#addpurchasingordersproductsv1-http-200) | Поля `taskId` | [`InternalOrdersCreateOrderResponse`](models-internal-orders.md#internal-orders-createorderresponse) | [`*InternalOrdersCreateOrderResponse`](../../api.gen.go#L24834) |
-| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | Вызов запрещён для текущего ключа или организации. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [400 Bad Request](../errors.md#http-400) | <a name="addpurchasingordersproductsv1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [403 Forbidden](../errors.md#http-403) | <a name="addpurchasingordersproductsv1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="addpurchasingordersproductsv1-http-429"></a> Превышен лимит частоты вызовов. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="addpurchasingordersproductsv1-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
@@ -337,6 +365,8 @@ if err != nil {
 
 ## SelectPurchasingOrdersSupplierV1
 
+[К строке в таблице](#index-selectpurchasingorderssupplierv1)
+
 `POST /api/purchasing/v1/orders/supplier/select`
 
 Выбирает данные ресурса `supplier` в группе «PublicApiPurchasing.Order».
@@ -346,6 +376,8 @@ SelectPurchasingOrdersSupplierV1(ctx context.Context, request PurchasingV1Orders
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
+
+<a name="selectpurchasingorderssupplierv1-request"></a>
 
 ### Тело запроса
 
@@ -387,10 +419,10 @@ if err != nil {
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
 | [200 OK](#selectpurchasingorderssupplierv1-http-200) | Поля `taskId` | [`InternalOrdersCreateOrderResponse`](models-internal-orders.md#internal-orders-createorderresponse) | [`*InternalOrdersCreateOrderResponse`](../../api.gen.go#L24834) |
-| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | Вызов запрещён для текущего ключа или организации. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [400 Bad Request](../errors.md#http-400) | <a name="selectpurchasingorderssupplierv1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [403 Forbidden](../errors.md#http-403) | <a name="selectpurchasingorderssupplierv1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="selectpurchasingorderssupplierv1-http-429"></a> Превышен лимит частоты вызовов. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="selectpurchasingorderssupplierv1-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
@@ -411,6 +443,8 @@ if err != nil {
 
 ## GetPurchasingOrdersTaskStatusV1
 
+[К строке в таблице](#index-getpurchasingorderstaskstatusv1)
+
 `POST /api/purchasing/v1/orders/task_status`
 
 Получает данные для `orders/task_status` в группе «PublicApiPurchasing.Order».
@@ -420,6 +454,8 @@ GetPurchasingOrdersTaskStatusV1(ctx context.Context, request PurchasingV1OrdersT
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
+
+<a name="getpurchasingorderstaskstatusv1-request"></a>
 
 ### Тело запроса
 
@@ -460,10 +496,10 @@ if err != nil {
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
 | [200 OK](#getpurchasingorderstaskstatusv1-http-200) | Поля `error`, `order_id`, `status` и ещё 1 | [`InternalOrdersTaskStatusResponse`](models-internal-orders.md#internal-orders-taskstatusresponse) | [`*InternalOrdersTaskStatusResponse`](../../api.gen.go#L24942) |
-| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | Вызов запрещён для текущего ключа или организации. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [400 Bad Request](../errors.md#http-400) | <a name="getpurchasingorderstaskstatusv1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [403 Forbidden](../errors.md#http-403) | <a name="getpurchasingorderstaskstatusv1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="getpurchasingorderstaskstatusv1-http-429"></a> Превышен лимит частоты вызовов. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="getpurchasingorderstaskstatusv1-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
@@ -487,6 +523,8 @@ if err != nil {
 
 ## SelectPurchasingOrdersUnitsV1
 
+[К строке в таблице](#index-selectpurchasingordersunitsv1)
+
 `POST /api/purchasing/v1/orders/units/select`
 
 Выбирает данные ресурса `units` в группе «PublicApiPurchasing.Order».
@@ -496,6 +534,8 @@ SelectPurchasingOrdersUnitsV1(ctx context.Context, request PurchasingV1OrdersUni
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
+
+<a name="selectpurchasingordersunitsv1-request"></a>
 
 ### Тело запроса
 
@@ -537,10 +577,10 @@ if err != nil {
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
 | [200 OK](#selectpurchasingordersunitsv1-http-200) | Поля `taskId` | [`InternalOrdersCreateOrderResponse`](models-internal-orders.md#internal-orders-createorderresponse) | [`*InternalOrdersCreateOrderResponse`](../../api.gen.go#L24834) |
-| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | Вызов запрещён для текущего ключа или организации. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [400 Bad Request](../errors.md#http-400) | <a name="selectpurchasingordersunitsv1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [403 Forbidden](../errors.md#http-403) | <a name="selectpurchasingordersunitsv1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="selectpurchasingordersunitsv1-http-429"></a> Превышен лимит частоты вызовов. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="selectpurchasingordersunitsv1-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).

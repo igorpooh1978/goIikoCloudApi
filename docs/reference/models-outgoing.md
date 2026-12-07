@@ -32,6 +32,11 @@ OpenAPI `OutgoingInvoice`. Go [`OutgoingInvoice`](../../api.gen.go#L10206).
 | `userCreated` | Пользователь, создавший запись. | `string` | необязательное | — |
 | `userModified` | Пользователь, изменивший запись последним. | `string` | необязательное | — |
 
+Используется в операциях
+
+- [`GetInventoryOutgoingInvoiceV1` HTTP 200](inventory-outgoinginvoices.md#getinventoryoutgoinginvoicev1-http-200)
+- [`GetInventoryOutgoingInvoiceV2` HTTP 200](inventory-outgoinginvoices.md#getinventoryoutgoinginvoicev2-http-200)
+
 ## outgoinginvoiceitem
 
 OpenAPI `OutgoingInvoiceItem`. Go [`OutgoingInvoiceItem`](../../api.gen.go#L10272).
@@ -80,6 +85,11 @@ OpenAPI `OutgoingInvoiceListItem`. Go [`OutgoingInvoiceListItem`](../../api.gen.
 | `userCreated` | Пользователь, создавший запись. | `string` | необязательное | — |
 | `userModified` | Пользователь, изменивший запись последним. | `string` | необязательное | — |
 
+Используется в операциях
+
+- [`ListInventoryOutgoingInvoicesV1` HTTP 200](inventory-outgoinginvoices.md#listinventoryoutgoinginvoicesv1-http-200)
+- [`ListInventoryOutgoingInvoicesV2` HTTP 200](inventory-outgoinginvoices.md#listinventoryoutgoinginvoicesv2-http-200)
+
 ## outgoinginvoicerequest
 
 OpenAPI `OutgoingInvoiceRequest`. Go [`OutgoingInvoiceRequest`](../../api.gen.go#L10380).
@@ -101,6 +111,13 @@ OpenAPI `OutgoingInvoiceRequest`. Go [`OutgoingInvoiceRequest`](../../api.gen.go
 | `number` | Номер записи или документа. | `string` | необязательное | — |
 | `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` | обязательное | — |
 | `revenueAccount` | Счёт, на который относят доход. | `string` | необязательное | — |
+
+Используется в операциях
+
+- [`CreateInventoryOutgoingInvoiceV1` Request](inventory-outgoinginvoices.md#createinventoryoutgoinginvoicev1-request)
+- [`UpdateInventoryOutgoingInvoiceV1` Request](inventory-outgoinginvoices.md#updateinventoryoutgoinginvoicev1-request)
+- [`CreateInventoryOutgoingInvoiceV2` Request](inventory-outgoinginvoices.md#createinventoryoutgoinginvoicev2-request)
+- [`UpdateInventoryOutgoingInvoiceV2` Request](inventory-outgoinginvoices.md#updateinventoryoutgoinginvoicev2-request)
 
 ## outgoinginvoicerequestitem
 
@@ -129,6 +146,20 @@ OpenAPI `OutgoingInvoiceSaveResponse`. Go [`OutgoingInvoiceSaveResponse`](../../
 | `documentId` | Идентификатор документа. Для изменения существующего документа используйте ID из чтения этого типа документа. | `string` | необязательное | — |
 | `documentNumber` | Номер документа для отображения и поиска. | `string` | необязательное | — |
 | `message` | Текст, которым iiko поясняет результат операции. | `string` | необязательное | — |
+
+Используется в операциях
+
+- [`CancelInventoryOutgoingInvoiceV1` HTTP 200](inventory-outgoinginvoices.md#cancelinventoryoutgoinginvoicev1-http-200)
+- [`CreateInventoryOutgoingInvoiceV1` HTTP 201](inventory-outgoinginvoices.md#createinventoryoutgoinginvoicev1-http-201)
+- [`PostInventoryOutgoingInvoiceV1` HTTP 200](inventory-outgoinginvoices.md#postinventoryoutgoinginvoicev1-http-200)
+- [`UnpostInventoryOutgoingInvoiceV1` HTTP 200](inventory-outgoinginvoices.md#unpostinventoryoutgoinginvoicev1-http-200)
+- [`UpdateInventoryOutgoingInvoiceV1` HTTP 200](inventory-outgoinginvoices.md#updateinventoryoutgoinginvoicev1-http-200)
+- [`CreateInventoryOutgoingInvoiceV2` HTTP 201](inventory-outgoinginvoices.md#createinventoryoutgoinginvoicev2-http-201)
+- [`DeleteInventoryOutgoingInvoiceV2` HTTP 200](inventory-outgoinginvoices.md#deleteinventoryoutgoinginvoicev2-http-200)
+- [`PostInventoryOutgoingInvoiceV2` HTTP 200](inventory-outgoinginvoices.md#postinventoryoutgoinginvoicev2-http-200)
+- [`RestoreInventoryOutgoingInvoiceV2` HTTP 200](inventory-outgoinginvoices.md#restoreinventoryoutgoinginvoicev2-http-200)
+- [`UnpostInventoryOutgoingInvoiceV2` HTTP 200](inventory-outgoinginvoices.md#unpostinventoryoutgoinginvoicev2-http-200)
+- [`UpdateInventoryOutgoingInvoiceV2` HTTP 200](inventory-outgoinginvoices.md#updateinventoryoutgoinginvoicev2-http-200)
 
 ## outgoingservicecreateitem
 
@@ -166,6 +197,10 @@ OpenAPI `OutgoingServiceCreateRequest`. Go [`OutgoingServiceCreateRequest`](../.
 | `number` | Номер записи или документа. | `string` | необязательное | — |
 | `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` | обязательное | — |
 | `revenueAccount` | Счёт, на который относят доход. | `string` | необязательное | — |
+
+Используется в операциях
+
+- [`CreateFinanceOutgoingServiceV1` Request](finance-outgoingservice.md#createfinanceoutgoingservicev1-request)
 
 ## outgoingservicegetitem
 
@@ -213,6 +248,10 @@ OpenAPI `OutgoingServiceGetResponse`. Go [`OutgoingServiceGetResponse`](../../ap
 | `userCreated` | Пользователь, создавший запись. | `string` | необязательное | — |
 | `userModified` | Пользователь, изменивший запись последним. | `string` | необязательное | — |
 
+Используется в операциях
+
+- [`GetFinanceOutgoingServiceV1` HTTP 200](finance-outgoingservice.md#getfinanceoutgoingservicev1-http-200)
+
 ## outgoingservicelistitem
 
 OpenAPI `OutgoingServiceListItem`. Go [`OutgoingServiceListItem`](../../api.gen.go#L10653).
@@ -237,6 +276,10 @@ OpenAPI `OutgoingServiceListItem`. Go [`OutgoingServiceListItem`](../../api.gen.
 | `userCreated` | Пользователь, создавший запись. | `string` | необязательное | — |
 | `userModified` | Пользователь, изменивший запись последним. | `string` | необязательное | — |
 
+Используется в операциях
+
+- [`ListFinanceOutgoingServicesV1` HTTP 200](finance-outgoingservice.md#listfinanceoutgoingservicesv1-http-200)
+
 ## outgoingservicesaveresponse
 
 OpenAPI `OutgoingServiceSaveResponse`. Go [`OutgoingServiceSaveResponse`](../../api.gen.go#L10707).
@@ -246,6 +289,14 @@ OpenAPI `OutgoingServiceSaveResponse`. Go [`OutgoingServiceSaveResponse`](../../
 | `documentId` | Идентификатор документа. Для изменения существующего документа используйте ID из чтения этого типа документа. | `string` | необязательное | — |
 | `documentNumber` | Номер документа для отображения и поиска. | `string` | необязательное | — |
 | `message` | Текст, которым iiko поясняет результат операции. | `string` | необязательное | — |
+
+Используется в операциях
+
+- [`CancelFinanceOutgoingServiceV1` HTTP 200](finance-outgoingservice.md#cancelfinanceoutgoingservicev1-http-200)
+- [`CreateFinanceOutgoingServiceV1` HTTP 201](finance-outgoingservice.md#createfinanceoutgoingservicev1-http-201)
+- [`PostFinanceOutgoingServiceV1` HTTP 200](finance-outgoingservice.md#postfinanceoutgoingservicev1-http-200)
+- [`UnpostFinanceOutgoingServiceV1` HTTP 200](finance-outgoingservice.md#unpostfinanceoutgoingservicev1-http-200)
+- [`UpdateFinanceOutgoingServiceV1` HTTP 200](finance-outgoingservice.md#updatefinanceoutgoingservicev1-http-200)
 
 ## outgoingserviceupdaterequest
 
@@ -267,3 +318,7 @@ OpenAPI `OutgoingServiceUpdateRequest`. Go [`OutgoingServiceUpdateRequest`](../.
 | `number` | Номер записи или документа. | `string` | обязательное | — |
 | `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` | обязательное | — |
 | `revenueAccount` | Счёт, на который относят доход. | `string` | необязательное | — |
+
+Используется в операциях
+
+- [`UpdateFinanceOutgoingServiceV1` Request](finance-outgoingservice.md#updatefinanceoutgoingservicev1-request)

@@ -13,6 +13,10 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Address.CitiesRequest`. Go [`IikoTran
 | `includeDeleted` | Добавляет в выборку удалённые записи. | `boolean` | необязательное | — |
 | `organizationIds` | Организации, по которым запрашиваются данные. См. [GetOrganizations](organizations.md#getorganizations). | массив `string` (`uuid`) | обязательное | — |
 
+Используется в операциях
+
+- [`GetCitiesV1` Request](addresses.md#getcitiesv1-request)
+
 ## iikotransport-publicapi-contracts-address-citiesresponse
 
 OpenAPI `iikoTransport.PublicApi.Contracts.Address.CitiesResponse`. Go [`IikoTransportPublicApiContractsAddressCitiesResponse`](../../api.gen.go#L15872).
@@ -21,6 +25,10 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Address.CitiesResponse`. Go [`IikoTra
 | --- | --- | --- | --- | --- |
 | `cities` | Подробности приведены в описании схемы OpenAPI. | массив [`IikoTransportPublicApiContractsCommonRmsItemsResponseWrapper1IikoTransportPublicApiContractsAddressCityIikoTransportPublicApiContractsVersion9952CultureNeutralPublicKeyTokenNull`](models-common.md#iikotransport-publicapi-contracts-common-rmsitemsresponsewrapper-1-iikotransport-publicapi-contracts-address-city-iikotransport-publicapi-contracts-version-9-9-5-2-culture-neutral-publickeytoken-null) | обязательное | — |
 | `correlationId` | Идентификатор вызова для диагностики и обращения в поддержку. | `string` (`uuid`) | обязательное | — |
+
+Используется в операциях
+
+- [`GetCitiesV1` HTTP 200](addresses.md#getcitiesv1-http-200)
 
 ## iikotransport-publicapi-contracts-address-city
 
@@ -54,6 +62,10 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Address.RegionsRequest`. Go [`IikoTra
 | --- | --- | --- | --- | --- |
 | `organizationIds` | Организации, по которым запрашиваются данные. См. [GetOrganizations](organizations.md#getorganizations). | массив `string` (`uuid`) | обязательное | — |
 
+Используется в операциях
+
+- [`GetRegionsV1` Request](addresses.md#getregionsv1-request)
+
 ## iikotransport-publicapi-contracts-address-regionsresponse
 
 OpenAPI `iikoTransport.PublicApi.Contracts.Address.RegionsResponse`. Go [`IikoTransportPublicApiContractsAddressRegionsResponse`](../../api.gen.go#L15923).
@@ -62,6 +74,10 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Address.RegionsResponse`. Go [`IikoTr
 | --- | --- | --- | --- | --- |
 | `correlationId` | Идентификатор вызова для диагностики и обращения в поддержку. | `string` (`uuid`) | обязательное | — |
 | `regions` | Подробности приведены в описании схемы OpenAPI. | массив [`IikoTransportPublicApiContractsCommonRmsItemsResponseWrapper1IikoTransportPublicApiContractsAddressRegionIikoTransportPublicApiContractsVersion9952CultureNeutralPublicKeyTokenNull`](models-common.md#iikotransport-publicapi-contracts-common-rmsitemsresponsewrapper-1-iikotransport-publicapi-contracts-address-region-iikotransport-publicapi-contracts-version-9-9-5-2-culture-neutral-publickeytoken-null) | обязательное | — |
+
+Используется в операциях
+
+- [`GetRegionsV1` HTTP 200](addresses.md#getregionsv1-http-200)
 
 ## iikotransport-publicapi-contracts-address-street
 
@@ -97,6 +113,10 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Address.StreetsByCityRequest`. Go [`I
 | `includeDeleted` | Добавляет в выборку удалённые записи. | `boolean` | необязательное | — |
 | `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | обязательное | — |
 
+Используется в операциях
+
+- [`GetStreetsByCityV1` Request](addresses.md#getstreetsbycityv1-request)
+
 ## iikotransport-publicapi-contracts-address-streetsbyidrequest
 
 OpenAPI `iikoTransport.PublicApi.Contracts.Address.StreetsByIdRequest`. Go [`IikoTransportPublicApiContractsAddressStreetsByIdRequest`](../../api.gen.go#L15980).
@@ -107,6 +127,10 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Address.StreetsByIdRequest`. Go [`Iik
 | `ids` | Подробности приведены в описании схемы OpenAPI. | массив `string` (`uuid`) | необязательное, допускает `null` | — |
 | `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | обязательное | — |
 
+Используется в операциях
+
+- [`GetStreetsByIDV1` Request](addresses.md#getstreetsbyidv1-request)
+
 ## iikotransport-publicapi-contracts-address-streetsbyidresponse
 
 OpenAPI `iikoTransport.PublicApi.Contracts.Address.StreetsByIdResponse`. Go [`IikoTransportPublicApiContractsAddressStreetsByIdResponse`](../../api.gen.go#L15992).
@@ -116,6 +140,10 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Address.StreetsByIdResponse`. Go [`Ii
 | `correlationId` | Идентификатор вызова для диагностики и обращения в поддержку. | `string` (`uuid`) | необязательное | — |
 | `streets` | Подробности приведены в описании схемы OpenAPI. | массив [`IikoTransportPublicApiContractsAddressStreetById`](models-address.md#iikotransport-publicapi-contracts-address-streetbyid) | необязательное | — |
 
+Используется в операциях
+
+- [`GetStreetsByIDV1` HTTP 200](addresses.md#getstreetsbyidv1-http-200)
+
 ## iikotransport-publicapi-contracts-address-streetsresponse
 
 OpenAPI `iikoTransport.PublicApi.Contracts.Address.StreetsResponse`. Go [`IikoTransportPublicApiContractsAddressStreetsResponse`](../../api.gen.go#L16001).
@@ -124,3 +152,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Address.StreetsResponse`. Go [`IikoTr
 | --- | --- | --- | --- | --- |
 | `correlationId` | Идентификатор вызова для диагностики и обращения в поддержку. | `string` (`uuid`) | обязательное | — |
 | `streets` | Подробности приведены в описании схемы OpenAPI. | массив [`IikoTransportPublicApiContractsAddressStreet`](models-address.md#iikotransport-publicapi-contracts-address-street) | обязательное | — |
+
+Используется в операциях
+
+- [`GetStreetsByCityV1` HTTP 200](addresses.md#getstreetsbycityv1-http-200)

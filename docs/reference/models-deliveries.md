@@ -132,6 +132,10 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Drafts.CommitDraftRequest`
 | `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | обязательное | — |
 | `terminalGroupId` | Идентификатор группы терминалов iikoFront. См. [GetTerminalGroupsV1](terminal-groups.md#getterminalgroupsv1). | `string` (`uuid`) | необязательное, допускает `null` | — |
 
+Используется в операциях
+
+- [`GetDeliveriesDraftsCommitV1` Request](drafts.md#getdeliveriesdraftscommitv1-request)
+
 ## iikotransport-publicapi-contracts-deliveries-drafts-createdraftrequest
 
 OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Drafts.CreateDraftRequest`. Go [`IikoTransportPublicApiContractsDeliveriesDraftsCreateDraftRequest`](../../api.gen.go#L16346).
@@ -142,6 +146,10 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Drafts.CreateDraftRequest`
 | `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | обязательное | — |
 | `terminalGroupId` | Идентификатор группы терминалов iikoFront. См. [GetTerminalGroupsV1](terminal-groups.md#getterminalgroupsv1). | `string` (`uuid`) | необязательное, допускает `null` | — |
 
+Используется в операциях
+
+- [`CreateDeliveriesDraftsV1` Request](drafts.md#createdeliveriesdraftsv1-request)
+
 ## iikotransport-publicapi-contracts-deliveries-drafts-createorsavedraftresponse
 
 OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Drafts.CreateOrSaveDraftResponse`. Go [`IikoTransportPublicApiContractsDeliveriesDraftsCreateOrSaveDraftResponse`](../../api.gen.go#L16358).
@@ -151,6 +159,11 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Drafts.CreateOrSaveDraftRe
 | `correlationId` | Идентификатор вызова для диагностики и обращения в поддержку. | `string` (`uuid`) | обязательное | — |
 | `orderId` | Идентификатор заказа в iikoCloud. | `string` (`uuid`) | обязательное | — |
 
+Используется в операциях
+
+- [`CreateDeliveriesDraftsV1` HTTP 200](drafts.md#createdeliveriesdraftsv1-http-200)
+- [`GetDeliveriesDraftsSaveV1` HTTP 200](drafts.md#getdeliveriesdraftssavev1-http-200)
+
 ## iikotransport-publicapi-contracts-deliveries-drafts-deletedraftrequest
 
 OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Drafts.DeleteDraftRequest`. Go [`IikoTransportPublicApiContractsDeliveriesDraftsDeleteDraftRequest`](../../api.gen.go#L16367).
@@ -159,6 +172,10 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Drafts.DeleteDraftRequest`
 | --- | --- | --- | --- | --- |
 | `orderId` | Идентификатор заказа в iikoCloud. | `string` (`uuid`) | обязательное | — |
 | `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | обязательное | — |
+
+Используется в операциях
+
+- [`DeleteDeliveriesDraftsV1` Request](drafts.md#deletedeliveriesdraftsv1-request)
 
 ## iikotransport-publicapi-contracts-deliveries-drafts-deliveryorderdraft
 
@@ -213,6 +230,10 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Drafts.FilterDraftsRequest
 | `sourceKeys` | Список — источник / `keys`. | массив `string` | необязательное, допускает `null` | — |
 | `terminalGroupIds` | Идентификаторы групп терминалов iikoFront. См. [GetTerminalGroupsV1](terminal-groups.md#getterminalgroupsv1). | массив `string` (`uuid`) | необязательное, допускает `null` | — |
 
+Используется в операциях
+
+- [`GetDeliveriesDraftsByFilterV1` Request](drafts.md#getdeliveriesdraftsbyfilterv1-request)
+
 ## iikotransport-publicapi-contracts-deliveries-drafts-filterdraftsresponse
 
 OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Drafts.FilterDraftsResponse`. Go [`IikoTransportPublicApiContractsDeliveriesDraftsFilterDraftsResponse`](../../api.gen.go#L16499).
@@ -222,6 +243,10 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Drafts.FilterDraftsRespons
 | `correlationId` | Идентификатор вызова для диагностики и обращения в поддержку. | `string` (`uuid`) | обязательное | — |
 | `drafts` | Подробности приведены в описании схемы OpenAPI. | массив [`IikoTransportPublicApiContractsDeliveriesDraftsOrderDraft`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-drafts-orderdraft) | обязательное | — |
 
+Используется в операциях
+
+- [`GetDeliveriesDraftsByFilterV1` HTTP 200](drafts.md#getdeliveriesdraftsbyfilterv1-http-200)
+
 ## iikotransport-publicapi-contracts-deliveries-drafts-getdraftrequest
 
 OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Drafts.GetDraftRequest`. Go [`IikoTransportPublicApiContractsDeliveriesDraftsGetDraftRequest`](../../api.gen.go#L16508).
@@ -230,6 +255,10 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Drafts.GetDraftRequest`. G
 | --- | --- | --- | --- | --- |
 | `orderId` | Идентификатор заказа в iikoCloud. | `string` (`uuid`) | обязательное | — |
 | `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | обязательное | — |
+
+Используется в операциях
+
+- [`GetDeliveriesDraftsByIDV1` Request](drafts.md#getdeliveriesdraftsbyidv1-request)
 
 ## iikotransport-publicapi-contracts-deliveries-drafts-getdraftresponse
 
@@ -245,6 +274,10 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Drafts.GetDraftResponse`. 
 | `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | обязательное | — |
 | `terminalGroupId` | Идентификатор группы терминалов iikoFront. См. [GetTerminalGroupsV1](terminal-groups.md#getterminalgroupsv1). | `string` (`uuid`) | необязательное, допускает `null` | — |
 
+Используется в операциях
+
+- [`GetDeliveriesDraftsByIDV1` HTTP 200](drafts.md#getdeliveriesdraftsbyidv1-http-200)
+
 ## iikotransport-publicapi-contracts-deliveries-drafts-lockorunlockdraftrequest
 
 OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Drafts.LockOrUnlockDraftRequest`. Go [`IikoTransportPublicApiContractsDeliveriesDraftsLockOrUnlockDraftRequest`](../../api.gen.go#L16541).
@@ -254,6 +287,11 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Drafts.LockOrUnlockDraftRe
 | `employeeId` | Идентификатор — сотрудник. | `string` (`uuid`) | обязательное | — |
 | `orderId` | Идентификатор заказа в iikoCloud. | `string` (`uuid`) | обязательное | — |
 | `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | обязательное | — |
+
+Используется в операциях
+
+- [`GetDeliveriesDraftsLockV1` Request](drafts.md#getdeliveriesdraftslockv1-request)
+- [`GetDeliveriesDraftsUnlockV1` Request](drafts.md#getdeliveriesdraftsunlockv1-request)
 
 ## iikotransport-publicapi-contracts-deliveries-drafts-orderdraft
 
@@ -288,6 +326,10 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Drafts.SaveDraftRequest`. 
 | `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | обязательное | — |
 | `terminalGroupId` | Идентификатор группы терминалов iikoFront. См. [GetTerminalGroupsV1](terminal-groups.md#getterminalgroupsv1). | `string` (`uuid`) | необязательное, допускает `null` | — |
 
+Используется в операциях
+
+- [`GetDeliveriesDraftsSaveV1` Request](drafts.md#getdeliveriesdraftssavev1-request)
+
 ## iikotransport-publicapi-contracts-deliveries-request-addorderitemsrequest
 
 OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.AddOrderItemsRequest`. Go [`IikoTransportPublicApiContractsDeliveriesRequestAddOrderItemsRequest`](../../api.gen.go#L16595).
@@ -298,6 +340,10 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.AddOrderItemsReque
 | `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`IikoTransportPublicApiContractsDeliveriesRequestCreateOrderOrderItem`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-request-createorder-orderitem) | обязательное | — |
 | `orderId` | Идентификатор заказа в iikoCloud. | `string` (`uuid`) | обязательное | — |
 | `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | обязательное | — |
+
+Используется в операциях
+
+- [`AddDeliveriesItemsV1` Request](deliveries-create-and-update.md#adddeliveriesitemsv1-request)
 
 ## iikotransport-publicapi-contracts-deliveries-request-cancelorderrequest
 
@@ -314,6 +360,10 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.CancelOrderRequest
 | `removalTypeId` | Идентификатор — `removal` / вид. | `string` (`uuid`) | необязательное, допускает `null` | — |
 | `userIdForWriteoff` | Идентификатор — пользователь / `id` / `for` / списание. | `string` (`uuid`) | необязательное, допускает `null` | — |
 
+Используется в операциях
+
+- [`CancelDeliveriesV1` Request](deliveries-create-and-update.md#canceldeliveriesv1-request)
+
 ## iikotransport-publicapi-contracts-deliveries-request-canceltableorderrequest
 
 OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.CancelTableOrderRequest`. Go [`IikoTransportPublicApiContractsDeliveriesRequestCancelTableOrderRequest`](../../api.gen.go#L16637).
@@ -326,6 +376,10 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.CancelTableOrderRe
 | `removalTypeId` | Идентификатор — `removal` / вид. | `string` (`uuid`) | необязательное, допускает `null` | — |
 | `userIdForWriteoff` | Идентификатор — пользователь / `id` / `for` / списание. | `string` (`uuid`) | необязательное, допускает `null` | — |
 
+Используется в операциях
+
+- [`CancelOrderV1` Request](orders.md#cancelorderv1-request)
+
 ## iikotransport-publicapi-contracts-deliveries-request-changedriverinforequest
 
 OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.ChangeDriverInfoRequest`. Go [`IikoTransportPublicApiContractsDeliveriesRequestChangeDriverInfoRequest`](../../api.gen.go#L16655).
@@ -337,6 +391,10 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.ChangeDriverInfoRe
 | `orderId` | Идентификатор заказа в iikoCloud. | `string` (`uuid`) | обязательное | — |
 | `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | обязательное | — |
 
+Используется в операциях
+
+- [`ChangeDeliveriesDriverInfoV1` Request](deliveries-create-and-update.md#changedeliveriesdriverinfov1-request)
+
 ## iikotransport-publicapi-contracts-deliveries-request-closedeliveryorderrequest
 
 OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.CloseDeliveryOrderRequest`. Go [`IikoTransportPublicApiContractsDeliveriesRequestCloseDeliveryOrderRequest`](../../api.gen.go#L16670).
@@ -347,6 +405,10 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.CloseDeliveryOrder
 | `orderId` | Идентификатор заказа в iikoCloud. | `string` (`uuid`) | обязательное | — |
 | `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | обязательное | — |
 
+Используется в операциях
+
+- [`CloseDeliveriesV1` Request](deliveries-create-and-update.md#closedeliveriesv1-request)
+
 ## iikotransport-publicapi-contracts-deliveries-request-closetableorderrequest
 
 OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.CloseTableOrderRequest`. Go [`IikoTransportPublicApiContractsDeliveriesRequestCloseTableOrderRequest`](../../api.gen.go#L16682).
@@ -356,6 +418,10 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.CloseTableOrderReq
 | `chequeAdditionalInfo` | Сведения — `cheque` / дополнительные данные. | `allOf` ([`IikoTransportPublicApiContractsDeliveriesCommonChequeAdditionalInfo`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-common-chequeadditionalinfo)) | необязательное, допускает `null` | — |
 | `orderId` | Идентификатор заказа в iikoCloud. | `string` (`uuid`) | обязательное | — |
 | `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | обязательное | — |
+
+Используется в операциях
+
+- [`CloseOrderV1` Request](orders.md#closeorderv1-request)
 
 ## iikotransport-publicapi-contracts-deliveries-request-createorder-address
 
@@ -870,6 +936,10 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.CreateOrderRequest
 | `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | обязательное | — |
 | `terminalGroupId` | Идентификатор группы терминалов iikoFront. См. [GetTerminalGroupsV1](terminal-groups.md#getterminalgroupsv1). | `string` (`uuid`) | необязательное, допускает `null` | — |
 
+Используется в операциях
+
+- [`CreateDeliveryV1` Request](deliveries-create-and-update.md#createdeliveryv1-request)
+
 ## iikotransport-publicapi-contracts-deliveries-request-ordersbydeliverydateandfilterrequest
 
 OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.OrdersByDeliveryDateAndFilterRequest`. Go [`IikoTransportPublicApiContractsDeliveriesRequestOrdersByDeliveryDateAndFilterRequest`](../../api.gen.go#L17545).
@@ -893,6 +963,10 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.OrdersByDeliveryDa
 | `terminalGroupIds` | Идентификаторы групп терминалов iikoFront. См. [GetTerminalGroupsV1](terminal-groups.md#getterminalgroupsv1). | массив `string` (`uuid`) | необязательное, допускает `null` | — |
 | `timeToCookingErrorTimeout` | Данные — время / конечная граница или получатель / `cooking` / ошибка / ожидание ответа. | `integer` (`int32`) | необязательное | — |
 
+Используется в операциях
+
+- [`GetDeliveriesByDeliveryDateAndSourceKeyAndFilterV1` Request](deliveries-retrieve.md#getdeliveriesbydeliverydateandsourcekeyandfilterv1-request)
+
 ## iikotransport-publicapi-contracts-deliveries-request-ordersbydeliverydateandphonerequest
 
 OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.OrdersByDeliveryDateAndPhoneRequest`. Go [`IikoTransportPublicApiContractsDeliveriesRequestOrdersByDeliveryDateAndPhoneRequest`](../../api.gen.go#L17596).
@@ -907,6 +981,10 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.OrdersByDeliveryDa
 | `sourceKeys` | Список — источник / `keys`. | массив `string` | необязательное, допускает `null` | — |
 | `startRevision` | Ревизия, от которой запрашиваются изменения. | `integer` (`int64`) | необязательное, допускает `null` | — |
 
+Используется в операциях
+
+- [`GetDeliveriesByDeliveryDateAndPhoneV1` Request](deliveries-retrieve.md#getdeliveriesbydeliverydateandphonev1-request)
+
 ## iikotransport-publicapi-contracts-deliveries-request-ordersbydeliverydateandstatusrequest
 
 OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.OrdersByDeliveryDateAndStatusRequest`. Go [`IikoTransportPublicApiContractsDeliveriesRequestOrdersByDeliveryDateAndStatusRequest`](../../api.gen.go#L17620).
@@ -919,6 +997,10 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.OrdersByDeliveryDa
 | `organizationIds` | Организации, по которым запрашиваются данные. См. [GetOrganizations](organizations.md#getorganizations). | массив `string` (`uuid`) | обязательное | — |
 | `sourceKeys` | Список — источник / `keys`. | массив `string` | необязательное, допускает `null` | — |
 | `statuses` | Состояния объектов или операций, перечисленные в ответе. | массив [`IikoTransportPublicApiContractsDeliveriesCommonDeliveryStatus`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-common-deliverystatus) | необязательное, допускает `null` | — |
+
+Используется в операциях
+
+- [`GetDeliveriesByDeliveryDateAndStatusV1` Request](deliveries-retrieve.md#getdeliveriesbydeliverydateandstatusv1-request)
 
 ## iikotransport-publicapi-contracts-deliveries-request-ordersbyidrequest
 
@@ -933,6 +1015,10 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.OrdersByIdRequest`
 | `returnLockedByUser` | Включает в ответ — `locked` / `by` / пользователь. | `boolean` | необязательное | — |
 | `sourceKeys` | Список — источник / `keys`. | массив `string` | необязательное, допускает `null` | — |
 
+Используется в операциях
+
+- [`GetDeliveriesByIDV1` Request](deliveries-retrieve.md#getdeliveriesbyidv1-request)
+
 ## iikotransport-publicapi-contracts-deliveries-request-ordersbyrevisionrequest
 
 OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.OrdersByRevisionRequest`. Go [`IikoTransportPublicApiContractsDeliveriesRequestOrdersByRevisionRequest`](../../api.gen.go#L17662).
@@ -942,6 +1028,10 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.OrdersByRevisionRe
 | `organizationIds` | Организации, по которым запрашиваются данные. См. [GetOrganizations](organizations.md#getorganizations). | массив `string` (`uuid`) | обязательное | — |
 | `sourceKeys` | Список — источник / `keys`. | массив `string` | необязательное, допускает `null` | — |
 | `startRevision` | Ревизия, от которой запрашиваются изменения. | `integer` (`int64`) | обязательное | — |
+
+Используется в операциях
+
+- [`GetDeliveriesByRevisionV1` Request](deliveries-retrieve.md#getdeliveriesbyrevisionv1-request)
 
 ## iikotransport-publicapi-contracts-deliveries-request-ordershistorybydeliverydateandphonerequest
 
@@ -956,6 +1046,10 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.OrdersHistoryByDel
 | `rowsCount` | Количество — `rows`. | `integer` (`int32`) | обязательное | — |
 | `sourceKeys` | Список — источник / `keys`. | массив `string` | необязательное, допускает `null` | — |
 | `startRevision` | Ревизия, от которой запрашиваются изменения. | `integer` (`int64`) | необязательное, допускает `null` | — |
+
+Используется в операциях
+
+- [`GetDeliveriesHistoryByDeliveryDateAndPhoneV1` Request](deliveries-retrieve.md#getdeliverieshistorybydeliverydateandphonev1-request)
 
 ## iikotransport-publicapi-contracts-deliveries-request-ordersortproperty
 
@@ -974,6 +1068,10 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.PrintBillRequest`.
 | `orderId` | Идентификатор заказа в iikoCloud. | `string` (`uuid`) | обязательное | — |
 | `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | обязательное | — |
 
+Используется в операциях
+
+- [`PrintOrderBillV1` Request](deliveries-create-and-update.md#printorderbillv1-request)
+
 ## iikotransport-publicapi-contracts-deliveries-request-printdeliverybillrequest
 
 OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.PrintDeliveryBillRequest`. Go [`IikoTransportPublicApiContractsDeliveriesRequestPrintDeliveryBillRequest`](../../api.gen.go#L17707).
@@ -982,6 +1080,10 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.PrintDeliveryBillR
 | --- | --- | --- | --- | --- |
 | `orderId` | Идентификатор заказа в iikoCloud. | `string` (`uuid`) | обязательное | — |
 | `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | обязательное | — |
+
+Используется в операциях
+
+- [`PrintDeliveriesDeliveryBillV1` Request](deliveries-create-and-update.md#printdeliveriesdeliverybillv1-request)
 
 ## iikotransport-publicapi-contracts-deliveries-request-updatedeliverystatusrequest
 
@@ -994,6 +1096,10 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.UpdateDeliveryStat
 | `orderId` | Идентификатор заказа в iikoCloud. | `string` (`uuid`) | обязательное | — |
 | `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | обязательное | — |
 
+Используется в операциях
+
+- [`UpdateDeliveriesOrderDeliveryStatusV1` Request](deliveries-create-and-update.md#updatedeliveriesorderdeliverystatusv1-request)
+
 ## iikotransport-publicapi-contracts-deliveries-request-updateorder-canceldeliveryconfirmationrequest
 
 OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.UpdateOrder.CancelDeliveryConfirmationRequest`. Go [`IikoTransportPublicApiContractsDeliveriesRequestUpdateOrderCancelDeliveryConfirmationRequest`](../../api.gen.go#L17731).
@@ -1002,6 +1108,10 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.UpdateOrder.Cancel
 | --- | --- | --- | --- | --- |
 | `orderId` | Идентификатор заказа в iikoCloud. | `string` (`uuid`) | обязательное | — |
 | `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | обязательное | — |
+
+Используется в операциях
+
+- [`CancelDeliveriesConfirmationV1` Request](deliveries-create-and-update.md#canceldeliveriesconfirmationv1-request)
 
 ## iikotransport-publicapi-contracts-deliveries-request-updateorder-changecompletebeforerequest
 
@@ -1013,6 +1123,10 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.UpdateOrder.Change
 | `orderId` | Идентификатор заказа в iikoCloud. | `string` (`uuid`) | обязательное | — |
 | `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | обязательное | — |
 
+Используется в операциях
+
+- [`ChangeDeliveriesCompleteBeforeV1` Request](deliveries-create-and-update.md#changedeliveriescompletebeforev1-request)
+
 ## iikotransport-publicapi-contracts-deliveries-request-updateorder-changedeliverycommentrequest
 
 OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.UpdateOrder.ChangeDeliveryCommentRequest`. Go [`IikoTransportPublicApiContractsDeliveriesRequestUpdateOrderChangeDeliveryCommentRequest`](../../api.gen.go#L17752).
@@ -1022,6 +1136,10 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.UpdateOrder.Change
 | `comment` | Свободный комментарий к записи или операции. | `string` | обязательное | — |
 | `orderId` | Идентификатор заказа в iikoCloud. | `string` (`uuid`) | обязательное | — |
 | `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | обязательное | — |
+
+Используется в операциях
+
+- [`ChangeDeliveriesCommentV1` Request](deliveries-create-and-update.md#changedeliveriescommentv1-request)
 
 ## iikotransport-publicapi-contracts-deliveries-request-updateorder-changedeliveryoperatorrequest
 
@@ -1033,6 +1151,10 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.UpdateOrder.Change
 | `orderId` | Идентификатор заказа в iikoCloud. | `string` (`uuid`) | обязательное | — |
 | `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | обязательное | — |
 
+Используется в операциях
+
+- [`ChangeDeliveriesOperatorV1` Request](deliveries-create-and-update.md#changedeliveriesoperatorv1-request)
+
 ## iikotransport-publicapi-contracts-deliveries-request-updateorder-changedeliverypointrequest
 
 OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.UpdateOrder.ChangeDeliveryPointRequest`. Go [`IikoTransportPublicApiContractsDeliveriesRequestUpdateOrderChangeDeliveryPointRequest`](../../api.gen.go#L17776).
@@ -1042,6 +1164,10 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.UpdateOrder.Change
 | `newDeliveryPoint` | Данные — `new` / доставка / точка. | `allOf` ([`IikoTransportPublicApiContractsDeliveriesRequestCreateOrderDeliveryPoint`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-request-createorder-deliverypoint)) | обязательное | — |
 | `orderId` | Идентификатор заказа в iikoCloud. | `string` (`uuid`) | обязательное | — |
 | `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | обязательное | — |
+
+Используется в операциях
+
+- [`ChangeDeliveriesDeliveryPointV1` Request](deliveries-create-and-update.md#changedeliveriesdeliverypointv1-request)
 
 ## iikotransport-publicapi-contracts-deliveries-request-updateorder-changeexternaldatarequest
 
@@ -1053,6 +1179,11 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.UpdateOrder.Change
 | `orderId` | Идентификатор заказа в iikoCloud. | `string` (`uuid`) | обязательное | — |
 | `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | обязательное | — |
 
+Используется в операциях
+
+- [`ChangeDeliveriesExternalDataV1` Request](deliveries-create-and-update.md#changedeliveriesexternaldatav1-request)
+- [`ChangeOrderExternalDataV1` Request](orders.md#changeorderexternaldatav1-request)
+
 ## iikotransport-publicapi-contracts-deliveries-request-updateorder-changepaymentsrequest
 
 OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.UpdateOrder.ChangePaymentsRequest`. Go [`IikoTransportPublicApiContractsDeliveriesRequestUpdateOrderChangePaymentsRequest`](../../api.gen.go#L17800).
@@ -1063,6 +1194,11 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.UpdateOrder.Change
 | `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | обязательное | — |
 | `payments` | Оплаты, относящиеся к заказу или документу. | массив [`IikoTransportPublicApiContractsDeliveriesRequestCreateOrderPayment`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-request-createorder-payment) | обязательное | — |
 | `tips` | Чаевые, относящиеся к заказу или оплате. | массив [`IikoTransportPublicApiContractsDeliveriesRequestCreateOrderTipsPayment`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-request-createorder-tipspayment) | необязательное, допускает `null` | — |
+
+Используется в операциях
+
+- [`ChangeDeliveriesPaymentsV1` Request](deliveries-create-and-update.md#changedeliveriespaymentsv1-request)
+- [`ChangeOrderPaymentsV1` Request](orders.md#changeorderpaymentsv1-request)
 
 ## iikotransport-publicapi-contracts-deliveries-request-updateorder-changeservicetypedeliverybyclient
 
@@ -1095,6 +1231,10 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.UpdateOrder.Change
 | `orderId` | Идентификатор заказа в iikoCloud. | `string` (`uuid`) | обязательное | — |
 | `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | обязательное | — |
 
+Используется в операциях
+
+- [`ChangeDeliveriesServiceTypeV1` Request](deliveries-create-and-update.md#changedeliveriesservicetypev1-request)
+
 ## iikotransport-publicapi-contracts-deliveries-request-updateorder-confirmdeliveryrequest
 
 OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.UpdateOrder.ConfirmDeliveryRequest`. Go [`IikoTransportPublicApiContractsDeliveriesRequestUpdateOrderConfirmDeliveryRequest`](../../api.gen.go#L17854).
@@ -1103,6 +1243,10 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.UpdateOrder.Confir
 | --- | --- | --- | --- | --- |
 | `orderId` | Идентификатор заказа в iikoCloud. | `string` (`uuid`) | обязательное | — |
 | `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | обязательное | — |
+
+Используется в операциях
+
+- [`ConfirmDeliveriesV1` Request](deliveries-create-and-update.md#confirmdeliveriesv1-request)
 
 ## iikotransport-publicapi-contracts-deliveries-request-updateorder-orderpaymentitem
 
@@ -1124,6 +1268,10 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.UpdateOrderCourier
 | `orderId` | Идентификатор заказа в iikoCloud. | `string` (`uuid`) | обязательное | — |
 | `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | обязательное | — |
 
+Используется в операциях
+
+- [`UpdateDeliveriesOrderCourierV1` Request](deliveries-create-and-update.md#updatedeliveriesordercourierv1-request)
+
 ## iikotransport-publicapi-contracts-deliveries-request-updateorderpaymentsrequest
 
 OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.UpdateOrderPaymentsRequest`. Go [`IikoTransportPublicApiContractsDeliveriesRequestUpdateOrderPaymentsRequest`](../../api.gen.go#L17887).
@@ -1133,6 +1281,10 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.UpdateOrderPayment
 | `orderId` | Идентификатор заказа в iikoCloud. | `string` (`uuid`) | обязательное | — |
 | `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | обязательное | — |
 | `paymentItems` | Список — оплата / `items`. | массив [`IikoTransportPublicApiContractsDeliveriesRequestUpdateOrderOrderPaymentItem`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-request-updateorder-orderpaymentitem) | необязательное | — |
+
+Используется в операциях
+
+- [`UpdateDeliveriesOrderPaymentsV1` Request](deliveries-create-and-update.md#updatedeliveriesorderpaymentsv1-request)
 
 ## iikotransport-publicapi-contracts-deliveries-request-updateorderproblemrequest
 
@@ -1145,6 +1297,10 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.UpdateOrderProblem
 | `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | обязательное | — |
 | `problem` | Подробности приведены в описании схемы OpenAPI. | `string` | обязательное, допускает `null` | `minLength=0`, `maxLength=1000` |
 
+Используется в операциях
+
+- [`UpdateDeliveriesOrderProblemV1` Request](deliveries-create-and-update.md#updatedeliveriesorderproblemv1-request)
+
 ## iikotransport-publicapi-contracts-deliveries-request-updatetrackinglinkrequest
 
 OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.UpdateTrackingLinkRequest`. Go [`IikoTransportPublicApiContractsDeliveriesRequestUpdateTrackingLinkRequest`](../../api.gen.go#L17914).
@@ -1154,6 +1310,10 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.UpdateTrackingLink
 | `orderId` | Идентификатор заказа в iikoCloud. | `string` (`uuid`) | обязательное | — |
 | `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | обязательное | — |
 | `trackingLink` | Данные — `tracking` / ссылка. | `string` | необязательное, допускает `null` | `minLength=0`, `maxLength=512` |
+
+Используется в операциях
+
+- [`UpdateDeliveryTrackingLinkV1` Request](deliveries-create-and-update.md#updatedeliverytrackinglinkv1-request)
 
 ## iikotransport-publicapi-contracts-deliveries-response-order-address
 
@@ -1774,6 +1934,11 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Response.OrderResponse`. G
 | `correlationId` | Идентификатор вызова для диагностики и обращения в поддержку. | `string` (`uuid`) | обязательное | — |
 | `orderInfo` | Сведения о заказе, включая текущее состояние обработки, если оно входит в модель. | `allOf` ([`IikoTransportPublicApiContractsDeliveriesResponseOrderOrderInfo`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-response-order-orderinfo)) | обязательное | — |
 
+Используется в операциях
+
+- [`CreateDeliveryV1` HTTP 200](deliveries-create-and-update.md#createdeliveryv1-http-200)
+- [`GetDeliveriesDraftsCommitV1` HTTP 200](drafts.md#getdeliveriesdraftscommitv1-http-200)
+
 ## iikotransport-publicapi-contracts-deliveries-response-ordersbyorganization
 
 OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Response.OrdersByOrganization`. Go [`IikoTransportPublicApiContractsDeliveriesResponseOrdersByOrganization`](../../api.gen.go#L18859).
@@ -1792,6 +1957,10 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Response.OrdersResponse`. 
 | `correlationId` | Идентификатор вызова для диагностики и обращения в поддержку. | `string` (`uuid`) | обязательное | — |
 | `orders` | Подробности приведены в описании схемы OpenAPI. | массив [`IikoTransportPublicApiContractsDeliveriesResponseOrderOrderInfo`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-response-order-orderinfo) | обязательное | — |
 
+Используется в операциях
+
+- [`GetDeliveriesByIDV1` HTTP 200](deliveries-retrieve.md#getdeliveriesbyidv1-http-200)
+
 ## iikotransport-publicapi-contracts-deliveries-response-orderswithrevisionresponse
 
 OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Response.OrdersWithRevisionResponse`. Go [`IikoTransportPublicApiContractsDeliveriesResponseOrdersWithRevisionResponse`](../../api.gen.go#L18877).
@@ -1801,3 +1970,11 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Response.OrdersWithRevisio
 | `correlationId` | Идентификатор вызова для диагностики и обращения в поддержку. | `string` (`uuid`) | обязательное | — |
 | `maxRevision` | Ревизия — `max`. | `integer` (`int64`) | обязательное | — |
 | `ordersByOrganizations` | Подробности приведены в описании схемы OpenAPI. | массив [`IikoTransportPublicApiContractsDeliveriesResponseOrdersByOrganization`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-response-ordersbyorganization) | обязательное | — |
+
+Используется в операциях
+
+- [`GetDeliveriesByDeliveryDateAndPhoneV1` HTTP 200](deliveries-retrieve.md#getdeliveriesbydeliverydateandphonev1-http-200)
+- [`GetDeliveriesByDeliveryDateAndSourceKeyAndFilterV1` HTTP 200](deliveries-retrieve.md#getdeliveriesbydeliverydateandsourcekeyandfilterv1-http-200)
+- [`GetDeliveriesByDeliveryDateAndStatusV1` HTTP 200](deliveries-retrieve.md#getdeliveriesbydeliverydateandstatusv1-http-200)
+- [`GetDeliveriesByRevisionV1` HTTP 200](deliveries-retrieve.md#getdeliveriesbyrevisionv1-http-200)
+- [`GetDeliveriesHistoryByDeliveryDateAndPhoneV1` HTTP 200](deliveries-retrieve.md#getdeliverieshistorybydeliverydateandphonev1-http-200)

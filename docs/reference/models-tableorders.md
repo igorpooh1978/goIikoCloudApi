@@ -14,6 +14,10 @@ OpenAPI `iikoTransport.PublicApi.Contracts.TableOrders.Request.AddCustomerToTabl
 | `orderId` | Идентификатор заказа в iikoCloud. | `string` (`uuid`) | обязательное | — |
 | `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | обязательное | — |
 
+Используется в операциях
+
+- [`AddOrderCustomerV1` Request](orders.md#addordercustomerv1-request)
+
 ## iikotransport-publicapi-contracts-tableorders-request-additemstotableorderrequest
 
 OpenAPI `iikoTransport.PublicApi.Contracts.TableOrders.Request.AddItemsToTableOrderRequest`. Go [`IikoTransportPublicApiContractsTableOrdersRequestAddItemsToTableOrderRequest`](../../api.gen.go#L22560).
@@ -25,6 +29,10 @@ OpenAPI `iikoTransport.PublicApi.Contracts.TableOrders.Request.AddItemsToTableOr
 | `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`IikoTransportPublicApiContractsDeliveriesRequestCreateOrderOrderItem`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-request-createorder-orderitem) | обязательное | — |
 | `orderId` | Идентификатор заказа в iikoCloud. | `string` (`uuid`) | обязательное | — |
 | `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | обязательное | — |
+
+Используется в операциях
+
+- [`AddOrderItemsV1` Request](orders.md#addorderitemsv1-request)
 
 ## iikotransport-publicapi-contracts-tableorders-request-addtableorderitemssettings
 
@@ -44,6 +52,10 @@ OpenAPI `iikoTransport.PublicApi.Contracts.TableOrders.Request.CreateTableOrderR
 | `order` | Данные заказа. Состав позиций, оплат и других блоков задаёт вложенная модель. | `allOf` ([`IikoTransportPublicApiContractsTableOrdersRequestTableOrder`](models-tableorders.md#iikotransport-publicapi-contracts-tableorders-request-tableorder)) | необязательное | — |
 | `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | обязательное | — |
 | `terminalGroupId` | Группа касс iikoFront, в которую направляется заказ. См. [GetTerminalGroupsV1](terminal-groups.md#getterminalgroupsv1). | `string` (`uuid`) | обязательное | — |
+
+Используется в операциях
+
+- [`CreateOrderV1` Request](orders.md#createorderv1-request)
 
 ## iikotransport-publicapi-contracts-tableorders-request-createtableordersettings
 
@@ -67,6 +79,10 @@ OpenAPI `iikoTransport.PublicApi.Contracts.TableOrders.Request.GetTableOrdersByI
 | `returnExternalDataKeys` | Включает в ответ — внешняя система / данные / `keys`. | массив `string` | необязательное, допускает `null` | — |
 | `sourceKeys` | Список — источник / `keys`. | массив `string` | необязательное, допускает `null` | — |
 
+Используется в операциях
+
+- [`GetOrderByIDV1` Request](orders.md#getorderbyidv1-request)
+
 ## iikotransport-publicapi-contracts-tableorders-request-gettableordersbytablerequest
 
 OpenAPI `iikoTransport.PublicApi.Contracts.TableOrders.Request.GetTableOrdersByTableRequest`. Go [`IikoTransportPublicApiContractsTableOrdersRequestGetTableOrdersByTableRequest`](../../api.gen.go#L22629).
@@ -79,6 +95,10 @@ OpenAPI `iikoTransport.PublicApi.Contracts.TableOrders.Request.GetTableOrdersByT
 | `sourceKeys` | Список — источник / `keys`. | массив `string` | необязательное, допускает `null` | — |
 | `statuses` | Состояния объектов или операций, перечисленные в ответе. | массив [`IikoTransportPublicApiContractsOrdersCommonOrderStatus`](models-orders.md#iikotransport-publicapi-contracts-orders-common-orderstatus) | необязательное, допускает `null` | — |
 | `tableIds` | Список идентификаторов — стол. См. [GetReserveAvailableRestaurantSectionsV1](banquets-reserves.md#getreserveavailablerestaurantsectionsv1). | массив `string` (`uuid`) | обязательное | — |
+
+Используется в операциях
+
+- [`GetOrderByTableV1` Request](orders.md#getorderbytablev1-request)
 
 ## iikotransport-publicapi-contracts-tableorders-request-guestsinfo
 
@@ -98,6 +118,10 @@ OpenAPI `iikoTransport.PublicApi.Contracts.TableOrders.Request.InitTableOrderByP
 | `posOrderIds` | Список идентификаторов — `pos` / заказ. | массив `string` (`uuid`) | обязательное | — |
 | `terminalGroupId` | Идентификатор группы терминалов iikoFront. См. [GetTerminalGroupsV1](terminal-groups.md#getterminalgroupsv1). | `string` (`uuid`) | обязательное | — |
 
+Используется в операциях
+
+- [`InitOrderByPosorderV1` Request](orders.md#initorderbyposorderv1-request)
+
 ## iikotransport-publicapi-contracts-tableorders-request-inittableorderrequest
 
 OpenAPI `iikoTransport.PublicApi.Contracts.TableOrders.Request.InitTableOrderRequest`. Go [`IikoTransportPublicApiContractsTableOrdersRequestInitTableOrderRequest`](../../api.gen.go#L22668).
@@ -107,6 +131,10 @@ OpenAPI `iikoTransport.PublicApi.Contracts.TableOrders.Request.InitTableOrderReq
 | `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | обязательное | — |
 | `tableIds` | Список идентификаторов — стол. См. [GetReserveAvailableRestaurantSectionsV1](banquets-reserves.md#getreserveavailablerestaurantsectionsv1). | массив `string` (`uuid`) | обязательное | — |
 | `terminalGroupId` | Идентификатор группы терминалов iikoFront. См. [GetTerminalGroupsV1](terminal-groups.md#getterminalgroupsv1). | `string` (`uuid`) | обязательное | — |
+
+Используется в операциях
+
+- [`InitOrderByTableV1` Request](orders.md#initorderbytablev1-request)
 
 ## iikotransport-publicapi-contracts-tableorders-request-tableorder
 
@@ -217,6 +245,10 @@ OpenAPI `iikoTransport.PublicApi.Contracts.TableOrders.Response.TableOrderRespon
 | `correlationId` | Идентификатор вызова для диагностики и обращения в поддержку. | `string` (`uuid`) | обязательное | — |
 | `orderInfo` | Сведения о заказе, включая текущее состояние обработки, если оно входит в модель. | `allOf` ([`IikoTransportPublicApiContractsTableOrdersResponseTableOrderInfo`](models-tableorders.md#iikotransport-publicapi-contracts-tableorders-response-tableorderinfo)) | обязательное | — |
 
+Используется в операциях
+
+- [`CreateOrderV1` HTTP 200](orders.md#createorderv1-http-200)
+
 ## iikotransport-publicapi-contracts-tableorders-response-tableordersresponse
 
 OpenAPI `iikoTransport.PublicApi.Contracts.TableOrders.Response.TableOrdersResponse`. Go [`IikoTransportPublicApiContractsTableOrdersResponseTableOrdersResponse`](../../api.gen.go#L22897).
@@ -225,3 +257,8 @@ OpenAPI `iikoTransport.PublicApi.Contracts.TableOrders.Response.TableOrdersRespo
 | --- | --- | --- | --- | --- |
 | `correlationId` | Идентификатор вызова для диагностики и обращения в поддержку. | `string` (`uuid`) | обязательное | — |
 | `orders` | Подробности приведены в описании схемы OpenAPI. | массив [`IikoTransportPublicApiContractsTableOrdersResponseTableOrderInfo`](models-tableorders.md#iikotransport-publicapi-contracts-tableorders-response-tableorderinfo) | обязательное | — |
+
+Используется в операциях
+
+- [`GetOrderByIDV1` HTTP 200](orders.md#getorderbyidv1-http-200)
+- [`GetOrderByTableV1` HTTP 200](orders.md#getorderbytablev1-http-200)

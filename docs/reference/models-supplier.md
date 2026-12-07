@@ -18,6 +18,10 @@ OpenAPI `SupplierPriceListCreateRequest`. Go [`SupplierPriceListCreateRequest`](
 | `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | необязательное | — |
 | `saveWithErrors` | Подробности приведены в описании схемы OpenAPI. | `boolean` | необязательное | — |
 
+Используется в операциях
+
+- [`CreateInventoryCounteragentsPricelistV1` Request](inventory-counteragents.md#createinventorycounteragentspricelistv1-request)
+
 ## supplierpricelistdeleterequest
 
 OpenAPI `SupplierPriceListDeleteRequest`. Go [`SupplierPriceListDeleteRequest`](../../api.gen.go#L13360).
@@ -27,6 +31,10 @@ OpenAPI `SupplierPriceListDeleteRequest`. Go [`SupplierPriceListDeleteRequest`](
 | `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | необязательное | — |
 | `priceListId` | Идентификатор — цена / `list`. | `string` (`uuid`) | необязательное | — |
 
+Используется в операциях
+
+- [`DeleteInventoryCounteragentsPricelistV1` Request](inventory-counteragents.md#deleteinventorycounteragentspricelistv1-request)
+
 ## supplierpricelistdeleteresponse
 
 OpenAPI `SupplierPriceListDeleteResponse`. Go [`SupplierPriceListDeleteResponse`](../../api.gen.go#L13369).
@@ -34,6 +42,10 @@ OpenAPI `SupplierPriceListDeleteResponse`. Go [`SupplierPriceListDeleteResponse`
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
 | `priceListId` | Идентификатор — цена / `list`. | `string` (`uuid`) | необязательное | — |
+
+Используется в операциях
+
+- [`DeleteInventoryCounteragentsPricelistV1` HTTP 200](inventory-counteragents.md#deleteinventorycounteragentspricelistv1-http-200)
 
 ## supplierpricelistitemrequest
 
@@ -56,6 +68,11 @@ OpenAPI `SupplierPriceListSaveResponse`. Go [`SupplierPriceListSaveResponse`](..
 | `messages` | Подробности приведены в описании схемы OpenAPI. | массив `string` | необязательное | — |
 | `priceListId` | Идентификатор — цена / `list`. | `string` (`uuid`) | необязательное | — |
 
+Используется в операциях
+
+- [`CreateInventoryCounteragentsPricelistV1` HTTP 200](inventory-counteragents.md#createinventorycounteragentspricelistv1-http-200)
+- [`UpdateInventoryCounteragentsPricelistV1` HTTP 200](inventory-counteragents.md#updateinventorycounteragentspricelistv1-http-200)
+
 ## supplierpricelistupdaterequest
 
 OpenAPI `SupplierPriceListUpdateRequest`. Go [`SupplierPriceListUpdateRequest`](../../api.gen.go#L13402).
@@ -69,3 +86,7 @@ OpenAPI `SupplierPriceListUpdateRequest`. Go [`SupplierPriceListUpdateRequest`](
 | `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | необязательное | — |
 | `priceListId` | Идентификатор — цена / `list`. | `string` (`uuid`) | необязательное | — |
 | `saveWithErrors` | Подробности приведены в описании схемы OpenAPI. | `boolean` | необязательное | — |
+
+Используется в операциях
+
+- [`UpdateInventoryCounteragentsPricelistV1` Request](inventory-counteragents.md#updateinventorycounteragentspricelistv1-request)

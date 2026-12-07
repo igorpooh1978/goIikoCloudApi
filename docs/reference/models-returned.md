@@ -41,6 +41,11 @@ OpenAPI `ReturnedInvoiceCreateRequest`. Go [`ReturnedInvoiceCreateRequest`](../.
 | `number` | Номер записи или документа. | `string` | необязательное | — |
 | `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` | обязательное | — |
 
+Используется в операциях
+
+- [`CreateInventoryReturnedInvoiceV1` Request](inventory-returnedinvoice.md#createinventoryreturnedinvoicev1-request)
+- [`CreateInventoryReturnedInvoiceV2` Request](inventory-returnedinvoice.md#createinventoryreturnedinvoicev2-request)
+
 ## returnedinvoicegetitem
 
 OpenAPI `ReturnedInvoiceGetItem`. Go [`ReturnedInvoiceGetItem`](../../api.gen.go#L12028).
@@ -88,6 +93,11 @@ OpenAPI `ReturnedInvoiceGetResponse`. Go [`ReturnedInvoiceGetResponse`](../../ap
 | `userCreated` | Пользователь, создавший запись. | `string` | необязательное | — |
 | `userModified` | Пользователь, изменивший запись последним. | `string` | необязательное | — |
 
+Используется в операциях
+
+- [`GetInventoryReturnedInvoiceV1` HTTP 200](inventory-returnedinvoice.md#getinventoryreturnedinvoicev1-http-200)
+- [`GetInventoryReturnedInvoiceV2` HTTP 200](inventory-returnedinvoice.md#getinventoryreturnedinvoicev2-http-200)
+
 ## returnedinvoicelistitem
 
 OpenAPI `ReturnedInvoiceListItem`. Go [`ReturnedInvoiceListItem`](../../api.gen.go#L12133).
@@ -114,6 +124,11 @@ OpenAPI `ReturnedInvoiceListItem`. Go [`ReturnedInvoiceListItem`](../../api.gen.
 | `userCreated` | Пользователь, создавший запись. | `string` | необязательное | — |
 | `userModified` | Пользователь, изменивший запись последним. | `string` | необязательное | — |
 
+Используется в операциях
+
+- [`ListInventoryReturnedInvoicesV1` HTTP 200](inventory-returnedinvoice.md#listinventoryreturnedinvoicesv1-http-200)
+- [`ListInventoryReturnedInvoicesV2` HTTP 200](inventory-returnedinvoice.md#listinventoryreturnedinvoicesv2-http-200)
+
 ## returnedinvoicesaveresponse
 
 OpenAPI `ReturnedInvoiceSaveResponse`. Go [`ReturnedInvoiceSaveResponse`](../../api.gen.go#L12193).
@@ -123,6 +138,20 @@ OpenAPI `ReturnedInvoiceSaveResponse`. Go [`ReturnedInvoiceSaveResponse`](../../
 | `documentId` | Идентификатор документа. Для изменения существующего документа используйте ID из чтения этого типа документа. | `string` | необязательное | — |
 | `documentNumber` | Номер документа для отображения и поиска. | `string` | необязательное | — |
 | `message` | Текст, которым iiko поясняет результат операции. | `string` | необязательное | — |
+
+Используется в операциях
+
+- [`CancelInventoryReturnedInvoiceV1` HTTP 200](inventory-returnedinvoice.md#cancelinventoryreturnedinvoicev1-http-200)
+- [`CreateInventoryReturnedInvoiceV1` HTTP 201](inventory-returnedinvoice.md#createinventoryreturnedinvoicev1-http-201)
+- [`PostInventoryReturnedInvoiceV1` HTTP 200](inventory-returnedinvoice.md#postinventoryreturnedinvoicev1-http-200)
+- [`UnpostInventoryReturnedInvoiceV1` HTTP 200](inventory-returnedinvoice.md#unpostinventoryreturnedinvoicev1-http-200)
+- [`UpdateInventoryReturnedInvoiceV1` HTTP 200](inventory-returnedinvoice.md#updateinventoryreturnedinvoicev1-http-200)
+- [`CreateInventoryReturnedInvoiceV2` HTTP 201](inventory-returnedinvoice.md#createinventoryreturnedinvoicev2-http-201)
+- [`DeleteInventoryReturnedInvoiceV2` HTTP 200](inventory-returnedinvoice.md#deleteinventoryreturnedinvoicev2-http-200)
+- [`PostInventoryReturnedInvoiceV2` HTTP 200](inventory-returnedinvoice.md#postinventoryreturnedinvoicev2-http-200)
+- [`RestoreInventoryReturnedInvoiceV2` HTTP 200](inventory-returnedinvoice.md#restoreinventoryreturnedinvoicev2-http-200)
+- [`UnpostInventoryReturnedInvoiceV2` HTTP 200](inventory-returnedinvoice.md#unpostinventoryreturnedinvoicev2-http-200)
+- [`UpdateInventoryReturnedInvoiceV2` HTTP 200](inventory-returnedinvoice.md#updateinventoryreturnedinvoicev2-http-200)
 
 ## returnedinvoiceupdaterequest
 
@@ -141,3 +170,8 @@ OpenAPI `ReturnedInvoiceUpdateRequest`. Go [`ReturnedInvoiceUpdateRequest`](../.
 | `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`ReturnedInvoiceCreateItem`](models-returned.md#returnedinvoicecreateitem) | обязательное | — |
 | `number` | Номер записи или документа. | `string` | обязательное | — |
 | `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` | обязательное | — |
+
+Используется в операциях
+
+- [`UpdateInventoryReturnedInvoiceV1` Request](inventory-returnedinvoice.md#updateinventoryreturnedinvoicev1-request)
+- [`UpdateInventoryReturnedInvoiceV2` Request](inventory-returnedinvoice.md#updateinventoryreturnedinvoicev2-request)

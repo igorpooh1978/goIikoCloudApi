@@ -47,6 +47,10 @@ OpenAPI `EventListRequest`. Go [`EventListRequest`](../../api.gen.go#L4598).
 | `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | необязательное | — |
 | `toTime` | Время — конечная граница или получатель. | `string` (`date-time`) | необязательное | — |
 
+Используется в операциях
+
+- [`ListPlatformEventsV1` Request](platform-events.md#listplatformeventsv1-request)
+
 ## eventlistresponse
 
 OpenAPI `EventListResponse`. Go [`EventListResponse`](../../api.gen.go#L4616).
@@ -57,11 +61,19 @@ OpenAPI `EventListResponse`. Go [`EventListResponse`](../../api.gen.go#L4616).
 | `revision` | Версия записи для выгрузки изменений и синхронизации. | `integer` | необязательное | — |
 | `totalCount` | Общее число записей, удовлетворяющих запросу, до разбиения на страницы. | `integer` | необязательное | — |
 
+Используется в операциях
+
+- [`ListPlatformEventsV1` HTTP 200](platform-events.md#listplatformeventsv1-http-200)
+
 ## eventmetadatalistrequest
 
 OpenAPI `EventMetadataListRequest`. Go [`EventMetadataListRequest`](../../api.gen.go#L4628).
 
 Тип JSON — `object`.
+
+Используется в операциях
+
+- [`ListPlatformEventsMetadatasV1` Request](platform-events.md#listplatformeventsmetadatasv1-request)
 
 ## eventmetadatalistresponse
 
@@ -71,6 +83,10 @@ OpenAPI `EventMetadataListResponse`. Go [`EventMetadataListResponse`](../../api.
 | --- | --- | --- | --- | --- |
 | `eventGroups` | Список — событие / `groups`. | массив [`EventGroup`](models-event.md#eventgroup) | необязательное | — |
 | `totalCount` | Общее число записей, удовлетворяющих запросу, до разбиения на страницы. | `integer` | необязательное | — |
+
+Используется в операциях
+
+- [`ListPlatformEventsMetadatasV1` HTTP 200](platform-events.md#listplatformeventsmetadatasv1-http-200)
 
 ## eventtype
 

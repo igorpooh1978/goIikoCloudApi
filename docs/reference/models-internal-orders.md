@@ -15,6 +15,10 @@ OpenAPI `internal_orders.CreateOrderRequest`. Go [`InternalOrdersCreateOrderRequ
 | `storeId` | Идентификатор — склад. | `integer` | необязательное | — |
 | `workflowId` | Идентификатор — `workflow`. | `integer` | необязательное | — |
 
+Используется в операциях
+
+- [`CreatePurchasingOrdersV1` Request](publicapipurchasing-order.md#createpurchasingordersv1-request)
+
 ## internal-orders-createorderresponse
 
 OpenAPI `internal_orders.CreateOrderResponse`. Go [`InternalOrdersCreateOrderResponse`](../../api.gen.go#L24834).
@@ -22,6 +26,13 @@ OpenAPI `internal_orders.CreateOrderResponse`. Go [`InternalOrdersCreateOrderRes
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
 | `taskId` | Идентификатор — `task`. | `string` | необязательное | — |
+
+Используется в операциях
+
+- [`CreatePurchasingOrdersV1` HTTP 200](publicapipurchasing-order.md#createpurchasingordersv1-http-200)
+- [`AddPurchasingOrdersProductsV1` HTTP 200](publicapipurchasing-order.md#addpurchasingordersproductsv1-http-200)
+- [`SelectPurchasingOrdersSupplierV1` HTTP 200](publicapipurchasing-order.md#selectpurchasingorderssupplierv1-http-200)
+- [`SelectPurchasingOrdersUnitsV1` HTTP 200](publicapipurchasing-order.md#selectpurchasingordersunitsv1-http-200)
 
 ## internal-orders-ordergetrequest
 
@@ -31,6 +42,10 @@ OpenAPI `internal_orders.OrderGetRequest`. Go [`InternalOrdersOrderGetRequest`](
 | --- | --- | --- | --- | --- |
 | `id` | Идентификатор этой записи в iikoCloud. | `integer` | необязательное | — |
 | `store` | Склад, к которому относится запись. | `integer` | необязательное | — |
+
+Используется в операциях
+
+- [`GetPurchasingOrdersV1` Request](publicapipurchasing-order.md#getpurchasingordersv1-request)
 
 ## internal-orders-orderlistfilters
 
@@ -58,6 +73,10 @@ OpenAPI `internal_orders.OrderListRequest`. Go [`InternalOrdersOrderListRequest`
 | `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
 | `store` | Склад, к которому относится запись. | `integer` | необязательное | — |
 
+Используется в операциях
+
+- [`ListPurchasingOrdersV1` Request](publicapipurchasing-order.md#listpurchasingordersv1-request)
+
 ## internal-orders-orderlistresponse
 
 OpenAPI `internal_orders.OrderListResponse`. Go [`InternalOrdersOrderListResponse`](../../api.gen.go#L24891).
@@ -65,6 +84,10 @@ OpenAPI `internal_orders.OrderListResponse`. Go [`InternalOrdersOrderListRespons
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
 | `orders` | iiko не уточняет назначение поля в OpenAPI. | массив [`ShortOrder`](models-short.md#shortorder) | необязательное | — |
+
+Используется в операциях
+
+- [`ListPurchasingOrdersV1` HTTP 200](publicapipurchasing-order.md#listpurchasingordersv1-http-200)
 
 ## internal-orders-orderproductsaddrequest
 
@@ -75,6 +98,10 @@ OpenAPI `internal_orders.OrderProductsAddRequest`. Go [`InternalOrdersOrderProdu
 | `orderId` | Идентификатор заказа в iikoCloud. | `integer` | необязательное | — |
 | `productIds` | Список идентификаторов — товар. | массив `string` | необязательное | — |
 
+Используется в операциях
+
+- [`AddPurchasingOrdersProductsV1` Request](publicapipurchasing-order.md#addpurchasingordersproductsv1-request)
+
 ## internal-orders-ordersupplierselectrequest
 
 OpenAPI `internal_orders.OrderSupplierSelectRequest`. Go [`InternalOrdersOrderSupplierSelectRequest`](../../api.gen.go#L24906).
@@ -84,6 +111,10 @@ OpenAPI `internal_orders.OrderSupplierSelectRequest`. Go [`InternalOrdersOrderSu
 | `orderId` | Идентификатор заказа в iikoCloud. | `integer` | необязательное | — |
 | `supplierId` | Идентификатор — поставщик. | `string` | необязательное | — |
 
+Используется в операциях
+
+- [`SelectPurchasingOrdersSupplierV1` Request](publicapipurchasing-order.md#selectpurchasingorderssupplierv1-request)
+
 ## internal-orders-orderunitsselectrequest
 
 OpenAPI `internal_orders.OrderUnitsSelectRequest`. Go [`InternalOrdersOrderUnitsSelectRequest`](../../api.gen.go#L24915).
@@ -92,6 +123,10 @@ OpenAPI `internal_orders.OrderUnitsSelectRequest`. Go [`InternalOrdersOrderUnits
 | --- | --- | --- | --- | --- |
 | `orderId` | Идентификатор заказа в iikoCloud. | `integer` | необязательное | — |
 | `units` | Подробности приведены в описании схемы OpenAPI. | массив [`InternalOrdersOrderUnitsSelectUnit`](models-internal-orders.md#internal-orders-orderunitsselectunit) | необязательное | — |
+
+Используется в операциях
+
+- [`SelectPurchasingOrdersUnitsV1` Request](publicapipurchasing-order.md#selectpurchasingordersunitsv1-request)
 
 ## internal-orders-orderunitsselectunit
 
@@ -111,6 +146,10 @@ OpenAPI `internal_orders.TaskStatusRequest`. Go [`InternalOrdersTaskStatusReques
 | --- | --- | --- | --- | --- |
 | `task_id` | Идентификатор — `task`. | `string` | необязательное | — |
 
+Используется в операциях
+
+- [`GetPurchasingOrdersTaskStatusV1` Request](publicapipurchasing-order.md#getpurchasingorderstaskstatusv1-request)
+
 ## internal-orders-taskstatusresponse
 
 OpenAPI `internal_orders.TaskStatusResponse`. Go [`InternalOrdersTaskStatusResponse`](../../api.gen.go#L24942).
@@ -121,3 +160,7 @@ OpenAPI `internal_orders.TaskStatusResponse`. Go [`InternalOrdersTaskStatusRespo
 | `order_id` | Идентификатор — заказ. | `integer` | необязательное | — |
 | `status` | Состояние записи в её жизненном цикле. Допустимые значения задаёт модель статуса. | `string` | необязательное | — |
 | `task_id` | Идентификатор — `task`. | `string` | необязательное | — |
+
+Используется в операциях
+
+- [`GetPurchasingOrdersTaskStatusV1` HTTP 200](publicapipurchasing-order.md#getpurchasingorderstaskstatusv1-http-200)

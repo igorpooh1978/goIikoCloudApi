@@ -22,6 +22,10 @@ OpenAPI `iikoTransport.PublicApi.Contracts.CancelCauses.CancelCausesRequest`. Go
 | --- | --- | --- | --- | --- |
 | `organizationIds` | Организации, по которым запрашиваются данные. См. [GetOrganizations](organizations.md#getorganizations). | массив `string` (`uuid`) | обязательное | — |
 
+Используется в операциях
+
+- [`GetCancelCausesV1` Request](dictionaries.md#getcancelcausesv1-request)
+
 ## iikotransport-publicapi-contracts-cancelcauses-cancelcausesresponse
 
 OpenAPI `iikoTransport.PublicApi.Contracts.CancelCauses.CancelCausesResponse`. Go [`IikoTransportPublicApiContractsCancelCausesCancelCausesResponse`](../../api.gen.go#L16067).
@@ -30,3 +34,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.CancelCauses.CancelCausesResponse`. G
 | --- | --- | --- | --- | --- |
 | `cancelCauses` | Список — отмена / `causes`. | массив [`IikoTransportPublicApiContractsCancelCausesCancelCause`](models-cancelcauses.md#iikotransport-publicapi-contracts-cancelcauses-cancelcause) | обязательное | — |
 | `correlationId` | Идентификатор вызова для диагностики и обращения в поддержку. | `string` (`uuid`) | обязательное | — |
+
+Используется в операциях
+
+- [`GetCancelCausesV1` HTTP 200](dictionaries.md#getcancelcausesv1-http-200)

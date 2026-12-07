@@ -50,6 +50,10 @@ OpenAPI `StockBalanceListRequest`. Go [`StockBalanceListRequest`](../../api.gen.
 | `shouldIncludeDetails` | Подробности приведены в описании схемы OpenAPI. | `boolean` | необязательное | — |
 | `storeIds` | Список идентификаторов — склад. | массив `string` (`uuid`) | необязательное | — |
 
+Используется в операциях
+
+- [`ListInventoryStockBalancesV1` Request](inventory-stockbalance.md#listinventorystockbalancesv1-request)
+
 ## stockbalancelistresponse
 
 OpenAPI `StockBalanceListResponse`. Go [`StockBalanceListResponse`](../../api.gen.go#L12760).
@@ -64,6 +68,10 @@ OpenAPI `StockBalanceListResponse`. Go [`StockBalanceListResponse`](../../api.ge
 | `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
 | `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | необязательное | — |
 | `totalCount` | Общее число записей, удовлетворяющих запросу, до разбиения на страницы. | `integer` | необязательное | — |
+
+Используется в операциях
+
+- [`ListInventoryStockBalancesV1` HTTP 200](inventory-stockbalance.md#listinventorystockbalancesv1-http-200)
 
 ## stockoperationitem
 
@@ -109,6 +117,10 @@ OpenAPI `StockOperationsCalculateRequest`. Go [`StockOperationsCalculateRequest`
 | `returnFullDetails` | Признак — возврат / `full` / `details`. | `boolean` | необязательное | — |
 | `storeIds` | Список идентификаторов — склад. | массив `string` (`uuid`) | необязательное | — |
 
+Используется в операциях
+
+- [`CalculateInventoryStockOperationsV1` Request](inventory-stockoperations.md#calculateinventorystockoperationsv1-request)
+
 ## stockoperationscalculateresponse
 
 OpenAPI `StockOperationsCalculateResponse`. Go [`StockOperationsCalculateResponse`](../../api.gen.go#L12892).
@@ -121,3 +133,7 @@ OpenAPI `StockOperationsCalculateResponse`. Go [`StockOperationsCalculateRespons
 | `limit` | Верхняя граница числа элементов в одной странице выдачи. | `integer` | необязательное | — |
 | `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
 | `totalCount` | Общее число записей, удовлетворяющих запросу, до разбиения на страницы. | `integer` | необязательное | — |
+
+Используется в операциях
+
+- [`CalculateInventoryStockOperationsV1` HTTP 200](inventory-stockoperations.md#calculateinventorystockoperationsv1-http-200)

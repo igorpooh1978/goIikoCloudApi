@@ -24,6 +24,10 @@ OpenAPI `PlaceTypeListRequest`. Go [`PlaceTypeListRequest`](../../api.gen.go#L10
 | `limit` | Верхняя граница числа элементов в одной странице выдачи. Допустимые значения от 1 до 1000. | `integer` | необязательное | — |
 | `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
 
+Используется в операциях
+
+- [`ListNomenclaturePlaceTypesV1` Request](nomenclature-directories.md#listnomenclatureplacetypesv1-request)
+
 ## placetypelistresponse
 
 OpenAPI `PlaceTypeListResponse`. Go [`PlaceTypeListResponse`](../../api.gen.go#L10950).
@@ -34,3 +38,7 @@ OpenAPI `PlaceTypeListResponse`. Go [`PlaceTypeListResponse`](../../api.gen.go#L
 | `limit` | Верхняя граница числа элементов в одной странице выдачи. Допустимые значения от 1 до 1000. | `integer` | необязательное | — |
 | `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
 | `totalCount` | Общее число записей, удовлетворяющих запросу, до разбиения на страницы. | `integer` | необязательное | — |
+
+Используется в операциях
+
+- [`ListNomenclaturePlaceTypesV1` HTTP 200](nomenclature-directories.md#listnomenclatureplacetypesv1-http-200)

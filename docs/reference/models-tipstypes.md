@@ -24,3 +24,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.TipsTypes.TipsTypesResponse`. Go [`Ii
 | --- | --- | --- | --- | --- |
 | `correlationId` | Идентификатор вызова для диагностики и обращения в поддержку. | `string` (`uuid`) | обязательное | — |
 | `tipsTypes` | Подробности приведены в описании схемы OpenAPI. | массив [`IikoTransportPublicApiContractsTipsTypesTipsType`](models-tipstypes.md#iikotransport-publicapi-contracts-tipstypes-tipstype) | обязательное | — |
+
+Используется в операциях
+
+- [`GetTipsTypesV1` HTTP 200](dictionaries.md#gettipstypesv1-http-200)

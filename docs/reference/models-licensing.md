@@ -12,6 +12,10 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Licensing.GetLicenseListRequest`. Go 
 | --- | --- | --- | --- | --- |
 | `organizationIds` | Организации, по которым запрашиваются данные. См. [GetOrganizations](organizations.md#getorganizations). | массив `string` (`uuid`) | необязательное, допускает `null` | — |
 
+Используется в операциях
+
+- [`ListLicensesV2` Request](licenses.md#listlicensesv2-request)
+
 ## iikotransport-publicapi-contracts-licensing-getlicenselistresponse
 
 OpenAPI `iikoTransport.PublicApi.Contracts.Licensing.GetLicenseListResponse`. Go [`IikoTransportPublicApiContractsLicensingGetLicenseListResponse`](../../api.gen.go#L20039).
@@ -20,6 +24,10 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Licensing.GetLicenseListResponse`. Go
 | --- | --- | --- | --- | --- |
 | `correlationId` | Идентификатор вызова для диагностики и обращения в поддержку. | `string` (`uuid`) | обязательное | — |
 | `organizationLicenses` | Список — организация / `licenses`. | массив [`IikoTransportPublicApiContractsLicensingOrganizationLicenseInfo`](models-licensing.md#iikotransport-publicapi-contracts-licensing-organizationlicenseinfo) | обязательное | — |
+
+Используется в операциях
+
+- [`ListLicensesV2` HTTP 200](licenses.md#listlicensesv2-http-200)
 
 ## iikotransport-publicapi-contracts-licensing-licenseitem
 

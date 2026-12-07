@@ -52,6 +52,11 @@ OpenAPI `IncomingInventoryCreateRequest`. Go [`IncomingInventoryCreateRequest`](
 | `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` | обязательное | — |
 | `store` | Склад, к которому относится запись. | `string` | обязательное | — |
 
+Используется в операциях
+
+- [`CreateInventoryIncomingInventoryV1` Request](inventory-incominginventory.md#createinventoryincominginventoryv1-request)
+- [`CreateInventoryIncomingInventoryV2` Request](inventory-incominginventory.md#createinventoryincominginventoryv2-request)
+
 ## incominginventorygetfirstitem
 
 OpenAPI `IncomingInventoryGetFirstItem`. Go [`IncomingInventoryGetFirstItem`](../../api.gen.go#L5751).
@@ -116,6 +121,11 @@ OpenAPI `IncomingInventoryGetResponse`. Go [`IncomingInventoryGetResponse`](../.
 | `userCreated` | Пользователь, создавший запись. | `string` | необязательное | — |
 | `userModified` | Пользователь, изменивший запись последним. | `string` | необязательное | — |
 
+Используется в операциях
+
+- [`GetInventoryIncomingInventoryV1` HTTP 200](inventory-incominginventory.md#getinventoryincominginventoryv1-http-200)
+- [`GetInventoryIncomingInventoryV2` HTTP 200](inventory-incominginventory.md#getinventoryincominginventoryv2-http-200)
+
 ## incominginventorylistitem
 
 OpenAPI `IncomingInventoryListItem`. Go [`IncomingInventoryListItem`](../../api.gen.go#L5889).
@@ -143,6 +153,10 @@ OpenAPI `IncomingInventoryListItem`. Go [`IncomingInventoryListItem`](../../api.
 | `surplusSum` | Денежная сумма — `surplus`. | `number` | необязательное | — |
 | `userCreated` | Пользователь, создавший запись. | `string` | необязательное | — |
 | `userModified` | Пользователь, изменивший запись последним. | `string` | необязательное | — |
+
+Используется в операциях
+
+- [`ListInventoryIncomingInventoriesV1` HTTP 200](inventory-incominginventory.md#listinventoryincominginventoriesv1-http-200)
 
 ## incominginventorylistitemv2
 
@@ -172,6 +186,10 @@ OpenAPI `IncomingInventoryListItemV2`. Go [`IncomingInventoryListItemV2`](../../
 | `userCreated` | Пользователь, создавший запись. | `string` | необязательное | — |
 | `userModified` | Пользователь, изменивший запись последним. | `string` | необязательное | — |
 
+Используется в операциях
+
+- [`ListInventoryIncomingInventoriesV2` HTTP 200](inventory-incominginventory.md#listinventoryincominginventoriesv2-http-200)
+
 ## incominginventorysaveresponse
 
 OpenAPI `IncomingInventorySaveResponse`. Go [`IncomingInventorySaveResponse`](../../api.gen.go#L6021).
@@ -181,6 +199,20 @@ OpenAPI `IncomingInventorySaveResponse`. Go [`IncomingInventorySaveResponse`](..
 | `documentId` | Идентификатор документа. Для изменения существующего документа используйте ID из чтения этого типа документа. | `string` | необязательное | — |
 | `documentNumber` | Номер документа для отображения и поиска. | `string` | необязательное | — |
 | `message` | Текст, которым iiko поясняет результат операции. | `string` | необязательное | — |
+
+Используется в операциях
+
+- [`CancelInventoryIncomingInventoryV1` HTTP 200](inventory-incominginventory.md#cancelinventoryincominginventoryv1-http-200)
+- [`CreateInventoryIncomingInventoryV1` HTTP 201](inventory-incominginventory.md#createinventoryincominginventoryv1-http-201)
+- [`PostInventoryIncomingInventoryV1` HTTP 200](inventory-incominginventory.md#postinventoryincominginventoryv1-http-200)
+- [`UnpostInventoryIncomingInventoryV1` HTTP 200](inventory-incominginventory.md#unpostinventoryincominginventoryv1-http-200)
+- [`UpdateInventoryIncomingInventoryV1` HTTP 200](inventory-incominginventory.md#updateinventoryincominginventoryv1-http-200)
+- [`CreateInventoryIncomingInventoryV2` HTTP 201](inventory-incominginventory.md#createinventoryincominginventoryv2-http-201)
+- [`DeleteInventoryIncomingInventoryV2` HTTP 200](inventory-incominginventory.md#deleteinventoryincominginventoryv2-http-200)
+- [`PostInventoryIncomingInventoryV2` HTTP 200](inventory-incominginventory.md#postinventoryincominginventoryv2-http-200)
+- [`RestoreInventoryIncomingInventoryV2` HTTP 200](inventory-incominginventory.md#restoreinventoryincominginventoryv2-http-200)
+- [`UnpostInventoryIncomingInventoryV2` HTTP 200](inventory-incominginventory.md#unpostinventoryincominginventoryv2-http-200)
+- [`UpdateInventoryIncomingInventoryV2` HTTP 200](inventory-incominginventory.md#updateinventoryincominginventoryv2-http-200)
 
 ## incominginventoryupdaterequest
 
@@ -201,6 +233,11 @@ OpenAPI `IncomingInventoryUpdateRequest`. Go [`IncomingInventoryUpdateRequest`](
 | `number` | Номер записи или документа. | `string` | обязательное | — |
 | `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` | обязательное | — |
 | `store` | Склад, к которому относится запись. | `string` | обязательное | — |
+
+Используется в операциях
+
+- [`UpdateInventoryIncomingInventoryV1` Request](inventory-incominginventory.md#updateinventoryincominginventoryv1-request)
+- [`UpdateInventoryIncomingInventoryV2` Request](inventory-incominginventory.md#updateinventoryincominginventoryv2-request)
 
 ## incominginvoice
 
@@ -234,6 +271,11 @@ OpenAPI `IncomingInvoice`. Go [`IncomingInvoice`](../../api.gen.go#L6075).
 | `transportInvoiceNumber` | Номер — `transport` / накладная. | `string` | необязательное | — |
 | `userCreated` | Пользователь, создавший запись. | `string` | необязательное | — |
 | `userModified` | Пользователь, изменивший запись последним. | `string` | необязательное | — |
+
+Используется в операциях
+
+- [`GetInventoryIncomingInvoiceV1` HTTP 200](inventory-incominginvoices.md#getinventoryincominginvoicev1-http-200)
+- [`GetInventoryIncomingInvoiceV2` HTTP 200](inventory-incominginvoices.md#getinventoryincominginvoicev2-http-200)
 
 ## incominginvoiceitem
 
@@ -285,6 +327,11 @@ OpenAPI `IncomingInvoiceListItem`. Go [`IncomingInvoiceListItem`](../../api.gen.
 | `userCreated` | Пользователь, создавший запись. | `string` | необязательное | — |
 | `userModified` | Пользователь, изменивший запись последним. | `string` | необязательное | — |
 
+Используется в операциях
+
+- [`ListInventoryIncomingInvoicesV1` HTTP 200](inventory-incominginvoices.md#listinventoryincominginvoicesv1-http-200)
+- [`ListInventoryIncomingInvoicesV2` HTTP 200](inventory-incominginvoices.md#listinventoryincominginvoicesv2-http-200)
+
 ## incominginvoicerequest
 
 OpenAPI `IncomingInvoiceRequest`. Go [`IncomingInvoiceRequest`](../../api.gen.go#L6270).
@@ -310,6 +357,13 @@ OpenAPI `IncomingInvoiceRequest`. Go [`IncomingInvoiceRequest`](../../api.gen.go
 | `number` | Номер записи или документа. | `string` | необязательное | — |
 | `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` | обязательное | — |
 | `transportInvoiceNumber` | Номер — `transport` / накладная. | `string` | необязательное | — |
+
+Используется в операциях
+
+- [`CreateInventoryIncomingInvoiceV1` Request](inventory-incominginvoices.md#createinventoryincominginvoicev1-request)
+- [`UpdateInventoryIncomingInvoiceV1` Request](inventory-incominginvoices.md#updateinventoryincominginvoicev1-request)
+- [`CreateInventoryIncomingInvoiceV2` Request](inventory-incominginvoices.md#createinventoryincominginvoicev2-request)
+- [`UpdateInventoryIncomingInvoiceV2` Request](inventory-incominginvoices.md#updateinventoryincominginvoicev2-request)
 
 ## incominginvoicerequestitem
 
@@ -340,6 +394,20 @@ OpenAPI `IncomingInvoiceSaveResponse`. Go [`IncomingInvoiceSaveResponse`](../../
 | `documentId` | Идентификатор документа. Для изменения существующего документа используйте ID из чтения этого типа документа. | `string` | необязательное | — |
 | `documentNumber` | Номер документа для отображения и поиска. | `string` | необязательное | — |
 | `message` | Текст, которым iiko поясняет результат операции. | `string` | необязательное | — |
+
+Используется в операциях
+
+- [`CancelInventoryIncomingInvoiceV1` HTTP 200](inventory-incominginvoices.md#cancelinventoryincominginvoicev1-http-200)
+- [`CreateInventoryIncomingInvoiceV1` HTTP 201](inventory-incominginvoices.md#createinventoryincominginvoicev1-http-201)
+- [`PostInventoryIncomingInvoiceV1` HTTP 200](inventory-incominginvoices.md#postinventoryincominginvoicev1-http-200)
+- [`UnpostInventoryIncomingInvoiceV1` HTTP 200](inventory-incominginvoices.md#unpostinventoryincominginvoicev1-http-200)
+- [`UpdateInventoryIncomingInvoiceV1` HTTP 200](inventory-incominginvoices.md#updateinventoryincominginvoicev1-http-200)
+- [`CreateInventoryIncomingInvoiceV2` HTTP 201](inventory-incominginvoices.md#createinventoryincominginvoicev2-http-201)
+- [`DeleteInventoryIncomingInvoiceV2` HTTP 200](inventory-incominginvoices.md#deleteinventoryincominginvoicev2-http-200)
+- [`PostInventoryIncomingInvoiceV2` HTTP 200](inventory-incominginvoices.md#postinventoryincominginvoicev2-http-200)
+- [`RestoreInventoryIncomingInvoiceV2` HTTP 200](inventory-incominginvoices.md#restoreinventoryincominginvoicev2-http-200)
+- [`UnpostInventoryIncomingInvoiceV2` HTTP 200](inventory-incominginvoices.md#unpostinventoryincominginvoicev2-http-200)
+- [`UpdateInventoryIncomingInvoiceV2` HTTP 200](inventory-incominginvoices.md#updateinventoryincominginvoicev2-http-200)
 
 ## incomingreturnedinvoicecreateitem
 
@@ -385,6 +453,11 @@ OpenAPI `IncomingReturnedInvoiceCreateRequest`. Go [`IncomingReturnedInvoiceCrea
 | `outgoingInvoiceId` | Идентификатор — расходный документ / накладная. | `string` | необязательное | — |
 | `processingMode` | Подробности приведены в описании схемы OpenAPI. | `string` | обязательное | — |
 | `revenueAccount` | Счёт, на который относят доход. | `string` | необязательное | — |
+
+Используется в операциях
+
+- [`CreateInventoryIncomingReturnedInvoiceV1` Request](inventory-incomingreturnedinvoice.md#createinventoryincomingreturnedinvoicev1-request)
+- [`CreateInventoryIncomingReturnedInvoiceV2` Request](inventory-incomingreturnedinvoice.md#createinventoryincomingreturnedinvoicev2-request)
 
 ## incomingreturnedinvoicegetitem
 
@@ -440,6 +513,11 @@ OpenAPI `IncomingReturnedInvoiceGetResponse`. Go [`IncomingReturnedInvoiceGetRes
 | `userCreated` | Пользователь, создавший запись. | `string` | необязательное | — |
 | `userModified` | Пользователь, изменивший запись последним. | `string` | необязательное | — |
 
+Используется в операциях
+
+- [`GetInventoryIncomingReturnedInvoiceV1` HTTP 200](inventory-incomingreturnedinvoice.md#getinventoryincomingreturnedinvoicev1-http-200)
+- [`GetInventoryIncomingReturnedInvoiceV2` HTTP 200](inventory-incomingreturnedinvoice.md#getinventoryincomingreturnedinvoicev2-http-200)
+
 ## incomingreturnedinvoicelistitem
 
 OpenAPI `IncomingReturnedInvoiceListItem`. Go [`IncomingReturnedInvoiceListItem`](../../api.gen.go#L6609).
@@ -467,6 +545,11 @@ OpenAPI `IncomingReturnedInvoiceListItem`. Go [`IncomingReturnedInvoiceListItem`
 | `userCreated` | Пользователь, создавший запись. | `string` | необязательное | — |
 | `userModified` | Пользователь, изменивший запись последним. | `string` | необязательное | — |
 
+Используется в операциях
+
+- [`ListInventoryIncomingReturnedInvoicesV1` HTTP 200](inventory-incomingreturnedinvoice.md#listinventoryincomingreturnedinvoicesv1-http-200)
+- [`ListInventoryIncomingReturnedInvoicesV2` HTTP 200](inventory-incomingreturnedinvoice.md#listinventoryincomingreturnedinvoicesv2-http-200)
+
 ## incomingreturnedinvoicesaveresponse
 
 OpenAPI `IncomingReturnedInvoiceSaveResponse`. Go [`IncomingReturnedInvoiceSaveResponse`](../../api.gen.go#L6672).
@@ -476,6 +559,20 @@ OpenAPI `IncomingReturnedInvoiceSaveResponse`. Go [`IncomingReturnedInvoiceSaveR
 | `documentId` | Идентификатор документа. Для изменения существующего документа используйте ID из чтения этого типа документа. | `string` | необязательное | — |
 | `documentNumber` | Номер документа для отображения и поиска. | `string` | необязательное | — |
 | `message` | Текст, которым iiko поясняет результат операции. | `string` | необязательное | — |
+
+Используется в операциях
+
+- [`CancelInventoryIncomingReturnedInvoiceV1` HTTP 200](inventory-incomingreturnedinvoice.md#cancelinventoryincomingreturnedinvoicev1-http-200)
+- [`CreateInventoryIncomingReturnedInvoiceV1` HTTP 201](inventory-incomingreturnedinvoice.md#createinventoryincomingreturnedinvoicev1-http-201)
+- [`PostInventoryIncomingReturnedInvoiceV1` HTTP 200](inventory-incomingreturnedinvoice.md#postinventoryincomingreturnedinvoicev1-http-200)
+- [`UnpostInventoryIncomingReturnedInvoiceV1` HTTP 200](inventory-incomingreturnedinvoice.md#unpostinventoryincomingreturnedinvoicev1-http-200)
+- [`UpdateInventoryIncomingReturnedInvoiceV1` HTTP 200](inventory-incomingreturnedinvoice.md#updateinventoryincomingreturnedinvoicev1-http-200)
+- [`CreateInventoryIncomingReturnedInvoiceV2` HTTP 201](inventory-incomingreturnedinvoice.md#createinventoryincomingreturnedinvoicev2-http-201)
+- [`DeleteInventoryIncomingReturnedInvoiceV2` HTTP 200](inventory-incomingreturnedinvoice.md#deleteinventoryincomingreturnedinvoicev2-http-200)
+- [`PostInventoryIncomingReturnedInvoiceV2` HTTP 200](inventory-incomingreturnedinvoice.md#postinventoryincomingreturnedinvoicev2-http-200)
+- [`RestoreInventoryIncomingReturnedInvoiceV2` HTTP 200](inventory-incomingreturnedinvoice.md#restoreinventoryincomingreturnedinvoicev2-http-200)
+- [`UnpostInventoryIncomingReturnedInvoiceV2` HTTP 200](inventory-incomingreturnedinvoice.md#unpostinventoryincomingreturnedinvoicev2-http-200)
+- [`UpdateInventoryIncomingReturnedInvoiceV2` HTTP 200](inventory-incomingreturnedinvoice.md#updateinventoryincomingreturnedinvoicev2-http-200)
 
 ## incomingreturnedinvoiceupdaterequest
 
@@ -498,6 +595,11 @@ OpenAPI `IncomingReturnedInvoiceUpdateRequest`. Go [`IncomingReturnedInvoiceUpda
 | `outgoingInvoiceId` | Идентификатор — расходный документ / накладная. | `string` | необязательное | — |
 | `processingMode` | Подробности приведены в описании схемы OpenAPI. | `string` | обязательное | — |
 | `revenueAccount` | Счёт, на который относят доход. | `string` | необязательное | — |
+
+Используется в операциях
+
+- [`UpdateInventoryIncomingReturnedInvoiceV1` Request](inventory-incomingreturnedinvoice.md#updateinventoryincomingreturnedinvoicev1-request)
+- [`UpdateInventoryIncomingReturnedInvoiceV2` Request](inventory-incomingreturnedinvoice.md#updateinventoryincomingreturnedinvoicev2-request)
 
 ## incomingservicecreateitem
 
@@ -538,6 +640,10 @@ OpenAPI `IncomingServiceCreateRequest`. Go [`IncomingServiceCreateRequest`](../.
 | `number` | Номер записи или документа. | `string` | необязательное | — |
 | `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` | обязательное | — |
 | `revenueAccount` | Счёт, на который относят доход. | `string` | необязательное | — |
+
+Используется в операциях
+
+- [`CreateFinanceIncomingServiceV1` Request](finance-incomingservice.md#createfinanceincomingservicev1-request)
 
 ## incomingservicegetitem
 
@@ -588,6 +694,10 @@ OpenAPI `IncomingServiceGetResponse`. Go [`IncomingServiceGetResponse`](../../ap
 | `userCreated` | Пользователь, создавший запись. | `string` | необязательное | — |
 | `userModified` | Пользователь, изменивший запись последним. | `string` | необязательное | — |
 
+Используется в операциях
+
+- [`GetFinanceIncomingServiceV1` HTTP 200](finance-incomingservice.md#getfinanceincomingservicev1-http-200)
+
 ## incomingservicelistitem
 
 OpenAPI `IncomingServiceListItem`. Go [`IncomingServiceListItem`](../../api.gen.go#L6927).
@@ -612,6 +722,10 @@ OpenAPI `IncomingServiceListItem`. Go [`IncomingServiceListItem`](../../api.gen.
 | `userCreated` | Пользователь, создавший запись. | `string` | необязательное | — |
 | `userModified` | Пользователь, изменивший запись последним. | `string` | необязательное | — |
 
+Используется в операциях
+
+- [`ListFinanceIncomingServicesV1` HTTP 200](finance-incomingservice.md#listfinanceincomingservicesv1-http-200)
+
 ## incomingservicesaveresponse
 
 OpenAPI `IncomingServiceSaveResponse`. Go [`IncomingServiceSaveResponse`](../../api.gen.go#L6981).
@@ -621,6 +735,14 @@ OpenAPI `IncomingServiceSaveResponse`. Go [`IncomingServiceSaveResponse`](../../
 | `documentId` | Идентификатор документа. Для изменения существующего документа используйте ID из чтения этого типа документа. | `string` | необязательное | — |
 | `documentNumber` | Номер документа для отображения и поиска. | `string` | необязательное | — |
 | `message` | Текст, которым iiko поясняет результат операции. | `string` | необязательное | — |
+
+Используется в операциях
+
+- [`CancelFinanceIncomingServiceV1` HTTP 200](finance-incomingservice.md#cancelfinanceincomingservicev1-http-200)
+- [`CreateFinanceIncomingServiceV1` HTTP 201](finance-incomingservice.md#createfinanceincomingservicev1-http-201)
+- [`PostFinanceIncomingServiceV1` HTTP 200](finance-incomingservice.md#postfinanceincomingservicev1-http-200)
+- [`UnpostFinanceIncomingServiceV1` HTTP 200](finance-incomingservice.md#unpostfinanceincomingservicev1-http-200)
+- [`UpdateFinanceIncomingServiceV1` HTTP 200](finance-incomingservice.md#updatefinanceincomingservicev1-http-200)
 
 ## incomingserviceupdaterequest
 
@@ -646,3 +768,7 @@ OpenAPI `IncomingServiceUpdateRequest`. Go [`IncomingServiceUpdateRequest`](../.
 | `number` | Номер записи или документа. | `string` | обязательное | — |
 | `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` | обязательное | — |
 | `revenueAccount` | Счёт, на который относят доход. | `string` | необязательное | — |
+
+Используется в операциях
+
+- [`UpdateFinanceIncomingServiceV1` Request](finance-incomingservice.md#updatefinanceincomingservicev1-request)

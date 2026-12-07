@@ -47,6 +47,10 @@ OpenAPI `iikoTransport.PublicApi.Contracts.PaymentTypes.PaymentTypesRequest`. Go
 | --- | --- | --- | --- | --- |
 | `organizationIds` | Организации, по которым запрашиваются данные. См. [GetOrganizations](organizations.md#getorganizations). | массив `string` (`uuid`) | обязательное | — |
 
+Используется в операциях
+
+- [`GetPaymentTypesV1` Request](dictionaries.md#getpaymenttypesv1-request)
+
 ## iikotransport-publicapi-contracts-paymenttypes-paymenttypesresponse
 
 OpenAPI `iikoTransport.PublicApi.Contracts.PaymentTypes.PaymentTypesResponse`. Go [`IikoTransportPublicApiContractsPaymentTypesPaymentTypesResponse`](../../api.gen.go#L21730).
@@ -55,3 +59,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.PaymentTypes.PaymentTypesResponse`. G
 | --- | --- | --- | --- | --- |
 | `correlationId` | Идентификатор вызова для диагностики и обращения в поддержку. | `string` (`uuid`) | обязательное | — |
 | `paymentTypes` | Список — оплата / `types`. | массив [`IikoTransportPublicApiContractsPaymentTypesPaymentType`](models-paymenttypes.md#iikotransport-publicapi-contracts-paymenttypes-paymenttype) | обязательное | — |
+
+Используется в операциях
+
+- [`GetPaymentTypesV1` HTTP 200](dictionaries.md#getpaymenttypesv1-http-200)

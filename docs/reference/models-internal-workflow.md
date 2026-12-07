@@ -12,6 +12,10 @@ OpenAPI `internal_workflow.WorkflowGetRequest`. Go [`InternalWorkflowWorkflowGet
 | --- | --- | --- | --- | --- |
 | `id` | Идентификатор этой записи в iikoCloud. | `integer` | необязательное | — |
 
+Используется в операциях
+
+- [`GetPurchasingWorkflowsV1` Request](publicapipurchasing-workflow.md#getpurchasingworkflowsv1-request)
+
 ## internal-workflow-workflowlistrequest
 
 OpenAPI `internal_workflow.WorkflowListRequest`. Go [`InternalWorkflowWorkflowListRequest`](../../api.gen.go#L25509).
@@ -21,6 +25,10 @@ OpenAPI `internal_workflow.WorkflowListRequest`. Go [`InternalWorkflowWorkflowLi
 | `limit` | Верхняя граница числа элементов в одной странице выдачи. | `integer` | необязательное | — |
 | `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
 
+Используется в операциях
+
+- [`ListPurchasingWorkflowsV1` Request](publicapipurchasing-workflow.md#listpurchasingworkflowsv1-request)
+
 ## internal-workflow-workflowlistresponse
 
 OpenAPI `internal_workflow.WorkflowListResponse`. Go [`InternalWorkflowWorkflowListResponse`](../../api.gen.go#L25518).
@@ -28,6 +36,10 @@ OpenAPI `internal_workflow.WorkflowListResponse`. Go [`InternalWorkflowWorkflowL
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
 | `workflows` | iiko не уточняет назначение поля в OpenAPI. | массив [`ShortWorkflow`](models-short.md#shortworkflow) | необязательное | — |
+
+Используется в операциях
+
+- [`ListPurchasingWorkflowsV1` HTTP 200](publicapipurchasing-workflow.md#listpurchasingworkflowsv1-http-200)
 
 ## internal-workflow-workflowstatustoggleresponse
 
@@ -38,6 +50,11 @@ OpenAPI `internal_workflow.WorkflowStatusToggleResponse`. Go [`InternalWorkflowW
 | `active` | Признак — активность. | `boolean` | необязательное | — |
 | `id` | Идентификатор этой записи в iikoCloud. | `integer` | необязательное | — |
 
+Используется в операциях
+
+- [`ActivatePurchasingWorkflowsV1` HTTP 200](publicapipurchasing-workflow.md#activatepurchasingworkflowsv1-http-200)
+- [`DeactivatePurchasingWorkflowsV1` HTTP 200](publicapipurchasing-workflow.md#deactivatepurchasingworkflowsv1-http-200)
+
 ## internal-workflow-workflowtogglerequest
 
 OpenAPI `internal_workflow.WorkflowToggleRequest`. Go [`InternalWorkflowWorkflowToggleRequest`](../../api.gen.go#L25533).
@@ -45,3 +62,8 @@ OpenAPI `internal_workflow.WorkflowToggleRequest`. Go [`InternalWorkflowWorkflow
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
 | `id` | Идентификатор этой записи в iikoCloud. | `integer` | необязательное | — |
+
+Используется в операциях
+
+- [`ActivatePurchasingWorkflowsV1` Request](publicapipurchasing-workflow.md#activatepurchasingworkflowsv1-request)
+- [`DeactivatePurchasingWorkflowsV1` Request](publicapipurchasing-workflow.md#deactivatepurchasingworkflowsv1-request)

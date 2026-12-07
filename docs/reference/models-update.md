@@ -47,3 +47,7 @@ OpenAPI `UpdateCounteragentRequest`. Go [`UpdateCounteragentRequest`](../../api.
 | `supplierType` | Вид — поставщик. | `string` | необязательное | — |
 | `swiftBic` | Подробности приведены в описании схемы OpenAPI. | `string` | необязательное | — |
 | `taxpayerIdNumber` | Номер — `taxpayerid`. | `string` | необязательное | — |
+
+Используется в операциях
+
+- [`UpdateInventoryCounteragentsV1` Request](inventory-counteragents.md#updateinventorycounteragentsv1-request)

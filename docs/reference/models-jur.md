@@ -19,6 +19,10 @@ OpenAPI `JurPerson`. Go [`JurPerson`](../../api.gen.go#L7716).
 | `taxpayerIdNumber` | Номер — `taxpayerid`. | `string` | необязательное | — |
 | `type` | Вид записи или операции. Его значение выбирает допустимую модель либо вариант обработки. | `string` | необязательное | — |
 
+Используется в операциях
+
+- [`GetInventoryOrganizationsTreeV1` HTTP 200](inventory-organizations.md#getinventoryorganizationstreev1-http-200)
+
 ## jurpersonv2
 
 OpenAPI `JurPersonV2`. Go [`JurPersonV2`](../../api.gen.go#L7743).
@@ -33,3 +37,7 @@ OpenAPI `JurPersonV2`. Go [`JurPersonV2`](../../api.gen.go#L7743).
 | `responsiblePersons` | Подробности приведены в описании схемы OpenAPI. | массив [`ResponsiblePerson`](models-responsible.md#responsibleperson) | необязательное | — |
 | `taxpayerIdNumber` | Номер — `taxpayerid`. | `string` | необязательное | — |
 | `type` | Вид записи или операции. Его значение выбирает допустимую модель либо вариант обработки. | `string` | необязательное | — |
+
+Используется в операциях
+
+- [`GetInventoryOrganizationsTreeV2` HTTP 200](inventory-organizations.md#getinventoryorganizationstreev2-http-200)

@@ -22,6 +22,10 @@ OpenAPI `internal_finance_balancesheet.BalanceSheetListRequest`. Go [`InternalFi
 | `balanceAt` | Данные — остаток или баланс / `at`. | `string` | необязательное | — |
 | `organizationIds` | Организации, по которым запрашиваются данные. См. [GetOrganizations](organizations.md#getorganizations). | массив `string` | необязательное | — |
 
+Используется в операциях
+
+- [`ListFinanceBalanceSheetsV1` Request](finance-balancesheet.md#listfinancebalancesheetsv1-request)
+
 ## internal-finance-balancesheet-balancesheetlistresponse
 
 OpenAPI `internal_finance_balancesheet.BalanceSheetListResponse`. Go [`InternalFinanceBalancesheetBalanceSheetListResponse`](../../api.gen.go#L24588).
@@ -30,3 +34,7 @@ OpenAPI `internal_finance_balancesheet.BalanceSheetListResponse`. Go [`InternalF
 | --- | --- | --- | --- | --- |
 | `balanceAt` | Данные — остаток или баланс / `at`. | `string` | необязательное | — |
 | `balances` | Подробности приведены в описании схемы OpenAPI. | массив [`InternalFinanceBalancesheetBalanceItem`](models-internal-finance-balancesheet.md#internal-finance-balancesheet-balanceitem) | необязательное | — |
+
+Используется в операциях
+
+- [`ListFinanceBalanceSheetsV1` HTTP 200](finance-balancesheet.md#listfinancebalancesheetsv1-http-200)

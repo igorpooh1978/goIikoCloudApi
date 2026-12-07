@@ -28,6 +28,12 @@ OpenAPI `OrganizationRequest`. Go [`OrganizationRequest`](../../api.gen.go#L1013
 
 Тип JSON — `object`.
 
+Используется в операциях
+
+- [`ListInventoryOrganizationsSettingsV1` Request](inventory-organizations.md#listinventoryorganizationssettingsv1-request)
+- [`GetInventoryOrganizationsTreeV1` Request](inventory-organizations.md#getinventoryorganizationstreev1-request)
+- [`GetInventoryOrganizationsTreeV2` Request](inventory-organizations.md#getinventoryorganizationstreev2-request)
+
 ## organizationv2
 
 OpenAPI `OrganizationV2`. Go [`OrganizationV2`](../../api.gen.go#L10137).

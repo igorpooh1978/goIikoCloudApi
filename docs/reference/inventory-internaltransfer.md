@@ -2,9 +2,29 @@
 
 # Inventory.InternalTransfer
 
-[Все операции](../operations.md)
+[Все группы](../operations.md)
+
+## Таблица операций
+
+| HTTP | Метод Connection | Request | Response | Успех | Ошибки по OpenAPI |
+| --- | --- | --- | --- | --- | --- |
+| <a name="index-cancelinventoryinternaltransferv1"></a> `POST /api/inventory/v1/internal_transfer/cancel` | [`CancelInventoryInternalTransferV1`](#cancelinventoryinternaltransferv1) · deprecated | [`InventoryV1InternalTransferCancelJSONRequestBody`](models-get.md#getbyidrequest) | [`*InternalTransferSaveResponse`](models-internaltransfer.md#internaltransfersaveresponse) | [200](#cancelinventoryinternaltransferv1-http-200) — Поля `documentId`, `documentNumber`, `message` | [400](#cancelinventoryinternaltransferv1-http-400), [401](#cancelinventoryinternaltransferv1-http-401), [405](#cancelinventoryinternaltransferv1-http-405), [429](#cancelinventoryinternaltransferv1-http-429), [500](#cancelinventoryinternaltransferv1-http-500) |
+| <a name="index-createinventoryinternaltransferv1"></a> `POST /api/inventory/v1/internal_transfer/create` | [`CreateInventoryInternalTransferV1`](#createinventoryinternaltransferv1) · deprecated | [`InventoryV1InternalTransferCreateJSONRequestBody`](models-internaltransfer.md#internaltransfercreaterequest) | [`*InternalTransferSaveResponse`](models-internaltransfer.md#internaltransfersaveresponse) | [201](#createinventoryinternaltransferv1-http-201) — Объект создан, поля `documentId`, `documentNumber`, `message` | [400](#createinventoryinternaltransferv1-http-400), [401](#createinventoryinternaltransferv1-http-401), [405](#createinventoryinternaltransferv1-http-405), [429](#createinventoryinternaltransferv1-http-429), [500](#createinventoryinternaltransferv1-http-500) |
+| <a name="index-getinventoryinternaltransferv1"></a> `POST /api/inventory/v1/internal_transfer/get` | [`GetInventoryInternalTransferV1`](#getinventoryinternaltransferv1) · deprecated | [`InventoryV1InternalTransferGetJSONRequestBody`](models-get.md#getbyidrequest) | [`*InternalTransferGetResponse`](models-internaltransfer.md#internaltransfergetresponse) | [200](#getinventoryinternaltransferv1-http-200) — Поля `comment`, `conception`, `date` и ещё 12 | [400](#getinventoryinternaltransferv1-http-400), [401](#getinventoryinternaltransferv1-http-401), [403](#getinventoryinternaltransferv1-http-403), [405](#getinventoryinternaltransferv1-http-405), [429](#getinventoryinternaltransferv1-http-429), [500](#getinventoryinternaltransferv1-http-500), [502](#getinventoryinternaltransferv1-http-502) |
+| <a name="index-listinventoryinternaltransfersv1"></a> `POST /api/inventory/v1/internal_transfer/list` | [`ListInventoryInternalTransfersV1`](#listinventoryinternaltransfersv1) · deprecated | [`InventoryV1InternalTransferListJSONRequestBody`](models-list.md#listrequest) | [`*[]InternalTransferListItem`](models-internaltransfer.md#internaltransferlistitem) | [200](#listinventoryinternaltransfersv1-http-200) — Массив элементов `InternalTransferListItem` | [400](#listinventoryinternaltransfersv1-http-400), [401](#listinventoryinternaltransfersv1-http-401), [405](#listinventoryinternaltransfersv1-http-405), [429](#listinventoryinternaltransfersv1-http-429), [500](#listinventoryinternaltransfersv1-http-500) |
+| <a name="index-postinventoryinternaltransferv1"></a> `POST /api/inventory/v1/internal_transfer/post` | [`PostInventoryInternalTransferV1`](#postinventoryinternaltransferv1) | [`InventoryV1InternalTransferPostJSONRequestBody`](models-get.md#getbyidrequest) | [`*InternalTransferSaveResponse`](models-internaltransfer.md#internaltransfersaveresponse) | [200](#postinventoryinternaltransferv1-http-200) — Поля `documentId`, `documentNumber`, `message` | [400](#postinventoryinternaltransferv1-http-400), [401](#postinventoryinternaltransferv1-http-401), [405](#postinventoryinternaltransferv1-http-405), [429](#postinventoryinternaltransferv1-http-429), [500](#postinventoryinternaltransferv1-http-500) |
+| <a name="index-unpostinventoryinternaltransferv1"></a> `POST /api/inventory/v1/internal_transfer/unpost` | [`UnpostInventoryInternalTransferV1`](#unpostinventoryinternaltransferv1) | [`InventoryV1InternalTransferUnpostJSONRequestBody`](models-get.md#getbyidrequest) | [`*InternalTransferSaveResponse`](models-internaltransfer.md#internaltransfersaveresponse) | [200](#unpostinventoryinternaltransferv1-http-200) — Поля `documentId`, `documentNumber`, `message` | [400](#unpostinventoryinternaltransferv1-http-400), [401](#unpostinventoryinternaltransferv1-http-401), [405](#unpostinventoryinternaltransferv1-http-405), [429](#unpostinventoryinternaltransferv1-http-429), [500](#unpostinventoryinternaltransferv1-http-500) |
+| <a name="index-updateinventoryinternaltransferv1"></a> `POST /api/inventory/v1/internal_transfer/update` | [`UpdateInventoryInternalTransferV1`](#updateinventoryinternaltransferv1) · deprecated | [`InventoryV1InternalTransferUpdateJSONRequestBody`](models-internaltransfer.md#internaltransferupdaterequest) | [`*InternalTransferSaveResponse`](models-internaltransfer.md#internaltransfersaveresponse) | [200](#updateinventoryinternaltransferv1-http-200) — Поля `documentId`, `documentNumber`, `message` | [400](#updateinventoryinternaltransferv1-http-400), [401](#updateinventoryinternaltransferv1-http-401), [405](#updateinventoryinternaltransferv1-http-405), [409](#updateinventoryinternaltransferv1-http-409), [429](#updateinventoryinternaltransferv1-http-429), [500](#updateinventoryinternaltransferv1-http-500) |
+| <a name="index-createinventoryinternaltransferv2"></a> `POST /api/inventory/v2/internal_transfer/create` | [`CreateInventoryInternalTransferV2`](#createinventoryinternaltransferv2) | [`InventoryV2InternalTransferCreateJSONRequestBody`](models-internaltransfer.md#internaltransfercreaterequestv2) | [`*InternalTransferSaveResponse`](models-internaltransfer.md#internaltransfersaveresponse) | [201](#createinventoryinternaltransferv2-http-201) — Объект создан, поля `documentId`, `documentNumber`, `message` | [400](#createinventoryinternaltransferv2-http-400), [401](#createinventoryinternaltransferv2-http-401), [429](#createinventoryinternaltransferv2-http-429), [500](#createinventoryinternaltransferv2-http-500) |
+| <a name="index-deleteinventoryinternaltransferv2"></a> `POST /api/inventory/v2/internal_transfer/delete` | [`DeleteInventoryInternalTransferV2`](#deleteinventoryinternaltransferv2) | [`InventoryV2InternalTransferDeleteJSONRequestBody`](models-get.md#getbyidrequest) | [`*InternalTransferSaveResponse`](models-internaltransfer.md#internaltransfersaveresponse) | [200](#deleteinventoryinternaltransferv2-http-200) — Поля `documentId`, `documentNumber`, `message` | [400](#deleteinventoryinternaltransferv2-http-400), [401](#deleteinventoryinternaltransferv2-http-401), [405](#deleteinventoryinternaltransferv2-http-405), [429](#deleteinventoryinternaltransferv2-http-429), [500](#deleteinventoryinternaltransferv2-http-500) |
+| <a name="index-getinventoryinternaltransferv2"></a> `POST /api/inventory/v2/internal_transfer/get` | [`GetInventoryInternalTransferV2`](#getinventoryinternaltransferv2) | [`InventoryV2InternalTransferGetJSONRequestBody`](models-get.md#getbyidrequest) | [`*InternalTransferGetResponseV2`](models-internaltransfer.md#internaltransfergetresponsev2) | [200](#getinventoryinternaltransferv2-http-200) — Поля `comment`, `conception`, `date` и ещё 12 | [400](#getinventoryinternaltransferv2-http-400), [401](#getinventoryinternaltransferv2-http-401), [404](#getinventoryinternaltransferv2-http-404), [429](#getinventoryinternaltransferv2-http-429), [500](#getinventoryinternaltransferv2-http-500) |
+| <a name="index-listinventoryinternaltransfersv2"></a> `POST /api/inventory/v2/internal_transfer/list` | [`ListInventoryInternalTransfersV2`](#listinventoryinternaltransfersv2) | [`InventoryV2InternalTransferListJSONRequestBody`](models-list.md#listrequest) | [`*[]InternalTransferListItemV2`](models-internaltransfer.md#internaltransferlistitemv2) | [200](#listinventoryinternaltransfersv2-http-200) — Массив элементов `InternalTransferListItemV2` | [400](#listinventoryinternaltransfersv2-http-400), [429](#listinventoryinternaltransfersv2-http-429), [500](#listinventoryinternaltransfersv2-http-500) |
+| <a name="index-restoreinventoryinternaltransferv2"></a> `POST /api/inventory/v2/internal_transfer/restore` | [`RestoreInventoryInternalTransferV2`](#restoreinventoryinternaltransferv2) | [`InventoryV2InternalTransferRestoreJSONRequestBody`](models-get.md#getbyidrequest) | [`*InternalTransferSaveResponse`](models-internaltransfer.md#internaltransfersaveresponse) | [200](#restoreinventoryinternaltransferv2-http-200) — Поля `documentId`, `documentNumber`, `message` | [400](#restoreinventoryinternaltransferv2-http-400), [401](#restoreinventoryinternaltransferv2-http-401), [405](#restoreinventoryinternaltransferv2-http-405), [429](#restoreinventoryinternaltransferv2-http-429), [500](#restoreinventoryinternaltransferv2-http-500) |
+| <a name="index-updateinventoryinternaltransferv2"></a> `POST /api/inventory/v2/internal_transfer/update` | [`UpdateInventoryInternalTransferV2`](#updateinventoryinternaltransferv2) | [`InventoryV2InternalTransferUpdateJSONRequestBody`](models-internaltransfer.md#internaltransferupdaterequestv2) | [`*InternalTransferSaveResponse`](models-internaltransfer.md#internaltransfersaveresponse) | [200](#updateinventoryinternaltransferv2-http-200) — Поля `documentId`, `documentNumber`, `message` | [400](#updateinventoryinternaltransferv2-http-400), [401](#updateinventoryinternaltransferv2-http-401), [409](#updateinventoryinternaltransferv2-http-409), [429](#updateinventoryinternaltransferv2-http-429), [500](#updateinventoryinternaltransferv2-http-500) |
 
 ## CancelInventoryInternalTransferV1
+
+[К строке в таблице](#index-cancelinventoryinternaltransferv1)
 
 `POST /api/inventory/v1/internal_transfer/cancel`
 
@@ -19,6 +39,8 @@ CancelInventoryInternalTransferV1(ctx context.Context, request InventoryV1Intern
 `Authorization: Bearer …` добавляет `Connection`.
 
 `Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+
+<a name="cancelinventoryinternaltransferv1-request"></a>
 
 ### Тело запроса
 
@@ -64,11 +86,11 @@ if err != nil {
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
 | [200 OK](#cancelinventoryinternaltransferv1-http-200) | Поля `documentId`, `documentNumber`, `message` | [`InternalTransferSaveResponse`](models-internaltransfer.md#internaltransfersaveresponse) | [`*InternalTransferSaveResponse`](../../api.gen.go#L7527) |
-| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [405 Method Not Allowed](../errors.md#http-405) | HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [400 Bad Request](../errors.md#http-400) | <a name="cancelinventoryinternaltransferv1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="cancelinventoryinternaltransferv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [405 Method Not Allowed](../errors.md#http-405) | <a name="cancelinventoryinternaltransferv1-http-405"></a> HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="cancelinventoryinternaltransferv1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="cancelinventoryinternaltransferv1-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
@@ -93,6 +115,8 @@ if err != nil {
 
 ## CreateInventoryInternalTransferV1
 
+[К строке в таблице](#index-createinventoryinternaltransferv1)
+
 `POST /api/inventory/v1/internal_transfer/create`
 
 Создаёт данные ресурса `internal_transfer` в группе «Inventory.InternalTransfer».
@@ -106,6 +130,8 @@ CreateInventoryInternalTransferV1(ctx context.Context, request InventoryV1Intern
 `Authorization: Bearer …` добавляет `Connection`.
 
 `Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+
+<a name="createinventoryinternaltransferv1-request"></a>
 
 ### Тело запроса
 
@@ -168,11 +194,11 @@ if err != nil {
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
 | [201 Created](#createinventoryinternaltransferv1-http-201) | Объект создан, поля `documentId`, `documentNumber`, `message` | [`InternalTransferSaveResponse`](models-internaltransfer.md#internaltransfersaveresponse) | [`*InternalTransferSaveResponse`](../../api.gen.go#L7527) |
-| [400 Bad Request](../errors.md#http-400) | Данные не прошли проверку, тело отсутствует или JSON не разобран. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [405 Method Not Allowed](../errors.md#http-405) | HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [400 Bad Request](../errors.md#http-400) | <a name="createinventoryinternaltransferv1-http-400"></a> Данные не прошли проверку, тело отсутствует или JSON не разобран. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="createinventoryinternaltransferv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [405 Method Not Allowed](../errors.md#http-405) | <a name="createinventoryinternaltransferv1-http-405"></a> HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="createinventoryinternaltransferv1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="createinventoryinternaltransferv1-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
@@ -197,6 +223,8 @@ if err != nil {
 
 ## GetInventoryInternalTransferV1
 
+[К строке в таблице](#index-getinventoryinternaltransferv1)
+
 `POST /api/inventory/v1/internal_transfer/get`
 
 Читает данные ресурса `internal_transfer` в группе «Inventory.InternalTransfer».
@@ -210,6 +238,8 @@ GetInventoryInternalTransferV1(ctx context.Context, request InventoryV1InternalT
 `Authorization: Bearer …` добавляет `Connection`.
 
 `Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+
+<a name="getinventoryinternaltransferv1-request"></a>
 
 ### Тело запроса
 
@@ -255,13 +285,13 @@ if err != nil {
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
 | [200 OK](#getinventoryinternaltransferv1-http-200) | Поля `comment`, `conception`, `date` и ещё 12 | [`InternalTransferGetResponse`](models-internaltransfer.md#internaltransfergetresponse) | [`*InternalTransferGetResponse`](../../api.gen.go#L7311) |
-| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [405 Method Not Allowed](../errors.md#http-405) | HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [502 Bad Gateway](../errors.md#http-502) | Ошибка шлюза или внутреннего сервиса iiko. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [400 Bad Request](../errors.md#http-400) | <a name="getinventoryinternaltransferv1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="getinventoryinternaltransferv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [403 Forbidden](../errors.md#http-403) | <a name="getinventoryinternaltransferv1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [405 Method Not Allowed](../errors.md#http-405) | <a name="getinventoryinternaltransferv1-http-405"></a> HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="getinventoryinternaltransferv1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="getinventoryinternaltransferv1-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [502 Bad Gateway](../errors.md#http-502) | <a name="getinventoryinternaltransferv1-http-502"></a> Ошибка шлюза или внутреннего сервиса iiko. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
@@ -301,6 +331,8 @@ if err != nil {
 
 ## ListInventoryInternalTransfersV1
 
+[К строке в таблице](#index-listinventoryinternaltransfersv1)
+
 `POST /api/inventory/v1/internal_transfer/list`
 
 Получает список данные ресурса `internal_transfer` в группе «Inventory.InternalTransfer».
@@ -314,6 +346,8 @@ ListInventoryInternalTransfersV1(ctx context.Context, request InventoryV1Interna
 `Authorization: Bearer …` добавляет `Connection`.
 
 `Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+
+<a name="listinventoryinternaltransfersv1-request"></a>
 
 ### Тело запроса
 
@@ -364,11 +398,11 @@ if err != nil {
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
 | [200 OK](#listinventoryinternaltransfersv1-http-200) | Массив элементов `InternalTransferListItem` | массив [`InternalTransferListItem`](models-internaltransfer.md#internaltransferlistitem) | `*[]InternalTransferListItem` |
-| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [405 Method Not Allowed](../errors.md#http-405) | HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [400 Bad Request](../errors.md#http-400) | <a name="listinventoryinternaltransfersv1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="listinventoryinternaltransfersv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [405 Method Not Allowed](../errors.md#http-405) | <a name="listinventoryinternaltransfersv1-http-405"></a> HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="listinventoryinternaltransfersv1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="listinventoryinternaltransfersv1-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
@@ -391,6 +425,8 @@ if err != nil {
 
 ## PostInventoryInternalTransferV1
 
+[К строке в таблице](#index-postinventoryinternaltransferv1)
+
 `POST /api/inventory/v1/internal_transfer/post`
 
 Проводит данные ресурса `internal_transfer` в группе «Inventory.InternalTransfer».
@@ -402,6 +438,8 @@ PostInventoryInternalTransferV1(ctx context.Context, request InventoryV1Internal
 `Authorization: Bearer …` добавляет `Connection`.
 
 `Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+
+<a name="postinventoryinternaltransferv1-request"></a>
 
 ### Тело запроса
 
@@ -447,11 +485,11 @@ if err != nil {
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
 | [200 OK](#postinventoryinternaltransferv1-http-200) | Поля `documentId`, `documentNumber`, `message` | [`InternalTransferSaveResponse`](models-internaltransfer.md#internaltransfersaveresponse) | [`*InternalTransferSaveResponse`](../../api.gen.go#L7527) |
-| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [405 Method Not Allowed](../errors.md#http-405) | HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [400 Bad Request](../errors.md#http-400) | <a name="postinventoryinternaltransferv1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="postinventoryinternaltransferv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [405 Method Not Allowed](../errors.md#http-405) | <a name="postinventoryinternaltransferv1-http-405"></a> HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="postinventoryinternaltransferv1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="postinventoryinternaltransferv1-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
@@ -476,6 +514,8 @@ if err != nil {
 
 ## UnpostInventoryInternalTransferV1
 
+[К строке в таблице](#index-unpostinventoryinternaltransferv1)
+
 `POST /api/inventory/v1/internal_transfer/unpost`
 
 Отменяет проведение данные ресурса `internal_transfer` в группе «Inventory.InternalTransfer».
@@ -487,6 +527,8 @@ UnpostInventoryInternalTransferV1(ctx context.Context, request InventoryV1Intern
 `Authorization: Bearer …` добавляет `Connection`.
 
 `Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+
+<a name="unpostinventoryinternaltransferv1-request"></a>
 
 ### Тело запроса
 
@@ -532,11 +574,11 @@ if err != nil {
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
 | [200 OK](#unpostinventoryinternaltransferv1-http-200) | Поля `documentId`, `documentNumber`, `message` | [`InternalTransferSaveResponse`](models-internaltransfer.md#internaltransfersaveresponse) | [`*InternalTransferSaveResponse`](../../api.gen.go#L7527) |
-| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [405 Method Not Allowed](../errors.md#http-405) | HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [400 Bad Request](../errors.md#http-400) | <a name="unpostinventoryinternaltransferv1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="unpostinventoryinternaltransferv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [405 Method Not Allowed](../errors.md#http-405) | <a name="unpostinventoryinternaltransferv1-http-405"></a> HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="unpostinventoryinternaltransferv1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="unpostinventoryinternaltransferv1-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
@@ -561,6 +603,8 @@ if err != nil {
 
 ## UpdateInventoryInternalTransferV1
 
+[К строке в таблице](#index-updateinventoryinternaltransferv1)
+
 `POST /api/inventory/v1/internal_transfer/update`
 
 Обновляет данные ресурса `internal_transfer` в группе «Inventory.InternalTransfer».
@@ -574,6 +618,8 @@ UpdateInventoryInternalTransferV1(ctx context.Context, request InventoryV1Intern
 `Authorization: Bearer …` добавляет `Connection`.
 
 `Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+
+<a name="updateinventoryinternaltransferv1-request"></a>
 
 ### Тело запроса
 
@@ -638,12 +684,12 @@ if err != nil {
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
 | [200 OK](#updateinventoryinternaltransferv1-http-200) | Поля `documentId`, `documentNumber`, `message` | [`InternalTransferSaveResponse`](models-internaltransfer.md#internaltransfersaveresponse) | [`*InternalTransferSaveResponse`](../../api.gen.go#L7527) |
-| [400 Bad Request](../errors.md#http-400) | Ошибка валидации, отсутствие или неверный формат JSON либо документ не найден. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [405 Method Not Allowed](../errors.md#http-405) | HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [409 Conflict](../errors.md#http-409) | Документ вышел из состояния черновика NEW. Редактирование возможно в состоянии черновика. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [400 Bad Request](../errors.md#http-400) | <a name="updateinventoryinternaltransferv1-http-400"></a> Ошибка валидации, отсутствие или неверный формат JSON либо документ не найден. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="updateinventoryinternaltransferv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [405 Method Not Allowed](../errors.md#http-405) | <a name="updateinventoryinternaltransferv1-http-405"></a> HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [409 Conflict](../errors.md#http-409) | <a name="updateinventoryinternaltransferv1-http-409"></a> Документ вышел из состояния черновика NEW. Редактирование возможно в состоянии черновика. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="updateinventoryinternaltransferv1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="updateinventoryinternaltransferv1-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
@@ -668,6 +714,8 @@ if err != nil {
 
 ## CreateInventoryInternalTransferV2
 
+[К строке в таблице](#index-createinventoryinternaltransferv2)
+
 `POST /api/inventory/v2/internal_transfer/create`
 
 Создаёт данные ресурса `internal_transfer` в группе «Inventory.InternalTransfer».
@@ -679,6 +727,8 @@ CreateInventoryInternalTransferV2(ctx context.Context, request InventoryV2Intern
 `Authorization: Bearer …` добавляет `Connection`.
 
 `Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+
+<a name="createinventoryinternaltransferv2-request"></a>
 
 ### Тело запроса
 
@@ -741,10 +791,10 @@ if err != nil {
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
 | [201 Created](#createinventoryinternaltransferv2-http-201) | Объект создан, поля `documentId`, `documentNumber`, `message` | [`InternalTransferSaveResponse`](models-internaltransfer.md#internaltransfersaveresponse) | [`*InternalTransferSaveResponse`](../../api.gen.go#L7527) |
-| [400 Bad Request](../errors.md#http-400) | Данные не прошли проверку, тело отсутствует или JSON не разобран. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [400 Bad Request](../errors.md#http-400) | <a name="createinventoryinternaltransferv2-http-400"></a> Данные не прошли проверку, тело отсутствует или JSON не разобран. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="createinventoryinternaltransferv2-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="createinventoryinternaltransferv2-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="createinventoryinternaltransferv2-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
@@ -769,6 +819,8 @@ if err != nil {
 
 ## DeleteInventoryInternalTransferV2
 
+[К строке в таблице](#index-deleteinventoryinternaltransferv2)
+
 `POST /api/inventory/v2/internal_transfer/delete`
 
 Удаляет данные ресурса `internal_transfer` в группе «Inventory.InternalTransfer».
@@ -780,6 +832,8 @@ DeleteInventoryInternalTransferV2(ctx context.Context, request InventoryV2Intern
 `Authorization: Bearer …` добавляет `Connection`.
 
 `Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+
+<a name="deleteinventoryinternaltransferv2-request"></a>
 
 ### Тело запроса
 
@@ -825,11 +879,11 @@ if err != nil {
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
 | [200 OK](#deleteinventoryinternaltransferv2-http-200) | Поля `documentId`, `documentNumber`, `message` | [`InternalTransferSaveResponse`](models-internaltransfer.md#internaltransfersaveresponse) | [`*InternalTransferSaveResponse`](../../api.gen.go#L7527) |
-| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [405 Method Not Allowed](../errors.md#http-405) | HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [400 Bad Request](../errors.md#http-400) | <a name="deleteinventoryinternaltransferv2-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="deleteinventoryinternaltransferv2-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [405 Method Not Allowed](../errors.md#http-405) | <a name="deleteinventoryinternaltransferv2-http-405"></a> HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="deleteinventoryinternaltransferv2-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="deleteinventoryinternaltransferv2-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
@@ -854,6 +908,8 @@ if err != nil {
 
 ## GetInventoryInternalTransferV2
 
+[К строке в таблице](#index-getinventoryinternaltransferv2)
+
 `POST /api/inventory/v2/internal_transfer/get`
 
 Читает данные ресурса `internal_transfer` в группе «Inventory.InternalTransfer».
@@ -865,6 +921,8 @@ GetInventoryInternalTransferV2(ctx context.Context, request InventoryV2InternalT
 `Authorization: Bearer …` добавляет `Connection`.
 
 `Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+
+<a name="getinventoryinternaltransferv2-request"></a>
 
 ### Тело запроса
 
@@ -910,11 +968,11 @@ if err != nil {
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
 | [200 OK](#getinventoryinternaltransferv2-http-200) | Поля `comment`, `conception`, `date` и ещё 12 | [`InternalTransferGetResponseV2`](models-internaltransfer.md#internaltransfergetresponsev2) | [`*InternalTransferGetResponseV2`](../../api.gen.go#L7362) |
-| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [404 Not Found](../errors.md#http-404) | Не найдена сущность «документ». Проверьте идентификатор и организацию. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [400 Bad Request](../errors.md#http-400) | <a name="getinventoryinternaltransferv2-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="getinventoryinternaltransferv2-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [404 Not Found](../errors.md#http-404) | <a name="getinventoryinternaltransferv2-http-404"></a> Не найдена сущность «документ». Проверьте идентификатор и организацию. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="getinventoryinternaltransferv2-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="getinventoryinternaltransferv2-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
@@ -954,6 +1012,8 @@ if err != nil {
 
 ## ListInventoryInternalTransfersV2
 
+[К строке в таблице](#index-listinventoryinternaltransfersv2)
+
 `POST /api/inventory/v2/internal_transfer/list`
 
 Получает список данные ресурса `internal_transfer` в группе «Inventory.InternalTransfer».
@@ -965,6 +1025,8 @@ ListInventoryInternalTransfersV2(ctx context.Context, request InventoryV2Interna
 `Authorization: Bearer …` добавляет `Connection`.
 
 `Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+
+<a name="listinventoryinternaltransfersv2-request"></a>
 
 ### Тело запроса
 
@@ -1015,9 +1077,9 @@ if err != nil {
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
 | [200 OK](#listinventoryinternaltransfersv2-http-200) | Массив элементов `InternalTransferListItemV2` | массив [`InternalTransferListItemV2`](models-internaltransfer.md#internaltransferlistitemv2) | `*[]InternalTransferListItemV2` |
-| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [400 Bad Request](../errors.md#http-400) | <a name="listinventoryinternaltransfersv2-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="listinventoryinternaltransfersv2-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="listinventoryinternaltransfersv2-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
@@ -1040,6 +1102,8 @@ if err != nil {
 
 ## RestoreInventoryInternalTransferV2
 
+[К строке в таблице](#index-restoreinventoryinternaltransferv2)
+
 `POST /api/inventory/v2/internal_transfer/restore`
 
 Восстанавливает данные ресурса `internal_transfer` в группе «Inventory.InternalTransfer».
@@ -1051,6 +1115,8 @@ RestoreInventoryInternalTransferV2(ctx context.Context, request InventoryV2Inter
 `Authorization: Bearer …` добавляет `Connection`.
 
 `Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+
+<a name="restoreinventoryinternaltransferv2-request"></a>
 
 ### Тело запроса
 
@@ -1096,11 +1162,11 @@ if err != nil {
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
 | [200 OK](#restoreinventoryinternaltransferv2-http-200) | Поля `documentId`, `documentNumber`, `message` | [`InternalTransferSaveResponse`](models-internaltransfer.md#internaltransfersaveresponse) | [`*InternalTransferSaveResponse`](../../api.gen.go#L7527) |
-| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [405 Method Not Allowed](../errors.md#http-405) | HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [400 Bad Request](../errors.md#http-400) | <a name="restoreinventoryinternaltransferv2-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="restoreinventoryinternaltransferv2-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [405 Method Not Allowed](../errors.md#http-405) | <a name="restoreinventoryinternaltransferv2-http-405"></a> HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="restoreinventoryinternaltransferv2-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="restoreinventoryinternaltransferv2-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
@@ -1125,6 +1191,8 @@ if err != nil {
 
 ## UpdateInventoryInternalTransferV2
 
+[К строке в таблице](#index-updateinventoryinternaltransferv2)
+
 `POST /api/inventory/v2/internal_transfer/update`
 
 Обновляет данные ресурса `internal_transfer` в группе «Inventory.InternalTransfer».
@@ -1136,6 +1204,8 @@ UpdateInventoryInternalTransferV2(ctx context.Context, request InventoryV2Intern
 `Authorization: Bearer …` добавляет `Connection`.
 
 `Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+
+<a name="updateinventoryinternaltransferv2-request"></a>
 
 ### Тело запроса
 
@@ -1200,11 +1270,11 @@ if err != nil {
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
 | [200 OK](#updateinventoryinternaltransferv2-http-200) | Поля `documentId`, `documentNumber`, `message` | [`InternalTransferSaveResponse`](models-internaltransfer.md#internaltransfersaveresponse) | [`*InternalTransferSaveResponse`](../../api.gen.go#L7527) |
-| [400 Bad Request](../errors.md#http-400) | Ошибка валидации, отсутствие или неверный формат JSON либо документ не найден. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [409 Conflict](../errors.md#http-409) | Документ вышел из состояния черновика NEW. Редактирование возможно в состоянии черновика. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [400 Bad Request](../errors.md#http-400) | <a name="updateinventoryinternaltransferv2-http-400"></a> Ошибка валидации, отсутствие или неверный формат JSON либо документ не найден. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="updateinventoryinternaltransferv2-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [409 Conflict](../errors.md#http-409) | <a name="updateinventoryinternaltransferv2-http-409"></a> Документ вышел из состояния черновика NEW. Редактирование возможно в состоянии черновика. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="updateinventoryinternaltransferv2-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="updateinventoryinternaltransferv2-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).

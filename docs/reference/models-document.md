@@ -29,6 +29,10 @@ OpenAPI `DocumentTransactionItem`. Go [`DocumentTransactionItem`](../../api.gen.
 | `type` | Вид записи или операции. Его значение выбирает допустимую модель либо вариант обработки. | `string` | необязательное | — |
 | `userModified` | Пользователь, изменивший запись последним. | `string` | необязательное | — |
 
+Используется в операциях
+
+- [`ListFinanceDocumentTransactionsV1` HTTP 200](finance-documenttransactions.md#listfinancedocumenttransactionsv1-http-200)
+
 ## documenttransactionslistrequest
 
 OpenAPI `DocumentTransactionsListRequest`. Go [`DocumentTransactionsListRequest`](../../api.gen.go#L4472).
@@ -37,3 +41,7 @@ OpenAPI `DocumentTransactionsListRequest`. Go [`DocumentTransactionsListRequest`
 | --- | --- | --- | --- | --- |
 | `documentId` | Идентификатор документа. Для изменения существующего документа используйте ID из чтения этого типа документа. | `string` | обязательное | — |
 | `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` | обязательное | — |
+
+Используется в операциях
+
+- [`ListFinanceDocumentTransactionsV1` Request](finance-documenttransactions.md#listfinancedocumenttransactionsv1-request)

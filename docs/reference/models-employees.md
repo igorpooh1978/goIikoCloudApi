@@ -24,6 +24,10 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Employees.ActiveCourierLocationsByTer
 | `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | обязательное | — |
 | `terminalGroupId` | Идентификатор группы терминалов iikoFront. См. [GetTerminalGroupsV1](terminal-groups.md#getterminalgroupsv1). | `string` (`uuid`) | обязательное | — |
 
+Используется в операциях
+
+- [`GetEmployeesCouriersActiveLocationByTerminalV1` Request](couriers.md#getemployeescouriersactivelocationbyterminalv1-request)
+
 ## iikotransport-publicapi-contracts-employees-activecourierlocationsresponse
 
 OpenAPI `iikoTransport.PublicApi.Contracts.Employees.ActiveCourierLocationsResponse`. Go [`IikoTransportPublicApiContractsEmployeesActiveCourierLocationsResponse`](../../api.gen.go#L19356).
@@ -32,6 +36,11 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Employees.ActiveCourierLocationsRespo
 | --- | --- | --- | --- | --- |
 | `activeCourierLocations` | Список — активность / курьер / `locations`. | массив [`IikoTransportPublicApiContractsCommonRmsItemsResponseWrapper1IikoTransportPublicApiContractsEmployeesActiveCourierLocationIikoTransportPublicApiContractsVersion9952CultureNeutralPublicKeyTokenNull`](models-common.md#iikotransport-publicapi-contracts-common-rmsitemsresponsewrapper-1-iikotransport-publicapi-contracts-employees-activecourierlocation-iikotransport-publicapi-contracts-version-9-9-5-2-culture-neutral-publickeytoken-null) | обязательное | — |
 | `correlationId` | Идентификатор вызова для диагностики и обращения в поддержку. | `string` (`uuid`) | обязательное | — |
+
+Используется в операциях
+
+- [`GetEmployeesCouriersActiveLocationV1` HTTP 200](couriers.md#getemployeescouriersactivelocationv1-http-200)
+- [`GetEmployeesCouriersActiveLocationByTerminalV1` HTTP 200](couriers.md#getemployeescouriersactivelocationbyterminalv1-http-200)
 
 ## iikotransport-publicapi-contracts-employees-changepersonalsessionresponse
 
@@ -42,6 +51,11 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Employees.ChangePersonalSessionRespon
 | `correlationId` | Идентификатор вызова для диагностики и обращения в поддержку. | `string` (`uuid`) | обязательное | — |
 | `error` | Код ошибки либо вложенный объект с подробностями. | `string` | необязательное, допускает `null` | — |
 
+Используется в операциях
+
+- [`GetEmployeesShiftClockinV1` HTTP 200](couriers.md#getemployeesshiftclockinv1-http-200)
+- [`GetEmployeesShiftClockoutV1` HTTP 200](couriers.md#getemployeesshiftclockoutv1-http-200)
+
 ## iikotransport-publicapi-contracts-employees-closepersonalsessionrequest
 
 OpenAPI `iikoTransport.PublicApi.Contracts.Employees.ClosePersonalSessionRequest`. Go [`IikoTransportPublicApiContractsEmployeesClosePersonalSessionRequest`](../../api.gen.go#L19374).
@@ -51,6 +65,10 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Employees.ClosePersonalSessionRequest
 | `employeeId` | Идентификатор — сотрудник. | `string` (`uuid`) | обязательное | — |
 | `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | обязательное | — |
 | `terminalGroupId` | Идентификатор группы терминалов iikoFront. См. [GetTerminalGroupsV1](terminal-groups.md#getterminalgroupsv1). | `string` (`uuid`) | обязательное | — |
+
+Используется в операциях
+
+- [`GetEmployeesShiftClockoutV1` Request](couriers.md#getemployeesshiftclockoutv1-request)
 
 ## iikotransport-publicapi-contracts-employees-coordinateinfo
 
@@ -80,6 +98,10 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Employees.CourierLocationsByTimeOffse
 | `offsetInSeconds` | Данные — смещение / `in` / `seconds`. | `integer` (`int32`) | необязательное, допускает `null` | — |
 | `organizationIds` | Организации, по которым запрашиваются данные. См. [GetOrganizations](organizations.md#getorganizations). | массив `string` (`uuid`) | обязательное | — |
 
+Используется в операциях
+
+- [`GetEmployeesCouriersLocationsByTimeOffsetV1` Request](couriers.md#getemployeescourierslocationsbytimeoffsetv1-request)
+
 ## iikotransport-publicapi-contracts-employees-courierlocationsbytimeoffsetresponse
 
 OpenAPI `iikoTransport.PublicApi.Contracts.Employees.CourierLocationsByTimeOffsetResponse`. Go [`IikoTransportPublicApiContractsEmployeesCourierLocationsByTimeOffsetResponse`](../../api.gen.go#L19416).
@@ -88,6 +110,10 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Employees.CourierLocationsByTimeOffse
 | --- | --- | --- | --- | --- |
 | `correlationId` | Идентификатор вызова для диагностики и обращения в поддержку. | `string` (`uuid`) | обязательное | — |
 | `courierLocations` | Список — курьер / `locations`. | массив [`IikoTransportPublicApiContractsCommonRmsItemsResponseWrapper1IikoTransportPublicApiContractsEmployeesCourierLocationsIikoTransportPublicApiContractsVersion9952CultureNeutralPublicKeyTokenNull`](models-common.md#iikotransport-publicapi-contracts-common-rmsitemsresponsewrapper-1-iikotransport-publicapi-contracts-employees-courierlocations-iikotransport-publicapi-contracts-version-9-9-5-2-culture-neutral-publickeytoken-null) | обязательное | — |
+
+Используется в операциях
+
+- [`GetEmployeesCouriersLocationsByTimeOffsetV1` HTTP 200](couriers.md#getemployeescourierslocationsbytimeoffsetv1-http-200)
 
 ## iikotransport-publicapi-contracts-employees-couriersandcheckrolerequest
 
@@ -98,6 +124,10 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Employees.CouriersAndCheckRoleRequest
 | `organizationIds` | Организации, по которым запрашиваются данные. См. [GetOrganizations](organizations.md#getorganizations). | массив `string` (`uuid`) | обязательное | — |
 | `rolesToCheck` | Список — `roles` / конечная граница или получатель / чек. | массив `string` | обязательное | — |
 
+Используется в операциях
+
+- [`GetEmployeesCouriersByRoleV1` Request](couriers.md#getemployeescouriersbyrolev1-request)
+
 ## iikotransport-publicapi-contracts-employees-couriersrequest
 
 OpenAPI `iikoTransport.PublicApi.Contracts.Employees.CouriersRequest`. Go [`IikoTransportPublicApiContractsEmployeesCouriersRequest`](../../api.gen.go#L19434).
@@ -105,6 +135,11 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Employees.CouriersRequest`. Go [`Iiko
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
 | `organizationIds` | Организации, по которым запрашиваются данные. См. [GetOrganizations](organizations.md#getorganizations). | массив `string` (`uuid`) | обязательное | — |
+
+Используется в операциях
+
+- [`GetEmployeesCouriersV1` Request](couriers.md#getemployeescouriersv1-request)
+- [`GetEmployeesCouriersActiveLocationV1` Request](couriers.md#getemployeescouriersactivelocationv1-request)
 
 ## iikotransport-publicapi-contracts-employees-employee
 
@@ -144,6 +179,10 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Employees.EmployeeInfoRequest`. Go [`
 | `id` | Идентификатор этой записи в iikoCloud. | `string` (`uuid`) | обязательное | — |
 | `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | обязательное | — |
 
+Используется в операциях
+
+- [`GetEmployeesInfoV1` Request](couriers.md#getemployeesinfov1-request)
+
 ## iikotransport-publicapi-contracts-employees-employeeinforesponse
 
 OpenAPI `iikoTransport.PublicApi.Contracts.Employees.EmployeeInfoResponse`. Go [`IikoTransportPublicApiContractsEmployeesEmployeeInfoResponse`](../../api.gen.go#L19500).
@@ -152,6 +191,10 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Employees.EmployeeInfoResponse`. Go [
 | --- | --- | --- | --- | --- |
 | `correlationId` | Идентификатор вызова для диагностики и обращения в поддержку. | `string` (`uuid`) | обязательное | — |
 | `employeeInfo` | Сведения — сотрудник. | `allOf` ([`IikoTransportPublicApiContractsEmployeesEmployeeInfo`](models-employees.md#iikotransport-publicapi-contracts-employees-employeeinfo)) | обязательное | — |
+
+Используется в операциях
+
+- [`GetEmployeesInfoV1` HTTP 200](couriers.md#getemployeesinfov1-http-200)
 
 ## iikotransport-publicapi-contracts-employees-employeesresponse
 
@@ -162,6 +205,10 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Employees.EmployeesResponse`. Go [`Ii
 | `correlationId` | Идентификатор вызова для диагностики и обращения в поддержку. | `string` (`uuid`) | обязательное | — |
 | `employees` | Подробности приведены в описании схемы OpenAPI. | массив [`IikoTransportPublicApiContractsCommonRmsItemsResponseWrapper1IikoTransportPublicApiContractsEmployeesEmployeeIikoTransportPublicApiContractsVersion9952CultureNeutralPublicKeyTokenNull`](models-common.md#iikotransport-publicapi-contracts-common-rmsitemsresponsewrapper-1-iikotransport-publicapi-contracts-employees-employee-iikotransport-publicapi-contracts-version-9-9-5-2-culture-neutral-publickeytoken-null) | обязательное | — |
 
+Используется в операциях
+
+- [`GetEmployeesCouriersV1` HTTP 200](couriers.md#getemployeescouriersv1-http-200)
+
 ## iikotransport-publicapi-contracts-employees-employeeswithrolesignresponse
 
 OpenAPI `iikoTransport.PublicApi.Contracts.Employees.EmployeesWithRoleSignResponse`. Go [`IikoTransportPublicApiContractsEmployeesEmployeesWithRoleSignResponse`](../../api.gen.go#L19545).
@@ -170,6 +217,10 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Employees.EmployeesWithRoleSignRespon
 | --- | --- | --- | --- | --- |
 | `correlationId` | Идентификатор вызова для диагностики и обращения в поддержку. | `string` (`uuid`) | обязательное | — |
 | `employeesWithCheckRoles` | Список — `employees` / `with` / чек / `roles`. | массив [`IikoTransportPublicApiContractsCommonRmsItemsResponseWrapper1IikoTransportPublicApiContractsEmployeesEmployeeWithCheckedRoleIikoTransportPublicApiContractsVersion9952CultureNeutralPublicKeyTokenNull`](models-common.md#iikotransport-publicapi-contracts-common-rmsitemsresponsewrapper-1-iikotransport-publicapi-contracts-employees-employeewithcheckedrole-iikotransport-publicapi-contracts-version-9-9-5-2-culture-neutral-publickeytoken-null) | обязательное | — |
+
+Используется в операциях
+
+- [`GetEmployeesCouriersByRoleV1` HTTP 200](couriers.md#getemployeescouriersbyrolev1-http-200)
 
 ## iikotransport-publicapi-contracts-employees-employeewithcheckedrole
 
@@ -196,6 +247,10 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Employees.GetPersonalSessionInfoReque
 | `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | обязательное | — |
 | `terminalGroupId` | Идентификатор группы терминалов iikoFront. См. [GetTerminalGroupsV1](terminal-groups.md#getterminalgroupsv1). | `string` (`uuid`) | обязательное | — |
 
+Используется в операциях
+
+- [`GetEmployeesShiftIsOpenV1` Request](couriers.md#getemployeesshiftisopenv1-request)
+
 ## iikotransport-publicapi-contracts-employees-getpersonalsessioninforesponse
 
 OpenAPI `iikoTransport.PublicApi.Contracts.Employees.GetPersonalSessionInfoResponse`. Go [`IikoTransportPublicApiContractsEmployeesGetPersonalSessionInfoResponse`](../../api.gen.go#L19566).
@@ -206,6 +261,10 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Employees.GetPersonalSessionInfoRespo
 | `error` | Код ошибки либо вложенный объект с подробностями. | `string` | необязательное, допускает `null` | — |
 | `isSessionOpened` | Признак — сессия / `opened`. | `boolean` | необязательное, допускает `null` | — |
 
+Используется в операциях
+
+- [`GetEmployeesShiftIsOpenV1` HTTP 200](couriers.md#getemployeesshiftisopenv1-http-200)
+
 ## iikotransport-publicapi-contracts-employees-getterminalgroupsofemployeerequest
 
 OpenAPI `iikoTransport.PublicApi.Contracts.Employees.GetTerminalGroupsOfEmployeeRequest`. Go [`IikoTransportPublicApiContractsEmployeesGetTerminalGroupsOfEmployeeRequest`](../../api.gen.go#L19578).
@@ -214,6 +273,10 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Employees.GetTerminalGroupsOfEmployee
 | --- | --- | --- | --- | --- |
 | `employeeId` | Идентификатор — сотрудник. | `string` (`uuid`) | обязательное | — |
 
+Используется в операциях
+
+- [`GetEmployeesShiftsByCourierV1` Request](couriers.md#getemployeesshiftsbycourierv1-request)
+
 ## iikotransport-publicapi-contracts-employees-getterminalgroupsofemployeeresponse
 
 OpenAPI `iikoTransport.PublicApi.Contracts.Employees.GetTerminalGroupsOfEmployeeResponse`. Go [`IikoTransportPublicApiContractsEmployeesGetTerminalGroupsOfEmployeeResponse`](../../api.gen.go#L19584).
@@ -221,6 +284,10 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Employees.GetTerminalGroupsOfEmployee
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
 | `terminalGroupIds` | Идентификаторы групп терминалов iikoFront. См. [GetTerminalGroupsV1](terminal-groups.md#getterminalgroupsv1). | массив `string` (`uuid`) | обязательное | — |
+
+Используется в операциях
+
+- [`GetEmployeesShiftsByCourierV1` HTTP 200](couriers.md#getemployeesshiftsbycourierv1-http-200)
 
 ## iikotransport-publicapi-contracts-employees-openpersonalsessionrequest
 
@@ -232,6 +299,10 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Employees.OpenPersonalSessionRequest`
 | `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | обязательное | — |
 | `roleId` | Идентификатор — роль. | `string` (`uuid`) | необязательное, допускает `null` | — |
 | `terminalGroupId` | Идентификатор группы терминалов iikoFront. См. [GetTerminalGroupsV1](terminal-groups.md#getterminalgroupsv1). | `string` (`uuid`) | обязательное | — |
+
+Используется в операциях
+
+- [`GetEmployeesShiftClockinV1` Request](couriers.md#getemployeesshiftclockinv1-request)
 
 ## iikotransport-publicapi-contracts-employees-personalshift
 

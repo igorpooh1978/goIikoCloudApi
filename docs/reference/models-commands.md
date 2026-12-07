@@ -23,6 +23,10 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Commands.GetCommandStatusRequest`. Go
 | `correlationId` | Возьмите значение из ответа на команду, статус которой проверяете. | `string` (`uuid`) | обязательное | — |
 | `organizationId` | Организация, в которой была отправлена проверяемая команда. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | обязательное | — |
 
+Используется в операциях
+
+- [`GetCommandStatusV1` Request](operations.md#getcommandstatusv1-request)
+
 ## iikotransport-publicapi-contracts-commands-getcommandstatusresponse
 
 OpenAPI `iikoTransport.PublicApi.Contracts.Commands.GetCommandStatusResponse`. Go [`IikoTransportPublicApiContractsCommandsGetCommandStatusResponse`](../../api.gen.go#L16097).
@@ -30,6 +34,10 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Commands.GetCommandStatusResponse`. G
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
 | `state` | Состояние обработки команды. InProgress означает, что обработка продолжается. Success и Error означают завершение. | `string` | обязательное | — |
+
+Используется в операциях
+
+- [`GetCommandStatusV1` HTTP 200](operations.md#getcommandstatusv1-http-200)
 
 ## iikotransport-publicapi-contracts-commands-inprogresscommandstatus
 

@@ -15,6 +15,10 @@ OpenAPI `Conception`. Go [`Conception`](../../api.gen.go#L3344).
 | `isDeleted` | Указывает, помечена ли запись как удалённая. | `boolean` | необязательное | — |
 | `name` | Отображаемое наименование записи. | `string` | необязательное | — |
 
+Используется в операциях
+
+- [`GetInventoryConceptionsV1` HTTP 200](inventory-catalogs.md#getinventoryconceptionsv1-http-200)
+
 ## conceptiongetbyidrequest
 
 OpenAPI `ConceptionGetByIDRequest`. Go [`ConceptionGetByIDRequest`](../../api.gen.go#L3359).
@@ -22,6 +26,10 @@ OpenAPI `ConceptionGetByIDRequest`. Go [`ConceptionGetByIDRequest`](../../api.ge
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
 | `id` | Идентификатор этой записи в iikoCloud. | `string` | необязательное | — |
+
+Используется в операциях
+
+- [`GetInventoryConceptionsV1` Request](inventory-catalogs.md#getinventoryconceptionsv1-request)
 
 ## conceptionlistrequest
 
@@ -34,6 +42,10 @@ OpenAPI `ConceptionListRequest`. Go [`ConceptionListRequest`](../../api.gen.go#L
 | `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
 | `revision` | Версия записи для выгрузки изменений и синхронизации. | `integer` | необязательное | — |
 
+Используется в операциях
+
+- [`ListInventoryConceptionsV1` Request](inventory-catalogs.md#listinventoryconceptionsv1-request)
+
 ## conceptionlistresponse
 
 OpenAPI `ConceptionListResponse`. Go [`ConceptionListResponse`](../../api.gen.go#L3380).
@@ -44,3 +56,7 @@ OpenAPI `ConceptionListResponse`. Go [`ConceptionListResponse`](../../api.gen.go
 | `limit` | Верхняя граница числа элементов в одной странице выдачи. | `integer` | необязательное | — |
 | `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
 | `totalCount` | Общее число записей, удовлетворяющих запросу, до разбиения на страницы. | `integer` | необязательное | — |
+
+Используется в операциях
+
+- [`ListInventoryConceptionsV1` HTTP 200](inventory-catalogs.md#listinventoryconceptionsv1-http-200)

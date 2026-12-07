@@ -13,3 +13,7 @@ OpenAPI `StoresListRequest`. Go [`StoresListRequest`](../../api.gen.go#L13057).
 | `filters` | Условия, по которым отбираются записи. | массив [`FilterConditionV1`](models-filter.md#filterconditionv1) | необязательное | — |
 | `limit` | Верхняя граница числа элементов в одной странице выдачи. | `integer` | необязательное | — |
 | `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
+
+Используется в операциях
+
+- [`ListInventoryStoresV1` Request](inventory-organizations.md#listinventorystoresv1-request)

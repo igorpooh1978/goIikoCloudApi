@@ -38,6 +38,10 @@ OpenAPI `SubstitutionRecordCreateRequest`. Go [`SubstitutionRecordCreateRequest`
 | `storageFrom` | Склад, с которого списывается или перемещается товар. | `string` | обязательное | — |
 | `storageTo` | Склад, на который поступает товар. | `string` | обязательное | — |
 
+Используется в операциях
+
+- [`CreateInventoryTransformationDocumentV2` Request](inventory-transformationdocument.md#createinventorytransformationdocumentv2-request)
+
 ## substitutionrecordgetitem
 
 OpenAPI `SubstitutionRecordGetItem`. Go [`SubstitutionRecordGetItem`](../../api.gen.go#L13135).
@@ -78,6 +82,10 @@ OpenAPI `SubstitutionRecordGetResponse`. Go [`SubstitutionRecordGetResponse`](..
 | `userCreated` | Пользователь, создавший запись. | `string` | необязательное | — |
 | `userModified` | Пользователь, изменивший запись последним. | `string` | необязательное | — |
 
+Используется в операциях
+
+- [`GetInventoryTransformationDocumentV2` HTTP 200](inventory-transformationdocument.md#getinventorytransformationdocumentv2-http-200)
+
 ## substitutionrecordlistitem
 
 OpenAPI `SubstitutionRecordListItem`. Go [`SubstitutionRecordListItem`](../../api.gen.go#L13219).
@@ -103,6 +111,10 @@ OpenAPI `SubstitutionRecordListItem`. Go [`SubstitutionRecordListItem`](../../ap
 | `userCreated` | Пользователь, создавший запись. | `string` | необязательное | — |
 | `userModified` | Пользователь, изменивший запись последним. | `string` | необязательное | — |
 
+Используется в операциях
+
+- [`ListInventoryTransformationDocumentsV2` HTTP 200](inventory-transformationdocument.md#listinventorytransformationdocumentsv2-http-200)
+
 ## substitutionrecordsaveresponse
 
 OpenAPI `SubstitutionRecordSaveResponse`. Go [`SubstitutionRecordSaveResponse`](../../api.gen.go#L13276).
@@ -112,6 +124,15 @@ OpenAPI `SubstitutionRecordSaveResponse`. Go [`SubstitutionRecordSaveResponse`](
 | `documentId` | Идентификатор документа. Для изменения существующего документа используйте ID из чтения этого типа документа. | `string` | необязательное | — |
 | `documentNumber` | Номер документа для отображения и поиска. | `string` | необязательное | — |
 | `message` | Текст, которым iiko поясняет результат операции. | `string` | необязательное | — |
+
+Используется в операциях
+
+- [`CreateInventoryTransformationDocumentV2` HTTP 201](inventory-transformationdocument.md#createinventorytransformationdocumentv2-http-201)
+- [`DeleteInventoryTransformationDocumentV2` HTTP 200](inventory-transformationdocument.md#deleteinventorytransformationdocumentv2-http-200)
+- [`PostInventoryTransformationDocumentV2` HTTP 200](inventory-transformationdocument.md#postinventorytransformationdocumentv2-http-200)
+- [`RestoreInventoryTransformationDocumentV2` HTTP 200](inventory-transformationdocument.md#restoreinventorytransformationdocumentv2-http-200)
+- [`UnpostInventoryTransformationDocumentV2` HTTP 200](inventory-transformationdocument.md#unpostinventorytransformationdocumentv2-http-200)
+- [`UpdateInventoryTransformationDocumentV2` HTTP 200](inventory-transformationdocument.md#updateinventorytransformationdocumentv2-http-200)
 
 ## substitutionrecordupdaterequest
 
@@ -134,3 +155,7 @@ OpenAPI `SubstitutionRecordUpdateRequest`. Go [`SubstitutionRecordUpdateRequest`
 | `product` | Товар, к которому относится позиция. | `string` | обязательное | — |
 | `storageFrom` | Склад, с которого списывается или перемещается товар. | `string` | обязательное | — |
 | `storageTo` | Склад, на который поступает товар. | `string` | обязательное | — |
+
+Используется в операциях
+
+- [`UpdateInventoryTransformationDocumentV2` Request](inventory-transformationdocument.md#updateinventorytransformationdocumentv2-request)

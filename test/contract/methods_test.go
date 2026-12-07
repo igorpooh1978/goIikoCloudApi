@@ -108,59 +108,78 @@ func TestOperationReferenceCoversContract(t *testing.T) {
 	if err != nil {
 		t.Fatal(err)
 	}
-	rowPattern := regexp.MustCompile("\\| `([^\n`]+)` \\| \\[`([A-Za-z0-9]+)`\\]\\(reference/([a-z0-9-]+\\.md)#([a-z0-9]+)\\)")
-	indexText := string(index)
-	matches := rowPattern.FindAllStringSubmatchIndex(indexText, -1)
-	if len(matches) != len(operations) {
-		t.Fatalf("got %d documented paths, want %d", len(matches), len(operations))
+	groupLink := regexp.MustCompile(`\]\(reference/([a-z0-9-]+\.md)#таблица-операций\)`)
+	rowPattern := regexp.MustCompile("(?m)^\\| <a name=\"index-([a-z0-9]+)\"></a> `([^\n`]+)` \\| \\[`([A-Za-z0-9]+)`\\]\\(#([a-z0-9]+)\\)")
+	type indexRow struct {
+		page, source, route, name, anchor, rowAnchor string
 	}
+	var rows []indexRow
 	pages := make(map[string]string)
+	for _, link := range groupLink.FindAllStringSubmatch(string(index), -1) {
+		filename := link[1]
+		data, err := os.ReadFile(filepath.Join("../../docs/reference", filename))
+		if err != nil {
+			t.Fatal(err)
+		}
+		page := string(data)
+		pages[filename] = page
+		matches := rowPattern.FindAllStringSubmatchIndex(page, -1)
+		if len(matches) == 0 {
+			t.Errorf("%s has no linked operation table", filename)
+		}
+		for _, match := range matches {
+			rest, _, _ := strings.Cut(page[match[1]:], "\n")
+			rows = append(rows, indexRow{
+				page: filename, source: rest, rowAnchor: page[match[2]:match[3]],
+				route: page[match[4]:match[5]], name: page[match[6]:match[7]], anchor: page[match[8]:match[9]],
+			})
+		}
+	}
+	if len(rows) != len(operations) {
+		t.Fatalf("got %d documented paths, want %d", len(rows), len(operations))
+	}
 	statusRow := regexp.MustCompile(`(?m)^\| (\[)?([2-5][0-9]{2})(?: |\])`)
-	for _, match := range matches {
-		route := indexText[match[2]:match[3]]
-		name := indexText[match[4]:match[5]]
-		filename := indexText[match[6]:match[7]]
-		anchor := indexText[match[8]:match[9]]
-		rest, _, _ := strings.Cut(indexText[match[1]:], "\n")
-		columns := strings.Split(rest, "|")
+	for _, row := range rows {
+		route, name, filename, anchor := row.route, row.name, row.page, row.anchor
+		columns := strings.Split(row.source, "|")
 		if len(columns) != 6 {
 			t.Errorf("%s has no Request, Response, success and error columns", route)
 			continue
 		}
-		requestCell, responseCell, successCell := strings.TrimSpace(columns[1]), strings.TrimSpace(columns[2]), columns[3]
+		requestCell, responseCell, successCell, errorCell := strings.TrimSpace(columns[1]), strings.TrimSpace(columns[2]), columns[3], columns[4]
 		operation := operations[route]
 		if name != operation.Connection {
 			t.Errorf("%s documents method %s, want %s", route, name, operation.Connection)
 			continue
 		}
 		delete(operations, route)
-		page, ok := pages[filename]
-		if !ok {
-			data, err := os.ReadFile(filepath.Join("../../docs/reference", filename))
-			if err != nil {
-				t.Fatal(err)
-			}
-			page = string(data)
-			pages[filename] = page
-		}
-		heading := "## " + name + "\n\n`" + route + "`\n"
+		page := pages[filename]
+		heading := "## " + name + "\n\n"
 		_, section, ok := strings.Cut(page, heading)
 		section, _, _ = strings.Cut(section, "\n## ")
-		if !ok || anchor != strings.ToLower(name) ||
+		if !ok || anchor != strings.ToLower(name) || row.rowAnchor != anchor ||
+			!strings.Contains(section, "`"+route+"`") || !strings.Contains(section, "](#index-"+anchor+")") ||
 			!strings.Contains(section, "conn."+name+"(") || !strings.Contains(section, "### Ответы") {
-			t.Errorf("%s has no linked reference section with a call and responses", route)
+			t.Errorf("%s has no linked reference section with a return to the table", route)
 			continue
 		}
 		var statuses []string
 		for _, status := range operation.Responses {
-			if !strings.HasPrefix(status, "2") {
-				continue
+			statusAnchor := anchor + "-http-" + status
+			link := "[" + status + "](#" + statusAnchor + ")"
+			if strings.HasPrefix(status, "2") {
+				heading := "#### " + name + " HTTP " + status + "\n"
+				if !strings.Contains(successCell, link+" — ") || !strings.Contains(section, heading) {
+					t.Errorf("%s index does not link to the description of HTTP %s", route, status)
+				}
+				checkModelBacklink(t, pages, responseCell, filename+"#"+statusAnchor)
+			} else if !strings.Contains(errorCell, link) ||
+				!strings.Contains(section, `<a name="`+statusAnchor+`"></a>`) {
+				t.Errorf("%s index does not link to its HTTP %s error", route, status)
 			}
-			link := "[" + status + "](reference/" + filename + "#" + anchor + "-http-" + status + ") — "
-			heading := "#### " + name + " HTTP " + status + "\n"
-			if !strings.Contains(successCell, link) || !strings.Contains(section, heading) {
-				t.Errorf("%s index does not link to the description of HTTP %s", route, status)
-			}
+		}
+		if requestCell != "Без тела" {
+			checkModelBacklink(t, pages, requestCell, filename+"#"+anchor+"-request")
 		}
 		for _, row := range statusRow.FindAllStringSubmatch(section, -1) {
 			statuses = append(statuses, row[2])
@@ -223,6 +242,31 @@ func TestOperationReferenceCoversContract(t *testing.T) {
 			t.Errorf("%s has no request field descriptions", route)
 		}
 		checkReferenceExample(t, route+" request", section, method.Type.In(2))
+	}
+}
+
+var modelLink = regexp.MustCompile(`\]\((models-[a-z0-9-]+\.md)#([a-z0-9-]+)\)`)
+
+func checkModelBacklink(t *testing.T, pages map[string]string, cell, target string) {
+	t.Helper()
+	match := modelLink.FindStringSubmatch(cell)
+	if match == nil {
+		return
+	}
+	filename, anchor := match[1], match[2]
+	page, ok := pages[filename]
+	if !ok {
+		data, err := os.ReadFile(filepath.Join("../../docs/reference", filename))
+		if err != nil {
+			t.Fatal(err)
+		}
+		page = string(data)
+		pages[filename] = page
+	}
+	_, section, ok := strings.Cut(page, "## "+anchor+"\n")
+	section, _, _ = strings.Cut(section, "\n## ")
+	if !ok || !strings.Contains(section, "]("+target+")") {
+		t.Errorf("%s#%s has no link back to %s", filename, anchor, target)
 	}
 }
 

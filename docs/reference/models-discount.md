@@ -42,6 +42,10 @@ OpenAPI `DiscountTypeListRequest`. Go [`DiscountTypeListRequest`](../../api.gen.
 | `limit` | Верхняя граница числа элементов в одной странице выдачи. Допустимые значения от 1 до 1000. | `integer` | необязательное | — |
 | `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
 
+Используется в операциях
+
+- [`ListNomenclatureDiscountTypesV1` Request](nomenclature-directories.md#listnomenclaturediscounttypesv1-request)
+
 ## discounttypelistresponse
 
 OpenAPI `DiscountTypeListResponse`. Go [`DiscountTypeListResponse`](../../api.gen.go#L4400).
@@ -52,3 +56,7 @@ OpenAPI `DiscountTypeListResponse`. Go [`DiscountTypeListResponse`](../../api.ge
 | `limit` | Верхняя граница числа элементов в одной странице выдачи. Допустимые значения от 1 до 1000. | `integer` | необязательное | — |
 | `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
 | `totalCount` | Общее число записей, удовлетворяющих запросу, до разбиения на страницы. | `integer` | необязательное | — |
+
+Используется в операциях
+
+- [`ListNomenclatureDiscountTypesV1` HTTP 200](nomenclature-directories.md#listnomenclaturediscounttypesv1-http-200)

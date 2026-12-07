@@ -2,9 +2,20 @@
 
 # Delivery restrictions
 
-[Все операции](../operations.md)
+[Все группы](../operations.md)
+
+## Таблица операций
+
+| HTTP | Метод Connection | Request | Response | Успех | Ошибки по OpenAPI |
+| --- | --- | --- | --- | --- | --- |
+| <a name="index-getdeliveryrestrictionsv1"></a> `POST /api/1/delivery_restrictions` | [`GetDeliveryRestrictionsV1`](#getdeliveryrestrictionsv1) | [`*V1DeliveryRestrictionsJSONRequestBody`](models-deliveryrestrictions.md#iikotransport-publicapi-contracts-deliveryrestrictions-getdeliveryrestrictionsrequest) | [`*IikoTransportPublicApiContractsDeliveryRestrictionsGetDeliveryRestrictionsResponse`](models-deliveryrestrictions.md#iikotransport-publicapi-contracts-deliveryrestrictions-getdeliveryrestrictionsresponse) | [200](#getdeliveryrestrictionsv1-http-200) — Список в `deliveryRestrictions` | [400](#getdeliveryrestrictionsv1-http-400), [401](#getdeliveryrestrictionsv1-http-401), [408](#getdeliveryrestrictionsv1-http-408), [500](#getdeliveryrestrictionsv1-http-500) |
+| <a name="index-alloweddeliveryrestrictionsv1"></a> `POST /api/1/delivery_restrictions/allowed` | [`AllowedDeliveryRestrictionsV1`](#alloweddeliveryrestrictionsv1) | [`*V1DeliveryRestrictionsAllowedJSONRequestBody`](models-deliveryrestrictions.md#iikotransport-publicapi-contracts-deliveryrestrictions-allowedrestrictions-getallowedrestrictionsrequest) | [`*IikoTransportPublicApiContractsDeliveryRestrictionsAllowedRestrictionsGetAllowedRestrictionsResponse`](models-deliveryrestrictions.md#iikotransport-publicapi-contracts-deliveryrestrictions-allowedrestrictions-getallowedrestrictionsresponse) | [200](#alloweddeliveryrestrictionsv1-http-200) — Поля `addressExternalId`, `allowedItems`, `isAllowed` и ещё 3 | [400](#alloweddeliveryrestrictionsv1-http-400), [401](#alloweddeliveryrestrictionsv1-http-401), [408](#alloweddeliveryrestrictionsv1-http-408), [500](#alloweddeliveryrestrictionsv1-http-500) |
+| <a name="index-allowedbusinesshoursandmappingv2"></a> `POST /api/business_hours_and_mapping/v2/allowed` | [`AllowedBusinessHoursAndMappingV2`](#allowedbusinesshoursandmappingv2) | [`*BusinessHoursAndMappingV2AllowedJSONRequestBody`](models-iikoweballoweddeliveryrestrictions.md#iikotransport-publicapi-contracts-iikoweballoweddeliveryrestrictions-getallowedrestrictionsv2request) | [`*IikoTransportPublicApiContractsIikoWebAllowedDeliveryRestrictionsGetAllowedRestrictionsV2Response`](models-iikoweballoweddeliveryrestrictions.md#iikotransport-publicapi-contracts-iikoweballoweddeliveryrestrictions-getallowedrestrictionsv2response) | [200](#allowedbusinesshoursandmappingv2-http-200) — Поля `allowedItems`, `orderLocation`, `rejectCauses` | [400](#allowedbusinesshoursandmappingv2-http-400), [401](#allowedbusinesshoursandmappingv2-http-401), [408](#allowedbusinesshoursandmappingv2-http-408), [500](#allowedbusinesshoursandmappingv2-http-500) |
+| <a name="index-listbusinesshoursandmappingsv2"></a> `POST /api/business_hours_and_mapping/v2/list` | [`ListBusinessHoursAndMappingsV2`](#listbusinesshoursandmappingsv2) | [`*BusinessHoursAndMappingV2ListJSONRequestBody`](models-iikowebdeliveryrestrictions.md#iikotransport-publicapi-contracts-iikowebdeliveryrestrictions-getdeliveryrestrictionsv2request) | [`*IikoTransportPublicApiContractsIikoWebDeliveryRestrictionsGetDeliveryRestrictionsV2Response`](models-iikowebdeliveryrestrictions.md#iikotransport-publicapi-contracts-iikowebdeliveryrestrictions-getdeliveryrestrictionsv2response) | [200](#listbusinesshoursandmappingsv2-http-200) — Поля `deliveryZoneType`, `enabled`, `organizationSettings` | [400](#listbusinesshoursandmappingsv2-http-400), [401](#listbusinesshoursandmappingsv2-http-401), [408](#listbusinesshoursandmappingsv2-http-408), [500](#listbusinesshoursandmappingsv2-http-500) |
 
 ## GetDeliveryRestrictionsV1
+
+[К строке в таблице](#index-getdeliveryrestrictionsv1)
 
 `POST /api/1/delivery_restrictions`
 
@@ -17,6 +28,8 @@ GetDeliveryRestrictionsV1(ctx context.Context, request *V1DeliveryRestrictionsJS
 `Authorization: Bearer …` добавляет `Connection`.
 
 `Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+
+<a name="getdeliveryrestrictionsv1-request"></a>
 
 ### Тело запроса
 
@@ -61,10 +74,10 @@ if err != nil {
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
 | [200 OK](#getdeliveryrestrictionsv1-http-200) | Список в `deliveryRestrictions` | [`IikoTransportPublicApiContractsDeliveryRestrictionsGetDeliveryRestrictionsResponse`](models-deliveryrestrictions.md#iikotransport-publicapi-contracts-deliveryrestrictions-getdeliveryrestrictionsresponse) | [`*IikoTransportPublicApiContractsDeliveryRestrictionsGetDeliveryRestrictionsResponse`](../../api.gen.go#L19224) |
-| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [408 Request Timeout](../errors.md#http-408) | Истекло время, отведённое на обработку запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [400 Bad Request](../errors.md#http-400) | <a name="getdeliveryrestrictionsv1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="getdeliveryrestrictionsv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [408 Request Timeout](../errors.md#http-408) | <a name="getdeliveryrestrictionsv1-http-408"></a> Истекло время, отведённое на обработку запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="getdeliveryrestrictionsv1-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
@@ -155,6 +168,8 @@ if err != nil {
 
 ## AllowedDeliveryRestrictionsV1
 
+[К строке в таблице](#index-alloweddeliveryrestrictionsv1)
+
 `POST /api/1/delivery_restrictions/allowed`
 
 Получает данные для `delivery_restrictions/allowed` в группе «Delivery restrictions».
@@ -166,6 +181,8 @@ AllowedDeliveryRestrictionsV1(ctx context.Context, request *V1DeliveryRestrictio
 `Authorization: Bearer …` добавляет `Connection`.
 
 `Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+
+<a name="alloweddeliveryrestrictionsv1-request"></a>
 
 ### Тело запроса
 
@@ -219,10 +236,10 @@ if err != nil {
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
 | [200 OK](#alloweddeliveryrestrictionsv1-http-200) | Поля `addressExternalId`, `allowedItems`, `isAllowed` и ещё 3 | [`IikoTransportPublicApiContractsDeliveryRestrictionsAllowedRestrictionsGetAllowedRestrictionsResponse`](models-deliveryrestrictions.md#iikotransport-publicapi-contracts-deliveryrestrictions-allowedrestrictions-getallowedrestrictionsresponse) | [`*IikoTransportPublicApiContractsDeliveryRestrictionsAllowedRestrictionsGetAllowedRestrictionsResponse`](../../api.gen.go#L18944) |
-| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [408 Request Timeout](../errors.md#http-408) | Истекло время, отведённое на обработку запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [400 Bad Request](../errors.md#http-400) | <a name="alloweddeliveryrestrictionsv1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="alloweddeliveryrestrictionsv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [408 Request Timeout](../errors.md#http-408) | <a name="alloweddeliveryrestrictionsv1-http-408"></a> Истекло время, отведённое на обработку запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="alloweddeliveryrestrictionsv1-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
@@ -275,6 +292,8 @@ if err != nil {
 
 ## AllowedBusinessHoursAndMappingV2
 
+[К строке в таблице](#index-allowedbusinesshoursandmappingv2)
+
 `POST /api/business_hours_and_mapping/v2/allowed`
 
 Получает данные для `business_hours_and_mapping/allowed` в группе «Delivery restrictions».
@@ -286,6 +305,8 @@ AllowedBusinessHoursAndMappingV2(ctx context.Context, request *BusinessHoursAndM
 `Authorization: Bearer …` добавляет `Connection`.
 
 `Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+
+<a name="allowedbusinesshoursandmappingv2-request"></a>
 
 ### Тело запроса
 
@@ -333,10 +354,10 @@ if err != nil {
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
 | [200 OK](#allowedbusinesshoursandmappingv2-http-200) | Поля `allowedItems`, `orderLocation`, `rejectCauses` | [`IikoTransportPublicApiContractsIikoWebAllowedDeliveryRestrictionsGetAllowedRestrictionsV2Response`](models-iikoweballoweddeliveryrestrictions.md#iikotransport-publicapi-contracts-iikoweballoweddeliveryrestrictions-getallowedrestrictionsv2response) | [`*IikoTransportPublicApiContractsIikoWebAllowedDeliveryRestrictionsGetAllowedRestrictionsV2Response`](../../api.gen.go#L19729) |
-| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [408 Request Timeout](../errors.md#http-408) | Истекло время, отведённое на обработку запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [400 Bad Request](../errors.md#http-400) | <a name="allowedbusinesshoursandmappingv2-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="allowedbusinesshoursandmappingv2-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [408 Request Timeout](../errors.md#http-408) | <a name="allowedbusinesshoursandmappingv2-http-408"></a> Истекло время, отведённое на обработку запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="allowedbusinesshoursandmappingv2-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
@@ -377,6 +398,8 @@ if err != nil {
 
 ## ListBusinessHoursAndMappingsV2
 
+[К строке в таблице](#index-listbusinesshoursandmappingsv2)
+
 `POST /api/business_hours_and_mapping/v2/list`
 
 Получает список данные ресурса `business_hours_and_mapping` в группе «Delivery restrictions».
@@ -388,6 +411,8 @@ ListBusinessHoursAndMappingsV2(ctx context.Context, request *BusinessHoursAndMap
 `Authorization: Bearer …` добавляет `Connection`.
 
 `Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+
+<a name="listbusinesshoursandmappingsv2-request"></a>
 
 ### Тело запроса
 
@@ -432,10 +457,10 @@ if err != nil {
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
 | [200 OK](#listbusinesshoursandmappingsv2-http-200) | Поля `deliveryZoneType`, `enabled`, `organizationSettings` | [`IikoTransportPublicApiContractsIikoWebDeliveryRestrictionsGetDeliveryRestrictionsV2Response`](models-iikowebdeliveryrestrictions.md#iikotransport-publicapi-contracts-iikowebdeliveryrestrictions-getdeliveryrestrictionsv2response) | [`*IikoTransportPublicApiContractsIikoWebDeliveryRestrictionsGetDeliveryRestrictionsV2Response`](../../api.gen.go#L19847) |
-| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [408 Request Timeout](../errors.md#http-408) | Истекло время, отведённое на обработку запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [400 Bad Request](../errors.md#http-400) | <a name="listbusinesshoursandmappingsv2-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="listbusinesshoursandmappingsv2-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [408 Request Timeout](../errors.md#http-408) | <a name="listbusinesshoursandmappingsv2-http-408"></a> Истекло время, отведённое на обработку запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="listbusinesshoursandmappingsv2-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).

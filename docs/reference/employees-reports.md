@@ -2,9 +2,18 @@
 
 # Employees.Reports
 
-[Все операции](../operations.md)
+[Все группы](../operations.md)
+
+## Таблица операций
+
+| HTTP | Метод Connection | Request | Response | Успех | Ошибки по OpenAPI |
+| --- | --- | --- | --- | --- | --- |
+| <a name="index-getemployeesreportspersonalv1"></a> `POST /api/employees/v1/reports/personal` | [`GetEmployeesReportsPersonalV1`](#getemployeesreportspersonalv1) | [`EmployeesV1ReportsPersonalJSONRequestBody`](models-internal-reports.md#internal-reports-personalreportrequest) | [`*InternalReportsPersonalReportResponse`](models-internal-reports.md#internal-reports-personalreportresponse) | [200](#getemployeesreportspersonalv1-http-200) — Поля `dateFrom`, `dateTo`, `employeeId` и ещё 3 | [400](#getemployeesreportspersonalv1-http-400), [401](#getemployeesreportspersonalv1-http-401), [403](#getemployeesreportspersonalv1-http-403), [404](#getemployeesreportspersonalv1-http-404), [429](#getemployeesreportspersonalv1-http-429), [500](#getemployeesreportspersonalv1-http-500), [502](#getemployeesreportspersonalv1-http-502) |
+| <a name="index-getemployeesreportstransactiontotalsv1"></a> `POST /api/employees/v1/reports/transaction_totals` | [`GetEmployeesReportsTransactionTotalsV1`](#getemployeesreportstransactiontotalsv1) | [`EmployeesV1ReportsTransactionTotalsJSONRequestBody`](models-internal-reports.md#internal-reports-transactiontotalsrequest) | [`*InternalReportsTransactionTotalsResponse`](models-internal-reports.md#internal-reports-transactiontotalsresponse) | [200](#getemployeesreportstransactiontotalsv1-http-200) — Поля `accrualsSum`, `advancesSum`, `closingBalance` и ещё 8 | [400](#getemployeesreportstransactiontotalsv1-http-400), [401](#getemployeesreportstransactiontotalsv1-http-401), [403](#getemployeesreportstransactiontotalsv1-http-403), [404](#getemployeesreportstransactiontotalsv1-http-404), [429](#getemployeesreportstransactiontotalsv1-http-429), [500](#getemployeesreportstransactiontotalsv1-http-500), [502](#getemployeesreportstransactiontotalsv1-http-502) |
 
 ## GetEmployeesReportsPersonalV1
+
+[К строке в таблице](#index-getemployeesreportspersonalv1)
 
 `POST /api/employees/v1/reports/personal`
 
@@ -17,6 +26,8 @@ GetEmployeesReportsPersonalV1(ctx context.Context, request EmployeesV1ReportsPer
 `Authorization: Bearer …` добавляет `Connection`.
 
 `Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+
+<a name="getemployeesreportspersonalv1-request"></a>
 
 ### Тело запроса
 
@@ -66,13 +77,13 @@ if err != nil {
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
 | [200 OK](#getemployeesreportspersonalv1-http-200) | Поля `dateFrom`, `dateTo`, `employeeId` и ещё 3 | [`InternalReportsPersonalReportResponse`](models-internal-reports.md#internal-reports-personalreportresponse) | [`*InternalReportsPersonalReportResponse`](../../api.gen.go#L25002) |
-| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [404 Not Found](../errors.md#http-404) | Ресурс не найден. Что именно отсутствует, уточняет ответ iiko. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [502 Bad Gateway](../errors.md#http-502) | Ошибка шлюза или внутреннего сервиса iiko. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [400 Bad Request](../errors.md#http-400) | <a name="getemployeesreportspersonalv1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="getemployeesreportspersonalv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [403 Forbidden](../errors.md#http-403) | <a name="getemployeesreportspersonalv1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [404 Not Found](../errors.md#http-404) | <a name="getemployeesreportspersonalv1-http-404"></a> Ресурс не найден. Что именно отсутствует, уточняет ответ iiko. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="getemployeesreportspersonalv1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="getemployeesreportspersonalv1-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [502 Bad Gateway](../errors.md#http-502) | <a name="getemployeesreportspersonalv1-http-502"></a> Ошибка шлюза или внутреннего сервиса iiko. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
@@ -98,6 +109,8 @@ if err != nil {
 
 ## GetEmployeesReportsTransactionTotalsV1
 
+[К строке в таблице](#index-getemployeesreportstransactiontotalsv1)
+
 `POST /api/employees/v1/reports/transaction_totals`
 
 Получает данные для `reports/transaction_totals` в группе «Employees.Reports».
@@ -109,6 +122,8 @@ GetEmployeesReportsTransactionTotalsV1(ctx context.Context, request EmployeesV1R
 `Authorization: Bearer …` добавляет `Connection`.
 
 `Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+
+<a name="getemployeesreportstransactiontotalsv1-request"></a>
 
 ### Тело запроса
 
@@ -155,13 +170,13 @@ if err != nil {
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
 | [200 OK](#getemployeesreportstransactiontotalsv1-http-200) | Поля `accrualsSum`, `advancesSum`, `closingBalance` и ещё 8 | [`InternalReportsTransactionTotalsResponse`](models-internal-reports.md#internal-reports-transactiontotalsresponse) | [`*InternalReportsTransactionTotalsResponse`](../../api.gen.go#L25122) |
-| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [404 Not Found](../errors.md#http-404) | Ресурс не найден. Что именно отсутствует, уточняет ответ iiko. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [502 Bad Gateway](../errors.md#http-502) | Ошибка шлюза или внутреннего сервиса iiko. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [400 Bad Request](../errors.md#http-400) | <a name="getemployeesreportstransactiontotalsv1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="getemployeesreportstransactiontotalsv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [403 Forbidden](../errors.md#http-403) | <a name="getemployeesreportstransactiontotalsv1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [404 Not Found](../errors.md#http-404) | <a name="getemployeesreportstransactiontotalsv1-http-404"></a> Ресурс не найден. Что именно отсутствует, уточняет ответ iiko. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="getemployeesreportstransactiontotalsv1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="getemployeesreportstransactiontotalsv1-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [502 Bad Gateway](../errors.md#http-502) | <a name="getemployeesreportstransactiontotalsv1-http-502"></a> Ошибка шлюза или внутреннего сервиса iiko. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).

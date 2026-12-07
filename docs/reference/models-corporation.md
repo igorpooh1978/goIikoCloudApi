@@ -28,3 +28,7 @@ OpenAPI `CorporationSettings`. Go [`CorporationSettings`](../../api.gen.go#L3434
 | `roundCostForGuests` | Признак — `round` / стоимость / `for` / `guests`. | `boolean` | необязательное | — |
 | `roundPricePerUnitForGuests` | Признак — `round` / цена / `per` / единица измерения / `for` / `guests`. | `boolean` | необязательное | — |
 | `vatAccounting` | Данные — НДС / учёт. | `string` | необязательное | — |
+
+Используется в операциях
+
+- [`ListInventoryOrganizationsSettingsV1` HTTP 200](inventory-organizations.md#listinventoryorganizationssettingsv1-http-200)

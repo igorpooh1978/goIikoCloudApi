@@ -2,9 +2,17 @@
 
 # Finance.BalanceSheet
 
-[Все операции](../operations.md)
+[Все группы](../operations.md)
+
+## Таблица операций
+
+| HTTP | Метод Connection | Request | Response | Успех | Ошибки по OpenAPI |
+| --- | --- | --- | --- | --- | --- |
+| <a name="index-listfinancebalancesheetsv1"></a> `POST /api/finance/v1/balance-sheet/list` | [`ListFinanceBalanceSheetsV1`](#listfinancebalancesheetsv1) | [`FinanceV1BalanceSheetListJSONRequestBody`](models-internal-finance-balancesheet.md#internal-finance-balancesheet-balancesheetlistrequest) | [`*InternalFinanceBalancesheetBalanceSheetListResponse`](models-internal-finance-balancesheet.md#internal-finance-balancesheet-balancesheetlistresponse) | [200](#listfinancebalancesheetsv1-http-200) — Поля `balanceAt`, `balances` | [400](#listfinancebalancesheetsv1-http-400), [401](#listfinancebalancesheetsv1-http-401), [403](#listfinancebalancesheetsv1-http-403), [404](#listfinancebalancesheetsv1-http-404), [429](#listfinancebalancesheetsv1-http-429), [500](#listfinancebalancesheetsv1-http-500), [502](#listfinancebalancesheetsv1-http-502) |
 
 ## ListFinanceBalanceSheetsV1
+
+[К строке в таблице](#index-listfinancebalancesheetsv1)
 
 `POST /api/finance/v1/balance-sheet/list`
 
@@ -17,6 +25,8 @@ ListFinanceBalanceSheetsV1(ctx context.Context, request FinanceV1BalanceSheetLis
 `Authorization: Bearer …` добавляет `Connection`.
 
 `Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+
+<a name="listfinancebalancesheetsv1-request"></a>
 
 ### Тело запроса
 
@@ -62,13 +72,13 @@ if err != nil {
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
 | [200 OK](#listfinancebalancesheetsv1-http-200) | Поля `balanceAt`, `balances` | [`InternalFinanceBalancesheetBalanceSheetListResponse`](models-internal-finance-balancesheet.md#internal-finance-balancesheet-balancesheetlistresponse) | [`*InternalFinanceBalancesheetBalanceSheetListResponse`](../../api.gen.go#L24588) |
-| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [404 Not Found](../errors.md#http-404) | Ресурс не найден. Что именно отсутствует, уточняет ответ iiko. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [502 Bad Gateway](../errors.md#http-502) | Ошибка шлюза или внутреннего сервиса iiko. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [400 Bad Request](../errors.md#http-400) | <a name="listfinancebalancesheetsv1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="listfinancebalancesheetsv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [403 Forbidden](../errors.md#http-403) | <a name="listfinancebalancesheetsv1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [404 Not Found](../errors.md#http-404) | <a name="listfinancebalancesheetsv1-http-404"></a> Ресурс не найден. Что именно отсутствует, уточняет ответ iiko. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="listfinancebalancesheetsv1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="listfinancebalancesheetsv1-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [502 Bad Gateway](../errors.md#http-502) | <a name="listfinancebalancesheetsv1-http-502"></a> Ошибка шлюза или внутреннего сервиса iiko. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).

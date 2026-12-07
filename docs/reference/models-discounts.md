@@ -42,6 +42,10 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Discounts.DiscountsRequest`. Go [`Iik
 | --- | --- | --- | --- | --- |
 | `organizationIds` | Организации, по которым запрашиваются данные. См. [GetOrganizations](organizations.md#getorganizations). | массив `string` (`uuid`) | обязательное | — |
 
+Используется в операциях
+
+- [`GetDiscountsV1` Request](dictionaries.md#getdiscountsv1-request)
+
 ## iikotransport-publicapi-contracts-discounts-discountsresponse
 
 OpenAPI `iikoTransport.PublicApi.Contracts.Discounts.DiscountsResponse`. Go [`IikoTransportPublicApiContractsDiscountsDiscountsResponse`](../../api.gen.go#L19311).
@@ -50,6 +54,10 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Discounts.DiscountsResponse`. Go [`Ii
 | --- | --- | --- | --- | --- |
 | `correlationId` | Идентификатор вызова для диагностики и обращения в поддержку. | `string` (`uuid`) | обязательное | — |
 | `discounts` | Скидки, связанные с позициями или итогами заказа. | массив [`IikoTransportPublicApiContractsCommonRmsItemsResponseWrapper1IikoTransportPublicApiContractsDiscountsDiscountCardTypeInfoIikoTransportPublicApiContractsVersion9952CultureNeutralPublicKeyTokenNull`](models-common.md#iikotransport-publicapi-contracts-common-rmsitemsresponsewrapper-1-iikotransport-publicapi-contracts-discounts-discountcardtypeinfo-iikotransport-publicapi-contracts-version-9-9-5-2-culture-neutral-publickeytoken-null) | обязательное | — |
+
+Используется в операциях
+
+- [`GetDiscountsV1` HTTP 200](dictionaries.md#getdiscountsv1-http-200)
 
 ## iikotransport-publicapi-contracts-discounts-productcategorydiscount
 

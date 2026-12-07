@@ -42,6 +42,11 @@ OpenAPI `SalesDocumentCreateRequest`. Go [`SalesDocumentCreateRequest`](../../ap
 | `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` | обязательное | — |
 | `revenueAccount` | Счёт, на который относят доход. | `string` | необязательное | — |
 
+Используется в операциях
+
+- [`CreateInventorySalesDocumentV1` Request](inventory-salesdocument.md#createinventorysalesdocumentv1-request)
+- [`CreateInventorySalesDocumentV2` Request](inventory-salesdocument.md#createinventorysalesdocumentv2-request)
+
 ## salesdocumentgetitem
 
 OpenAPI `SalesDocumentGetItem`. Go [`SalesDocumentGetItem`](../../api.gen.go#L12319).
@@ -90,6 +95,11 @@ OpenAPI `SalesDocumentGetResponse`. Go [`SalesDocumentGetResponse`](../../api.ge
 | `userCreated` | Пользователь, создавший запись. | `string` | необязательное | — |
 | `userModified` | Пользователь, изменивший запись последним. | `string` | необязательное | — |
 
+Используется в операциях
+
+- [`GetInventorySalesDocumentV1` HTTP 200](inventory-salesdocument.md#getinventorysalesdocumentv1-http-200)
+- [`GetInventorySalesDocumentV2` HTTP 200](inventory-salesdocument.md#getinventorysalesdocumentv2-http-200)
+
 ## salesdocumentingredient
 
 OpenAPI `SalesDocumentIngredient`. Go [`SalesDocumentIngredient`](../../api.gen.go#L12427).
@@ -127,6 +137,11 @@ OpenAPI `SalesDocumentListItem`. Go [`SalesDocumentListItem`](../../api.gen.go#L
 | `userCreated` | Пользователь, создавший запись. | `string` | необязательное | — |
 | `userModified` | Пользователь, изменивший запись последним. | `string` | необязательное | — |
 
+Используется в операциях
+
+- [`ListInventorySalesDocumentsV1` HTTP 200](inventory-salesdocument.md#listinventorysalesdocumentsv1-http-200)
+- [`ListInventorySalesDocumentsV2` HTTP 200](inventory-salesdocument.md#listinventorysalesdocumentsv2-http-200)
+
 ## salesdocumentsaveresponse
 
 OpenAPI `SalesDocumentSaveResponse`. Go [`SalesDocumentSaveResponse`](../../api.gen.go#L12502).
@@ -136,6 +151,20 @@ OpenAPI `SalesDocumentSaveResponse`. Go [`SalesDocumentSaveResponse`](../../api.
 | `documentId` | Идентификатор документа. Для изменения существующего документа используйте ID из чтения этого типа документа. | `string` | необязательное | — |
 | `documentNumber` | Номер документа для отображения и поиска. | `string` | необязательное | — |
 | `message` | Текст, которым iiko поясняет результат операции. | `string` | необязательное | — |
+
+Используется в операциях
+
+- [`CancelInventorySalesDocumentV1` HTTP 200](inventory-salesdocument.md#cancelinventorysalesdocumentv1-http-200)
+- [`CreateInventorySalesDocumentV1` HTTP 201](inventory-salesdocument.md#createinventorysalesdocumentv1-http-201)
+- [`PostInventorySalesDocumentV1` HTTP 200](inventory-salesdocument.md#postinventorysalesdocumentv1-http-200)
+- [`UnpostInventorySalesDocumentV1` HTTP 200](inventory-salesdocument.md#unpostinventorysalesdocumentv1-http-200)
+- [`UpdateInventorySalesDocumentV1` HTTP 200](inventory-salesdocument.md#updateinventorysalesdocumentv1-http-200)
+- [`CreateInventorySalesDocumentV2` HTTP 201](inventory-salesdocument.md#createinventorysalesdocumentv2-http-201)
+- [`DeleteInventorySalesDocumentV2` HTTP 200](inventory-salesdocument.md#deleteinventorysalesdocumentv2-http-200)
+- [`PostInventorySalesDocumentV2` HTTP 200](inventory-salesdocument.md#postinventorysalesdocumentv2-http-200)
+- [`RestoreInventorySalesDocumentV2` HTTP 200](inventory-salesdocument.md#restoreinventorysalesdocumentv2-http-200)
+- [`UnpostInventorySalesDocumentV2` HTTP 200](inventory-salesdocument.md#unpostinventorysalesdocumentv2-http-200)
+- [`UpdateInventorySalesDocumentV2` HTTP 200](inventory-salesdocument.md#updateinventorysalesdocumentv2-http-200)
 
 ## salesdocumentupdaterequest
 
@@ -156,3 +185,8 @@ OpenAPI `SalesDocumentUpdateRequest`. Go [`SalesDocumentUpdateRequest`](../../ap
 | `number` | Номер записи или документа. | `string` | обязательное | — |
 | `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` | обязательное | — |
 | `revenueAccount` | Счёт, на который относят доход. | `string` | необязательное | — |
+
+Используется в операциях
+
+- [`UpdateInventorySalesDocumentV1` Request](inventory-salesdocument.md#updateinventorysalesdocumentv1-request)
+- [`UpdateInventorySalesDocumentV2` Request](inventory-salesdocument.md#updateinventorysalesdocumentv2-request)

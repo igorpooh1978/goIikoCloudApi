@@ -2,9 +2,22 @@
 
 # Finance.CashFlowCategory
 
-[Все операции](../operations.md)
+[Все группы](../operations.md)
+
+## Таблица операций
+
+| HTTP | Метод Connection | Request | Response | Успех | Ошибки по OpenAPI |
+| --- | --- | --- | --- | --- | --- |
+| <a name="index-createfinancecashflowcategoryv1"></a> `POST /api/finance/v1/cash-flow-category/create` | [`CreateFinanceCashFlowCategoryV1`](#createfinancecashflowcategoryv1) | [`FinanceV1CashFlowCategoryCreateJSONRequestBody`](models-internal-finance-cashflowcategories.md#internal-finance-cashflowcategories-cashflowcategorycreaterequest) | [`*InternalFinanceCashflowcategoriesCashFlowCategoryResponse`](models-internal-finance-cashflowcategories.md#internal-finance-cashflowcategories-cashflowcategoryresponse) | [201](#createfinancecashflowcategoryv1-http-201) — Объект создан, поля `code`, `createdAt`, `deletedAt` и ещё 6 | [400](#createfinancecashflowcategoryv1-http-400), [401](#createfinancecashflowcategoryv1-http-401), [403](#createfinancecashflowcategoryv1-http-403), [404](#createfinancecashflowcategoryv1-http-404), [409](#createfinancecashflowcategoryv1-http-409), [422](#createfinancecashflowcategoryv1-http-422), [429](#createfinancecashflowcategoryv1-http-429), [500](#createfinancecashflowcategoryv1-http-500), [502](#createfinancecashflowcategoryv1-http-502) |
+| <a name="index-deletefinancecashflowcategoryv1"></a> `POST /api/finance/v1/cash-flow-category/delete` | [`DeleteFinanceCashFlowCategoryV1`](#deletefinancecashflowcategoryv1) | [`FinanceV1CashFlowCategoryDeleteJSONRequestBody`](models-internal-finance-cashflowcategories.md#internal-finance-cashflowcategories-cashflowcategorydeleterequest) | [`*InternalFinanceCashflowcategoriesCashFlowCategoryCascadeResponse`](models-internal-finance-cashflowcategories.md#internal-finance-cashflowcategories-cashflowcategorycascaderesponse) | [200](#deletefinancecashflowcategoryv1-http-200) — Поля `affectedIds`, `id`, `isDeleted` | [400](#deletefinancecashflowcategoryv1-http-400), [401](#deletefinancecashflowcategoryv1-http-401), [403](#deletefinancecashflowcategoryv1-http-403), [404](#deletefinancecashflowcategoryv1-http-404), [409](#deletefinancecashflowcategoryv1-http-409), [422](#deletefinancecashflowcategoryv1-http-422), [429](#deletefinancecashflowcategoryv1-http-429), [500](#deletefinancecashflowcategoryv1-http-500), [502](#deletefinancecashflowcategoryv1-http-502) |
+| <a name="index-getfinancecashflowcategoryv1"></a> `POST /api/finance/v1/cash-flow-category/get` | [`GetFinanceCashFlowCategoryV1`](#getfinancecashflowcategoryv1) | [`FinanceV1CashFlowCategoryGetJSONRequestBody`](models-internal-finance-cashflowcategories.md#internal-finance-cashflowcategories-cashflowcategorygetrequest) | [`*InternalFinanceCashflowcategoriesCashFlowCategoryResponse`](models-internal-finance-cashflowcategories.md#internal-finance-cashflowcategories-cashflowcategoryresponse) | [200](#getfinancecashflowcategoryv1-http-200) — Поля `code`, `createdAt`, `deletedAt` и ещё 6 | [400](#getfinancecashflowcategoryv1-http-400), [401](#getfinancecashflowcategoryv1-http-401), [403](#getfinancecashflowcategoryv1-http-403), [404](#getfinancecashflowcategoryv1-http-404), [429](#getfinancecashflowcategoryv1-http-429), [500](#getfinancecashflowcategoryv1-http-500), [502](#getfinancecashflowcategoryv1-http-502) |
+| <a name="index-listfinancecashflowcategoriesv1"></a> `POST /api/finance/v1/cash-flow-category/list` | [`ListFinanceCashFlowCategoriesV1`](#listfinancecashflowcategoriesv1) | [`FinanceV1CashFlowCategoryListJSONRequestBody`](models-internal-finance-cashflowcategories.md#internal-finance-cashflowcategories-cashflowcategorylistrequest) | [`*InternalFinanceCashflowcategoriesCashFlowCategoryListResponse`](models-internal-finance-cashflowcategories.md#internal-finance-cashflowcategories-cashflowcategorylistresponse) | [200](#listfinancecashflowcategoriesv1-http-200) — Поля `cashFlowCategories`, `count` | [400](#listfinancecashflowcategoriesv1-http-400), [401](#listfinancecashflowcategoriesv1-http-401), [403](#listfinancecashflowcategoriesv1-http-403), [429](#listfinancecashflowcategoriesv1-http-429), [500](#listfinancecashflowcategoriesv1-http-500), [502](#listfinancecashflowcategoriesv1-http-502) |
+| <a name="index-restorefinancecashflowcategoryv1"></a> `POST /api/finance/v1/cash-flow-category/restore` | [`RestoreFinanceCashFlowCategoryV1`](#restorefinancecashflowcategoryv1) | [`FinanceV1CashFlowCategoryRestoreJSONRequestBody`](models-internal-finance-cashflowcategories.md#internal-finance-cashflowcategories-cashflowcategoryrestorerequest) | [`*InternalFinanceCashflowcategoriesCashFlowCategoryCascadeResponse`](models-internal-finance-cashflowcategories.md#internal-finance-cashflowcategories-cashflowcategorycascaderesponse) | [200](#restorefinancecashflowcategoryv1-http-200) — Поля `affectedIds`, `id`, `isDeleted` | [400](#restorefinancecashflowcategoryv1-http-400), [401](#restorefinancecashflowcategoryv1-http-401), [403](#restorefinancecashflowcategoryv1-http-403), [404](#restorefinancecashflowcategoryv1-http-404), [409](#restorefinancecashflowcategoryv1-http-409), [422](#restorefinancecashflowcategoryv1-http-422), [429](#restorefinancecashflowcategoryv1-http-429), [500](#restorefinancecashflowcategoryv1-http-500), [502](#restorefinancecashflowcategoryv1-http-502) |
+| <a name="index-updatefinancecashflowcategoryv1"></a> `POST /api/finance/v1/cash-flow-category/update` | [`UpdateFinanceCashFlowCategoryV1`](#updatefinancecashflowcategoryv1) | [`FinanceV1CashFlowCategoryUpdateJSONRequestBody`](models-internal-finance-cashflowcategories.md#internal-finance-cashflowcategories-cashflowcategoryupdaterequest) | [`*InternalFinanceCashflowcategoriesCashFlowCategoryResponse`](models-internal-finance-cashflowcategories.md#internal-finance-cashflowcategories-cashflowcategoryresponse) | [200](#updatefinancecashflowcategoryv1-http-200) — Поля `code`, `createdAt`, `deletedAt` и ещё 6 | [400](#updatefinancecashflowcategoryv1-http-400), [401](#updatefinancecashflowcategoryv1-http-401), [403](#updatefinancecashflowcategoryv1-http-403), [404](#updatefinancecashflowcategoryv1-http-404), [409](#updatefinancecashflowcategoryv1-http-409), [422](#updatefinancecashflowcategoryv1-http-422), [429](#updatefinancecashflowcategoryv1-http-429), [500](#updatefinancecashflowcategoryv1-http-500), [502](#updatefinancecashflowcategoryv1-http-502) |
 
 ## CreateFinanceCashFlowCategoryV1
+
+[К строке в таблице](#index-createfinancecashflowcategoryv1)
 
 `POST /api/finance/v1/cash-flow-category/create`
 
@@ -17,6 +30,8 @@ CreateFinanceCashFlowCategoryV1(ctx context.Context, request FinanceV1CashFlowCa
 `Authorization: Bearer …` добавляет `Connection`.
 
 `Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+
+<a name="createfinancecashflowcategoryv1-request"></a>
 
 ### Тело запроса
 
@@ -64,15 +79,15 @@ if err != nil {
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
 | [201 Created](#createfinancecashflowcategoryv1-http-201) | Объект создан, поля `code`, `createdAt`, `deletedAt` и ещё 6 | [`InternalFinanceCashflowcategoriesCashFlowCategoryResponse`](models-internal-finance-cashflowcategories.md#internal-finance-cashflowcategories-cashflowcategoryresponse) | [`*InternalFinanceCashflowcategoriesCashFlowCategoryResponse`](../../api.gen.go#L24696) |
-| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [404 Not Found](../errors.md#http-404) | Ресурс не найден. Что именно отсутствует, уточняет ответ iiko. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [409 Conflict](../errors.md#http-409) | Запрос конфликтует с существующими данными или состоянием записи. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [422 Unprocessable Content](../errors.md#http-422) | iiko не может обработать переданные данные. Например, выборка может оказаться слишком большой. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [502 Bad Gateway](../errors.md#http-502) | Ошибка шлюза или внутреннего сервиса iiko. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [400 Bad Request](../errors.md#http-400) | <a name="createfinancecashflowcategoryv1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="createfinancecashflowcategoryv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [403 Forbidden](../errors.md#http-403) | <a name="createfinancecashflowcategoryv1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [404 Not Found](../errors.md#http-404) | <a name="createfinancecashflowcategoryv1-http-404"></a> Ресурс не найден. Что именно отсутствует, уточняет ответ iiko. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [409 Conflict](../errors.md#http-409) | <a name="createfinancecashflowcategoryv1-http-409"></a> Запрос конфликтует с существующими данными или состоянием записи. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [422 Unprocessable Content](../errors.md#http-422) | <a name="createfinancecashflowcategoryv1-http-422"></a> iiko не может обработать переданные данные. Например, выборка может оказаться слишком большой. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="createfinancecashflowcategoryv1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="createfinancecashflowcategoryv1-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [502 Bad Gateway](../errors.md#http-502) | <a name="createfinancecashflowcategoryv1-http-502"></a> Ошибка шлюза или внутреннего сервиса iiko. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
@@ -105,6 +120,8 @@ if err != nil {
 
 ## DeleteFinanceCashFlowCategoryV1
 
+[К строке в таблице](#index-deletefinancecashflowcategoryv1)
+
 `POST /api/finance/v1/cash-flow-category/delete`
 
 Удаляет данные ресурса `cash-flow-category` в группе «Finance.CashFlowCategory».
@@ -116,6 +133,8 @@ DeleteFinanceCashFlowCategoryV1(ctx context.Context, request FinanceV1CashFlowCa
 `Authorization: Bearer …` добавляет `Connection`.
 
 `Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+
+<a name="deletefinancecashflowcategoryv1-request"></a>
 
 ### Тело запроса
 
@@ -158,15 +177,15 @@ if err != nil {
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
 | [200 OK](#deletefinancecashflowcategoryv1-http-200) | Поля `affectedIds`, `id`, `isDeleted` | [`InternalFinanceCashflowcategoriesCashFlowCategoryCascadeResponse`](models-internal-finance-cashflowcategories.md#internal-finance-cashflowcategories-cashflowcategorycascaderesponse) | [`*InternalFinanceCashflowcategoriesCashFlowCategoryCascadeResponse`](../../api.gen.go#L24630) |
-| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [404 Not Found](../errors.md#http-404) | Ресурс не найден. Что именно отсутствует, уточняет ответ iiko. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [409 Conflict](../errors.md#http-409) | Запрос конфликтует с существующими данными или состоянием записи. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [422 Unprocessable Content](../errors.md#http-422) | iiko не может обработать переданные данные. Например, выборка может оказаться слишком большой. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [502 Bad Gateway](../errors.md#http-502) | Ошибка шлюза или внутреннего сервиса iiko. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [400 Bad Request](../errors.md#http-400) | <a name="deletefinancecashflowcategoryv1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="deletefinancecashflowcategoryv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [403 Forbidden](../errors.md#http-403) | <a name="deletefinancecashflowcategoryv1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [404 Not Found](../errors.md#http-404) | <a name="deletefinancecashflowcategoryv1-http-404"></a> Ресурс не найден. Что именно отсутствует, уточняет ответ iiko. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [409 Conflict](../errors.md#http-409) | <a name="deletefinancecashflowcategoryv1-http-409"></a> Запрос конфликтует с существующими данными или состоянием записи. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [422 Unprocessable Content](../errors.md#http-422) | <a name="deletefinancecashflowcategoryv1-http-422"></a> iiko не может обработать переданные данные. Например, выборка может оказаться слишком большой. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="deletefinancecashflowcategoryv1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="deletefinancecashflowcategoryv1-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [502 Bad Gateway](../errors.md#http-502) | <a name="deletefinancecashflowcategoryv1-http-502"></a> Ошибка шлюза или внутреннего сервиса iiko. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
@@ -191,6 +210,8 @@ if err != nil {
 
 ## GetFinanceCashFlowCategoryV1
 
+[К строке в таблице](#index-getfinancecashflowcategoryv1)
+
 `POST /api/finance/v1/cash-flow-category/get`
 
 Читает данные ресурса `cash-flow-category` в группе «Finance.CashFlowCategory».
@@ -202,6 +223,8 @@ GetFinanceCashFlowCategoryV1(ctx context.Context, request FinanceV1CashFlowCateg
 `Authorization: Bearer …` добавляет `Connection`.
 
 `Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+
+<a name="getfinancecashflowcategoryv1-request"></a>
 
 ### Тело запроса
 
@@ -244,13 +267,13 @@ if err != nil {
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
 | [200 OK](#getfinancecashflowcategoryv1-http-200) | Поля `code`, `createdAt`, `deletedAt` и ещё 6 | [`InternalFinanceCashflowcategoriesCashFlowCategoryResponse`](models-internal-finance-cashflowcategories.md#internal-finance-cashflowcategories-cashflowcategoryresponse) | [`*InternalFinanceCashflowcategoriesCashFlowCategoryResponse`](../../api.gen.go#L24696) |
-| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [404 Not Found](../errors.md#http-404) | Ресурс не найден. Что именно отсутствует, уточняет ответ iiko. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [502 Bad Gateway](../errors.md#http-502) | Ошибка шлюза или внутреннего сервиса iiko. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [400 Bad Request](../errors.md#http-400) | <a name="getfinancecashflowcategoryv1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="getfinancecashflowcategoryv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [403 Forbidden](../errors.md#http-403) | <a name="getfinancecashflowcategoryv1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [404 Not Found](../errors.md#http-404) | <a name="getfinancecashflowcategoryv1-http-404"></a> Ресурс не найден. Что именно отсутствует, уточняет ответ iiko. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="getfinancecashflowcategoryv1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="getfinancecashflowcategoryv1-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [502 Bad Gateway](../errors.md#http-502) | <a name="getfinancecashflowcategoryv1-http-502"></a> Ошибка шлюза или внутреннего сервиса iiko. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
@@ -283,6 +306,8 @@ if err != nil {
 
 ## ListFinanceCashFlowCategoriesV1
 
+[К строке в таблице](#index-listfinancecashflowcategoriesv1)
+
 `POST /api/finance/v1/cash-flow-category/list`
 
 Получает список данные ресурса `cash-flow-category` в группе «Finance.CashFlowCategory».
@@ -294,6 +319,8 @@ ListFinanceCashFlowCategoriesV1(ctx context.Context, request FinanceV1CashFlowCa
 `Authorization: Bearer …` добавляет `Connection`.
 
 `Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+
+<a name="listfinancecashflowcategoriesv1-request"></a>
 
 ### Тело запроса
 
@@ -342,12 +369,12 @@ if err != nil {
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
 | [200 OK](#listfinancecashflowcategoriesv1-http-200) | Поля `cashFlowCategories`, `count` | [`InternalFinanceCashflowcategoriesCashFlowCategoryListResponse`](models-internal-finance-cashflowcategories.md#internal-finance-cashflowcategories-cashflowcategorylistresponse) | [`*InternalFinanceCashflowcategoriesCashFlowCategoryListResponse`](../../api.gen.go#L24681) |
-| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [502 Bad Gateway](../errors.md#http-502) | Ошибка шлюза или внутреннего сервиса iiko. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [400 Bad Request](../errors.md#http-400) | <a name="listfinancecashflowcategoriesv1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="listfinancecashflowcategoriesv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [403 Forbidden](../errors.md#http-403) | <a name="listfinancecashflowcategoriesv1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="listfinancecashflowcategoriesv1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="listfinancecashflowcategoriesv1-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [502 Bad Gateway](../errors.md#http-502) | <a name="listfinancecashflowcategoriesv1-http-502"></a> Ошибка шлюза или внутреннего сервиса iiko. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
@@ -374,6 +401,8 @@ if err != nil {
 
 ## RestoreFinanceCashFlowCategoryV1
 
+[К строке в таблице](#index-restorefinancecashflowcategoryv1)
+
 `POST /api/finance/v1/cash-flow-category/restore`
 
 Восстанавливает данные ресурса `cash-flow-category` в группе «Finance.CashFlowCategory».
@@ -385,6 +414,8 @@ RestoreFinanceCashFlowCategoryV1(ctx context.Context, request FinanceV1CashFlowC
 `Authorization: Bearer …` добавляет `Connection`.
 
 `Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+
+<a name="restorefinancecashflowcategoryv1-request"></a>
 
 ### Тело запроса
 
@@ -429,15 +460,15 @@ if err != nil {
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
 | [200 OK](#restorefinancecashflowcategoryv1-http-200) | Поля `affectedIds`, `id`, `isDeleted` | [`InternalFinanceCashflowcategoriesCashFlowCategoryCascadeResponse`](models-internal-finance-cashflowcategories.md#internal-finance-cashflowcategories-cashflowcategorycascaderesponse) | [`*InternalFinanceCashflowcategoriesCashFlowCategoryCascadeResponse`](../../api.gen.go#L24630) |
-| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [404 Not Found](../errors.md#http-404) | Ресурс не найден. Что именно отсутствует, уточняет ответ iiko. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [409 Conflict](../errors.md#http-409) | Запрос конфликтует с существующими данными или состоянием записи. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [422 Unprocessable Content](../errors.md#http-422) | iiko не может обработать переданные данные. Например, выборка может оказаться слишком большой. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [502 Bad Gateway](../errors.md#http-502) | Ошибка шлюза или внутреннего сервиса iiko. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [400 Bad Request](../errors.md#http-400) | <a name="restorefinancecashflowcategoryv1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="restorefinancecashflowcategoryv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [403 Forbidden](../errors.md#http-403) | <a name="restorefinancecashflowcategoryv1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [404 Not Found](../errors.md#http-404) | <a name="restorefinancecashflowcategoryv1-http-404"></a> Ресурс не найден. Что именно отсутствует, уточняет ответ iiko. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [409 Conflict](../errors.md#http-409) | <a name="restorefinancecashflowcategoryv1-http-409"></a> Запрос конфликтует с существующими данными или состоянием записи. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [422 Unprocessable Content](../errors.md#http-422) | <a name="restorefinancecashflowcategoryv1-http-422"></a> iiko не может обработать переданные данные. Например, выборка может оказаться слишком большой. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="restorefinancecashflowcategoryv1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="restorefinancecashflowcategoryv1-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [502 Bad Gateway](../errors.md#http-502) | <a name="restorefinancecashflowcategoryv1-http-502"></a> Ошибка шлюза или внутреннего сервиса iiko. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
@@ -462,6 +493,8 @@ if err != nil {
 
 ## UpdateFinanceCashFlowCategoryV1
 
+[К строке в таблице](#index-updatefinancecashflowcategoryv1)
+
 `POST /api/finance/v1/cash-flow-category/update`
 
 Обновляет данные ресурса `cash-flow-category` в группе «Finance.CashFlowCategory».
@@ -473,6 +506,8 @@ UpdateFinanceCashFlowCategoryV1(ctx context.Context, request FinanceV1CashFlowCa
 `Authorization: Bearer …` добавляет `Connection`.
 
 `Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+
+<a name="updatefinancecashflowcategoryv1-request"></a>
 
 ### Тело запроса
 
@@ -522,15 +557,15 @@ if err != nil {
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
 | [200 OK](#updatefinancecashflowcategoryv1-http-200) | Поля `code`, `createdAt`, `deletedAt` и ещё 6 | [`InternalFinanceCashflowcategoriesCashFlowCategoryResponse`](models-internal-finance-cashflowcategories.md#internal-finance-cashflowcategories-cashflowcategoryresponse) | [`*InternalFinanceCashflowcategoriesCashFlowCategoryResponse`](../../api.gen.go#L24696) |
-| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [404 Not Found](../errors.md#http-404) | Ресурс не найден. Что именно отсутствует, уточняет ответ iiko. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [409 Conflict](../errors.md#http-409) | Запрос конфликтует с существующими данными или состоянием записи. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [422 Unprocessable Content](../errors.md#http-422) | iiko не может обработать переданные данные. Например, выборка может оказаться слишком большой. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [502 Bad Gateway](../errors.md#http-502) | Ошибка шлюза или внутреннего сервиса iiko. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [400 Bad Request](../errors.md#http-400) | <a name="updatefinancecashflowcategoryv1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="updatefinancecashflowcategoryv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [403 Forbidden](../errors.md#http-403) | <a name="updatefinancecashflowcategoryv1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [404 Not Found](../errors.md#http-404) | <a name="updatefinancecashflowcategoryv1-http-404"></a> Ресурс не найден. Что именно отсутствует, уточняет ответ iiko. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [409 Conflict](../errors.md#http-409) | <a name="updatefinancecashflowcategoryv1-http-409"></a> Запрос конфликтует с существующими данными или состоянием записи. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [422 Unprocessable Content](../errors.md#http-422) | <a name="updatefinancecashflowcategoryv1-http-422"></a> iiko не может обработать переданные данные. Например, выборка может оказаться слишком большой. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="updatefinancecashflowcategoryv1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="updatefinancecashflowcategoryv1-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [502 Bad Gateway](../errors.md#http-502) | <a name="updatefinancecashflowcategoryv1-http-502"></a> Ошибка шлюза или внутреннего сервиса iiko. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).

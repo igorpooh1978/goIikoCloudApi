@@ -28,3 +28,7 @@ OpenAPI `Counteragent`. Go [`Counteragent`](../../api.gen.go#L3533).
 | `supplier` | Признак — поставщик. | `boolean` | необязательное | — |
 | `supplierType` | Вид — поставщик. | `string` | необязательное | — |
 | `taxpayerIdNumber` | Номер — `taxpayerid`. | `string` | необязательное | — |
+
+Используется в операциях
+
+- [`GetInventoryCounteragentsV1` HTTP 200](inventory-counteragents.md#getinventorycounteragentsv1-http-200)

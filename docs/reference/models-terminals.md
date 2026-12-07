@@ -13,6 +13,10 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Terminals.AwakeTerminalGroupsRequest`
 | `organizationIds` | Организации, по которым запрашиваются данные. См. [GetOrganizations](organizations.md#getorganizations). | массив `string` (`uuid`) | обязательное | — |
 | `terminalGroupIds` | Идентификаторы групп терминалов iikoFront. См. [GetTerminalGroupsV1](terminal-groups.md#getterminalgroupsv1). | массив `string` (`uuid`) | обязательное | — |
 
+Используется в операциях
+
+- [`AwakeTerminalGroupsV1` Request](terminal-groups.md#awaketerminalgroupsv1-request)
+
 ## iikotransport-publicapi-contracts-terminals-awaketerminalgroupsresponse
 
 OpenAPI `iikoTransport.PublicApi.Contracts.Terminals.AwakeTerminalGroupsResponse`. Go [`IikoTransportPublicApiContractsTerminalsAwakeTerminalGroupsResponse`](../../api.gen.go#L22915).
@@ -22,6 +26,10 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Terminals.AwakeTerminalGroupsResponse
 | `failedProcessed` | Подробности приведены в описании схемы OpenAPI. | массив `string` (`uuid`) | необязательное, допускает `null` | — |
 | `successfullyProcessed` | Подробности приведены в описании схемы OpenAPI. | массив `string` (`uuid`) | необязательное, допускает `null` | — |
 
+Используется в операциях
+
+- [`AwakeTerminalGroupsV1` HTTP 200](terminal-groups.md#awaketerminalgroupsv1-http-200)
+
 ## iikotransport-publicapi-contracts-terminals-getterminalgroupsbyorganizationsrequest
 
 OpenAPI `iikoTransport.PublicApi.Contracts.Terminals.GetTerminalGroupsByOrganizationsRequest`. Go [`IikoTransportPublicApiContractsTerminalsGetTerminalGroupsByOrganizationsRequest`](../../api.gen.go#L22924).
@@ -29,6 +37,10 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Terminals.GetTerminalGroupsByOrganiza
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
 | `organizationIds` | Организации, по которым запрашиваются данные. См. [GetOrganizations](organizations.md#getorganizations). | массив `string` (`uuid`) | обязательное | — |
+
+Используется в операциях
+
+- [`GetReserveAvailableTerminalGroupsV1` Request](banquets-reserves.md#getreserveavailableterminalgroupsv1-request)
 
 ## iikotransport-publicapi-contracts-terminals-terminalgroup
 
@@ -64,6 +76,10 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Terminals.TerminalGroupsIsAliveReques
 | `organizationIds` | Организации, по которым запрашиваются данные. См. [GetOrganizations](organizations.md#getorganizations). | массив `string` (`uuid`) | необязательное | — |
 | `terminalGroupIds` | Идентификаторы групп терминалов iikoFront. См. [GetTerminalGroupsV1](terminal-groups.md#getterminalgroupsv1). | массив `string` (`uuid`) | обязательное | — |
 
+Используется в операциях
+
+- [`GetTerminalGroupsIsAliveV1` Request](terminal-groups.md#getterminalgroupsisalivev1-request)
+
 ## iikotransport-publicapi-contracts-terminals-terminalgroupsisaliveresponse
 
 OpenAPI `iikoTransport.PublicApi.Contracts.Terminals.TerminalGroupsIsAliveResponse`. Go [`IikoTransportPublicApiContractsTerminalsTerminalGroupsIsAliveResponse`](../../api.gen.go#L22980).
@@ -72,6 +88,10 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Terminals.TerminalGroupsIsAliveRespon
 | --- | --- | --- | --- | --- |
 | `correlationId` | Идентификатор вызова для диагностики и обращения в поддержку. | `string` (`uuid`) | обязательное | — |
 | `isAliveStatus` | Признак — `alive` / статус. | массив [`IikoTransportPublicApiContractsTerminalsTerminalGroupAliveInfo`](models-terminals.md#iikotransport-publicapi-contracts-terminals-terminalgroupaliveinfo) | обязательное | — |
+
+Используется в операциях
+
+- [`GetTerminalGroupsIsAliveV1` HTTP 200](terminal-groups.md#getterminalgroupsisalivev1-http-200)
 
 ## iikotransport-publicapi-contracts-terminals-terminalgroupsrequest
 
@@ -83,6 +103,10 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Terminals.TerminalGroupsRequest`. Go 
 | `organizationIds` | Организации, по которым запрашиваются данные. См. [GetOrganizations](organizations.md#getorganizations). | массив `string` (`uuid`) | обязательное | — |
 | `returnExternalData` | Ключи внешних данных, которые нужно включить в ответ. | массив `string` | необязательное, допускает `null` | — |
 
+Используется в операциях
+
+- [`GetTerminalGroupsV1` Request](terminal-groups.md#getterminalgroupsv1-request)
+
 ## iikotransport-publicapi-contracts-terminals-terminalgroupsresponse
 
 OpenAPI `iikoTransport.PublicApi.Contracts.Terminals.TerminalGroupsResponse`. Go [`IikoTransportPublicApiContractsTerminalsTerminalGroupsResponse`](../../api.gen.go#L23001).
@@ -92,3 +116,8 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Terminals.TerminalGroupsResponse`. Go
 | `correlationId` | Идентификатор вызова для диагностики и обращения в поддержку. | `string` (`uuid`) | обязательное | — |
 | `terminalGroups` | Список — терминал / `groups`. | массив [`IikoTransportPublicApiContractsCommonRmsItemsResponseWrapper1IikoTransportPublicApiContractsTerminalsTerminalGroupIikoTransportPublicApiContractsVersion9952CultureNeutralPublicKeyTokenNull`](models-common.md#iikotransport-publicapi-contracts-common-rmsitemsresponsewrapper-1-iikotransport-publicapi-contracts-terminals-terminalgroup-iikotransport-publicapi-contracts-version-9-9-5-2-culture-neutral-publickeytoken-null) | обязательное | — |
 | `terminalGroupsInSleep` | Список — терминал / `groups` / `in` / `sleep`. См. [AwakeTerminalGroupsV1](terminal-groups.md#awaketerminalgroupsv1). | массив [`IikoTransportPublicApiContractsCommonRmsItemsResponseWrapper1IikoTransportPublicApiContractsTerminalsTerminalGroupIikoTransportPublicApiContractsVersion9952CultureNeutralPublicKeyTokenNull`](models-common.md#iikotransport-publicapi-contracts-common-rmsitemsresponsewrapper-1-iikotransport-publicapi-contracts-terminals-terminalgroup-iikotransport-publicapi-contracts-version-9-9-5-2-culture-neutral-publickeytoken-null) | обязательное | — |
+
+Используется в операциях
+
+- [`GetReserveAvailableTerminalGroupsV1` HTTP 200](banquets-reserves.md#getreserveavailableterminalgroupsv1-http-200)
+- [`GetTerminalGroupsV1` HTTP 200](terminal-groups.md#getterminalgroupsv1-http-200)

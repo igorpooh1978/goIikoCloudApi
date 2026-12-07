@@ -2,9 +2,18 @@
 
 # Finance.Directories
 
-[Все операции](../operations.md)
+[Все группы](../operations.md)
+
+## Таблица операций
+
+| HTTP | Метод Connection | Request | Response | Успех | Ошибки по OpenAPI |
+| --- | --- | --- | --- | --- | --- |
+| <a name="index-listfinanceitemcategoriesv1"></a> `POST /api/finance/v1/item-category/list` | [`ListFinanceItemCategoriesV1`](#listfinanceitemcategoriesv1) | [`FinanceV1ItemCategoryListJSONRequestBody`](models-item.md#itemcategorylistrequest) | [`*ItemCategoryListResponse`](models-item.md#itemcategorylistresponse) | [200](#listfinanceitemcategoriesv1-http-200) — Список в `items` | [400](#listfinanceitemcategoriesv1-http-400), [401](#listfinanceitemcategoriesv1-http-401), [403](#listfinanceitemcategoriesv1-http-403), [429](#listfinanceitemcategoriesv1-http-429), [500](#listfinanceitemcategoriesv1-http-500) |
+| <a name="index-listfinancetaxcategoriesv1"></a> `POST /api/finance/v1/tax-category/list` | [`ListFinanceTaxCategoriesV1`](#listfinancetaxcategoriesv1) | [`FinanceV1TaxCategoryListJSONRequestBody`](models-tax.md#taxcategorylistrequest) | [`*TaxCategoryListResponse`](models-tax.md#taxcategorylistresponse) | [200](#listfinancetaxcategoriesv1-http-200) — Список в `items` | [400](#listfinancetaxcategoriesv1-http-400), [401](#listfinancetaxcategoriesv1-http-401), [403](#listfinancetaxcategoriesv1-http-403), [429](#listfinancetaxcategoriesv1-http-429), [500](#listfinancetaxcategoriesv1-http-500) |
 
 ## ListFinanceItemCategoriesV1
+
+[К строке в таблице](#index-listfinanceitemcategoriesv1)
 
 `POST /api/finance/v1/item-category/list`
 
@@ -17,6 +26,8 @@ ListFinanceItemCategoriesV1(ctx context.Context, request FinanceV1ItemCategoryLi
 `Authorization: Bearer …` добавляет `Connection`.
 
 `Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+
+<a name="listfinanceitemcategoriesv1-request"></a>
 
 ### Тело запроса
 
@@ -61,11 +72,11 @@ if err != nil {
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
 | [200 OK](#listfinanceitemcategoriesv1-http-200) | Список в `items` | [`ItemCategoryListResponse`](models-item.md#itemcategorylistresponse) | [`*ItemCategoryListResponse`](../../api.gen.go#L7650) |
-| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [400 Bad Request](../errors.md#http-400) | <a name="listfinanceitemcategoriesv1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="listfinanceitemcategoriesv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [403 Forbidden](../errors.md#http-403) | <a name="listfinanceitemcategoriesv1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="listfinanceitemcategoriesv1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="listfinanceitemcategoriesv1-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
@@ -98,6 +109,8 @@ if err != nil {
 
 ## ListFinanceTaxCategoriesV1
 
+[К строке в таблице](#index-listfinancetaxcategoriesv1)
+
 `POST /api/finance/v1/tax-category/list`
 
 Получает список данные ресурса `tax-category` в группе «Finance.Directories».
@@ -109,6 +122,8 @@ ListFinanceTaxCategoriesV1(ctx context.Context, request FinanceV1TaxCategoryList
 `Authorization: Bearer …` добавляет `Connection`.
 
 `Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+
+<a name="listfinancetaxcategoriesv1-request"></a>
 
 ### Тело запроса
 
@@ -153,11 +168,11 @@ if err != nil {
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
 | [200 OK](#listfinancetaxcategoriesv1-http-200) | Список в `items` | [`TaxCategoryListResponse`](models-tax.md#taxcategorylistresponse) | [`*TaxCategoryListResponse`](../../api.gen.go#L13471) |
-| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [400 Bad Request](../errors.md#http-400) | <a name="listfinancetaxcategoriesv1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="listfinancetaxcategoriesv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [403 Forbidden](../errors.md#http-403) | <a name="listfinancetaxcategoriesv1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="listfinancetaxcategoriesv1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="listfinancetaxcategoriesv1-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).

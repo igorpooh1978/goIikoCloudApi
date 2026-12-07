@@ -24,6 +24,10 @@ OpenAPI `CustomCategoryListRequest`. Go [`CustomCategoryListRequest`](../../api.
 | `limit` | Верхняя граница числа элементов в одной странице выдачи. Допустимые значения от 1 до 1000. | `integer` | необязательное | — |
 | `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
 
+Используется в операциях
+
+- [`ListNomenclatureCustomCategoriesV1` Request](nomenclature-directories.md#listnomenclaturecustomcategoriesv1-request)
+
 ## customcategorylistresponse
 
 OpenAPI `CustomCategoryListResponse`. Go [`CustomCategoryListResponse`](../../api.gen.go#L3845).
@@ -34,3 +38,7 @@ OpenAPI `CustomCategoryListResponse`. Go [`CustomCategoryListResponse`](../../ap
 | `limit` | Верхняя граница числа элементов в одной странице выдачи. Допустимые значения от 1 до 1000. | `integer` | необязательное | — |
 | `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
 | `totalCount` | Общее число записей, удовлетворяющих запросу, до разбиения на страницы. | `integer` | необязательное | — |
+
+Используется в операциях
+
+- [`ListNomenclatureCustomCategoriesV1` HTTP 200](nomenclature-directories.md#listnomenclaturecustomcategoriesv1-http-200)

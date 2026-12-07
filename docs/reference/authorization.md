@@ -2,9 +2,17 @@
 
 # Authorization
 
-[Все операции](../operations.md)
+[Все группы](../operations.md)
+
+## Таблица операций
+
+| HTTP | Метод Connection | Request | Response | Успех | Ошибки по OpenAPI |
+| --- | --- | --- | --- | --- | --- |
+| <a name="index-refreshaccesstoken"></a> `POST /api/v2/access_token` | [`RefreshAccessToken`](#refreshaccesstoken) | [`V2AccessTokenJSONRequestBody`](models-auth.md#iikotransport-publicapi-contracts-auth-getaccesstokenv2request) из `Config` | [`*IikoTransportPublicApiContractsAuthGetAccessTokenV2Response`](models-auth.md#iikotransport-publicapi-contracts-auth-getaccesstokenv2response) · SDK [`Token`](#refreshaccesstoken) | [200](#refreshaccesstoken-http-200) — Новый токен `token` и идентификатор `correlationId` | [400](#refreshaccesstoken-http-400), [401](#refreshaccesstoken-http-401), [408](#refreshaccesstoken-http-408), [500](#refreshaccesstoken-http-500) |
 
 ## RefreshAccessToken
+
+[К строке в таблице](#index-refreshaccesstoken)
 
 `POST /api/v2/access_token`
 
@@ -18,6 +26,8 @@ RefreshAccessToken(ctx context.Context, timeoutSeconds *int) (Token, error)
 Возвращает и сохраняет новый `Token` или присоединяется к уже начатому обновлению с теми же учётными данными.
 
 `Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+
+<a name="refreshaccesstoken-request"></a>
 
 ### Тело запроса
 
@@ -46,10 +56,10 @@ if err != nil {
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
 | [200 OK](#refreshaccesstoken-http-200) | Новый токен `token` и идентификатор `correlationId` | [`IikoTransportPublicApiContractsAuthGetAccessTokenV2Response`](models-auth.md#iikotransport-publicapi-contracts-auth-getaccesstokenv2response) | `Token` |
-| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `Token{}` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | iiko отклонила обмен токена. Проверьте учётные данные, ограничения ключа и состояние лицензии. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `Token{}` и [`*APIError`](../errors.md#поля-apierror) |
-| [408 Request Timeout](../errors.md#http-408) | Истекло время, отведённое на обработку запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `Token{}` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `Token{}` и [`*APIError`](../errors.md#поля-apierror) |
+| [400 Bad Request](../errors.md#http-400) | <a name="refreshaccesstoken-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `Token{}` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="refreshaccesstoken-http-401"></a> iiko отклонила обмен токена. Проверьте учётные данные, ограничения ключа и состояние лицензии. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `Token{}` и [`*APIError`](../errors.md#поля-apierror) |
+| [408 Request Timeout](../errors.md#http-408) | <a name="refreshaccesstoken-http-408"></a> Истекло время, отведённое на обработку запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `Token{}` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="refreshaccesstoken-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `Token{}` и [`*APIError`](../errors.md#поля-apierror) |
 
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).

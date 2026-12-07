@@ -28,6 +28,10 @@ OpenAPI `CashRegisterListRequest`. Go [`CashRegisterListRequest`](../../api.gen.
 | `search` | Подробности приведены в описании схемы OpenAPI. | `string` | необязательное | — |
 | `terminalGroupIds` | Идентификаторы групп терминалов iikoFront. См. [GetTerminalGroupsV1](terminal-groups.md#getterminalgroupsv1). | массив `string` | необязательное | — |
 
+Используется в операциях
+
+- [`ListTerminalsCashRegistersV1` Request](terminals-cashregisters.md#listterminalscashregistersv1-request)
+
 ## cashregisterlistresponse
 
 OpenAPI `CashRegisterListResponse`. Go [`CashRegisterListResponse`](../../api.gen.go#L3148).
@@ -38,3 +42,7 @@ OpenAPI `CashRegisterListResponse`. Go [`CashRegisterListResponse`](../../api.ge
 | `limit` | Верхняя граница числа элементов в одной странице выдачи. | `integer` | необязательное | — |
 | `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
 | `totalCount` | Общее число записей, удовлетворяющих запросу, до разбиения на страницы. | `integer` | необязательное | — |
+
+Используется в операциях
+
+- [`ListTerminalsCashRegistersV1` HTTP 200](terminals-cashregisters.md#listterminalscashregistersv1-http-200)

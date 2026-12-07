@@ -47,6 +47,10 @@ OpenAPI `CreateCounteragentRequest`. Go [`CreateCounteragentRequest`](../../api.
 | `swiftBic` | Подробности приведены в описании схемы OpenAPI. | `string` | необязательное | — |
 | `taxpayerIdNumber` | Номер — `taxpayerid`. | `string` | необязательное | — |
 
+Используется в операциях
+
+- [`CreateInventoryCounteragentsV1` Request](inventory-counteragents.md#createinventorycounteragentsv1-request)
+
 ## createrequest
 
 OpenAPI `CreateRequest`. Go [`CreateRequest`](../../api.gen.go#L3701).
@@ -73,6 +77,11 @@ OpenAPI `CreateRequest`. Go [`CreateRequest`](../../api.gen.go#L3701).
 | `versionCompatibility` | Данные — версия / `compatibility`. | `string` | необязательное | — |
 | `writeoffStrategy` | Данные — списание / правило обработки. | `string` | необязательное | — |
 
+Используется в операциях
+
+- [`CreateNomenclatureAssemblyChartV1` Request](nomenclature-assemblychart.md#createnomenclatureassemblychartv1-request)
+- [`CreateNomenclatureAssemblyChartV2` Request](nomenclature-assemblychart.md#createnomenclatureassemblychartv2-request)
+
 ## createrequestv3
 
 OpenAPI `CreateRequestV3`. Go [`CreateRequestV3`](../../api.gen.go#L3761).
@@ -98,3 +107,7 @@ OpenAPI `CreateRequestV3`. Go [`CreateRequestV3`](../../api.gen.go#L3761).
 | `technologyDescription` | Данные — `technology` / описание. | `string` | необязательное | — |
 | `versionCompatibility` | Данные — версия / `compatibility`. | `string` | необязательное | — |
 | `writeoffStrategy` | Данные — списание / правило обработки. | `string` | необязательное | — |
+
+Используется в операциях
+
+- [`CreateNomenclatureAssemblyChartV3` Request](nomenclature-assemblychart.md#createnomenclatureassemblychartv3-request)

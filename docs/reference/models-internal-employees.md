@@ -25,6 +25,10 @@ OpenAPI `internal_employees.EmployeeCreateRequest`. Go [`InternalEmployeesEmploy
 | `phone` | Телефон, связанный с записью. | `string` | необязательное | — |
 | `responsibleForOrganizationIds` | Список идентификаторов — `responsible` / `for` / организация. | массив `string` | необязательное | — |
 
+Используется в операциях
+
+- [`CreateEmployeesEmployeeV1` Request](employees-employees.md#createemployeesemployeev1-request)
+
 ## internal-employees-employeefirerequest
 
 OpenAPI `internal_employees.EmployeeFireRequest`. Go [`InternalEmployeesEmployeeFireRequest`](../../api.gen.go#L23832).
@@ -32,6 +36,10 @@ OpenAPI `internal_employees.EmployeeFireRequest`. Go [`InternalEmployeesEmployee
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
 | `ids` | Подробности приведены в описании схемы OpenAPI. | массив `string` | обязательное | — |
+
+Используется в операциях
+
+- [`FireEmployeesEmployeeV1` Request](employees-employees.md#fireemployeesemployeev1-request)
 
 ## internal-employees-employeefireresponse
 
@@ -41,6 +49,10 @@ OpenAPI `internal_employees.EmployeeFireResponse`. Go [`InternalEmployeesEmploye
 | --- | --- | --- | --- | --- |
 | `firedIds` | Список идентификаторов — `fired`. | массив `string` | необязательное | — |
 
+Используется в операциях
+
+- [`FireEmployeesEmployeeV1` HTTP 200](employees-employees.md#fireemployeesemployeev1-http-200)
+
 ## internal-employees-employeegetrequest
 
 OpenAPI `internal_employees.EmployeeGetRequest`. Go [`InternalEmployeesEmployeeGetRequest`](../../api.gen.go#L23844).
@@ -48,6 +60,10 @@ OpenAPI `internal_employees.EmployeeGetRequest`. Go [`InternalEmployeesEmployeeG
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
 | `id` | Идентификатор этой записи в iikoCloud. | `string` | обязательное | — |
+
+Используется в операциях
+
+- [`GetEmployeesEmployeeV1` Request](employees-employees.md#getemployeesemployeev1-request)
 
 ## internal-employees-employeelistrequest
 
@@ -59,6 +75,10 @@ OpenAPI `internal_employees.EmployeeListRequest`. Go [`InternalEmployeesEmployee
 | `filters` | Условия, по которым отбираются записи. | массив [`InternalEmployeesFilter`](models-internal-employees.md#internal-employees-filter) | обязательное | — |
 | `limit` | Верхняя граница числа элементов в одной странице выдачи. | `integer` | необязательное | — |
 | `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
+
+Используется в операциях
+
+- [`ListEmployeesEmployeesV1` Request](employees-employees.md#listemployeesemployeesv1-request)
 
 ## internal-employees-employeeresponse
 
@@ -86,6 +106,12 @@ OpenAPI `internal_employees.EmployeeResponse`. Go [`InternalEmployeesEmployeeRes
 | `responsibleForOrganizationIds` | Список идентификаторов — `responsible` / `for` / организация. | массив `string` | необязательное | — |
 | `roleIds` | Список идентификаторов — роль. | массив `string` | необязательное | — |
 
+Используется в операциях
+
+- [`CreateEmployeesEmployeeV1` HTTP 201](employees-employees.md#createemployeesemployeev1-http-201)
+- [`GetEmployeesEmployeeV1` HTTP 200](employees-employees.md#getemployeesemployeev1-http-200)
+- [`UpdateEmployeesEmployeeV1` HTTP 200](employees-employees.md#updateemployeesemployeev1-http-200)
+
 ## internal-employees-employeerestorerequest
 
 OpenAPI `internal_employees.EmployeeRestoreRequest`. Go [`InternalEmployeesEmployeeRestoreRequest`](../../api.gen.go#L23925).
@@ -94,6 +120,10 @@ OpenAPI `internal_employees.EmployeeRestoreRequest`. Go [`InternalEmployeesEmplo
 | --- | --- | --- | --- | --- |
 | `id` | Идентификатор этой записи в iikoCloud. | `string` | обязательное | — |
 
+Используется в операциях
+
+- [`RestoreEmployeesEmployeeV1` Request](employees-employees.md#restoreemployeesemployeev1-request)
+
 ## internal-employees-employeerestoreresponse
 
 OpenAPI `internal_employees.EmployeeRestoreResponse`. Go [`InternalEmployeesEmployeeRestoreResponse`](../../api.gen.go#L23931).
@@ -101,6 +131,10 @@ OpenAPI `internal_employees.EmployeeRestoreResponse`. Go [`InternalEmployeesEmpl
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
 | `restoredIds` | Список идентификаторов — `restored`. | массив `string` | необязательное | — |
+
+Используется в операциях
+
+- [`RestoreEmployeesEmployeeV1` HTTP 200](employees-employees.md#restoreemployeesemployeev1-http-200)
 
 ## internal-employees-employeeupdaterequest
 
@@ -124,6 +158,10 @@ OpenAPI `internal_employees.EmployeeUpdateRequest`. Go [`InternalEmployeesEmploy
 | `phone` | Телефон, связанный с записью. | `string` | необязательное | — |
 | `responsibleForOrganizationIds` | Список идентификаторов — `responsible` / `for` / организация. | массив `string` | необязательное | — |
 
+Используется в операциях
+
+- [`UpdateEmployeesEmployeeV1` Request](employees-employees.md#updateemployeesemployeev1-request)
+
 ## internal-employees-filter
 
 OpenAPI `internal_employees.Filter`. Go [`InternalEmployeesFilter`](../../api.gen.go#L23985).
@@ -143,3 +181,7 @@ OpenAPI `internal_employees.SwaggerEmployeeListResponse`. Go [`InternalEmployees
 | `limit` | Верхняя граница числа элементов в одной странице выдачи. | `integer` | необязательное | — |
 | `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
 | `totalCount` | Общее число записей, удовлетворяющих запросу, до разбиения на страницы. | `integer` | необязательное | — |
+
+Используется в операциях
+
+- [`ListEmployeesEmployeesV1` HTTP 200](employees-employees.md#listemployeesemployeesv1-http-200)

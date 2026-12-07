@@ -35,6 +35,10 @@ OpenAPI `DisassembleDocumentCreateRequest`. Go [`DisassembleDocumentCreateReques
 | `storeFrom` | Склад-источник перемещения. | `string` | обязательное | — |
 | `storeTo` | Склад-получатель перемещения. | `string` | обязательное | — |
 
+Используется в операциях
+
+- [`CreateInventoryDisassembleDocumentV1` Request](inventory-disassembledocument.md#createinventorydisassembledocumentv1-request)
+
 ## disassembledocumentcreaterequestv2
 
 OpenAPI `DisassembleDocumentCreateRequestV2`. Go [`DisassembleDocumentCreateRequestV2`](../../api.gen.go#L3953).
@@ -53,6 +57,10 @@ OpenAPI `DisassembleDocumentCreateRequestV2`. Go [`DisassembleDocumentCreateRequ
 | `product` | Товар, к которому относится позиция. | `string` | обязательное | — |
 | `storageFrom` | Склад, с которого списывается или перемещается товар. | `string` | обязательное | — |
 | `storageTo` | Склад, на который поступает товар. | `string` | обязательное | — |
+
+Используется в операциях
+
+- [`CreateInventoryDisassembleDocumentV2` Request](inventory-disassembledocument.md#createinventorydisassembledocumentv2-request)
 
 ## disassembledocumentgetitem
 
@@ -90,6 +98,10 @@ OpenAPI `DisassembleDocumentGetResponse`. Go [`DisassembleDocumentGetResponse`](
 | `userCreated` | Пользователь, создавший запись. | `string` | необязательное | — |
 | `userModified` | Пользователь, изменивший запись последним. | `string` | необязательное | — |
 
+Используется в операциях
+
+- [`GetInventoryDisassembleDocumentV1` HTTP 200](inventory-disassembledocument.md#getinventorydisassembledocumentv1-http-200)
+
 ## disassembledocumentgetresponsev2
 
 OpenAPI `DisassembleDocumentGetResponseV2`. Go [`DisassembleDocumentGetResponseV2`](../../api.gen.go#L4064).
@@ -113,6 +125,10 @@ OpenAPI `DisassembleDocumentGetResponseV2`. Go [`DisassembleDocumentGetResponseV
 | `storageTo` | Склад, на который поступает товар. | `string` | необязательное | — |
 | `userCreated` | Пользователь, создавший запись. | `string` | необязательное | — |
 | `userModified` | Пользователь, изменивший запись последним. | `string` | необязательное | — |
+
+Используется в операциях
+
+- [`GetInventoryDisassembleDocumentV2` HTTP 200](inventory-disassembledocument.md#getinventorydisassembledocumentv2-http-200)
 
 ## disassembledocumentlistitem
 
@@ -139,6 +155,10 @@ OpenAPI `DisassembleDocumentListItem`. Go [`DisassembleDocumentListItem`](../../
 | `userCreated` | Пользователь, создавший запись. | `string` | необязательное | — |
 | `userModified` | Пользователь, изменивший запись последним. | `string` | необязательное | — |
 
+Используется в операциях
+
+- [`ListInventoryDisassembleDocumentsV1` HTTP 200](inventory-disassembledocument.md#listinventorydisassembledocumentsv1-http-200)
+
 ## disassembledocumentlistitemv2
 
 OpenAPI `DisassembleDocumentListItemV2`. Go [`DisassembleDocumentListItemV2`](../../api.gen.go#L4175).
@@ -164,6 +184,10 @@ OpenAPI `DisassembleDocumentListItemV2`. Go [`DisassembleDocumentListItemV2`](..
 | `userCreated` | Пользователь, создавший запись. | `string` | необязательное | — |
 | `userModified` | Пользователь, изменивший запись последним. | `string` | необязательное | — |
 
+Используется в операциях
+
+- [`ListInventoryDisassembleDocumentsV2` HTTP 200](inventory-disassembledocument.md#listinventorydisassembledocumentsv2-http-200)
+
 ## disassembledocumentsaveresponse
 
 OpenAPI `DisassembleDocumentSaveResponse`. Go [`DisassembleDocumentSaveResponse`](../../api.gen.go#L4232).
@@ -173,6 +197,18 @@ OpenAPI `DisassembleDocumentSaveResponse`. Go [`DisassembleDocumentSaveResponse`
 | `documentId` | Идентификатор документа. Для изменения существующего документа используйте ID из чтения этого типа документа. | `string` | необязательное | — |
 | `documentNumber` | Номер документа для отображения и поиска. | `string` | необязательное | — |
 | `message` | Текст, которым iiko поясняет результат операции. | `string` | необязательное | — |
+
+Используется в операциях
+
+- [`CancelInventoryDisassembleDocumentV1` HTTP 200](inventory-disassembledocument.md#cancelinventorydisassembledocumentv1-http-200)
+- [`CreateInventoryDisassembleDocumentV1` HTTP 201](inventory-disassembledocument.md#createinventorydisassembledocumentv1-http-201)
+- [`PostInventoryDisassembleDocumentV1` HTTP 200](inventory-disassembledocument.md#postinventorydisassembledocumentv1-http-200)
+- [`UnpostInventoryDisassembleDocumentV1` HTTP 200](inventory-disassembledocument.md#unpostinventorydisassembledocumentv1-http-200)
+- [`UpdateInventoryDisassembleDocumentV1` HTTP 200](inventory-disassembledocument.md#updateinventorydisassembledocumentv1-http-200)
+- [`CreateInventoryDisassembleDocumentV2` HTTP 201](inventory-disassembledocument.md#createinventorydisassembledocumentv2-http-201)
+- [`DeleteInventoryDisassembleDocumentV2` HTTP 200](inventory-disassembledocument.md#deleteinventorydisassembledocumentv2-http-200)
+- [`RestoreInventoryDisassembleDocumentV2` HTTP 200](inventory-disassembledocument.md#restoreinventorydisassembledocumentv2-http-200)
+- [`UpdateInventoryDisassembleDocumentV2` HTTP 200](inventory-disassembledocument.md#updateinventorydisassembledocumentv2-http-200)
 
 ## disassembledocumentupdaterequest
 
@@ -193,6 +229,10 @@ OpenAPI `DisassembleDocumentUpdateRequest`. Go [`DisassembleDocumentUpdateReques
 | `storeFrom` | Склад-источник перемещения. | `string` | обязательное | — |
 | `storeTo` | Склад-получатель перемещения. | `string` | обязательное | — |
 
+Используется в операциях
+
+- [`UpdateInventoryDisassembleDocumentV1` Request](inventory-disassembledocument.md#updateinventorydisassembledocumentv1-request)
+
 ## disassembledocumentupdaterequestv2
 
 OpenAPI `DisassembleDocumentUpdateRequestV2`. Go [`DisassembleDocumentUpdateRequestV2`](../../api.gen.go#L4283).
@@ -211,3 +251,7 @@ OpenAPI `DisassembleDocumentUpdateRequestV2`. Go [`DisassembleDocumentUpdateRequ
 | `product` | Товар, к которому относится позиция. | `string` | обязательное | — |
 | `storageFrom` | Склад, с которого списывается или перемещается товар. | `string` | обязательное | — |
 | `storageTo` | Склад, на который поступает товар. | `string` | обязательное | — |
+
+Используется в операциях
+
+- [`UpdateInventoryDisassembleDocumentV2` Request](inventory-disassembledocument.md#updateinventorydisassembledocumentv2-request)

@@ -2,9 +2,17 @@
 
 # Operations
 
-[Все операции](../operations.md)
+[Все группы](../operations.md)
+
+## Таблица операций
+
+| HTTP | Метод Connection | Request | Response | Успех | Ошибки по OpenAPI |
+| --- | --- | --- | --- | --- | --- |
+| <a name="index-getcommandstatusv1"></a> `POST /api/1/commands/status` | [`GetCommandStatusV1`](#getcommandstatusv1) | [`*V1CommandsStatusJSONRequestBody`](models-commands.md#iikotransport-publicapi-contracts-commands-getcommandstatusrequest) | [`*IikoTransportPublicApiContractsCommandsGetCommandStatusResponse`](models-commands.md#iikotransport-publicapi-contracts-commands-getcommandstatusresponse) | [200](#getcommandstatusv1-http-200) — Состояние команды в `state` | [400](#getcommandstatusv1-http-400), [401](#getcommandstatusv1-http-401), [408](#getcommandstatusv1-http-408), [410](#getcommandstatusv1-http-410), [500](#getcommandstatusv1-http-500) |
 
 ## GetCommandStatusV1
+
+[К строке в таблице](#index-getcommandstatusv1)
 
 `POST /api/1/commands/status`
 
@@ -17,6 +25,8 @@ GetCommandStatusV1(ctx context.Context, request *V1CommandsStatusJSONRequestBody
 `Authorization: Bearer …` добавляет `Connection`.
 
 `Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+
+<a name="getcommandstatusv1-request"></a>
 
 ### Тело запроса
 
@@ -61,11 +71,11 @@ if err != nil {
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
 | [200 OK](#getcommandstatusv1-http-200) | Состояние команды в `state` | [`IikoTransportPublicApiContractsCommandsGetCommandStatusResponse`](models-commands.md#iikotransport-publicapi-contracts-commands-getcommandstatusresponse) | [`*IikoTransportPublicApiContractsCommandsGetCommandStatusResponse`](../../api.gen.go#L16097) |
-| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [408 Request Timeout](../errors.md#http-408) | Истекло время, отведённое на обработку запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [410 Gone](../errors.md#http-410) | Команда с переданным correlationId отсутствует или срок хранения её статуса истёк. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [400 Bad Request](../errors.md#http-400) | <a name="getcommandstatusv1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="getcommandstatusv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [408 Request Timeout](../errors.md#http-408) | <a name="getcommandstatusv1-http-408"></a> Истекло время, отведённое на обработку запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [410 Gone](../errors.md#http-410) | <a name="getcommandstatusv1-http-410"></a> Команда с переданным correlationId отсутствует или срок хранения её статуса истёк. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="getcommandstatusv1-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).

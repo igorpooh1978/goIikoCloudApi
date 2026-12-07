@@ -24,6 +24,10 @@ OpenAPI `ContainerListRequest`. Go [`ContainerListRequest`](../../api.gen.go#L34
 | `limit` | Верхняя граница числа элементов в одной странице выдачи. Допустимые значения от 1 до 1000. | `integer` | необязательное | — |
 | `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
 
+Используется в операциях
+
+- [`ListNomenclatureContainersV1` Request](nomenclature-directories.md#listnomenclaturecontainersv1-request)
+
 ## containerlistresponse
 
 OpenAPI `ContainerListResponse`. Go [`ContainerListResponse`](../../api.gen.go#L3419).
@@ -34,3 +38,7 @@ OpenAPI `ContainerListResponse`. Go [`ContainerListResponse`](../../api.gen.go#L
 | `limit` | Верхняя граница числа элементов в одной странице выдачи. Допустимые значения от 1 до 1000. | `integer` | необязательное | — |
 | `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
 | `totalCount` | Общее число записей, удовлетворяющих запросу, до разбиения на страницы. | `integer` | необязательное | — |
+
+Используется в операциях
+
+- [`ListNomenclatureContainersV1` HTTP 200](nomenclature-directories.md#listnomenclaturecontainersv1-http-200)

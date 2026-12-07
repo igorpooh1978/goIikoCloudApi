@@ -25,6 +25,10 @@ OpenAPI `ItemCategoryListRequest`. Go [`ItemCategoryListRequest`](../../api.gen.
 | `limit` | Верхняя граница числа элементов в одной странице выдачи. | `integer` | необязательное | — |
 | `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
 
+Используется в операциях
+
+- [`ListFinanceItemCategoriesV1` Request](finance-directories.md#listfinanceitemcategoriesv1-request)
+
 ## itemcategorylistresponse
 
 OpenAPI `ItemCategoryListResponse`. Go [`ItemCategoryListResponse`](../../api.gen.go#L7650).
@@ -35,6 +39,10 @@ OpenAPI `ItemCategoryListResponse`. Go [`ItemCategoryListResponse`](../../api.ge
 | `limit` | Верхняя граница числа элементов в одной странице выдачи. | `integer` | необязательное | — |
 | `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
 | `totalCount` | Общее число записей, удовлетворяющих запросу, до разбиения на страницы. | `integer` | необязательное | — |
+
+Используется в операциях
+
+- [`ListFinanceItemCategoriesV1` HTTP 200](finance-directories.md#listfinanceitemcategoriesv1-http-200)
 
 ## itemunit
 

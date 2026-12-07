@@ -2,9 +2,21 @@
 
 # Nomenclature.NomenclatureCategory
 
-[Все операции](../operations.md)
+[Все группы](../operations.md)
+
+## Таблица операций
+
+| HTTP | Метод Connection | Request | Response | Успех | Ошибки по OpenAPI |
+| --- | --- | --- | --- | --- | --- |
+| <a name="index-createnomenclaturecategoryv1"></a> `POST /api/nomenclature/v1/category/create` | [`CreateNomenclatureCategoryV1`](#createnomenclaturecategoryv1) | [`NomenclatureV1CategoryCreateJSONRequestBody`](models-nomenclature.md#nomenclaturecategorycreaterequest) | [`*NomenclatureCategoryWriteResponse`](models-nomenclature.md#nomenclaturecategorywriteresponse) | [201](#createnomenclaturecategoryv1-http-201) — Объект создан, поля `id` | [400](#createnomenclaturecategoryv1-http-400), [401](#createnomenclaturecategoryv1-http-401), [403](#createnomenclaturecategoryv1-http-403), [429](#createnomenclaturecategoryv1-http-429), [500](#createnomenclaturecategoryv1-http-500), [502](#createnomenclaturecategoryv1-http-502) |
+| <a name="index-deletenomenclaturecategoryv1"></a> `POST /api/nomenclature/v1/category/delete` | [`DeleteNomenclatureCategoryV1`](#deletenomenclaturecategoryv1) | [`NomenclatureV1CategoryDeleteJSONRequestBody`](models-nomenclature.md#nomenclaturecategorydeleterequest) | [`*NomenclatureCategoryWriteResponse`](models-nomenclature.md#nomenclaturecategorywriteresponse) | [200](#deletenomenclaturecategoryv1-http-200) — Поля `id` | [400](#deletenomenclaturecategoryv1-http-400), [401](#deletenomenclaturecategoryv1-http-401), [403](#deletenomenclaturecategoryv1-http-403), [429](#deletenomenclaturecategoryv1-http-429), [500](#deletenomenclaturecategoryv1-http-500), [502](#deletenomenclaturecategoryv1-http-502) |
+| <a name="index-listnomenclaturecategoriesv1"></a> `POST /api/nomenclature/v1/category/list` | [`ListNomenclatureCategoriesV1`](#listnomenclaturecategoriesv1) | [`NomenclatureV1CategoryListJSONRequestBody`](models-nomenclature.md#nomenclaturecategorylistrequest) | [`*NomenclatureCategoryListResponse`](models-nomenclature.md#nomenclaturecategorylistresponse) | [200](#listnomenclaturecategoriesv1-http-200) — Список в `items` | [400](#listnomenclaturecategoriesv1-http-400), [401](#listnomenclaturecategoriesv1-http-401), [403](#listnomenclaturecategoriesv1-http-403), [429](#listnomenclaturecategoriesv1-http-429), [500](#listnomenclaturecategoriesv1-http-500), [502](#listnomenclaturecategoriesv1-http-502) |
+| <a name="index-restorenomenclaturecategoryv1"></a> `POST /api/nomenclature/v1/category/restore` | [`RestoreNomenclatureCategoryV1`](#restorenomenclaturecategoryv1) | [`NomenclatureV1CategoryRestoreJSONRequestBody`](models-nomenclature.md#nomenclaturecategoryrestorerequest) | [`*NomenclatureCategoryWriteResponse`](models-nomenclature.md#nomenclaturecategorywriteresponse) | [200](#restorenomenclaturecategoryv1-http-200) — Поля `id` | [400](#restorenomenclaturecategoryv1-http-400), [401](#restorenomenclaturecategoryv1-http-401), [403](#restorenomenclaturecategoryv1-http-403), [429](#restorenomenclaturecategoryv1-http-429), [500](#restorenomenclaturecategoryv1-http-500), [502](#restorenomenclaturecategoryv1-http-502) |
+| <a name="index-updatenomenclaturecategoryv1"></a> `POST /api/nomenclature/v1/category/update` | [`UpdateNomenclatureCategoryV1`](#updatenomenclaturecategoryv1) | [`NomenclatureV1CategoryUpdateJSONRequestBody`](models-nomenclature.md#nomenclaturecategoryupdaterequest) | [`*NomenclatureCategoryWriteResponse`](models-nomenclature.md#nomenclaturecategorywriteresponse) | [200](#updatenomenclaturecategoryv1-http-200) — Поля `id` | [400](#updatenomenclaturecategoryv1-http-400), [401](#updatenomenclaturecategoryv1-http-401), [403](#updatenomenclaturecategoryv1-http-403), [429](#updatenomenclaturecategoryv1-http-429), [500](#updatenomenclaturecategoryv1-http-500), [502](#updatenomenclaturecategoryv1-http-502) |
 
 ## CreateNomenclatureCategoryV1
+
+[К строке в таблице](#index-createnomenclaturecategoryv1)
 
 `POST /api/nomenclature/v1/category/create`
 
@@ -17,6 +29,8 @@ CreateNomenclatureCategoryV1(ctx context.Context, request NomenclatureV1Category
 `Authorization: Bearer …` добавляет `Connection`.
 
 `Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+
+<a name="createnomenclaturecategoryv1-request"></a>
 
 ### Тело запроса
 
@@ -57,12 +71,12 @@ if err != nil {
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
 | [201 Created](#createnomenclaturecategoryv1-http-201) | Объект создан, поля `id` | [`NomenclatureCategoryWriteResponse`](models-nomenclature.md#nomenclaturecategorywriteresponse) | [`*NomenclatureCategoryWriteResponse`](../../api.gen.go#L8121) |
-| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [502 Bad Gateway](../errors.md#http-502) | Ошибка шлюза или внутреннего сервиса iiko. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [400 Bad Request](../errors.md#http-400) | <a name="createnomenclaturecategoryv1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="createnomenclaturecategoryv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [403 Forbidden](../errors.md#http-403) | <a name="createnomenclaturecategoryv1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="createnomenclaturecategoryv1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="createnomenclaturecategoryv1-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [502 Bad Gateway](../errors.md#http-502) | <a name="createnomenclaturecategoryv1-http-502"></a> Ошибка шлюза или внутреннего сервиса iiko. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
@@ -85,6 +99,8 @@ if err != nil {
 
 ## DeleteNomenclatureCategoryV1
 
+[К строке в таблице](#index-deletenomenclaturecategoryv1)
+
 `POST /api/nomenclature/v1/category/delete`
 
 Удаляет данные ресурса `category` в группе «Nomenclature.NomenclatureCategory».
@@ -96,6 +112,8 @@ DeleteNomenclatureCategoryV1(ctx context.Context, request NomenclatureV1Category
 `Authorization: Bearer …` добавляет `Connection`.
 
 `Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+
+<a name="deletenomenclaturecategoryv1-request"></a>
 
 ### Тело запроса
 
@@ -136,12 +154,12 @@ if err != nil {
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
 | [200 OK](#deletenomenclaturecategoryv1-http-200) | Поля `id` | [`NomenclatureCategoryWriteResponse`](models-nomenclature.md#nomenclaturecategorywriteresponse) | [`*NomenclatureCategoryWriteResponse`](../../api.gen.go#L8121) |
-| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [502 Bad Gateway](../errors.md#http-502) | Ошибка шлюза или внутреннего сервиса iiko. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [400 Bad Request](../errors.md#http-400) | <a name="deletenomenclaturecategoryv1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="deletenomenclaturecategoryv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [403 Forbidden](../errors.md#http-403) | <a name="deletenomenclaturecategoryv1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="deletenomenclaturecategoryv1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="deletenomenclaturecategoryv1-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [502 Bad Gateway](../errors.md#http-502) | <a name="deletenomenclaturecategoryv1-http-502"></a> Ошибка шлюза или внутреннего сервиса iiko. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
@@ -164,6 +182,8 @@ if err != nil {
 
 ## ListNomenclatureCategoriesV1
 
+[К строке в таблице](#index-listnomenclaturecategoriesv1)
+
 `POST /api/nomenclature/v1/category/list`
 
 Получает список данные ресурса `category` в группе «Nomenclature.NomenclatureCategory».
@@ -175,6 +195,8 @@ ListNomenclatureCategoriesV1(ctx context.Context, request NomenclatureV1Category
 `Authorization: Bearer …` добавляет `Connection`.
 
 `Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+
+<a name="listnomenclaturecategoriesv1-request"></a>
 
 ### Тело запроса
 
@@ -220,12 +242,12 @@ if err != nil {
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
 | [200 OK](#listnomenclaturecategoriesv1-http-200) | Список в `items` | [`NomenclatureCategoryListResponse`](models-nomenclature.md#nomenclaturecategorylistresponse) | [`*NomenclatureCategoryListResponse`](../../api.gen.go#L8079) |
-| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [502 Bad Gateway](../errors.md#http-502) | Ошибка шлюза или внутреннего сервиса iiko. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [400 Bad Request](../errors.md#http-400) | <a name="listnomenclaturecategoriesv1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="listnomenclaturecategoriesv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [403 Forbidden](../errors.md#http-403) | <a name="listnomenclaturecategoriesv1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="listnomenclaturecategoriesv1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="listnomenclaturecategoriesv1-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [502 Bad Gateway](../errors.md#http-502) | <a name="listnomenclaturecategoriesv1-http-502"></a> Ошибка шлюза или внутреннего сервиса iiko. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
@@ -258,6 +280,8 @@ if err != nil {
 
 ## RestoreNomenclatureCategoryV1
 
+[К строке в таблице](#index-restorenomenclaturecategoryv1)
+
 `POST /api/nomenclature/v1/category/restore`
 
 Восстанавливает данные ресурса `category` в группе «Nomenclature.NomenclatureCategory».
@@ -269,6 +293,8 @@ RestoreNomenclatureCategoryV1(ctx context.Context, request NomenclatureV1Categor
 `Authorization: Bearer …` добавляет `Connection`.
 
 `Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+
+<a name="restorenomenclaturecategoryv1-request"></a>
 
 ### Тело запроса
 
@@ -309,12 +335,12 @@ if err != nil {
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
 | [200 OK](#restorenomenclaturecategoryv1-http-200) | Поля `id` | [`NomenclatureCategoryWriteResponse`](models-nomenclature.md#nomenclaturecategorywriteresponse) | [`*NomenclatureCategoryWriteResponse`](../../api.gen.go#L8121) |
-| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [502 Bad Gateway](../errors.md#http-502) | Ошибка шлюза или внутреннего сервиса iiko. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [400 Bad Request](../errors.md#http-400) | <a name="restorenomenclaturecategoryv1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="restorenomenclaturecategoryv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [403 Forbidden](../errors.md#http-403) | <a name="restorenomenclaturecategoryv1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="restorenomenclaturecategoryv1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="restorenomenclaturecategoryv1-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [502 Bad Gateway](../errors.md#http-502) | <a name="restorenomenclaturecategoryv1-http-502"></a> Ошибка шлюза или внутреннего сервиса iiko. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
@@ -337,6 +363,8 @@ if err != nil {
 
 ## UpdateNomenclatureCategoryV1
 
+[К строке в таблице](#index-updatenomenclaturecategoryv1)
+
 `POST /api/nomenclature/v1/category/update`
 
 Обновляет данные ресурса `category` в группе «Nomenclature.NomenclatureCategory».
@@ -348,6 +376,8 @@ UpdateNomenclatureCategoryV1(ctx context.Context, request NomenclatureV1Category
 `Authorization: Bearer …` добавляет `Connection`.
 
 `Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+
+<a name="updatenomenclaturecategoryv1-request"></a>
 
 ### Тело запроса
 
@@ -389,12 +419,12 @@ if err != nil {
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
 | [200 OK](#updatenomenclaturecategoryv1-http-200) | Поля `id` | [`NomenclatureCategoryWriteResponse`](models-nomenclature.md#nomenclaturecategorywriteresponse) | [`*NomenclatureCategoryWriteResponse`](../../api.gen.go#L8121) |
-| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [502 Bad Gateway](../errors.md#http-502) | Ошибка шлюза или внутреннего сервиса iiko. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [400 Bad Request](../errors.md#http-400) | <a name="updatenomenclaturecategoryv1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="updatenomenclaturecategoryv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [403 Forbidden](../errors.md#http-403) | <a name="updatenomenclaturecategoryv1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="updatenomenclaturecategoryv1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="updatenomenclaturecategoryv1-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [502 Bad Gateway](../errors.md#http-502) | <a name="updatenomenclaturecategoryv1-http-502"></a> Ошибка шлюза или внутреннего сервиса iiko. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
