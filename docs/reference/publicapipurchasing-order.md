@@ -22,12 +22,14 @@ CreatePurchasingOrdersV1(ctx context.Context, request PurchasingV1OrdersCreateJS
 
 OpenAPI требует JSON-тело.
 
-| JSON-поле | Тип | Наличие | Ограничения |
-| --- | --- | --- | --- |
-| `dueDate` | `string` | необязательное | — |
-| `plannedDeliveryDate` | `string` | необязательное | — |
-| `storeId` | `integer` | необязательное | — |
-| `workflowId` | `integer` | необязательное | — |
+Модель JSON — [`InternalOrdersCreateOrderRequest`](models-internal-orders.md#internal-orders-createorderrequest).
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `dueDate` | Крайний срок исполнения или оплаты, в зависимости от вида документа. | `string` | необязательное | — |
+| `plannedDeliveryDate` | Дата — `planned` / доставка. | `string` | необязательное | — |
+| `storeId` | Идентификатор — склад. | `integer` | необязательное | — |
+| `workflowId` | Идентификатор — `workflow`. | `integer` | необязательное | — |
 
 ### Пример тела
 
@@ -45,25 +47,36 @@ if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
 result, err := conn.CreatePurchasingOrdersV1(ctx, request)
+if err != nil {
+    return err
+}
+// Здесь можно работать с result.
 ```
 
 ### Ответы
 
-| HTTP | Результат | Модель JSON по OpenAPI |
-| --- | --- | --- |
-| 200 OK | [`*InternalOrdersCreateOrderResponse`](../../api.gen.go#L24834) | [`InternalOrdersCreateOrderResponse`](../../api.gen.go#L24834) |
-| 400 Bad Request | `APIError` | [`ApiPurchasingPkgResponseErrorResponse`](../../api.gen.go#L2614) |
-| 403 Forbidden | `APIError` | [`ApiPurchasingPkgResponseErrorResponse`](../../api.gen.go#L2614) |
-| 429 Too Many Requests | `APIError` | [`ApiPurchasingPkgResponseErrorResponse`](../../api.gen.go#L2614) |
-| 500 Internal Server Error | `APIError` | [`ApiPurchasingPkgResponseErrorResponse`](../../api.gen.go#L2614) |
-
-При ошибке HTTP SDK возвращает [`APIError`](../client.md#ошибки-и-повторы).
-
-Поля ответа HTTP 200.
-
-| JSON-поле | Тип | Наличие | Ограничения |
+| HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| `taskId` | `string` | необязательное | — |
+| 200 OK | Запрос обработан. Формат результата указан ниже. | [`InternalOrdersCreateOrderResponse`](models-internal-orders.md#internal-orders-createorderresponse) | [`*InternalOrdersCreateOrderResponse`](../../api.gen.go#L24834) |
+| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [403 Forbidden](../errors.md#http-403) | Вызов запрещён для текущего ключа или организации. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+
+Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
+[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+
+#### Тело успешного ответа HTTP 200
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `taskId` | Идентификатор — `task`. | `string` | необязательное | — |
+
+Пример структуры JSON. Значения демонстрационные.
+
+```json
+{}
+```
 
 ## GetPurchasingOrdersV1
 
@@ -83,10 +96,12 @@ GetPurchasingOrdersV1(ctx context.Context, request PurchasingV1OrdersGetJSONRequ
 
 OpenAPI требует JSON-тело.
 
-| JSON-поле | Тип | Наличие | Ограничения |
-| --- | --- | --- | --- |
-| `id` | `integer` | необязательное | — |
-| `store` | `integer` | необязательное | — |
+Модель JSON — [`InternalOrdersOrderGetRequest`](models-internal-orders.md#internal-orders-ordergetrequest).
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `id` | Идентификатор этой записи в iikoCloud. | `integer` | необязательное | — |
+| `store` | Склад, к которому относится запись. | `integer` | необязательное | — |
 
 ### Пример тела
 
@@ -104,52 +119,65 @@ if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
 result, err := conn.GetPurchasingOrdersV1(ctx, request)
+if err != nil {
+    return err
+}
+// Здесь можно работать с result.
 ```
 
 ### Ответы
 
-| HTTP | Результат | Модель JSON по OpenAPI |
-| --- | --- | --- |
-| 200 OK | [`*Order`](../../api.gen.go#L9861) | [`Order`](../../api.gen.go#L9861) |
-| 400 Bad Request | `APIError` | [`ApiPurchasingPkgResponseErrorResponse`](../../api.gen.go#L2614) |
-| 403 Forbidden | `APIError` | [`ApiPurchasingPkgResponseErrorResponse`](../../api.gen.go#L2614) |
-| 404 Not Found | `APIError` | [`ApiPurchasingPkgResponseErrorResponse`](../../api.gen.go#L2614) |
-| 429 Too Many Requests | `APIError` | [`ApiPurchasingPkgResponseErrorResponse`](../../api.gen.go#L2614) |
-| 500 Internal Server Error | `APIError` | [`ApiPurchasingPkgResponseErrorResponse`](../../api.gen.go#L2614) |
-
-При ошибке HTTP SDK возвращает [`APIError`](../client.md#ошибки-и-повторы).
-
-Поля ответа HTTP 200.
-
-| JSON-поле | Тип | Наличие | Ограничения |
+| HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| `actualDeliveryDate` | `string` | необязательное | — |
-| `childOrderId` | `integer` | необязательное | — |
-| `createdAt` | `string` | необязательное | — |
-| `createdBy` | `string` | необязательное | — |
-| `deleted` | `boolean` | необязательное | — |
-| `dueDate` | `string` | необязательное | — |
-| `externalOrderId` | `string` | необязательное | — |
-| `id` | `integer` | необязательное | — |
-| `incomingInvoiceId` | `string` | необязательное | — |
-| `initialShipment` | `string` | необязательное | — |
-| `lockStatus` | `string` | необязательное | — |
-| `orderContents` | `allOf` ([`OrderContents`](../../api.gen.go#L9945)) | необязательное | — |
-| `orderNumber` | `string` | необязательное | — |
-| `orderStatus` | `string` | необязательное | — |
-| `orderType` | `string` | необязательное | — |
-| `outgoingInvoiceId` | `string` | необязательное | — |
-| `parentOrderId` | `integer` | необязательное | — |
-| `plannedDeliveryDate` | `string` | необязательное | — |
-| `productionOrderId` | `string` | необязательное | — |
-| `savedInIiko` | `boolean` | необязательное | — |
-| `storeConfigurationId` | `integer` | необязательное | — |
-| `storeSupplierId` | `integer` | необязательное | — |
-| `supplierId` | `string` | необязательное | — |
-| `updatedAt` | `string` | необязательное | — |
-| `updatedBy` | `string` | необязательное | — |
-| `workflowId` | `integer` | необязательное | — |
-| `workflowStage` | `string` | необязательное | — |
+| 200 OK | Запрос обработан. Формат результата указан ниже. | [`Order`](models-order.md#order) | [`*Order`](../../api.gen.go#L9861) |
+| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [403 Forbidden](../errors.md#http-403) | Вызов запрещён для текущего ключа или организации. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [404 Not Found](../errors.md#http-404) | Ресурс не найден. Что именно отсутствует, уточняет ответ iiko. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+
+Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
+[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+
+#### Тело успешного ответа HTTP 200
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `actualDeliveryDate` | Дата — `actual` / доставка. | `string` | необязательное | — |
+| `childOrderId` | Идентификатор — `child` / заказ. | `integer` | необязательное | — |
+| `createdAt` | Дата и время создания записи. | `string` | необязательное | — |
+| `createdBy` | Данные — создание / `by`. | `string` | необязательное | — |
+| `deleted` | Указывает, помечена ли запись как удалённая. | `boolean` | необязательное | — |
+| `dueDate` | Крайний срок исполнения или оплаты, в зависимости от вида документа. | `string` | необязательное | — |
+| `externalOrderId` | Идентификатор — внешняя система / заказ. | `string` | необязательное | — |
+| `id` | Идентификатор этой записи в iikoCloud. | `integer` | необязательное | — |
+| `incomingInvoiceId` | Идентификатор — `incoming` / накладная. | `string` | необязательное | — |
+| `initialShipment` | Подробности приведены в описании схемы OpenAPI. | `string` | необязательное | — |
+| `lockStatus` | Состояние — `lock`. | `string` | необязательное | — |
+| `orderContents` | Данные — заказ / `contents`. | `allOf` ([`OrderContents`](models-order.md#ordercontents)) | необязательное | — |
+| `orderNumber` | Номер — заказ. | `string` | необязательное | — |
+| `orderStatus` | Состояние — заказ. | `string` | необязательное | — |
+| `orderType` | Вид — заказ. | `string` | необязательное | — |
+| `outgoingInvoiceId` | Идентификатор — расходный документ / накладная. | `string` | необязательное | — |
+| `parentOrderId` | Идентификатор — родительская запись / заказ. | `integer` | необязательное | — |
+| `plannedDeliveryDate` | Дата — `planned` / доставка. | `string` | необязательное | — |
+| `productionOrderId` | Идентификатор — производство / заказ. | `string` | необязательное | — |
+| `savedInIiko` | Подробности приведены в описании схемы OpenAPI. | `boolean` | необязательное | — |
+| `storeConfigurationId` | Идентификатор — склад / `configuration`. | `integer` | необязательное | — |
+| `storeSupplierId` | Идентификатор — склад / поставщик. | `integer` | необязательное | — |
+| `supplierId` | Идентификатор — поставщик. | `string` | необязательное | — |
+| `updatedAt` | Данные — обновление / `at`. | `string` | необязательное | — |
+| `updatedBy` | Данные — обновление / `by`. | `string` | необязательное | — |
+| `workflowId` | Идентификатор — `workflow`. | `integer` | необязательное | — |
+| `workflowStage` | Подробности приведены в описании схемы OpenAPI. | `string` | необязательное | — |
+
+Пример структуры JSON. Значения демонстрационные.
+
+```json
+{
+  "id": 1
+}
+```
 
 ## ListPurchasingOrdersV1
 
@@ -169,12 +197,14 @@ ListPurchasingOrdersV1(ctx context.Context, request PurchasingV1OrdersListJSONRe
 
 OpenAPI требует JSON-тело.
 
-| JSON-поле | Тип | Наличие | Ограничения |
-| --- | --- | --- | --- |
-| `filters` | `allOf` ([`InternalOrdersOrderListFilters`](../../api.gen.go#L24849)) | необязательное | — |
-| `limit` | `integer` | необязательное | — |
-| `offset` | `integer` | необязательное | — |
-| `store` | `integer` | необязательное | — |
+Модель JSON — [`InternalOrdersOrderListRequest`](models-internal-orders.md#internal-orders-orderlistrequest).
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `filters` | Условия, по которым отбираются записи. | `allOf` ([`InternalOrdersOrderListFilters`](models-internal-orders.md#internal-orders-orderlistfilters)) | необязательное | — |
+| `limit` | Верхняя граница числа элементов в одной странице выдачи. | `integer` | необязательное | — |
+| `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
+| `store` | Склад, к которому относится запись. | `integer` | необязательное | — |
 
 ### Пример тела
 
@@ -194,25 +224,36 @@ if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
 result, err := conn.ListPurchasingOrdersV1(ctx, request)
+if err != nil {
+    return err
+}
+// Здесь можно работать с result.
 ```
 
 ### Ответы
 
-| HTTP | Результат | Модель JSON по OpenAPI |
-| --- | --- | --- |
-| 200 OK | [`*InternalOrdersOrderListResponse`](../../api.gen.go#L24891) | [`InternalOrdersOrderListResponse`](../../api.gen.go#L24891) |
-| 400 Bad Request | `APIError` | [`ApiPurchasingPkgResponseErrorResponse`](../../api.gen.go#L2614) |
-| 403 Forbidden | `APIError` | [`ApiPurchasingPkgResponseErrorResponse`](../../api.gen.go#L2614) |
-| 429 Too Many Requests | `APIError` | [`ApiPurchasingPkgResponseErrorResponse`](../../api.gen.go#L2614) |
-| 500 Internal Server Error | `APIError` | [`ApiPurchasingPkgResponseErrorResponse`](../../api.gen.go#L2614) |
-
-При ошибке HTTP SDK возвращает [`APIError`](../client.md#ошибки-и-повторы).
-
-Поля ответа HTTP 200.
-
-| JSON-поле | Тип | Наличие | Ограничения |
+| HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| `orders` | массив [`ShortOrder`](../../api.gen.go#L12649) | необязательное | — |
+| 200 OK | Запрос обработан. Формат результата указан ниже. | [`InternalOrdersOrderListResponse`](models-internal-orders.md#internal-orders-orderlistresponse) | [`*InternalOrdersOrderListResponse`](../../api.gen.go#L24891) |
+| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [403 Forbidden](../errors.md#http-403) | Вызов запрещён для текущего ключа или организации. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+
+Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
+[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+
+#### Тело успешного ответа HTTP 200
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `orders` | iiko не уточняет назначение поля в OpenAPI. | массив [`ShortOrder`](models-short.md#shortorder) | необязательное | — |
+
+Пример структуры JSON. Значения демонстрационные.
+
+```json
+{}
+```
 
 ## AddPurchasingOrdersProductsV1
 
@@ -232,10 +273,12 @@ AddPurchasingOrdersProductsV1(ctx context.Context, request PurchasingV1OrdersPro
 
 OpenAPI требует JSON-тело.
 
-| JSON-поле | Тип | Наличие | Ограничения |
-| --- | --- | --- | --- |
-| `orderId` | `integer` | необязательное | — |
-| `productIds` | массив `string` | необязательное | — |
+Модель JSON — [`InternalOrdersOrderProductsAddRequest`](models-internal-orders.md#internal-orders-orderproductsaddrequest).
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `orderId` | Идентификатор заказа в iikoCloud. | `integer` | необязательное | — |
+| `productIds` | Список идентификаторов — товар. | массив `string` | необязательное | — |
 
 ### Пример тела
 
@@ -253,25 +296,36 @@ if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
 result, err := conn.AddPurchasingOrdersProductsV1(ctx, request)
+if err != nil {
+    return err
+}
+// Здесь можно работать с result.
 ```
 
 ### Ответы
 
-| HTTP | Результат | Модель JSON по OpenAPI |
-| --- | --- | --- |
-| 200 OK | [`*InternalOrdersCreateOrderResponse`](../../api.gen.go#L24834) | [`InternalOrdersCreateOrderResponse`](../../api.gen.go#L24834) |
-| 400 Bad Request | `APIError` | [`ApiPurchasingPkgResponseErrorResponse`](../../api.gen.go#L2614) |
-| 403 Forbidden | `APIError` | [`ApiPurchasingPkgResponseErrorResponse`](../../api.gen.go#L2614) |
-| 429 Too Many Requests | `APIError` | [`ApiPurchasingPkgResponseErrorResponse`](../../api.gen.go#L2614) |
-| 500 Internal Server Error | `APIError` | [`ApiPurchasingPkgResponseErrorResponse`](../../api.gen.go#L2614) |
-
-При ошибке HTTP SDK возвращает [`APIError`](../client.md#ошибки-и-повторы).
-
-Поля ответа HTTP 200.
-
-| JSON-поле | Тип | Наличие | Ограничения |
+| HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| `taskId` | `string` | необязательное | — |
+| 200 OK | Запрос обработан. Формат результата указан ниже. | [`InternalOrdersCreateOrderResponse`](models-internal-orders.md#internal-orders-createorderresponse) | [`*InternalOrdersCreateOrderResponse`](../../api.gen.go#L24834) |
+| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [403 Forbidden](../errors.md#http-403) | Вызов запрещён для текущего ключа или организации. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+
+Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
+[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+
+#### Тело успешного ответа HTTP 200
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `taskId` | Идентификатор — `task`. | `string` | необязательное | — |
+
+Пример структуры JSON. Значения демонстрационные.
+
+```json
+{}
+```
 
 ## SelectPurchasingOrdersSupplierV1
 
@@ -291,10 +345,12 @@ SelectPurchasingOrdersSupplierV1(ctx context.Context, request PurchasingV1Orders
 
 OpenAPI требует JSON-тело.
 
-| JSON-поле | Тип | Наличие | Ограничения |
-| --- | --- | --- | --- |
-| `orderId` | `integer` | необязательное | — |
-| `supplierId` | `string` | необязательное | — |
+Модель JSON — [`InternalOrdersOrderSupplierSelectRequest`](models-internal-orders.md#internal-orders-ordersupplierselectrequest).
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `orderId` | Идентификатор заказа в iikoCloud. | `integer` | необязательное | — |
+| `supplierId` | Идентификатор — поставщик. | `string` | необязательное | — |
 
 ### Пример тела
 
@@ -312,25 +368,36 @@ if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
 result, err := conn.SelectPurchasingOrdersSupplierV1(ctx, request)
+if err != nil {
+    return err
+}
+// Здесь можно работать с result.
 ```
 
 ### Ответы
 
-| HTTP | Результат | Модель JSON по OpenAPI |
-| --- | --- | --- |
-| 200 OK | [`*InternalOrdersCreateOrderResponse`](../../api.gen.go#L24834) | [`InternalOrdersCreateOrderResponse`](../../api.gen.go#L24834) |
-| 400 Bad Request | `APIError` | [`ApiPurchasingPkgResponseErrorResponse`](../../api.gen.go#L2614) |
-| 403 Forbidden | `APIError` | [`ApiPurchasingPkgResponseErrorResponse`](../../api.gen.go#L2614) |
-| 429 Too Many Requests | `APIError` | [`ApiPurchasingPkgResponseErrorResponse`](../../api.gen.go#L2614) |
-| 500 Internal Server Error | `APIError` | [`ApiPurchasingPkgResponseErrorResponse`](../../api.gen.go#L2614) |
-
-При ошибке HTTP SDK возвращает [`APIError`](../client.md#ошибки-и-повторы).
-
-Поля ответа HTTP 200.
-
-| JSON-поле | Тип | Наличие | Ограничения |
+| HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| `taskId` | `string` | необязательное | — |
+| 200 OK | Запрос обработан. Формат результата указан ниже. | [`InternalOrdersCreateOrderResponse`](models-internal-orders.md#internal-orders-createorderresponse) | [`*InternalOrdersCreateOrderResponse`](../../api.gen.go#L24834) |
+| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [403 Forbidden](../errors.md#http-403) | Вызов запрещён для текущего ключа или организации. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+
+Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
+[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+
+#### Тело успешного ответа HTTP 200
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `taskId` | Идентификатор — `task`. | `string` | необязательное | — |
+
+Пример структуры JSON. Значения демонстрационные.
+
+```json
+{}
+```
 
 ## GetPurchasingOrdersTaskStatusV1
 
@@ -350,9 +417,11 @@ GetPurchasingOrdersTaskStatusV1(ctx context.Context, request PurchasingV1OrdersT
 
 OpenAPI требует JSON-тело.
 
-| JSON-поле | Тип | Наличие | Ограничения |
-| --- | --- | --- | --- |
-| `task_id` | `string` | необязательное | — |
+Модель JSON — [`InternalOrdersTaskStatusRequest`](models-internal-orders.md#internal-orders-taskstatusrequest).
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `task_id` | Идентификатор — `task`. | `string` | необязательное | — |
 
 ### Пример тела
 
@@ -370,28 +439,39 @@ if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
 result, err := conn.GetPurchasingOrdersTaskStatusV1(ctx, request)
+if err != nil {
+    return err
+}
+// Здесь можно работать с result.
 ```
 
 ### Ответы
 
-| HTTP | Результат | Модель JSON по OpenAPI |
-| --- | --- | --- |
-| 200 OK | [`*InternalOrdersTaskStatusResponse`](../../api.gen.go#L24942) | [`InternalOrdersTaskStatusResponse`](../../api.gen.go#L24942) |
-| 400 Bad Request | `APIError` | [`ApiPurchasingPkgResponseErrorResponse`](../../api.gen.go#L2614) |
-| 403 Forbidden | `APIError` | [`ApiPurchasingPkgResponseErrorResponse`](../../api.gen.go#L2614) |
-| 429 Too Many Requests | `APIError` | [`ApiPurchasingPkgResponseErrorResponse`](../../api.gen.go#L2614) |
-| 500 Internal Server Error | `APIError` | [`ApiPurchasingPkgResponseErrorResponse`](../../api.gen.go#L2614) |
-
-При ошибке HTTP SDK возвращает [`APIError`](../client.md#ошибки-и-повторы).
-
-Поля ответа HTTP 200.
-
-| JSON-поле | Тип | Наличие | Ограничения |
+| HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| `error` | `string` | необязательное | — |
-| `order_id` | `integer` | необязательное | — |
-| `status` | `string` | необязательное | — |
-| `task_id` | `string` | необязательное | — |
+| 200 OK | Запрос обработан. Формат результата указан ниже. | [`InternalOrdersTaskStatusResponse`](models-internal-orders.md#internal-orders-taskstatusresponse) | [`*InternalOrdersTaskStatusResponse`](../../api.gen.go#L24942) |
+| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [403 Forbidden](../errors.md#http-403) | Вызов запрещён для текущего ключа или организации. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+
+Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
+[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+
+#### Тело успешного ответа HTTP 200
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `error` | Код ошибки либо вложенный объект с подробностями. | `string` | необязательное | — |
+| `order_id` | Идентификатор — заказ. | `integer` | необязательное | — |
+| `status` | Состояние записи в её жизненном цикле. Допустимые значения задаёт модель статуса. | `string` | необязательное | — |
+| `task_id` | Идентификатор — `task`. | `string` | необязательное | — |
+
+Пример структуры JSON. Значения демонстрационные.
+
+```json
+{}
+```
 
 ## SelectPurchasingOrdersUnitsV1
 
@@ -411,10 +491,12 @@ SelectPurchasingOrdersUnitsV1(ctx context.Context, request PurchasingV1OrdersUni
 
 OpenAPI требует JSON-тело.
 
-| JSON-поле | Тип | Наличие | Ограничения |
-| --- | --- | --- | --- |
-| `orderId` | `integer` | необязательное | — |
-| `units` | массив [`InternalOrdersOrderUnitsSelectUnit`](../../api.gen.go#L24924) | необязательное | — |
+Модель JSON — [`InternalOrdersOrderUnitsSelectRequest`](models-internal-orders.md#internal-orders-orderunitsselectrequest).
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `orderId` | Идентификатор заказа в iikoCloud. | `integer` | необязательное | — |
+| `units` | Подробности приведены в описании схемы OpenAPI. | массив [`InternalOrdersOrderUnitsSelectUnit`](models-internal-orders.md#internal-orders-orderunitsselectunit) | необязательное | — |
 
 ### Пример тела
 
@@ -432,22 +514,33 @@ if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
 result, err := conn.SelectPurchasingOrdersUnitsV1(ctx, request)
+if err != nil {
+    return err
+}
+// Здесь можно работать с result.
 ```
 
 ### Ответы
 
-| HTTP | Результат | Модель JSON по OpenAPI |
-| --- | --- | --- |
-| 200 OK | [`*InternalOrdersCreateOrderResponse`](../../api.gen.go#L24834) | [`InternalOrdersCreateOrderResponse`](../../api.gen.go#L24834) |
-| 400 Bad Request | `APIError` | [`ApiPurchasingPkgResponseErrorResponse`](../../api.gen.go#L2614) |
-| 403 Forbidden | `APIError` | [`ApiPurchasingPkgResponseErrorResponse`](../../api.gen.go#L2614) |
-| 429 Too Many Requests | `APIError` | [`ApiPurchasingPkgResponseErrorResponse`](../../api.gen.go#L2614) |
-| 500 Internal Server Error | `APIError` | [`ApiPurchasingPkgResponseErrorResponse`](../../api.gen.go#L2614) |
-
-При ошибке HTTP SDK возвращает [`APIError`](../client.md#ошибки-и-повторы).
-
-Поля ответа HTTP 200.
-
-| JSON-поле | Тип | Наличие | Ограничения |
+| HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| `taskId` | `string` | необязательное | — |
+| 200 OK | Запрос обработан. Формат результата указан ниже. | [`InternalOrdersCreateOrderResponse`](models-internal-orders.md#internal-orders-createorderresponse) | [`*InternalOrdersCreateOrderResponse`](../../api.gen.go#L24834) |
+| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [403 Forbidden](../errors.md#http-403) | Вызов запрещён для текущего ключа или организации. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+
+Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
+[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+
+#### Тело успешного ответа HTTP 200
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `taskId` | Идентификатор — `task`. | `string` | необязательное | — |
+
+Пример структуры JSON. Значения демонстрационные.
+
+```json
+{}
+```

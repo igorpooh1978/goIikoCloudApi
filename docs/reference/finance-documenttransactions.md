@@ -24,10 +24,12 @@ ListFinanceDocumentTransactionsV1(ctx context.Context, request FinanceV1Document
 
 OpenAPI требует JSON-тело.
 
-| JSON-поле | Тип | Наличие | Ограничения |
-| --- | --- | --- | --- |
-| `documentId` | `string` | обязательное | — |
-| `organizationId` | `string` | обязательное | — |
+Модель JSON — [`DocumentTransactionsListRequest`](models-document.md#documenttransactionslistrequest).
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `documentId` | Идентификатор документа. Для изменения существующего документа используйте ID из чтения этого типа документа. | `string` | обязательное | — |
+| `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` | обязательное | — |
 
 ### Пример тела
 
@@ -48,12 +50,29 @@ if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
 result, err := conn.ListFinanceDocumentTransactionsV1(ctx, request, nil)
+if err != nil {
+    return err
+}
+// Здесь можно работать с result.
 ```
 
 ### Ответы
 
-| HTTP | Результат | Модель JSON по OpenAPI |
-| --- | --- | --- |
-| 200 OK | `*[]DocumentTransactionItem` | массив [`DocumentTransactionItem`](../../api.gen.go#L4415) |
+| HTTP | Когда приходит | Тело ответа iiko | Результат Go |
+| --- | --- | --- | --- |
+| 200 OK | Запрос обработан. Формат результата указан ниже. | массив [`DocumentTransactionItem`](models-document.md#documenttransactionitem) | `*[]DocumentTransactionItem` |
 
-При ошибке HTTP SDK возвращает [`APIError`](../client.md#ошибки-и-повторы).
+Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
+[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+
+#### Тело успешного ответа HTTP 200
+
+Пример структуры JSON. Значения демонстрационные.
+
+```json
+[
+  {
+    "id": "example"
+  }
+]
+```

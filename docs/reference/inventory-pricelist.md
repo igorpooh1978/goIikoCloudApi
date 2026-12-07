@@ -24,17 +24,19 @@ ListInventoryPriceListsV1(ctx context.Context, request InventoryV1PriceListListJ
 
 OpenAPI требует JSON-тело.
 
-| JSON-поле | Тип | Наличие | Ограничения |
-| --- | --- | --- | --- |
-| `includeNextPrices` | `boolean` | необязательное | — |
-| `knownDate` | `string` (`date`) | необязательное | — |
-| `knownRevision` | `integer` | необязательное | — |
-| `organizationId` | `string` (`uuid`) | необязательное | — |
-| `productIds` | массив `string` (`uuid`) | необязательное | — |
-| `returnFullDetails` | `boolean` | необязательное | — |
-| `scheduleIds` | массив `string` (`uuid`) | необязательное | — |
-| `storeIds` | массив `string` (`uuid`) | необязательное | — |
-| `targetDate` | `string` (`date`) | необязательное | — |
+Модель JSON — [`PriceListDeltaRequest`](models-price.md#pricelistdeltarequest).
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `includeNextPrices` | Подробности приведены в описании схемы OpenAPI. | `boolean` | необязательное | — |
+| `knownDate` | Дата — `known`. | `string` (`date`) | необязательное | — |
+| `knownRevision` | Ревизия — `known`. | `integer` | необязательное | — |
+| `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | необязательное | — |
+| `productIds` | Список идентификаторов — товар. | массив `string` (`uuid`) | необязательное | — |
+| `returnFullDetails` | Признак — возврат / `full` / `details`. | `boolean` | необязательное | — |
+| `scheduleIds` | Список идентификаторов — график. | массив `string` (`uuid`) | необязательное | — |
+| `storeIds` | Список идентификаторов — склад. | массив `string` (`uuid`) | необязательное | — |
+| `targetDate` | Дата — `target`. | `string` (`date`) | необязательное | — |
 
 ### Пример тела
 
@@ -54,30 +56,47 @@ if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
 result, err := conn.ListInventoryPriceListsV1(ctx, request, nil)
+if err != nil {
+    return err
+}
+// Здесь можно работать с result.
 ```
 
 ### Ответы
 
-| HTTP | Результат | Модель JSON по OpenAPI |
-| --- | --- | --- |
-| 200 OK | [`*PriceListDeltaResponse`](../../api.gen.go#L11157) | [`PriceListDeltaResponse`](../../api.gen.go#L11157) |
-| 400 Bad Request | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 401 Unauthorized | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 403 Forbidden | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 405 Method Not Allowed | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 429 Too Many Requests | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 500 Internal Server Error | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 502 Bad Gateway | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 504 Gateway Timeout | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-
-При ошибке HTTP SDK возвращает [`APIError`](../client.md#ошибки-и-повторы).
-
-Поля ответа HTTP 200.
-
-| JSON-поле | Тип | Наличие | Ограничения |
+| HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| `deletedItemIds` | массив `string` (`uuid`) | необязательное | — |
-| `items` | массив [`PriceListDeltaItem`](../../api.gen.go#L11094) | необязательное | — |
-| `revision` | `integer` | необязательное | — |
-| `targetDate` | `string` (`date`) | необязательное | — |
-| `updateType` | `string` | необязательное | Значения `FULL`, `DIFF` |
+| 200 OK | Запрос обработан. Формат результата указан ниже. | [`PriceListDeltaResponse`](models-price.md#pricelistdeltaresponse) | [`*PriceListDeltaResponse`](../../api.gen.go#L11157) |
+| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [403 Forbidden](../errors.md#http-403) | Переданная организация недоступна с текущим API-ключом. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [405 Method Not Allowed](../errors.md#http-405) | HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [502 Bad Gateway](../errors.md#http-502) | Ошибка шлюза или внутреннего сервиса iiko. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [504 Gateway Timeout](../errors.md#http-504) | Шлюз не дождался ответа внутреннего сервиса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+
+Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
+[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+
+#### Тело успешного ответа HTTP 200
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `deletedItemIds` | Список идентификаторов — удаление / позиция. | массив `string` (`uuid`) | необязательное | — |
+| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`PriceListDeltaItem`](models-price.md#pricelistdeltaitem) | необязательное | — |
+| `revision` | Версия записи для выгрузки изменений и синхронизации. | `integer` | необязательное | — |
+| `targetDate` | Дата — `target`. | `string` (`date`) | необязательное | — |
+| `updateType` | Вид — `update`. | `string` | необязательное | Значения `FULL`, `DIFF` |
+
+Пример структуры JSON. Значения демонстрационные.
+
+```json
+{
+  "items": [
+    {
+      "productId": "00000000-0000-4000-8000-000000000001"
+    }
+  ]
+}
+```

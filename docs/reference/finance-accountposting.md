@@ -24,13 +24,15 @@ ListFinanceAccountPostingsV1(ctx context.Context, request FinanceV1AccountPostin
 
 OpenAPI требует JSON-тело.
 
-| JSON-поле | Тип | Наличие | Ограничения |
-| --- | --- | --- | --- |
-| `accountId` | `string` | необязательное | — |
-| `counteragentId` | `string` | необязательное | — |
-| `from` | `string` | необязательное | — |
-| `organizationIds` | массив `string` | необязательное | — |
-| `to` | `string` | необязательное | — |
+Модель JSON — [`InternalFinanceAccountpostingAccountPostingListRequest`](models-internal-finance-accountposting.md#internal-finance-accountposting-accountpostinglistrequest).
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `accountId` | Идентификатор — счёт. | `string` | необязательное | — |
+| `counteragentId` | Идентификатор — контрагент. | `string` | необязательное | — |
+| `from` | Данные — начальная граница или источник. | `string` | необязательное | — |
+| `organizationIds` | Организации, по которым запрашиваются данные. См. [GetOrganizations](organizations.md#getorganizations). | массив `string` | необязательное | — |
+| `to` | Данные — конечная граница или получатель. | `string` | необязательное | — |
 
 ### Пример тела
 
@@ -52,29 +54,40 @@ if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
 result, err := conn.ListFinanceAccountPostingsV1(ctx, request, nil)
+if err != nil {
+    return err
+}
+// Здесь можно работать с result.
 ```
 
 ### Ответы
 
-| HTTP | Результат | Модель JSON по OpenAPI |
-| --- | --- | --- |
-| 200 OK | [`*InternalFinanceAccountpostingAccountPostingListResponse`](../../api.gen.go#L24252) | [`InternalFinanceAccountpostingAccountPostingListResponse`](../../api.gen.go#L24252) |
-| 400 Bad Request | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 401 Unauthorized | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 403 Forbidden | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 404 Not Found | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 429 Too Many Requests | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 500 Internal Server Error | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 502 Bad Gateway | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-
-При ошибке HTTP SDK возвращает [`APIError`](../client.md#ошибки-и-повторы).
-
-Поля ответа HTTP 200.
-
-| JSON-поле | Тип | Наличие | Ограничения |
+| HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| `accountId` | `string` | необязательное | — |
-| `canEdit` | `boolean` | необязательное | — |
-| `openingBalanceAmount` | `number` | необязательное | — |
-| `periodChangeAmount` | `number` | необязательное | — |
-| `postings` | массив [`InternalFinanceAccountpostingPosting`](../../api.gen.go#L24270) | необязательное | — |
+| 200 OK | Запрос обработан. Формат результата указан ниже. | [`InternalFinanceAccountpostingAccountPostingListResponse`](models-internal-finance-accountposting.md#internal-finance-accountposting-accountpostinglistresponse) | [`*InternalFinanceAccountpostingAccountPostingListResponse`](../../api.gen.go#L24252) |
+| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [403 Forbidden](../errors.md#http-403) | Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [404 Not Found](../errors.md#http-404) | Ресурс не найден. Что именно отсутствует, уточняет ответ iiko. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [502 Bad Gateway](../errors.md#http-502) | Ошибка шлюза или внутреннего сервиса iiko. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+
+Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
+[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+
+#### Тело успешного ответа HTTP 200
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `accountId` | Идентификатор — счёт. | `string` | необязательное | — |
+| `canEdit` | Подробности приведены в описании схемы OpenAPI. | `boolean` | необязательное | — |
+| `openingBalanceAmount` | Данные — `opening` / остаток или баланс / количество. | `number` | необязательное | — |
+| `periodChangeAmount` | Данные — период / изменение / количество. | `number` | необязательное | — |
+| `postings` | Подробности приведены в описании схемы OpenAPI. | массив [`InternalFinanceAccountpostingPosting`](models-internal-finance-accountposting.md#internal-finance-accountposting-posting) | необязательное | — |
+
+Пример структуры JSON. Значения демонстрационные.
+
+```json
+{}
+```

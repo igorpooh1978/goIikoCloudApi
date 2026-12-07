@@ -36,8 +36,8 @@ products, err := conn.ListNomenclatureProductsV2(ctx,
 | --- | --- |
 | Подключение → организации → настройки организаций | [Цепочка HTTP-запросов и параметры](docs/client.md) · [исполняемый пример](examples/organizations/main.go) |
 | 10 клиентов с одним приложением и 10 разными ключами | [Подключения, обновление и хранение токенов](docs/client.md#ключи-и-токены-клиентов) |
-| Ошибки, таймауты и повтор после HTTP 401 | [Поведение клиента](docs/client.md#ошибки-и-повторы) |
-| Меню, заказы, номенклатура, склад, финансы и остальные API | [475 методов по группам](docs/operations.md) · [Go-методы Connection](methods.gen.go) |
+| Ошибки, таймауты и повтор после HTTP 401 | [Условия, тела ошибок и разбор APIError](docs/errors.md) |
+| Меню, заказы, номенклатура, склад, финансы и остальные API | [475 методов по группам](docs/operations.md) · [Поля вложенных моделей](docs/reference/models.md) |
 | Обновление SDK по OpenAPI и проверка изменений | [Генерация и сверка](docs/maintenance.md) |
 | Работа из Codex и других агентов | [AGENTS.md](AGENTS.md) · [навык iiko-cloud-sdk](.agents/skills/iiko-cloud-sdk/SKILL.md) |
 

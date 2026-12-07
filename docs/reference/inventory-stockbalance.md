@@ -24,16 +24,18 @@ ListInventoryStockBalancesV1(ctx context.Context, request InventoryV1StockBalanc
 
 OpenAPI требует JSON-тело.
 
-| JSON-поле | Тип | Наличие | Ограничения |
-| --- | --- | --- | --- |
-| `balanceAt` | `string` | обязательное | — |
-| `limit` | `integer` | необязательное | — |
-| `offset` | `integer` | необязательное | — |
-| `organizationId` | `string` (`uuid`) | необязательное | — |
-| `productGroupIds` | массив `string` (`uuid`) | необязательное | — |
-| `productIds` | массив `string` (`uuid`) | необязательное | — |
-| `shouldIncludeDetails` | `boolean` | необязательное | — |
-| `storeIds` | массив `string` (`uuid`) | необязательное | — |
+Модель JSON — [`StockBalanceListRequest`](models-stock.md#stockbalancelistrequest).
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `balanceAt` | Данные — остаток или баланс / `at`. | `string` | обязательное | — |
+| `limit` | Верхняя граница числа элементов в одной странице выдачи. | `integer` | необязательное | — |
+| `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
+| `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | необязательное | — |
+| `productGroupIds` | Список идентификаторов — товар / группа. | массив `string` (`uuid`) | необязательное | — |
+| `productIds` | Список идентификаторов — товар. | массив `string` (`uuid`) | необязательное | — |
+| `shouldIncludeDetails` | Подробности приведены в описании схемы OpenAPI. | `boolean` | необязательное | — |
+| `storeIds` | Список идентификаторов — склад. | массив `string` (`uuid`) | необязательное | — |
 
 ### Пример тела
 
@@ -54,32 +56,51 @@ if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
 result, err := conn.ListInventoryStockBalancesV1(ctx, request, nil)
+if err != nil {
+    return err
+}
+// Здесь можно работать с result.
 ```
 
 ### Ответы
 
-| HTTP | Результат | Модель JSON по OpenAPI |
-| --- | --- | --- |
-| 200 OK | [`*StockBalanceListResponse`](../../api.gen.go#L12760) | [`StockBalanceListResponse`](../../api.gen.go#L12760) |
-| 400 Bad Request | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 401 Unauthorized | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 403 Forbidden | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 429 Too Many Requests | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 500 Internal Server Error | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 502 Bad Gateway | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 504 Gateway Timeout | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-
-При ошибке HTTP SDK возвращает [`APIError`](../client.md#ошибки-и-повторы).
-
-Поля ответа HTTP 200.
-
-| JSON-поле | Тип | Наличие | Ограничения |
+| HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| `balanceAt` | `string` | необязательное | — |
-| `currencyCode` | `string` | необязательное | — |
-| `generatedAt` | `string` | необязательное | — |
-| `items` | массив [`StockBalanceItem`](../../api.gen.go#L12712) | необязательное | — |
-| `limit` | `integer` | необязательное | — |
-| `offset` | `integer` | необязательное | — |
-| `organizationId` | `string` (`uuid`) | необязательное | — |
-| `totalCount` | `integer` | необязательное | — |
+| 200 OK | Запрос обработан. Формат результата указан ниже. | [`StockBalanceListResponse`](models-stock.md#stockbalancelistresponse) | [`*StockBalanceListResponse`](../../api.gen.go#L12760) |
+| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [403 Forbidden](../errors.md#http-403) | Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [502 Bad Gateway](../errors.md#http-502) | iiko описывает этот ответ как технический сбой RMS. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [504 Gateway Timeout](../errors.md#http-504) | iiko не получила ответ от RMS за отведённое время. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+
+Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
+[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+
+#### Тело успешного ответа HTTP 200
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `balanceAt` | Данные — остаток или баланс / `at`. | `string` | необязательное | — |
+| `currencyCode` | Код — валюта. | `string` | необязательное | — |
+| `generatedAt` | Подробности приведены в описании схемы OpenAPI. | `string` | необязательное | — |
+| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`StockBalanceItem`](models-stock.md#stockbalanceitem) | необязательное | — |
+| `limit` | Верхняя граница числа элементов в одной странице выдачи. | `integer` | необязательное | — |
+| `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
+| `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | необязательное | — |
+| `totalCount` | Общее число записей, удовлетворяющих запросу, до разбиения на страницы. | `integer` | необязательное | — |
+
+Пример структуры JSON. Значения демонстрационные.
+
+```json
+{
+  "items": [
+    {
+      "productId": "00000000-0000-4000-8000-000000000001"
+    }
+  ],
+  "limit": 1,
+  "totalCount": 1
+}
+```

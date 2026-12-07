@@ -24,9 +24,11 @@ GetWebhooksSettingsV1(ctx context.Context, request *V1WebhooksSettingsJSONReques
 
 При `nil` SDK отправляет запрос без тела. Обязательные поля в таблице относятся к переданному JSON.
 
-| JSON-поле | Тип | Наличие | Ограничения |
-| --- | --- | --- | --- |
-| `organizationId` | `string` (`uuid`) | обязательное | — |
+Модель JSON — [`IikoTransportPublicApiContractsWebHooksGetWebHookSettingsRequest`](models-webhooks.md#iikotransport-publicapi-contracts-webhooks-getwebhooksettingsrequest).
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | обязательное | — |
 
 ### Пример тела
 
@@ -46,29 +48,44 @@ if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
 result, err := conn.GetWebhooksSettingsV1(ctx, &request, nil)
+if err != nil {
+    return err
+}
+// Здесь можно работать с result.
 ```
 
 ### Ответы
 
-| HTTP | Результат | Модель JSON по OpenAPI |
-| --- | --- | --- |
-| 200 OK | [`*IikoTransportPublicApiContractsWebHooksGetWebHookSettingsResponse`](../../api.gen.go#L23088) | [`IikoTransportPublicApiContractsWebHooksGetWebHookSettingsResponse`](../../api.gen.go#L23088) |
-| 400 Bad Request | `APIError` | [`IikoTransportPublicApiContractsErrorsErrorResponse`](../../api.gen.go#L19651) |
-| 401 Unauthorized | `APIError` | [`IikoTransportPublicApiContractsErrorsErrorResponse`](../../api.gen.go#L19651) |
-| 408 Request Timeout | `APIError` | [`IikoTransportPublicApiContractsErrorsErrorResponse`](../../api.gen.go#L19651) |
-| 500 Internal Server Error | `APIError` | [`IikoTransportPublicApiContractsErrorsErrorResponse`](../../api.gen.go#L19651) |
-
-При ошибке HTTP SDK возвращает [`APIError`](../client.md#ошибки-и-повторы).
-
-Поля ответа HTTP 200.
-
-| JSON-поле | Тип | Наличие | Ограничения |
+| HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| `apiLoginName` | `string` | обязательное, допускает `null` | — |
-| `authToken` | `string` | необязательное, допускает `null` | — |
-| `correlationId` | `string` (`uuid`) | обязательное | — |
-| `webHooksFilter` | `allOf` ([`IikoTransportPublicApiContractsIntegrationWebHooksFiltersWebHooksFilter`](../../api.gen.go#L20009)) | необязательное, допускает `null` | — |
-| `webHooksUri` | `string` | обязательное, допускает `null` | — |
+| 200 OK | Запрос обработан. Формат результата указан ниже. | [`IikoTransportPublicApiContractsWebHooksGetWebHookSettingsResponse`](models-webhooks.md#iikotransport-publicapi-contracts-webhooks-getwebhooksettingsresponse) | [`*IikoTransportPublicApiContractsWebHooksGetWebHookSettingsResponse`](../../api.gen.go#L23088) |
+| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [408 Request Timeout](../errors.md#http-408) | Истекло время, отведённое на обработку запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+
+Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
+[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+
+#### Тело успешного ответа HTTP 200
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `apiLoginName` | Название — `apilogin`. | `string` | обязательное, допускает `null` | — |
+| `authToken` | Подробности приведены в описании схемы OpenAPI. | `string` | необязательное, допускает `null` | — |
+| `correlationId` | Идентификатор вызова для диагностики и обращения в поддержку. | `string` (`uuid`) | обязательное | — |
+| `webHooksFilter` | Данные — `web` / `hooks` / фильтр. | `allOf` ([`IikoTransportPublicApiContractsIntegrationWebHooksFiltersWebHooksFilter`](models-integration.md#iikotransport-publicapi-contracts-integration-webhooksfilters-webhooksfilter)) | необязательное, допускает `null` | — |
+| `webHooksUri` | Подробности приведены в описании схемы OpenAPI. | `string` | обязательное, допускает `null` | — |
+
+Пример структуры JSON. Значения демонстрационные.
+
+```json
+{
+  "apiLoginName": "example",
+  "correlationId": "00000000-0000-4000-8000-000000000001",
+  "webHooksUri": "example"
+}
+```
 
 ## UpdateWebhooksSettingsV1
 
@@ -90,12 +107,14 @@ UpdateWebhooksSettingsV1(ctx context.Context, request *V1WebhooksUpdateSettingsJ
 
 При `nil` SDK отправляет запрос без тела. Обязательные поля в таблице относятся к переданному JSON.
 
-| JSON-поле | Тип | Наличие | Ограничения |
-| --- | --- | --- | --- |
-| `authToken` | `string` | необязательное, допускает `null` | — |
-| `organizationId` | `string` (`uuid`) | обязательное | — |
-| `webHooksFilter` | `allOf` ([`IikoTransportPublicApiContractsIntegrationWebHooksFiltersWebHooksFilter`](../../api.gen.go#L20009)) | необязательное, допускает `null` | — |
-| `webHooksUri` | `string` | обязательное | — |
+Модель JSON — [`IikoTransportPublicApiContractsWebHooksUpdateWebHookSettingsRequest`](models-webhooks.md#iikotransport-publicapi-contracts-webhooks-updatewebhooksettingsrequest).
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `authToken` | Подробности приведены в описании схемы OpenAPI. | `string` | необязательное, допускает `null` | — |
+| `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | обязательное | — |
+| `webHooksFilter` | Данные — `web` / `hooks` / фильтр. | `allOf` ([`IikoTransportPublicApiContractsIntegrationWebHooksFiltersWebHooksFilter`](models-integration.md#iikotransport-publicapi-contracts-integration-webhooksfilters-webhooksfilter)) | необязательное, допускает `null` | — |
+| `webHooksUri` | Подробности приведены в описании схемы OpenAPI. | `string` | обязательное | — |
 
 ### Пример тела
 
@@ -116,22 +135,35 @@ if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
 result, err := conn.UpdateWebhooksSettingsV1(ctx, &request, nil)
+if err != nil {
+    return err
+}
+// Здесь можно работать с result.
 ```
 
 ### Ответы
 
-| HTTP | Результат | Модель JSON по OpenAPI |
-| --- | --- | --- |
-| 200 OK | [`*IikoTransportPublicApiContractsCommonCorrelationIdResponse`](../../api.gen.go#L16115) | [`IikoTransportPublicApiContractsCommonCorrelationIdResponse`](../../api.gen.go#L16115) |
-| 400 Bad Request | `APIError` | [`IikoTransportPublicApiContractsErrorsErrorResponse`](../../api.gen.go#L19651) |
-| 401 Unauthorized | `APIError` | [`IikoTransportPublicApiContractsErrorsErrorResponse`](../../api.gen.go#L19651) |
-| 408 Request Timeout | `APIError` | [`IikoTransportPublicApiContractsErrorsErrorResponse`](../../api.gen.go#L19651) |
-| 500 Internal Server Error | `APIError` | [`IikoTransportPublicApiContractsErrorsErrorResponse`](../../api.gen.go#L19651) |
-
-При ошибке HTTP SDK возвращает [`APIError`](../client.md#ошибки-и-повторы).
-
-Поля ответа HTTP 200.
-
-| JSON-поле | Тип | Наличие | Ограничения |
+| HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| `correlationId` | `string` (`uuid`) | обязательное | — |
+| 200 OK | Запрос обработан. Формат результата указан ниже. | [`IikoTransportPublicApiContractsCommonCorrelationIdResponse`](models-common.md#iikotransport-publicapi-contracts-common-correlationidresponse) | [`*IikoTransportPublicApiContractsCommonCorrelationIdResponse`](../../api.gen.go#L16115) |
+| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [408 Request Timeout](../errors.md#http-408) | Истекло время, отведённое на обработку запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+
+Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
+[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+
+#### Тело успешного ответа HTTP 200
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `correlationId` | Идентификатор вызова для диагностики и обращения в поддержку. | `string` (`uuid`) | обязательное | — |
+
+Пример структуры JSON. Значения демонстрационные.
+
+```json
+{
+  "correlationId": "00000000-0000-4000-8000-000000000001"
+}
+```

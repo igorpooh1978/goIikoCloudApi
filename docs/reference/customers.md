@@ -24,12 +24,14 @@ AddLoyaltyIikoCustomerCardV1(ctx context.Context, request *V1LoyaltyIikoCustomer
 
 При `nil` SDK отправляет запрос без тела. Обязательные поля в таблице относятся к переданному JSON.
 
-| JSON-поле | Тип | Наличие | Ограничения |
-| --- | --- | --- | --- |
-| `cardNumber` | `string` | обязательное | — |
-| `cardTrack` | `string` | обязательное | — |
-| `customerId` | `string` (`uuid`) | обязательное | — |
-| `organizationId` | `string` (`uuid`) | обязательное | — |
+Модель JSON — [`IikoNetServiceContractsApiIikoTransportCustomerAddMagnetCardRequest`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-customer-addmagnetcardrequest).
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `cardNumber` | Номер — `card`. | `string` | обязательное | — |
+| `cardTrack` | Данные дорожки карты в функции идентификации гостя. | `string` | обязательное | — |
+| `customerId` | Идентификатор — гость. | `string` (`uuid`) | обязательное | — |
+| `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | обязательное | — |
 
 ### Пример тела
 
@@ -52,19 +54,32 @@ if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
 result, err := conn.AddLoyaltyIikoCustomerCardV1(ctx, &request, nil)
+if err != nil {
+    return err
+}
+// Здесь можно работать с result.
 ```
 
 ### Ответы
 
-| HTTP | Результат | Модель JSON по OpenAPI |
-| --- | --- | --- |
-| 200 OK | [`*IikoNetServiceContractsApiIikoTransportCustomerAddMagnetCardResponse`](../../api.gen.go#L14515) | [`IikoNetServiceContractsApiIikoTransportCustomerAddMagnetCardResponse`](../../api.gen.go#L14515) |
-| 400 Bad Request | `APIError` | [`IikoTransportPublicApiContractsErrorsErrorResponse`](../../api.gen.go#L19651) |
-| 401 Unauthorized | `APIError` | [`IikoTransportPublicApiContractsErrorsErrorResponse`](../../api.gen.go#L19651) |
-| 408 Request Timeout | `APIError` | [`IikoTransportPublicApiContractsErrorsErrorResponse`](../../api.gen.go#L19651) |
-| 500 Internal Server Error | `APIError` | [`IikoTransportPublicApiContractsErrorsErrorResponse`](../../api.gen.go#L19651) |
+| HTTP | Когда приходит | Тело ответа iiko | Результат Go |
+| --- | --- | --- | --- |
+| 200 OK | Запрос обработан. Формат результата указан ниже. | [`IikoNetServiceContractsApiIikoTransportCustomerAddMagnetCardResponse`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-customer-addmagnetcardresponse) | [`*IikoNetServiceContractsApiIikoTransportCustomerAddMagnetCardResponse`](../../api.gen.go#L14515) |
+| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [408 Request Timeout](../errors.md#http-408) | Истекло время, отведённое на обработку запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 
-При ошибке HTTP SDK возвращает [`APIError`](../client.md#ошибки-и-повторы).
+Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
+[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+
+#### Тело успешного ответа HTTP 200
+
+Пример структуры JSON. Значения демонстрационные.
+
+```json
+{}
+```
 
 ## RemoveLoyaltyIikoCustomerCardV1
 
@@ -86,11 +101,13 @@ RemoveLoyaltyIikoCustomerCardV1(ctx context.Context, request *V1LoyaltyIikoCusto
 
 При `nil` SDK отправляет запрос без тела. Обязательные поля в таблице относятся к переданному JSON.
 
-| JSON-поле | Тип | Наличие | Ограничения |
-| --- | --- | --- | --- |
-| `cardTrack` | `string` | обязательное | — |
-| `customerId` | `string` (`uuid`) | обязательное | — |
-| `organizationId` | `string` (`uuid`) | обязательное | — |
+Модель JSON — [`IikoNetServiceContractsApiIikoTransportCustomerDeleteMagnetCardRequest`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-customer-deletemagnetcardrequest).
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `cardTrack` | Данные дорожки карты в функции идентификации гостя. | `string` | обязательное | — |
+| `customerId` | Идентификатор — гость. | `string` (`uuid`) | обязательное | — |
+| `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | обязательное | — |
 
 ### Пример тела
 
@@ -112,19 +129,32 @@ if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
 result, err := conn.RemoveLoyaltyIikoCustomerCardV1(ctx, &request, nil)
+if err != nil {
+    return err
+}
+// Здесь можно работать с result.
 ```
 
 ### Ответы
 
-| HTTP | Результат | Модель JSON по OpenAPI |
-| --- | --- | --- |
-| 200 OK | [`*IikoNetServiceContractsApiIikoTransportCustomerDeleteMagnetCardResponse`](../../api.gen.go#L14665) | [`IikoNetServiceContractsApiIikoTransportCustomerDeleteMagnetCardResponse`](../../api.gen.go#L14665) |
-| 400 Bad Request | `APIError` | [`IikoTransportPublicApiContractsErrorsErrorResponse`](../../api.gen.go#L19651) |
-| 401 Unauthorized | `APIError` | [`IikoTransportPublicApiContractsErrorsErrorResponse`](../../api.gen.go#L19651) |
-| 408 Request Timeout | `APIError` | [`IikoTransportPublicApiContractsErrorsErrorResponse`](../../api.gen.go#L19651) |
-| 500 Internal Server Error | `APIError` | [`IikoTransportPublicApiContractsErrorsErrorResponse`](../../api.gen.go#L19651) |
+| HTTP | Когда приходит | Тело ответа iiko | Результат Go |
+| --- | --- | --- | --- |
+| 200 OK | Запрос обработан. Формат результата указан ниже. | [`IikoNetServiceContractsApiIikoTransportCustomerDeleteMagnetCardResponse`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-customer-deletemagnetcardresponse) | [`*IikoNetServiceContractsApiIikoTransportCustomerDeleteMagnetCardResponse`](../../api.gen.go#L14665) |
+| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [408 Request Timeout](../errors.md#http-408) | Истекло время, отведённое на обработку запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 
-При ошибке HTTP SDK возвращает [`APIError`](../client.md#ошибки-и-повторы).
+Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
+[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+
+#### Тело успешного ответа HTTP 200
+
+Пример структуры JSON. Значения демонстрационные.
+
+```json
+{}
+```
 
 ## CreateLoyaltyIikoCustomerOrUpdateV1
 
@@ -146,28 +176,30 @@ CreateLoyaltyIikoCustomerOrUpdateV1(ctx context.Context, request *V1LoyaltyIikoC
 
 При `nil` SDK отправляет запрос без тела. Обязательные поля в таблице относятся к переданному JSON.
 
-| JSON-поле | Тип | Наличие | Ограничения |
-| --- | --- | --- | --- |
-| `birthday` | `string` (`yyyy-MM-dd HH:mm:ss.fff`) | необязательное, допускает `null` | — |
-| `cardNumber` | `string` | необязательное | — |
-| `cardTrack` | `string` | необязательное | — |
-| `comment` | `string` | необязательное | — |
-| `consentStatus` | `allOf` ([`IikoNetServiceContractsApiIikoTransportCustomerPersonalDataConsentStatus`](../../api.gen.go#L14917)) | необязательное | — |
-| `email` | `string` | необязательное | — |
-| `employeeId` | `string` | необязательное | — |
-| `id` | `string` (`uuid`) | необязательное, допускает `null` | — |
-| `isDeleted` | `boolean` | необязательное, допускает `null` | — |
-| `middleName` | `string` | необязательное | — |
-| `name` | `string` | необязательное | — |
-| `nullifyEmptyFields` | `boolean` | необязательное | — |
-| `organizationId` | `string` (`uuid`) | обязательное | — |
-| `phone` | `string` | необязательное | — |
-| `referrerId` | `string` | необязательное | — |
-| `sex` | `allOf` ([`IikoNetServiceContractsApiIikoTransportCustomerIikoNetUserSex`](../../api.gen.go#L14914)) | необязательное, допускает `null` | — |
-| `shouldReceiveLoyaltyInfo` | `boolean` | необязательное, допускает `null` | — |
-| `shouldReceivePromoActionsInfo` | `boolean` | необязательное, допускает `null` | — |
-| `surName` | `string` | необязательное | — |
-| `userData` | `string` | необязательное | — |
+Модель JSON — [`IikoNetServiceContractsApiIikoTransportCustomerCreateOrUpdateCustomerRequest`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-customer-createorupdatecustomerrequest).
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `birthday` | Подробности приведены в описании схемы OpenAPI. | `string` (`yyyy-MM-dd HH:mm:ss.fff`) | необязательное, допускает `null` | — |
+| `cardNumber` | Номер — `card`. | `string` | необязательное | — |
+| `cardTrack` | Данные дорожки карты в функции идентификации гостя. | `string` | необязательное | — |
+| `comment` | Свободный комментарий к записи или операции. | `string` | необязательное | — |
+| `consentStatus` | Состояние — `consent`. | `allOf` ([`IikoNetServiceContractsApiIikoTransportCustomerPersonalDataConsentStatus`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-customer-personaldataconsentstatus)) | необязательное | — |
+| `email` | Адрес электронной почты. | `string` | необязательное | — |
+| `employeeId` | Идентификатор — сотрудник. | `string` | необязательное | — |
+| `id` | Идентификатор этой записи в iikoCloud. | `string` (`uuid`) | необязательное, допускает `null` | — |
+| `isDeleted` | Указывает, помечена ли запись как удалённая. | `boolean` | необязательное, допускает `null` | — |
+| `middleName` | Отчество или среднее имя. | `string` | необязательное | — |
+| `name` | Отображаемое наименование записи. | `string` | необязательное | — |
+| `nullifyEmptyFields` | Подробности приведены в описании схемы OpenAPI. | `boolean` | необязательное | — |
+| `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | обязательное | — |
+| `phone` | Телефон, связанный с записью. | `string` | необязательное | — |
+| `referrerId` | Идентификатор — `referrer`. | `string` | необязательное | — |
+| `sex` | Подробности приведены в описании схемы OpenAPI. | `allOf` ([`IikoNetServiceContractsApiIikoTransportCustomerIikoNetUserSex`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-customer-iikonetusersex)) | необязательное, допускает `null` | — |
+| `shouldReceiveLoyaltyInfo` | Определяет, применять ли — `receive` / лояльность / сведения. | `boolean` | необязательное, допускает `null` | — |
+| `shouldReceivePromoActionsInfo` | Определяет, применять ли — `receive` / `promo` / `actions` / сведения. | `boolean` | необязательное, допускает `null` | — |
+| `surName` | Название — `sur`. | `string` | необязательное | — |
+| `userData` | Данные — пользователь / данные. | `string` | необязательное | — |
 
 ### Пример тела
 
@@ -187,25 +219,38 @@ if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
 result, err := conn.CreateLoyaltyIikoCustomerOrUpdateV1(ctx, &request, nil)
+if err != nil {
+    return err
+}
+// Здесь можно работать с result.
 ```
 
 ### Ответы
 
-| HTTP | Результат | Модель JSON по OpenAPI |
-| --- | --- | --- |
-| 200 OK | [`*IikoNetServiceContractsApiIikoTransportCustomerCreateOrUpdateCustomerResponse`](../../api.gen.go#L14626) | [`IikoNetServiceContractsApiIikoTransportCustomerCreateOrUpdateCustomerResponse`](../../api.gen.go#L14626) |
-| 400 Bad Request | `APIError` | [`IikoTransportPublicApiContractsErrorsErrorResponse`](../../api.gen.go#L19651) |
-| 401 Unauthorized | `APIError` | [`IikoTransportPublicApiContractsErrorsErrorResponse`](../../api.gen.go#L19651) |
-| 408 Request Timeout | `APIError` | [`IikoTransportPublicApiContractsErrorsErrorResponse`](../../api.gen.go#L19651) |
-| 500 Internal Server Error | `APIError` | [`IikoTransportPublicApiContractsErrorsErrorResponse`](../../api.gen.go#L19651) |
-
-При ошибке HTTP SDK возвращает [`APIError`](../client.md#ошибки-и-повторы).
-
-Поля ответа HTTP 200.
-
-| JSON-поле | Тип | Наличие | Ограничения |
+| HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| `id` | `string` (`uuid`) | необязательное | — |
+| 200 OK | Запрос обработан. Формат результата указан ниже. | [`IikoNetServiceContractsApiIikoTransportCustomerCreateOrUpdateCustomerResponse`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-customer-createorupdatecustomerresponse) | [`*IikoNetServiceContractsApiIikoTransportCustomerCreateOrUpdateCustomerResponse`](../../api.gen.go#L14626) |
+| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [408 Request Timeout](../errors.md#http-408) | Истекло время, отведённое на обработку запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+
+Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
+[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+
+#### Тело успешного ответа HTTP 200
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `id` | Идентификатор этой записи в iikoCloud. | `string` (`uuid`) | необязательное | — |
+
+Пример структуры JSON. Значения демонстрационные.
+
+```json
+{
+  "id": "00000000-0000-4000-8000-000000000001"
+}
+```
 
 ## GetLoyaltyIikoCustomerInfoV1
 
@@ -227,10 +272,12 @@ GetLoyaltyIikoCustomerInfoV1(ctx context.Context, request *V1LoyaltyIikoCustomer
 
 При `nil` SDK отправляет запрос без тела. Обязательные поля в таблице относятся к переданному JSON.
 
-| JSON-поле | Тип | Наличие | Ограничения |
-| --- | --- | --- | --- |
-| `organizationId` | `string` (`uuid`) | необязательное | — |
-| `type` | `string` | обязательное | — |
+Модель JSON — [`IikoNetServiceContractsApiIikoTransportCustomerGetCustomerInfoRequest`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-customer-getcustomerinforequest).
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | необязательное | — |
+| `type` | Вид записи или операции. Его значение выбирает допустимую модель либо вариант обработки. | `string` | обязательное | — |
 
 ### Пример тела
 
@@ -250,54 +297,68 @@ if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
 result, err := conn.GetLoyaltyIikoCustomerInfoV1(ctx, &request, nil)
+if err != nil {
+    return err
+}
+// Здесь можно работать с result.
 ```
 
 ### Ответы
 
-| HTTP | Результат | Модель JSON по OpenAPI |
-| --- | --- | --- |
-| 200 OK | [`*IikoNetServiceContractsApiIikoTransportCustomerGetCustomerInfoResponse`](../../api.gen.go#L14749) | [`IikoNetServiceContractsApiIikoTransportCustomerGetCustomerInfoResponse`](../../api.gen.go#L14749) |
-| 400 Bad Request | `APIError` | [`IikoTransportPublicApiContractsErrorsErrorResponse`](../../api.gen.go#L19651) |
-| 401 Unauthorized | `APIError` | [`IikoTransportPublicApiContractsErrorsErrorResponse`](../../api.gen.go#L19651) |
-| 408 Request Timeout | `APIError` | [`IikoTransportPublicApiContractsErrorsErrorResponse`](../../api.gen.go#L19651) |
-| 500 Internal Server Error | `APIError` | [`IikoTransportPublicApiContractsErrorsErrorResponse`](../../api.gen.go#L19651) |
-
-При ошибке HTTP SDK возвращает [`APIError`](../client.md#ошибки-и-повторы).
-
-Поля ответа HTTP 200.
-
-| JSON-поле | Тип | Наличие | Ограничения |
+| HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| `anonymized` | `boolean` | необязательное | — |
-| `birthday` | `string` (`yyyy-MM-dd HH:mm:ss.fff`) | необязательное, допускает `null` | — |
-| `cards` | массив [`IikoNetServiceContractsApiIikoTransportCustomerGuestCardInfo`](../../api.gen.go#L14857) | необязательное | — |
-| `categories` | массив [`IikoNetServiceContractsApiIikoTransportCustomerGuestCategoryShortInfo`](../../api.gen.go#L14872) | необязательное | — |
-| `comment` | `string` | необязательное | — |
-| `consentStatus` | `allOf` ([`IikoNetServiceContractsApiIikoTransportCustomerPersonalDataConsentStatus`](../../api.gen.go#L14917)) | необязательное | — |
-| `cultureName` | `string` | необязательное | — |
-| `email` | `string` | необязательное | — |
-| `firstOrderDate` | `string` (`yyyy-MM-dd HH:mm:ss.fff`) | необязательное, допускает `null` | — |
-| `id` | `string` (`uuid`) | необязательное | — |
-| `isDeleted` | `boolean` | необязательное, допускает `null` | — |
-| `lastProcessedOrderDate` | `string` (`yyyy-MM-dd HH:mm:ss.fff`) | необязательное, допускает `null` | — |
-| `lastVisitedOrganizationId` | `string` (`uuid`) | необязательное, допускает `null` | — |
-| `middleName` | `string` | необязательное | — |
-| `name` | `string` | необязательное | — |
-| `personalDataConsentFrom` | `string` (`yyyy-MM-dd HH:mm:ss.fff`) | необязательное, допускает `null` | — |
-| `personalDataConsentTo` | `string` (`yyyy-MM-dd HH:mm:ss.fff`) | необязательное, допускает `null` | — |
-| `personalDataProcessingFrom` | `string` (`yyyy-MM-dd HH:mm:ss.fff`) | необязательное, допускает `null` | — |
-| `personalDataProcessingTo` | `string` (`yyyy-MM-dd HH:mm:ss.fff`) | необязательное, допускает `null` | — |
-| `phone` | `string` | необязательное | — |
-| `referrerId` | `string` (`uuid`) | необязательное, допускает `null` | — |
-| `registrationOrganizationId` | `string` (`uuid`) | необязательное, допускает `null` | — |
-| `sex` | `allOf` ([`IikoNetServiceContractsApiIikoTransportCustomerIikoNetUserSex`](../../api.gen.go#L14914)) | необязательное | — |
-| `shouldReceiveLoyaltyInfo` | `boolean` | необязательное, допускает `null` | — |
-| `shouldReceiveOrderStatusInfo` | `boolean` | необязательное, допускает `null` | — |
-| `shouldReceivePromoActionsInfo` | `boolean` | необязательное, допускает `null` | — |
-| `surname` | `string` | необязательное | — |
-| `userData` | `string` | необязательное | — |
-| `walletBalances` | массив [`IikoNetServiceContractsApiIikoTransportCustomerGuestBalanceInfo`](../../api.gen.go#L14842) | необязательное | — |
-| `whenRegistered` | `string` (`yyyy-MM-dd HH:mm:ss.fff`) | необязательное | — |
+| 200 OK | Запрос обработан. Формат результата указан ниже. | [`IikoNetServiceContractsApiIikoTransportCustomerGetCustomerInfoResponse`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-customer-getcustomerinforesponse) | [`*IikoNetServiceContractsApiIikoTransportCustomerGetCustomerInfoResponse`](../../api.gen.go#L14749) |
+| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [408 Request Timeout](../errors.md#http-408) | Истекло время, отведённое на обработку запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+
+Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
+[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+
+#### Тело успешного ответа HTTP 200
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `anonymized` | Подробности приведены в описании схемы OpenAPI. | `boolean` | необязательное | — |
+| `birthday` | Подробности приведены в описании схемы OpenAPI. | `string` (`yyyy-MM-dd HH:mm:ss.fff`) | необязательное, допускает `null` | — |
+| `cards` | Подробности приведены в описании схемы OpenAPI. | массив [`IikoNetServiceContractsApiIikoTransportCustomerGuestCardInfo`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-customer-guestcardinfo) | необязательное | — |
+| `categories` | Подробности приведены в описании схемы OpenAPI. | массив [`IikoNetServiceContractsApiIikoTransportCustomerGuestCategoryShortInfo`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-customer-guestcategoryshortinfo) | необязательное | — |
+| `comment` | Свободный комментарий к записи или операции. | `string` | необязательное | — |
+| `consentStatus` | Состояние — `consent`. | `allOf` ([`IikoNetServiceContractsApiIikoTransportCustomerPersonalDataConsentStatus`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-customer-personaldataconsentstatus)) | необязательное | — |
+| `cultureName` | Название — `culture`. | `string` | необязательное | — |
+| `email` | Адрес электронной почты. | `string` | необязательное | — |
+| `firstOrderDate` | Дата — `first` / заказ. | `string` (`yyyy-MM-dd HH:mm:ss.fff`) | необязательное, допускает `null` | — |
+| `id` | Идентификатор этой записи в iikoCloud. | `string` (`uuid`) | необязательное | — |
+| `isDeleted` | Указывает, помечена ли запись как удалённая. | `boolean` | необязательное, допускает `null` | — |
+| `lastProcessedOrderDate` | Дата — `last` / `processed` / заказ. | `string` (`yyyy-MM-dd HH:mm:ss.fff`) | необязательное, допускает `null` | — |
+| `lastVisitedOrganizationId` | Идентификатор — `last` / `visited` / организация. | `string` (`uuid`) | необязательное, допускает `null` | — |
+| `middleName` | Отчество или среднее имя. | `string` | необязательное | — |
+| `name` | Отображаемое наименование записи. | `string` | необязательное | — |
+| `personalDataConsentFrom` | Данные — `personal` / данные / `consent` / начальная граница или источник. | `string` (`yyyy-MM-dd HH:mm:ss.fff`) | необязательное, допускает `null` | — |
+| `personalDataConsentTo` | Данные — `personal` / данные / `consent` / конечная граница или получатель. | `string` (`yyyy-MM-dd HH:mm:ss.fff`) | необязательное, допускает `null` | — |
+| `personalDataProcessingFrom` | Данные — `personal` / данные / `processing` / начальная граница или источник. | `string` (`yyyy-MM-dd HH:mm:ss.fff`) | необязательное, допускает `null` | — |
+| `personalDataProcessingTo` | Данные — `personal` / данные / `processing` / конечная граница или получатель. | `string` (`yyyy-MM-dd HH:mm:ss.fff`) | необязательное, допускает `null` | — |
+| `phone` | Телефон, связанный с записью. | `string` | необязательное | — |
+| `referrerId` | Идентификатор — `referrer`. | `string` (`uuid`) | необязательное, допускает `null` | — |
+| `registrationOrganizationId` | Идентификатор — `registration` / организация. | `string` (`uuid`) | необязательное, допускает `null` | — |
+| `sex` | Подробности приведены в описании схемы OpenAPI. | `allOf` ([`IikoNetServiceContractsApiIikoTransportCustomerIikoNetUserSex`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-customer-iikonetusersex)) | необязательное | — |
+| `shouldReceiveLoyaltyInfo` | Определяет, применять ли — `receive` / лояльность / сведения. | `boolean` | необязательное, допускает `null` | — |
+| `shouldReceiveOrderStatusInfo` | Определяет, применять ли — `receive` / заказ / статус / сведения. | `boolean` | необязательное, допускает `null` | — |
+| `shouldReceivePromoActionsInfo` | Определяет, применять ли — `receive` / `promo` / `actions` / сведения. | `boolean` | необязательное, допускает `null` | — |
+| `surname` | Фамилия гостя или сотрудника. | `string` | необязательное | — |
+| `userData` | Данные — пользователь / данные. | `string` | необязательное | — |
+| `walletBalances` | Подробности приведены в описании схемы OpenAPI. | массив [`IikoNetServiceContractsApiIikoTransportCustomerGuestBalanceInfo`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-customer-guestbalanceinfo) | необязательное | — |
+| `whenRegistered` | Подробности приведены в описании схемы OpenAPI. | `string` (`yyyy-MM-dd HH:mm:ss.fff`) | необязательное | — |
+
+Пример структуры JSON. Значения демонстрационные.
+
+```json
+{
+  "id": "00000000-0000-4000-8000-000000000001",
+  "name": "example"
+}
+```
 
 ## AddLoyaltyIikoCustomerProgramV1
 
@@ -319,11 +380,13 @@ AddLoyaltyIikoCustomerProgramV1(ctx context.Context, request *V1LoyaltyIikoCusto
 
 При `nil` SDK отправляет запрос без тела. Обязательные поля в таблице относятся к переданному JSON.
 
-| JSON-поле | Тип | Наличие | Ограничения |
-| --- | --- | --- | --- |
-| `customerId` | `string` (`uuid`) | необязательное | — |
-| `organizationId` | `string` (`uuid`) | обязательное | — |
-| `programId` | `string` (`uuid`) | необязательное | — |
+Модель JSON — [`IikoNetServiceContractsApiIikoTransportCustomerAddCustomerToProgramRequest`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-customer-addcustomertoprogramrequest).
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `customerId` | Идентификатор — гость. | `string` (`uuid`) | необязательное | — |
+| `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | обязательное | — |
+| `programId` | Идентификатор — `program`. | `string` (`uuid`) | необязательное | — |
 
 ### Пример тела
 
@@ -343,26 +406,37 @@ if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
 result, err := conn.AddLoyaltyIikoCustomerProgramV1(ctx, &request, nil)
+if err != nil {
+    return err
+}
+// Здесь можно работать с result.
 ```
 
 ### Ответы
 
-| HTTP | Результат | Модель JSON по OpenAPI |
-| --- | --- | --- |
-| 200 OK | [`*IikoNetServiceContractsApiIikoTransportCustomerAddCustomerToProgramResponse`](../../api.gen.go#L14491) | [`IikoNetServiceContractsApiIikoTransportCustomerAddCustomerToProgramResponse`](../../api.gen.go#L14491) |
-| 400 Bad Request | `APIError` | [`IikoTransportPublicApiContractsErrorsErrorResponse`](../../api.gen.go#L19651) |
-| 401 Unauthorized | `APIError` | [`IikoTransportPublicApiContractsErrorsErrorResponse`](../../api.gen.go#L19651) |
-| 408 Request Timeout | `APIError` | [`IikoTransportPublicApiContractsErrorsErrorResponse`](../../api.gen.go#L19651) |
-| 500 Internal Server Error | `APIError` | [`IikoTransportPublicApiContractsErrorsErrorResponse`](../../api.gen.go#L19651) |
-
-При ошибке HTTP SDK возвращает [`APIError`](../client.md#ошибки-и-повторы).
-
-Поля ответа HTTP 200.
-
-| JSON-поле | Тип | Наличие | Ограничения |
+| HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| `userWalletId` | `string` (`uuid`) | необязательное | — |
-| `walletId` | `string` (`uuid`) | необязательное | — |
+| 200 OK | Запрос обработан. Формат результата указан ниже. | [`IikoNetServiceContractsApiIikoTransportCustomerAddCustomerToProgramResponse`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-customer-addcustomertoprogramresponse) | [`*IikoNetServiceContractsApiIikoTransportCustomerAddCustomerToProgramResponse`](../../api.gen.go#L14491) |
+| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [408 Request Timeout](../errors.md#http-408) | Истекло время, отведённое на обработку запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+
+Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
+[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+
+#### Тело успешного ответа HTTP 200
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `userWalletId` | Идентификатор — пользователь / `wallet`. | `string` (`uuid`) | необязательное | — |
+| `walletId` | Идентификатор — `wallet`. | `string` (`uuid`) | необязательное | — |
+
+Пример структуры JSON. Значения демонстрационные.
+
+```json
+{}
+```
 
 ## CancelLoyaltyIikoCustomerWalletHoldV1
 
@@ -384,10 +458,12 @@ CancelLoyaltyIikoCustomerWalletHoldV1(ctx context.Context, request *V1LoyaltyIik
 
 При `nil` SDK отправляет запрос без тела. Обязательные поля в таблице относятся к переданному JSON.
 
-| JSON-поле | Тип | Наличие | Ограничения |
-| --- | --- | --- | --- |
-| `organizationId` | `string` (`uuid`) | обязательное | — |
-| `transactionId` | `string` (`uuid`) | обязательное | — |
+Модель JSON — [`IikoNetServiceContractsApiIikoTransportCustomerCancelHoldMoneyRequest`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-customer-cancelholdmoneyrequest).
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | обязательное | — |
+| `transactionId` | Идентификатор — транзакция. | `string` (`uuid`) | обязательное | — |
 
 ### Пример тела
 
@@ -408,19 +484,32 @@ if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
 result, err := conn.CancelLoyaltyIikoCustomerWalletHoldV1(ctx, &request, nil)
+if err != nil {
+    return err
+}
+// Здесь можно работать с result.
 ```
 
 ### Ответы
 
-| HTTP | Результат | Модель JSON по OpenAPI |
-| --- | --- | --- |
-| 200 OK | [`*IikoNetServiceContractsApiIikoTransportCustomerCancelHoldMoneyResponse`](../../api.gen.go#L14527) | [`IikoNetServiceContractsApiIikoTransportCustomerCancelHoldMoneyResponse`](../../api.gen.go#L14527) |
-| 400 Bad Request | `APIError` | [`IikoTransportPublicApiContractsErrorsErrorResponse`](../../api.gen.go#L19651) |
-| 401 Unauthorized | `APIError` | [`IikoTransportPublicApiContractsErrorsErrorResponse`](../../api.gen.go#L19651) |
-| 408 Request Timeout | `APIError` | [`IikoTransportPublicApiContractsErrorsErrorResponse`](../../api.gen.go#L19651) |
-| 500 Internal Server Error | `APIError` | [`IikoTransportPublicApiContractsErrorsErrorResponse`](../../api.gen.go#L19651) |
+| HTTP | Когда приходит | Тело ответа iiko | Результат Go |
+| --- | --- | --- | --- |
+| 200 OK | Запрос обработан. Формат результата указан ниже. | [`IikoNetServiceContractsApiIikoTransportCustomerCancelHoldMoneyResponse`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-customer-cancelholdmoneyresponse) | [`*IikoNetServiceContractsApiIikoTransportCustomerCancelHoldMoneyResponse`](../../api.gen.go#L14527) |
+| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [408 Request Timeout](../errors.md#http-408) | Истекло время, отведённое на обработку запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 
-При ошибке HTTP SDK возвращает [`APIError`](../client.md#ошибки-и-повторы).
+Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
+[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+
+#### Тело успешного ответа HTTP 200
+
+Пример структуры JSON. Значения демонстрационные.
+
+```json
+{}
+```
 
 ## GetLoyaltyIikoCustomerWalletChargeoffV1
 
@@ -442,13 +531,15 @@ GetLoyaltyIikoCustomerWalletChargeoffV1(ctx context.Context, request *V1LoyaltyI
 
 При `nil` SDK отправляет запрос без тела. Обязательные поля в таблице относятся к переданному JSON.
 
-| JSON-поле | Тип | Наличие | Ограничения |
-| --- | --- | --- | --- |
-| `comment` | `string` | необязательное | — |
-| `customerId` | `string` (`uuid`) | необязательное | — |
-| `organizationId` | `string` (`uuid`) | обязательное | — |
-| `sum` | `number` (`double`) | необязательное | — |
-| `walletId` | `string` (`uuid`) | необязательное | — |
+Модель JSON — [`IikoNetServiceContractsApiIikoTransportCustomerChangeUserBalanceRequest`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-customer-changeuserbalancerequest).
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `comment` | Свободный комментарий к записи или операции. | `string` | необязательное | — |
+| `customerId` | Идентификатор — гость. | `string` (`uuid`) | необязательное | — |
+| `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | обязательное | — |
+| `sum` | Денежная сумма по позиции или документу. | `number` (`double`) | необязательное | — |
+| `walletId` | Идентификатор — `wallet`. | `string` (`uuid`) | необязательное | — |
 
 ### Пример тела
 
@@ -468,19 +559,32 @@ if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
 result, err := conn.GetLoyaltyIikoCustomerWalletChargeoffV1(ctx, &request, nil)
+if err != nil {
+    return err
+}
+// Здесь можно работать с result.
 ```
 
 ### Ответы
 
-| HTTP | Результат | Модель JSON по OpenAPI |
-| --- | --- | --- |
-| 200 OK | [`*IikoNetServiceContractsApiIikoTransportOrganizationWithdrawUserBalanceResponse`](../../api.gen.go#L15665) | [`IikoNetServiceContractsApiIikoTransportOrganizationWithdrawUserBalanceResponse`](../../api.gen.go#L15665) |
-| 400 Bad Request | `APIError` | [`IikoTransportPublicApiContractsErrorsErrorResponse`](../../api.gen.go#L19651) |
-| 401 Unauthorized | `APIError` | [`IikoTransportPublicApiContractsErrorsErrorResponse`](../../api.gen.go#L19651) |
-| 408 Request Timeout | `APIError` | [`IikoTransportPublicApiContractsErrorsErrorResponse`](../../api.gen.go#L19651) |
-| 500 Internal Server Error | `APIError` | [`IikoTransportPublicApiContractsErrorsErrorResponse`](../../api.gen.go#L19651) |
+| HTTP | Когда приходит | Тело ответа iiko | Результат Go |
+| --- | --- | --- | --- |
+| 200 OK | Запрос обработан. Формат результата указан ниже. | [`IikoNetServiceContractsApiIikoTransportOrganizationWithdrawUserBalanceResponse`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-organization-withdrawuserbalanceresponse) | [`*IikoNetServiceContractsApiIikoTransportOrganizationWithdrawUserBalanceResponse`](../../api.gen.go#L15665) |
+| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [408 Request Timeout](../errors.md#http-408) | Истекло время, отведённое на обработку запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 
-При ошибке HTTP SDK возвращает [`APIError`](../client.md#ошибки-и-повторы).
+Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
+[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+
+#### Тело успешного ответа HTTP 200
+
+Пример структуры JSON. Значения демонстрационные.
+
+```json
+{}
+```
 
 ## GetLoyaltyIikoCustomerWalletHoldV1
 
@@ -502,14 +606,16 @@ GetLoyaltyIikoCustomerWalletHoldV1(ctx context.Context, request *V1LoyaltyIikoCu
 
 При `nil` SDK отправляет запрос без тела. Обязательные поля в таблице относятся к переданному JSON.
 
-| JSON-поле | Тип | Наличие | Ограничения |
-| --- | --- | --- | --- |
-| `comment` | `string` | необязательное | — |
-| `customerId` | `string` (`uuid`) | обязательное | — |
-| `organizationId` | `string` (`uuid`) | обязательное | — |
-| `sum` | `number` (`double`) | обязательное | — |
-| `transactionId` | `string` (`uuid`) | необязательное, допускает `null` | — |
-| `walletId` | `string` (`uuid`) | обязательное | — |
+Модель JSON — [`IikoNetServiceContractsApiIikoTransportCustomerHoldMoneyRequest`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-customer-holdmoneyrequest).
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `comment` | Свободный комментарий к записи или операции. | `string` | необязательное | — |
+| `customerId` | Идентификатор — гость. | `string` (`uuid`) | обязательное | — |
+| `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | обязательное | — |
+| `sum` | Денежная сумма по позиции или документу. | `number` (`double`) | обязательное | — |
+| `transactionId` | Идентификатор — транзакция. | `string` (`uuid`) | необязательное, допускает `null` | — |
+| `walletId` | Идентификатор — `wallet`. | `string` (`uuid`) | обязательное | — |
 
 ### Пример тела
 
@@ -532,25 +638,36 @@ if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
 result, err := conn.GetLoyaltyIikoCustomerWalletHoldV1(ctx, &request, nil)
+if err != nil {
+    return err
+}
+// Здесь можно работать с result.
 ```
 
 ### Ответы
 
-| HTTP | Результат | Модель JSON по OpenAPI |
-| --- | --- | --- |
-| 200 OK | [`*IikoNetServiceContractsApiIikoTransportCustomerHoldMoneyResponse`](../../api.gen.go#L14908) | [`IikoNetServiceContractsApiIikoTransportCustomerHoldMoneyResponse`](../../api.gen.go#L14908) |
-| 400 Bad Request | `APIError` | [`IikoTransportPublicApiContractsErrorsErrorResponse`](../../api.gen.go#L19651) |
-| 401 Unauthorized | `APIError` | [`IikoTransportPublicApiContractsErrorsErrorResponse`](../../api.gen.go#L19651) |
-| 408 Request Timeout | `APIError` | [`IikoTransportPublicApiContractsErrorsErrorResponse`](../../api.gen.go#L19651) |
-| 500 Internal Server Error | `APIError` | [`IikoTransportPublicApiContractsErrorsErrorResponse`](../../api.gen.go#L19651) |
-
-При ошибке HTTP SDK возвращает [`APIError`](../client.md#ошибки-и-повторы).
-
-Поля ответа HTTP 200.
-
-| JSON-поле | Тип | Наличие | Ограничения |
+| HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| `transactionId` | `string` (`uuid`) | необязательное | — |
+| 200 OK | Запрос обработан. Формат результата указан ниже. | [`IikoNetServiceContractsApiIikoTransportCustomerHoldMoneyResponse`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-customer-holdmoneyresponse) | [`*IikoNetServiceContractsApiIikoTransportCustomerHoldMoneyResponse`](../../api.gen.go#L14908) |
+| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [408 Request Timeout](../errors.md#http-408) | Истекло время, отведённое на обработку запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+
+Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
+[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+
+#### Тело успешного ответа HTTP 200
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `transactionId` | Идентификатор — транзакция. | `string` (`uuid`) | необязательное | — |
+
+Пример структуры JSON. Значения демонстрационные.
+
+```json
+{}
+```
 
 ## GetLoyaltyIikoCustomerWalletTopupV1
 
@@ -572,13 +689,15 @@ GetLoyaltyIikoCustomerWalletTopupV1(ctx context.Context, request *V1LoyaltyIikoC
 
 При `nil` SDK отправляет запрос без тела. Обязательные поля в таблице относятся к переданному JSON.
 
-| JSON-поле | Тип | Наличие | Ограничения |
-| --- | --- | --- | --- |
-| `comment` | `string` | необязательное | — |
-| `customerId` | `string` (`uuid`) | необязательное | — |
-| `organizationId` | `string` (`uuid`) | обязательное | — |
-| `sum` | `number` (`double`) | необязательное | — |
-| `walletId` | `string` (`uuid`) | необязательное | — |
+Модель JSON — [`IikoNetServiceContractsApiIikoTransportCustomerChangeUserBalanceRequest`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-customer-changeuserbalancerequest).
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `comment` | Свободный комментарий к записи или операции. | `string` | необязательное | — |
+| `customerId` | Идентификатор — гость. | `string` (`uuid`) | необязательное | — |
+| `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | обязательное | — |
+| `sum` | Денежная сумма по позиции или документу. | `number` (`double`) | необязательное | — |
+| `walletId` | Идентификатор — `wallet`. | `string` (`uuid`) | необязательное | — |
 
 ### Пример тела
 
@@ -598,19 +717,32 @@ if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
 result, err := conn.GetLoyaltyIikoCustomerWalletTopupV1(ctx, &request, nil)
+if err != nil {
+    return err
+}
+// Здесь можно работать с result.
 ```
 
 ### Ответы
 
-| HTTP | Результат | Модель JSON по OpenAPI |
-| --- | --- | --- |
-| 200 OK | [`*IikoNetServiceContractsApiIikoTransportOrganizationRefillUserBalanceResponse`](../../api.gen.go#L15662) | [`IikoNetServiceContractsApiIikoTransportOrganizationRefillUserBalanceResponse`](../../api.gen.go#L15662) |
-| 400 Bad Request | `APIError` | [`IikoTransportPublicApiContractsErrorsErrorResponse`](../../api.gen.go#L19651) |
-| 401 Unauthorized | `APIError` | [`IikoTransportPublicApiContractsErrorsErrorResponse`](../../api.gen.go#L19651) |
-| 408 Request Timeout | `APIError` | [`IikoTransportPublicApiContractsErrorsErrorResponse`](../../api.gen.go#L19651) |
-| 500 Internal Server Error | `APIError` | [`IikoTransportPublicApiContractsErrorsErrorResponse`](../../api.gen.go#L19651) |
+| HTTP | Когда приходит | Тело ответа iiko | Результат Go |
+| --- | --- | --- | --- |
+| 200 OK | Запрос обработан. Формат результата указан ниже. | [`IikoNetServiceContractsApiIikoTransportOrganizationRefillUserBalanceResponse`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-organization-refilluserbalanceresponse) | [`*IikoNetServiceContractsApiIikoTransportOrganizationRefillUserBalanceResponse`](../../api.gen.go#L15662) |
+| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [408 Request Timeout](../errors.md#http-408) | Истекло время, отведённое на обработку запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 
-При ошибке HTTP SDK возвращает [`APIError`](../client.md#ошибки-и-повторы).
+Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
+[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+
+#### Тело успешного ответа HTTP 200
+
+Пример структуры JSON. Значения демонстрационные.
+
+```json
+{}
+```
 
 ## DeleteLoyaltyIikoCustomersV1
 
@@ -632,10 +764,12 @@ DeleteLoyaltyIikoCustomersV1(ctx context.Context, request *V1LoyaltyIikoDeleteCu
 
 При `nil` SDK отправляет запрос без тела. Обязательные поля в таблице относятся к переданному JSON.
 
-| JSON-поле | Тип | Наличие | Ограничения |
-| --- | --- | --- | --- |
-| `customerIds` | массив `string` (`uuid`) | обязательное | — |
-| `organizationId` | `string` (`uuid`) | обязательное | — |
+Модель JSON — [`IikoNetServiceContractsApiIikoTransportCustomerDeleteCustomersRequest`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-customer-deletecustomersrequest).
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `customerIds` | Список идентификаторов — гость. | массив `string` (`uuid`) | обязательное | — |
+| `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | обязательное | — |
 
 ### Пример тела
 
@@ -658,27 +792,38 @@ if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
 result, err := conn.DeleteLoyaltyIikoCustomersV1(ctx, &request, nil)
+if err != nil {
+    return err
+}
+// Здесь можно работать с result.
 ```
 
 ### Ответы
 
-| HTTP | Результат | Модель JSON по OpenAPI |
-| --- | --- | --- |
-| 200 OK | [`*IikoNetServiceContractsApiIikoTransportCustomerDeleteCustomersResponse`](../../api.gen.go#L14641) | [`IikoNetServiceContractsApiIikoTransportCustomerDeleteCustomersResponse`](../../api.gen.go#L14641) |
-| 400 Bad Request | `APIError` | [`IikoTransportPublicApiContractsErrorsErrorResponse`](../../api.gen.go#L19651) |
-| 401 Unauthorized | `APIError` | [`IikoTransportPublicApiContractsErrorsErrorResponse`](../../api.gen.go#L19651) |
-| 408 Request Timeout | `APIError` | [`IikoTransportPublicApiContractsErrorsErrorResponse`](../../api.gen.go#L19651) |
-| 500 Internal Server Error | `APIError` | [`IikoTransportPublicApiContractsErrorsErrorResponse`](../../api.gen.go#L19651) |
-
-При ошибке HTTP SDK возвращает [`APIError`](../client.md#ошибки-и-повторы).
-
-Поля ответа HTTP 200.
-
-| JSON-поле | Тип | Наличие | Ограничения |
+| HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| `deleted` | `integer` (`int32`) | необязательное | — |
-| `notFound` | `integer` (`int32`) | необязательное | — |
-| `total` | `integer` (`int32`) | необязательное | — |
+| 200 OK | Запрос обработан. Формат результата указан ниже. | [`IikoNetServiceContractsApiIikoTransportCustomerDeleteCustomersResponse`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-customer-deletecustomersresponse) | [`*IikoNetServiceContractsApiIikoTransportCustomerDeleteCustomersResponse`](../../api.gen.go#L14641) |
+| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [408 Request Timeout](../errors.md#http-408) | Истекло время, отведённое на обработку запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+
+Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
+[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+
+#### Тело успешного ответа HTTP 200
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `deleted` | Указывает, помечена ли запись как удалённая. | `integer` (`int32`) | необязательное | — |
+| `notFound` | Подробности приведены в описании схемы OpenAPI. | `integer` (`int32`) | необязательное | — |
+| `total` | Данные — итоговое значение. | `integer` (`int32`) | необязательное | — |
+
+Пример структуры JSON. Значения демонстрационные.
+
+```json
+{}
+```
 
 ## GetLoyaltyIikoCountersV1
 
@@ -700,12 +845,14 @@ GetLoyaltyIikoCountersV1(ctx context.Context, request *V1LoyaltyIikoGetCountersJ
 
 При `nil` SDK отправляет запрос без тела. Обязательные поля в таблице относятся к переданному JSON.
 
-| JSON-поле | Тип | Наличие | Ограничения |
-| --- | --- | --- | --- |
-| `guestIds` | массив `string` (`uuid`) | необязательное | — |
-| `metrics` | массив [`IikoNetCommonEnumsCounterMetric`](../../api.gen.go#L14461) | необязательное | — |
-| `organizationId` | `string` (`uuid`) | обязательное | — |
-| `periods` | массив [`IikoNetCommonEnumsCounterPeriod`](../../api.gen.go#L14464) | необязательное | — |
+Модель JSON — [`IikoNetServiceContractsApiIikoTransportLoyaltyResultGetCountersRequest`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-loyaltyresult-getcountersrequest).
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `guestIds` | Список идентификаторов — гость. | массив `string` (`uuid`) | необязательное | — |
+| `metrics` | Подробности приведены в описании схемы OpenAPI. | массив [`IikoNetCommonEnumsCounterMetric`](models-iikonet.md#iikonet-common-enums-countermetric) | необязательное | — |
+| `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | обязательное | — |
+| `periods` | Подробности приведены в описании схемы OpenAPI. | массив [`IikoNetCommonEnumsCounterPeriod`](models-iikonet.md#iikonet-common-enums-counterperiod) | необязательное | — |
 
 ### Пример тела
 
@@ -725,25 +872,36 @@ if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
 result, err := conn.GetLoyaltyIikoCountersV1(ctx, &request, nil)
+if err != nil {
+    return err
+}
+// Здесь можно работать с result.
 ```
 
 ### Ответы
 
-| HTTP | Результат | Модель JSON по OpenAPI |
-| --- | --- | --- |
-| 200 OK | [`*IikoNetServiceContractsApiIikoTransportLoyaltyResultGetCountersResponse`](../../api.gen.go#L15271) | [`IikoNetServiceContractsApiIikoTransportLoyaltyResultGetCountersResponse`](../../api.gen.go#L15271) |
-| 400 Bad Request | `APIError` | [`IikoTransportPublicApiContractsErrorsErrorResponse`](../../api.gen.go#L19651) |
-| 401 Unauthorized | `APIError` | [`IikoTransportPublicApiContractsErrorsErrorResponse`](../../api.gen.go#L19651) |
-| 408 Request Timeout | `APIError` | [`IikoTransportPublicApiContractsErrorsErrorResponse`](../../api.gen.go#L19651) |
-| 500 Internal Server Error | `APIError` | [`IikoTransportPublicApiContractsErrorsErrorResponse`](../../api.gen.go#L19651) |
-
-При ошибке HTTP SDK возвращает [`APIError`](../client.md#ошибки-и-повторы).
-
-Поля ответа HTTP 200.
-
-| JSON-поле | Тип | Наличие | Ограничения |
+| HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| `counters` | массив [`IikoNetServiceContractsApiIikoTransportLoyaltyResultGuestCounter`](../../api.gen.go#L15283) | необязательное | — |
+| 200 OK | Запрос обработан. Формат результата указан ниже. | [`IikoNetServiceContractsApiIikoTransportLoyaltyResultGetCountersResponse`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-loyaltyresult-getcountersresponse) | [`*IikoNetServiceContractsApiIikoTransportLoyaltyResultGetCountersResponse`](../../api.gen.go#L15271) |
+| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [408 Request Timeout](../errors.md#http-408) | Истекло время, отведённое на обработку запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+
+Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
+[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+
+#### Тело успешного ответа HTTP 200
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `counters` | Подробности приведены в описании схемы OpenAPI. | массив [`IikoNetServiceContractsApiIikoTransportLoyaltyResultGuestCounter`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-loyaltyresult-guestcounter) | необязательное | — |
+
+Пример структуры JSON. Значения демонстрационные.
+
+```json
+{}
+```
 
 ## RestoreLoyaltyIikoCustomersV1
 
@@ -765,10 +923,12 @@ RestoreLoyaltyIikoCustomersV1(ctx context.Context, request *V1LoyaltyIikoRestore
 
 При `nil` SDK отправляет запрос без тела. Обязательные поля в таблице относятся к переданному JSON.
 
-| JSON-поле | Тип | Наличие | Ограничения |
-| --- | --- | --- | --- |
-| `customerIds` | массив `string` (`uuid`) | обязательное | — |
-| `organizationId` | `string` (`uuid`) | обязательное | — |
+Модель JSON — [`IikoNetServiceContractsApiIikoTransportCustomerRestoreCustomersRequest`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-customer-restorecustomersrequest).
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `customerIds` | Список идентификаторов — гость. | массив `string` (`uuid`) | обязательное | — |
+| `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | обязательное | — |
 
 ### Пример тела
 
@@ -791,24 +951,35 @@ if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
 result, err := conn.RestoreLoyaltyIikoCustomersV1(ctx, &request, nil)
+if err != nil {
+    return err
+}
+// Здесь можно работать с result.
 ```
 
 ### Ответы
 
-| HTTP | Результат | Модель JSON по OpenAPI |
-| --- | --- | --- |
-| 200 OK | [`*IikoNetServiceContractsApiIikoTransportCustomerRestoreCustomersResponse`](../../api.gen.go#L14929) | [`IikoNetServiceContractsApiIikoTransportCustomerRestoreCustomersResponse`](../../api.gen.go#L14929) |
-| 400 Bad Request | `APIError` | [`IikoTransportPublicApiContractsErrorsErrorResponse`](../../api.gen.go#L19651) |
-| 401 Unauthorized | `APIError` | [`IikoTransportPublicApiContractsErrorsErrorResponse`](../../api.gen.go#L19651) |
-| 408 Request Timeout | `APIError` | [`IikoTransportPublicApiContractsErrorsErrorResponse`](../../api.gen.go#L19651) |
-| 500 Internal Server Error | `APIError` | [`IikoTransportPublicApiContractsErrorsErrorResponse`](../../api.gen.go#L19651) |
-
-При ошибке HTTP SDK возвращает [`APIError`](../client.md#ошибки-и-повторы).
-
-Поля ответа HTTP 200.
-
-| JSON-поле | Тип | Наличие | Ограничения |
+| HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| `notFound` | `integer` (`int32`) | необязательное | — |
-| `restored` | `integer` (`int32`) | необязательное | — |
-| `total` | `integer` (`int32`) | необязательное | — |
+| 200 OK | Запрос обработан. Формат результата указан ниже. | [`IikoNetServiceContractsApiIikoTransportCustomerRestoreCustomersResponse`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-customer-restorecustomersresponse) | [`*IikoNetServiceContractsApiIikoTransportCustomerRestoreCustomersResponse`](../../api.gen.go#L14929) |
+| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [408 Request Timeout](../errors.md#http-408) | Истекло время, отведённое на обработку запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+
+Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
+[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+
+#### Тело успешного ответа HTTP 200
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `notFound` | Подробности приведены в описании схемы OpenAPI. | `integer` (`int32`) | необязательное | — |
+| `restored` | Подробности приведены в описании схемы OpenAPI. | `integer` (`int32`) | необязательное | — |
+| `total` | Данные — итоговое значение. | `integer` (`int32`) | необязательное | — |
+
+Пример структуры JSON. Значения демонстрационные.
+
+```json
+{}
+```

@@ -24,22 +24,24 @@ CreateEmployeesEmployeeV1(ctx context.Context, request EmployeesV1EmployeeCreate
 
 OpenAPI требует JSON-тело.
 
-| JSON-поле | Тип | Наличие | Ограничения |
-| --- | --- | --- | --- |
-| `cardNumber` | `string` | необязательное | — |
-| `code` | `string` | обязательное | — |
-| `email` | `string` | необязательное | — |
-| `firstName` | `string` | необязательное | — |
-| `hireDate` | `string` | необязательное | — |
-| `lastName` | `string` | необязательное | — |
-| `mainOrganizationId` | `string` | обязательное | — |
-| `mainRoleId` | `string` | необязательное | — |
-| `middleName` | `string` | необязательное | — |
-| `name` | `string` | обязательное | — |
-| `note` | `string` | необязательное | — |
-| `organizationIds` | массив `string` | необязательное | — |
-| `phone` | `string` | необязательное | — |
-| `responsibleForOrganizationIds` | массив `string` | необязательное | — |
+Модель JSON — [`InternalEmployeesEmployeeCreateRequest`](models-internal-employees.md#internal-employees-employeecreaterequest).
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `cardNumber` | Номер — `card`. | `string` | необязательное | — |
+| `code` | Код записи в соответствующем справочнике. Для ошибок назначение указано в модели ошибки. | `string` | обязательное | — |
+| `email` | Адрес электронной почты. | `string` | необязательное | — |
+| `firstName` | Название — `first`. | `string` | необязательное | — |
+| `hireDate` | Дата — `hire`. | `string` | необязательное | — |
+| `lastName` | Название — `last`. | `string` | необязательное | — |
+| `mainOrganizationId` | Идентификатор — `main` / организация. | `string` | обязательное | — |
+| `mainRoleId` | Идентификатор — `main` / роль. | `string` | необязательное | — |
+| `middleName` | Отчество или среднее имя. | `string` | необязательное | — |
+| `name` | Отображаемое наименование записи. | `string` | обязательное | — |
+| `note` | Данные — заметка. | `string` | необязательное | — |
+| `organizationIds` | Организации, по которым запрашиваются данные. См. [GetOrganizations](organizations.md#getorganizations). | массив `string` | необязательное | — |
+| `phone` | Телефон, связанный с записью. | `string` | необязательное | — |
+| `responsibleForOrganizationIds` | Список идентификаторов — `responsible` / `for` / организация. | массив `string` | необязательное | — |
 
 ### Пример тела
 
@@ -64,48 +66,62 @@ if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
 result, err := conn.CreateEmployeesEmployeeV1(ctx, request, nil)
+if err != nil {
+    return err
+}
+// Здесь можно работать с result.
 ```
 
 ### Ответы
 
-| HTTP | Результат | Модель JSON по OpenAPI |
-| --- | --- | --- |
-| 201 Created | [`*InternalEmployeesEmployeeResponse`](../../api.gen.go#L23865) | [`InternalEmployeesEmployeeResponse`](../../api.gen.go#L23865) |
-| 400 Bad Request | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 401 Unauthorized | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 403 Forbidden | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 404 Not Found | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 409 Conflict | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 422 Unprocessable Content | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 429 Too Many Requests | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 500 Internal Server Error | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 502 Bad Gateway | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-
-При ошибке HTTP SDK возвращает [`APIError`](../client.md#ошибки-и-повторы).
-
-Поля ответа HTTP 201.
-
-| JSON-поле | Тип | Наличие | Ограничения |
+| HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| `cardNumber` | `string` | необязательное | — |
-| `code` | `string` | необязательное | — |
-| `email` | `string` | необязательное | — |
-| `fireDate` | `string` | необязательное | — |
-| `firstName` | `string` | необязательное | — |
-| `hireDate` | `string` | необязательное | — |
-| `id` | `string` | необязательное | — |
-| `isFired` | `boolean` | необязательное | — |
-| `isSystem` | `boolean` | необязательное | — |
-| `lastName` | `string` | необязательное | — |
-| `mainOrganizationId` | `string` | необязательное | — |
-| `mainRoleId` | `string` | необязательное | — |
-| `middleName` | `string` | необязательное | — |
-| `name` | `string` | необязательное | — |
-| `note` | `string` | необязательное | — |
-| `organizationIds` | массив `string` | необязательное | — |
-| `phone` | `string` | необязательное | — |
-| `responsibleForOrganizationIds` | массив `string` | необязательное | — |
-| `roleIds` | массив `string` | необязательное | — |
+| 201 Created | iiko сообщает о создании объекта. | [`InternalEmployeesEmployeeResponse`](models-internal-employees.md#internal-employees-employeeresponse) | [`*InternalEmployeesEmployeeResponse`](../../api.gen.go#L23865) |
+| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [403 Forbidden](../errors.md#http-403) | Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [404 Not Found](../errors.md#http-404) | Ресурс не найден. Что именно отсутствует, уточняет ответ iiko. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [409 Conflict](../errors.md#http-409) | Запрос конфликтует с существующими данными или состоянием записи. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [422 Unprocessable Content](../errors.md#http-422) | iiko не может обработать переданные данные. Например, выборка может оказаться слишком большой. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [502 Bad Gateway](../errors.md#http-502) | Ошибка шлюза или внутреннего сервиса iiko. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+
+Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
+[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+
+#### Тело успешного ответа HTTP 201
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `cardNumber` | Номер — `card`. | `string` | необязательное | — |
+| `code` | Код записи в соответствующем справочнике. Для ошибок назначение указано в модели ошибки. | `string` | необязательное | — |
+| `email` | Адрес электронной почты. | `string` | необязательное | — |
+| `fireDate` | Дата — `fire`. | `string` | необязательное | — |
+| `firstName` | Название — `first`. | `string` | необязательное | — |
+| `hireDate` | Дата — `hire`. | `string` | необязательное | — |
+| `id` | Идентификатор этой записи в iikoCloud. | `string` | необязательное | — |
+| `isFired` | Подробности приведены в описании схемы OpenAPI. | `boolean` | необязательное | — |
+| `isSystem` | Подробности приведены в описании схемы OpenAPI. | `boolean` | необязательное | — |
+| `lastName` | Название — `last`. | `string` | необязательное | — |
+| `mainOrganizationId` | Идентификатор — `main` / организация. | `string` | необязательное | — |
+| `mainRoleId` | Идентификатор — `main` / роль. | `string` | необязательное | — |
+| `middleName` | Отчество или среднее имя. | `string` | необязательное | — |
+| `name` | Отображаемое наименование записи. | `string` | необязательное | — |
+| `note` | Данные — заметка. | `string` | необязательное | — |
+| `organizationIds` | Организации, по которым запрашиваются данные. См. [GetOrganizations](organizations.md#getorganizations). | массив `string` | необязательное | — |
+| `phone` | Телефон, связанный с записью. | `string` | необязательное | — |
+| `responsibleForOrganizationIds` | Список идентификаторов — `responsible` / `for` / организация. | массив `string` | необязательное | — |
+| `roleIds` | Список идентификаторов — роль. | массив `string` | необязательное | — |
+
+Пример структуры JSON. Значения демонстрационные.
+
+```json
+{
+  "id": "example",
+  "name": "example"
+}
+```
 
 ## FireEmployeesEmployeeV1
 
@@ -127,9 +143,11 @@ FireEmployeesEmployeeV1(ctx context.Context, request EmployeesV1EmployeeFireJSON
 
 OpenAPI требует JSON-тело.
 
-| JSON-поле | Тип | Наличие | Ограничения |
-| --- | --- | --- | --- |
-| `ids` | массив `string` | обязательное | — |
+Модель JSON — [`InternalEmployeesEmployeeFireRequest`](models-internal-employees.md#internal-employees-employeefirerequest).
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `ids` | Подробности приведены в описании схемы OpenAPI. | массив `string` | обязательное | — |
 
 ### Пример тела
 
@@ -151,28 +169,39 @@ if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
 result, err := conn.FireEmployeesEmployeeV1(ctx, request, nil)
+if err != nil {
+    return err
+}
+// Здесь можно работать с result.
 ```
 
 ### Ответы
 
-| HTTP | Результат | Модель JSON по OpenAPI |
-| --- | --- | --- |
-| 200 OK | [`*InternalEmployeesEmployeeFireResponse`](../../api.gen.go#L23838) | [`InternalEmployeesEmployeeFireResponse`](../../api.gen.go#L23838) |
-| 400 Bad Request | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 401 Unauthorized | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 403 Forbidden | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 404 Not Found | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 429 Too Many Requests | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 500 Internal Server Error | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 502 Bad Gateway | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-
-При ошибке HTTP SDK возвращает [`APIError`](../client.md#ошибки-и-повторы).
-
-Поля ответа HTTP 200.
-
-| JSON-поле | Тип | Наличие | Ограничения |
+| HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| `firedIds` | массив `string` | необязательное | — |
+| 200 OK | Запрос обработан. Формат результата указан ниже. | [`InternalEmployeesEmployeeFireResponse`](models-internal-employees.md#internal-employees-employeefireresponse) | [`*InternalEmployeesEmployeeFireResponse`](../../api.gen.go#L23838) |
+| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [403 Forbidden](../errors.md#http-403) | Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [404 Not Found](../errors.md#http-404) | Ресурс не найден. Что именно отсутствует, уточняет ответ iiko. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [502 Bad Gateway](../errors.md#http-502) | Ошибка шлюза или внутреннего сервиса iiko. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+
+Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
+[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+
+#### Тело успешного ответа HTTP 200
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `firedIds` | Список идентификаторов — `fired`. | массив `string` | необязательное | — |
+
+Пример структуры JSON. Значения демонстрационные.
+
+```json
+{}
+```
 
 ## GetEmployeesEmployeeV1
 
@@ -194,9 +223,11 @@ GetEmployeesEmployeeV1(ctx context.Context, request EmployeesV1EmployeeGetJSONRe
 
 OpenAPI требует JSON-тело.
 
-| JSON-поле | Тип | Наличие | Ограничения |
-| --- | --- | --- | --- |
-| `id` | `string` | обязательное | — |
+Модель JSON — [`InternalEmployeesEmployeeGetRequest`](models-internal-employees.md#internal-employees-employeegetrequest).
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `id` | Идентификатор этой записи в iikoCloud. | `string` | обязательное | — |
 
 ### Пример тела
 
@@ -216,46 +247,60 @@ if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
 result, err := conn.GetEmployeesEmployeeV1(ctx, request, nil)
+if err != nil {
+    return err
+}
+// Здесь можно работать с result.
 ```
 
 ### Ответы
 
-| HTTP | Результат | Модель JSON по OpenAPI |
-| --- | --- | --- |
-| 200 OK | [`*InternalEmployeesEmployeeResponse`](../../api.gen.go#L23865) | [`InternalEmployeesEmployeeResponse`](../../api.gen.go#L23865) |
-| 400 Bad Request | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 401 Unauthorized | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 403 Forbidden | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 404 Not Found | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 429 Too Many Requests | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 500 Internal Server Error | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 502 Bad Gateway | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-
-При ошибке HTTP SDK возвращает [`APIError`](../client.md#ошибки-и-повторы).
-
-Поля ответа HTTP 200.
-
-| JSON-поле | Тип | Наличие | Ограничения |
+| HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| `cardNumber` | `string` | необязательное | — |
-| `code` | `string` | необязательное | — |
-| `email` | `string` | необязательное | — |
-| `fireDate` | `string` | необязательное | — |
-| `firstName` | `string` | необязательное | — |
-| `hireDate` | `string` | необязательное | — |
-| `id` | `string` | необязательное | — |
-| `isFired` | `boolean` | необязательное | — |
-| `isSystem` | `boolean` | необязательное | — |
-| `lastName` | `string` | необязательное | — |
-| `mainOrganizationId` | `string` | необязательное | — |
-| `mainRoleId` | `string` | необязательное | — |
-| `middleName` | `string` | необязательное | — |
-| `name` | `string` | необязательное | — |
-| `note` | `string` | необязательное | — |
-| `organizationIds` | массив `string` | необязательное | — |
-| `phone` | `string` | необязательное | — |
-| `responsibleForOrganizationIds` | массив `string` | необязательное | — |
-| `roleIds` | массив `string` | необязательное | — |
+| 200 OK | Запрос обработан. Формат результата указан ниже. | [`InternalEmployeesEmployeeResponse`](models-internal-employees.md#internal-employees-employeeresponse) | [`*InternalEmployeesEmployeeResponse`](../../api.gen.go#L23865) |
+| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [403 Forbidden](../errors.md#http-403) | Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [404 Not Found](../errors.md#http-404) | Ресурс не найден. Что именно отсутствует, уточняет ответ iiko. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [502 Bad Gateway](../errors.md#http-502) | Ошибка шлюза или внутреннего сервиса iiko. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+
+Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
+[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+
+#### Тело успешного ответа HTTP 200
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `cardNumber` | Номер — `card`. | `string` | необязательное | — |
+| `code` | Код записи в соответствующем справочнике. Для ошибок назначение указано в модели ошибки. | `string` | необязательное | — |
+| `email` | Адрес электронной почты. | `string` | необязательное | — |
+| `fireDate` | Дата — `fire`. | `string` | необязательное | — |
+| `firstName` | Название — `first`. | `string` | необязательное | — |
+| `hireDate` | Дата — `hire`. | `string` | необязательное | — |
+| `id` | Идентификатор этой записи в iikoCloud. | `string` | необязательное | — |
+| `isFired` | Подробности приведены в описании схемы OpenAPI. | `boolean` | необязательное | — |
+| `isSystem` | Подробности приведены в описании схемы OpenAPI. | `boolean` | необязательное | — |
+| `lastName` | Название — `last`. | `string` | необязательное | — |
+| `mainOrganizationId` | Идентификатор — `main` / организация. | `string` | необязательное | — |
+| `mainRoleId` | Идентификатор — `main` / роль. | `string` | необязательное | — |
+| `middleName` | Отчество или среднее имя. | `string` | необязательное | — |
+| `name` | Отображаемое наименование записи. | `string` | необязательное | — |
+| `note` | Данные — заметка. | `string` | необязательное | — |
+| `organizationIds` | Организации, по которым запрашиваются данные. См. [GetOrganizations](organizations.md#getorganizations). | массив `string` | необязательное | — |
+| `phone` | Телефон, связанный с записью. | `string` | необязательное | — |
+| `responsibleForOrganizationIds` | Список идентификаторов — `responsible` / `for` / организация. | массив `string` | необязательное | — |
+| `roleIds` | Список идентификаторов — роль. | массив `string` | необязательное | — |
+
+Пример структуры JSON. Значения демонстрационные.
+
+```json
+{
+  "id": "example",
+  "name": "example"
+}
+```
 
 ## ListEmployeesEmployeesV1
 
@@ -277,12 +322,14 @@ ListEmployeesEmployeesV1(ctx context.Context, request EmployeesV1EmployeeListJSO
 
 OpenAPI требует JSON-тело.
 
-| JSON-поле | Тип | Наличие | Ограничения |
-| --- | --- | --- | --- |
-| `fields` | массив `string` | необязательное | — |
-| `filters` | массив [`InternalEmployeesFilter`](../../api.gen.go#L23985) | обязательное | — |
-| `limit` | `integer` | необязательное | — |
-| `offset` | `integer` | необязательное | — |
+Модель JSON — [`InternalEmployeesEmployeeListRequest`](models-internal-employees.md#internal-employees-employeelistrequest).
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `fields` | Подробности приведены в описании схемы OpenAPI. | массив `string` | необязательное | — |
+| `filters` | Условия, по которым отбираются записи. | массив [`InternalEmployeesFilter`](models-internal-employees.md#internal-employees-filter) | обязательное | — |
+| `limit` | Верхняя граница числа элементов в одной странице выдачи. | `integer` | необязательное | — |
+| `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
 
 ### Пример тела
 
@@ -305,30 +352,50 @@ if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
 result, err := conn.ListEmployeesEmployeesV1(ctx, request, nil)
+if err != nil {
+    return err
+}
+// Здесь можно работать с result.
 ```
 
 ### Ответы
 
-| HTTP | Результат | Модель JSON по OpenAPI |
-| --- | --- | --- |
-| 200 OK | [`*InternalEmployeesSwaggerEmployeeListResponse`](../../api.gen.go#L23994) | [`InternalEmployeesSwaggerEmployeeListResponse`](../../api.gen.go#L23994) |
-| 400 Bad Request | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 401 Unauthorized | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 403 Forbidden | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 429 Too Many Requests | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 500 Internal Server Error | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 502 Bad Gateway | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-
-При ошибке HTTP SDK возвращает [`APIError`](../client.md#ошибки-и-повторы).
-
-Поля ответа HTTP 200.
-
-| JSON-поле | Тип | Наличие | Ограничения |
+| HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| `items` | массив [`InternalEmployeesEmployeeResponse`](../../api.gen.go#L23865) | необязательное | — |
-| `limit` | `integer` | необязательное | — |
-| `offset` | `integer` | необязательное | — |
-| `totalCount` | `integer` | необязательное | — |
+| 200 OK | Запрос обработан. Формат результата указан ниже. | [`InternalEmployeesSwaggerEmployeeListResponse`](models-internal-employees.md#internal-employees-swaggeremployeelistresponse) | [`*InternalEmployeesSwaggerEmployeeListResponse`](../../api.gen.go#L23994) |
+| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [403 Forbidden](../errors.md#http-403) | Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [502 Bad Gateway](../errors.md#http-502) | Ошибка шлюза или внутреннего сервиса iiko. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+
+Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
+[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+
+#### Тело успешного ответа HTTP 200
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`InternalEmployeesEmployeeResponse`](models-internal-employees.md#internal-employees-employeeresponse) | необязательное | — |
+| `limit` | Верхняя граница числа элементов в одной странице выдачи. | `integer` | необязательное | — |
+| `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
+| `totalCount` | Общее число записей, удовлетворяющих запросу, до разбиения на страницы. | `integer` | необязательное | — |
+
+Пример структуры JSON. Значения демонстрационные.
+
+```json
+{
+  "items": [
+    {
+      "id": "example",
+      "name": "example"
+    }
+  ],
+  "limit": 1,
+  "totalCount": 1
+}
+```
 
 ## RestoreEmployeesEmployeeV1
 
@@ -350,9 +417,11 @@ RestoreEmployeesEmployeeV1(ctx context.Context, request EmployeesV1EmployeeResto
 
 OpenAPI требует JSON-тело.
 
-| JSON-поле | Тип | Наличие | Ограничения |
-| --- | --- | --- | --- |
-| `id` | `string` | обязательное | — |
+Модель JSON — [`InternalEmployeesEmployeeRestoreRequest`](models-internal-employees.md#internal-employees-employeerestorerequest).
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `id` | Идентификатор этой записи в iikoCloud. | `string` | обязательное | — |
 
 ### Пример тела
 
@@ -372,28 +441,39 @@ if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
 result, err := conn.RestoreEmployeesEmployeeV1(ctx, request, nil)
+if err != nil {
+    return err
+}
+// Здесь можно работать с result.
 ```
 
 ### Ответы
 
-| HTTP | Результат | Модель JSON по OpenAPI |
-| --- | --- | --- |
-| 200 OK | [`*InternalEmployeesEmployeeRestoreResponse`](../../api.gen.go#L23931) | [`InternalEmployeesEmployeeRestoreResponse`](../../api.gen.go#L23931) |
-| 400 Bad Request | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 401 Unauthorized | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 403 Forbidden | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 404 Not Found | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 429 Too Many Requests | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 500 Internal Server Error | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 502 Bad Gateway | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-
-При ошибке HTTP SDK возвращает [`APIError`](../client.md#ошибки-и-повторы).
-
-Поля ответа HTTP 200.
-
-| JSON-поле | Тип | Наличие | Ограничения |
+| HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| `restoredIds` | массив `string` | необязательное | — |
+| 200 OK | Запрос обработан. Формат результата указан ниже. | [`InternalEmployeesEmployeeRestoreResponse`](models-internal-employees.md#internal-employees-employeerestoreresponse) | [`*InternalEmployeesEmployeeRestoreResponse`](../../api.gen.go#L23931) |
+| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [403 Forbidden](../errors.md#http-403) | Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [404 Not Found](../errors.md#http-404) | Ресурс не найден. Что именно отсутствует, уточняет ответ iiko. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [502 Bad Gateway](../errors.md#http-502) | Ошибка шлюза или внутреннего сервиса iiko. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+
+Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
+[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+
+#### Тело успешного ответа HTTP 200
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `restoredIds` | Список идентификаторов — `restored`. | массив `string` | необязательное | — |
+
+Пример структуры JSON. Значения демонстрационные.
+
+```json
+{}
+```
 
 ## UpdateEmployeesEmployeeV1
 
@@ -415,23 +495,25 @@ UpdateEmployeesEmployeeV1(ctx context.Context, request EmployeesV1EmployeeUpdate
 
 OpenAPI требует JSON-тело.
 
-| JSON-поле | Тип | Наличие | Ограничения |
-| --- | --- | --- | --- |
-| `cardNumber` | `string` | необязательное | — |
-| `code` | `string` | необязательное | — |
-| `email` | `string` | необязательное | — |
-| `firstName` | `string` | необязательное | — |
-| `hireDate` | `string` | необязательное | — |
-| `id` | `string` | обязательное | — |
-| `lastName` | `string` | необязательное | — |
-| `mainOrganizationId` | `string` | необязательное | — |
-| `mainRoleId` | `string` | необязательное | — |
-| `middleName` | `string` | необязательное | — |
-| `name` | `string` | необязательное | — |
-| `note` | `string` | необязательное | — |
-| `organizationIds` | массив `string` | необязательное | — |
-| `phone` | `string` | необязательное | — |
-| `responsibleForOrganizationIds` | массив `string` | необязательное | — |
+Модель JSON — [`InternalEmployeesEmployeeUpdateRequest`](models-internal-employees.md#internal-employees-employeeupdaterequest).
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `cardNumber` | Номер — `card`. | `string` | необязательное | — |
+| `code` | Код записи в соответствующем справочнике. Для ошибок назначение указано в модели ошибки. | `string` | необязательное | — |
+| `email` | Адрес электронной почты. | `string` | необязательное | — |
+| `firstName` | Название — `first`. | `string` | необязательное | — |
+| `hireDate` | Дата — `hire`. | `string` | необязательное | — |
+| `id` | Идентификатор этой записи в iikoCloud. | `string` | обязательное | — |
+| `lastName` | Название — `last`. | `string` | необязательное | — |
+| `mainOrganizationId` | Идентификатор — `main` / организация. | `string` | необязательное | — |
+| `mainRoleId` | Идентификатор — `main` / роль. | `string` | необязательное | — |
+| `middleName` | Отчество или среднее имя. | `string` | необязательное | — |
+| `name` | Отображаемое наименование записи. | `string` | необязательное | — |
+| `note` | Данные — заметка. | `string` | необязательное | — |
+| `organizationIds` | Организации, по которым запрашиваются данные. См. [GetOrganizations](organizations.md#getorganizations). | массив `string` | необязательное | — |
+| `phone` | Телефон, связанный с записью. | `string` | необязательное | — |
+| `responsibleForOrganizationIds` | Список идентификаторов — `responsible` / `for` / организация. | массив `string` | необязательное | — |
 
 ### Пример тела
 
@@ -454,45 +536,59 @@ if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
 result, err := conn.UpdateEmployeesEmployeeV1(ctx, request, nil)
+if err != nil {
+    return err
+}
+// Здесь можно работать с result.
 ```
 
 ### Ответы
 
-| HTTP | Результат | Модель JSON по OpenAPI |
-| --- | --- | --- |
-| 200 OK | [`*InternalEmployeesEmployeeResponse`](../../api.gen.go#L23865) | [`InternalEmployeesEmployeeResponse`](../../api.gen.go#L23865) |
-| 400 Bad Request | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 401 Unauthorized | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 403 Forbidden | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 404 Not Found | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 409 Conflict | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 422 Unprocessable Content | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 429 Too Many Requests | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 500 Internal Server Error | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 502 Bad Gateway | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-
-При ошибке HTTP SDK возвращает [`APIError`](../client.md#ошибки-и-повторы).
-
-Поля ответа HTTP 200.
-
-| JSON-поле | Тип | Наличие | Ограничения |
+| HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| `cardNumber` | `string` | необязательное | — |
-| `code` | `string` | необязательное | — |
-| `email` | `string` | необязательное | — |
-| `fireDate` | `string` | необязательное | — |
-| `firstName` | `string` | необязательное | — |
-| `hireDate` | `string` | необязательное | — |
-| `id` | `string` | необязательное | — |
-| `isFired` | `boolean` | необязательное | — |
-| `isSystem` | `boolean` | необязательное | — |
-| `lastName` | `string` | необязательное | — |
-| `mainOrganizationId` | `string` | необязательное | — |
-| `mainRoleId` | `string` | необязательное | — |
-| `middleName` | `string` | необязательное | — |
-| `name` | `string` | необязательное | — |
-| `note` | `string` | необязательное | — |
-| `organizationIds` | массив `string` | необязательное | — |
-| `phone` | `string` | необязательное | — |
-| `responsibleForOrganizationIds` | массив `string` | необязательное | — |
-| `roleIds` | массив `string` | необязательное | — |
+| 200 OK | Запрос обработан. Формат результата указан ниже. | [`InternalEmployeesEmployeeResponse`](models-internal-employees.md#internal-employees-employeeresponse) | [`*InternalEmployeesEmployeeResponse`](../../api.gen.go#L23865) |
+| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [403 Forbidden](../errors.md#http-403) | Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [404 Not Found](../errors.md#http-404) | Ресурс не найден. Что именно отсутствует, уточняет ответ iiko. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [409 Conflict](../errors.md#http-409) | Запрос конфликтует с существующими данными или состоянием записи. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [422 Unprocessable Content](../errors.md#http-422) | iiko не может обработать переданные данные. Например, выборка может оказаться слишком большой. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [502 Bad Gateway](../errors.md#http-502) | Ошибка шлюза или внутреннего сервиса iiko. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+
+Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
+[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+
+#### Тело успешного ответа HTTP 200
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `cardNumber` | Номер — `card`. | `string` | необязательное | — |
+| `code` | Код записи в соответствующем справочнике. Для ошибок назначение указано в модели ошибки. | `string` | необязательное | — |
+| `email` | Адрес электронной почты. | `string` | необязательное | — |
+| `fireDate` | Дата — `fire`. | `string` | необязательное | — |
+| `firstName` | Название — `first`. | `string` | необязательное | — |
+| `hireDate` | Дата — `hire`. | `string` | необязательное | — |
+| `id` | Идентификатор этой записи в iikoCloud. | `string` | необязательное | — |
+| `isFired` | Подробности приведены в описании схемы OpenAPI. | `boolean` | необязательное | — |
+| `isSystem` | Подробности приведены в описании схемы OpenAPI. | `boolean` | необязательное | — |
+| `lastName` | Название — `last`. | `string` | необязательное | — |
+| `mainOrganizationId` | Идентификатор — `main` / организация. | `string` | необязательное | — |
+| `mainRoleId` | Идентификатор — `main` / роль. | `string` | необязательное | — |
+| `middleName` | Отчество или среднее имя. | `string` | необязательное | — |
+| `name` | Отображаемое наименование записи. | `string` | необязательное | — |
+| `note` | Данные — заметка. | `string` | необязательное | — |
+| `organizationIds` | Организации, по которым запрашиваются данные. См. [GetOrganizations](organizations.md#getorganizations). | массив `string` | необязательное | — |
+| `phone` | Телефон, связанный с записью. | `string` | необязательное | — |
+| `responsibleForOrganizationIds` | Список идентификаторов — `responsible` / `for` / организация. | массив `string` | необязательное | — |
+| `roleIds` | Список идентификаторов — роль. | массив `string` | необязательное | — |
+
+Пример структуры JSON. Значения демонстрационные.
+
+```json
+{
+  "id": "example",
+  "name": "example"
+}
+```

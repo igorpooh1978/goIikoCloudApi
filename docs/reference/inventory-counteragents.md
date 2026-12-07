@@ -24,44 +24,46 @@ CreateInventoryCounteragentsV1(ctx context.Context, request InventoryV1Counterag
 
 OpenAPI требует JSON-тело.
 
-| JSON-поле | Тип | Наличие | Ограничения |
-| --- | --- | --- | --- |
-| `actualAddress` | `string` | необязательное | — |
-| `address` | `string` | необязательное | — |
-| `bank` | `string` | необязательное | — |
-| `bankCity` | `string` | необязательное | — |
-| `bik` | `string` | необязательное | — |
-| `cellPhone` | `string` | необязательное | — |
-| `client` | `boolean` | необязательное | — |
-| `code` | `string` | обязательное | — |
-| `company` | `string` | необязательное | — |
-| `correspondentAccount` | `string` | необязательное | — |
-| `departmentCodes` | массив `string` (`uuid`) | необязательное | — |
-| `email` | `string` | необязательное | — |
-| `employee` | `boolean` | необязательное | — |
-| `firstName` | `string` | необязательное | — |
-| `gln` | `string` | необязательное | — |
-| `iban` | `string` | необязательное | — |
-| `inn` | `string` | необязательное | — |
-| `kpp` | `string` | необязательное | — |
-| `lastName` | `string` | необязательное | — |
-| `legalAddress` | `string` | необязательное | — |
-| `middleName` | `string` | необязательное | — |
-| `name` | `string` | обязательное | — |
-| `note` | `string` | необязательное | — |
-| `okdp` | `string` | необязательное | — |
-| `okpo` | `string` | необязательное | — |
-| `organizationId` | `string` (`uuid`) | обязательное | — |
-| `phone` | `string` | необязательное | — |
-| `preferredDepartmentCode` | `string` (`uuid`) | необязательное | — |
-| `registrationNumber` | `string` | необязательное | — |
-| `responsibleForDepartmentCodes` | массив `string` (`uuid`) | необязательное | — |
-| `settlementAccount` | `string` | необязательное | — |
-| `snils` | `string` | необязательное | — |
-| `supplier` | `boolean` | необязательное | — |
-| `supplierType` | `string` | необязательное | — |
-| `swiftBic` | `string` | необязательное | — |
-| `taxpayerIdNumber` | `string` | необязательное | — |
+Модель JSON — [`CreateCounteragentRequest`](models-create.md#createcounteragentrequest).
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `actualAddress` | Данные — `actual` / адрес. | `string` | необязательное | — |
+| `address` | Адрес объекта. Состав адреса зависит от связанной модели. | `string` | необязательное | — |
+| `bank` | Данные — банк. | `string` | необязательное | — |
+| `bankCity` | Данные — банк / город. | `string` | необязательное | — |
+| `bik` | Подробности приведены в описании схемы OpenAPI. | `string` | необязательное | — |
+| `cellPhone` | Данные — `cell` / телефон. | `string` | необязательное | — |
+| `client` | Признак — клиент интеграции. | `boolean` | необязательное | — |
+| `code` | Код записи в соответствующем справочнике. Для ошибок назначение указано в модели ошибки. | `string` | обязательное | — |
+| `company` | Данные — компания. | `string` | необязательное | — |
+| `correspondentAccount` | Данные — `correspondent` / счёт. | `string` | необязательное | — |
+| `departmentCodes` | Список — подразделение / `codes`. См. [GetInventoryOrganizationsTreeV1](inventory-organizations.md#getinventoryorganizationstreev1). | массив `string` (`uuid`) | необязательное | — |
+| `email` | Адрес электронной почты. | `string` | необязательное | — |
+| `employee` | Признак — сотрудник. | `boolean` | необязательное | — |
+| `firstName` | Название — `first`. | `string` | необязательное | — |
+| `gln` | Глобальный номер местоположения контрагента. Null обозначает, что номер не задан. | `string` | необязательное | — |
+| `iban` | Подробности приведены в описании схемы OpenAPI. | `string` | необязательное | — |
+| `inn` | Подробности приведены в описании схемы OpenAPI. | `string` | необязательное | — |
+| `kpp` | Подробности приведены в описании схемы OpenAPI. | `string` | необязательное | — |
+| `lastName` | Название — `last`. | `string` | необязательное | — |
+| `legalAddress` | Данные — `legal` / адрес. | `string` | необязательное | — |
+| `middleName` | Отчество или среднее имя. | `string` | необязательное | — |
+| `name` | Отображаемое наименование записи. | `string` | обязательное | — |
+| `note` | Данные — заметка. | `string` | необязательное | — |
+| `okdp` | Подробности приведены в описании схемы OpenAPI. | `string` | необязательное | — |
+| `okpo` | Подробности приведены в описании схемы OpenAPI. | `string` | необязательное | — |
+| `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | обязательное | — |
+| `phone` | Телефон, связанный с записью. | `string` | необязательное | — |
+| `preferredDepartmentCode` | Код — `preferred` / подразделение. См. [GetInventoryOrganizationsTreeV1](inventory-organizations.md#getinventoryorganizationstreev1). | `string` (`uuid`) | необязательное | — |
+| `registrationNumber` | Номер — `registration`. | `string` | необязательное | — |
+| `responsibleForDepartmentCodes` | Список — `responsible` / `for` / подразделение / `codes`. См. [GetInventoryOrganizationsTreeV1](inventory-organizations.md#getinventoryorganizationstreev1). | массив `string` (`uuid`) | необязательное | — |
+| `settlementAccount` | Данные — `settlement` / счёт. | `string` | необязательное | — |
+| `snils` | Подробности приведены в описании схемы OpenAPI. | `string` | необязательное | — |
+| `supplier` | Признак — поставщик. | `boolean` | необязательное | — |
+| `supplierType` | Вид — поставщик. | `string` | необязательное | — |
+| `swiftBic` | Подробности приведены в описании схемы OpenAPI. | `string` | необязательное | — |
+| `taxpayerIdNumber` | Номер — `taxpayerid`. | `string` | необязательное | — |
 
 ### Пример тела
 
@@ -83,29 +85,40 @@ if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
 result, err := conn.CreateInventoryCounteragentsV1(ctx, request, nil)
+if err != nil {
+    return err
+}
+// Здесь можно работать с result.
 ```
 
 ### Ответы
 
-| HTTP | Результат | Модель JSON по OpenAPI |
-| --- | --- | --- |
-| 201 Created | [`*SaveCounteragentResponse`](../../api.gen.go#L12556) | [`SaveCounteragentResponse`](../../api.gen.go#L12556) |
-| 400 Bad Request | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 401 Unauthorized | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 403 Forbidden | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 405 Method Not Allowed | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 409 Conflict | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 429 Too Many Requests | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 500 Internal Server Error | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 502 Bad Gateway | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-
-При ошибке HTTP SDK возвращает [`APIError`](../client.md#ошибки-и-повторы).
-
-Поля ответа HTTP 201.
-
-| JSON-поле | Тип | Наличие | Ограничения |
+| HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| `counteragentId` | `string` (`uuid`) | необязательное | — |
+| 201 Created | iiko сообщает о создании объекта. | [`SaveCounteragentResponse`](models-save.md#savecounteragentresponse) | [`*SaveCounteragentResponse`](../../api.gen.go#L12556) |
+| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [403 Forbidden](../errors.md#http-403) | Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [405 Method Not Allowed](../errors.md#http-405) | HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [409 Conflict](../errors.md#http-409) | Контрагент с совпадающими уникальными реквизитами уже существует. Проверьте код, GLN, ИНН и имя. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [502 Bad Gateway](../errors.md#http-502) | Ошибка шлюза или внутреннего сервиса iiko. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+
+Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
+[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+
+#### Тело успешного ответа HTTP 201
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `counteragentId` | Идентификатор — контрагент. См. [GetInventoryCounteragentsV1](inventory-counteragents.md#getinventorycounteragentsv1). | `string` (`uuid`) | необязательное | — |
+
+Пример структуры JSON. Значения демонстрационные.
+
+```json
+{}
+```
 
 ## GetInventoryCounteragentsV1
 
@@ -127,10 +140,12 @@ GetInventoryCounteragentsV1(ctx context.Context, request InventoryV1Counteragent
 
 OpenAPI требует JSON-тело.
 
-| JSON-поле | Тип | Наличие | Ограничения |
-| --- | --- | --- | --- |
-| `counteragentId` | `string` (`uuid`) | обязательное | — |
-| `organizationId` | `string` (`uuid`) | обязательное | — |
+Модель JSON — [`GetCounteragentRequest`](models-get.md#getcounteragentrequest).
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `counteragentId` | Идентификатор — контрагент. См. [ListInventoryCounteragentsV1](inventory-counteragents.md#listinventorycounteragentsv1). | `string` (`uuid`) | обязательное | — |
+| `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | обязательное | — |
 
 ### Пример тела
 
@@ -151,45 +166,59 @@ if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
 result, err := conn.GetInventoryCounteragentsV1(ctx, request, nil)
+if err != nil {
+    return err
+}
+// Здесь можно работать с result.
 ```
 
 ### Ответы
 
-| HTTP | Результат | Модель JSON по OpenAPI |
-| --- | --- | --- |
-| 200 OK | [`*Counteragent`](../../api.gen.go#L3533) | [`Counteragent`](../../api.gen.go#L3533) |
-| 400 Bad Request | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 401 Unauthorized | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 403 Forbidden | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 404 Not Found | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 405 Method Not Allowed | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 429 Too Many Requests | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 500 Internal Server Error | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-
-При ошибке HTTP SDK возвращает [`APIError`](../client.md#ошибки-и-повторы).
-
-Поля ответа HTTP 200.
-
-| JSON-поле | Тип | Наличие | Ограничения |
+| HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| `cardNumber` | `string` | необязательное | — |
-| `cellPhone` | `string` | необязательное | — |
-| `client` | `boolean` | необязательное | — |
-| `code` | `string` | необязательное | — |
-| `company` | `string` | необязательное | — |
-| `email` | `string` | необязательное | — |
-| `employee` | `boolean` | необязательное | — |
-| `firstName` | `string` | необязательное | — |
-| `id` | `string` | необязательное | — |
-| `isDeleted` | `boolean` | необязательное | — |
-| `lastName` | `string` | необязательное | — |
-| `middleName` | `string` | необязательное | — |
-| `name` | `string` | необязательное | — |
-| `phone` | `string` | необязательное | — |
-| `revision` | `integer` | необязательное | — |
-| `supplier` | `boolean` | необязательное | — |
-| `supplierType` | `string` | необязательное | — |
-| `taxpayerIdNumber` | `string` | необязательное | — |
+| 200 OK | Запрос обработан. Формат результата указан ниже. | [`Counteragent`](models-counteragent.md#counteragent) | [`*Counteragent`](../../api.gen.go#L3533) |
+| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [403 Forbidden](../errors.md#http-403) | Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [404 Not Found](../errors.md#http-404) | Не найдена сущность «контрагент». Проверьте идентификатор и организацию. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [405 Method Not Allowed](../errors.md#http-405) | HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+
+Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
+[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+
+#### Тело успешного ответа HTTP 200
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `cardNumber` | Номер — `card`. | `string` | необязательное | — |
+| `cellPhone` | Данные — `cell` / телефон. | `string` | необязательное | — |
+| `client` | Признак — клиент интеграции. | `boolean` | необязательное | — |
+| `code` | Код записи в соответствующем справочнике. Для ошибок назначение указано в модели ошибки. | `string` | необязательное | — |
+| `company` | Данные — компания. | `string` | необязательное | — |
+| `email` | Адрес электронной почты. | `string` | необязательное | — |
+| `employee` | Признак — сотрудник. | `boolean` | необязательное | — |
+| `firstName` | Название — `first`. | `string` | необязательное | — |
+| `id` | Идентификатор этой записи в iikoCloud. | `string` | необязательное | — |
+| `isDeleted` | Указывает, помечена ли запись как удалённая. | `boolean` | необязательное | — |
+| `lastName` | Название — `last`. | `string` | необязательное | — |
+| `middleName` | Отчество или среднее имя. | `string` | необязательное | — |
+| `name` | Отображаемое наименование записи. | `string` | необязательное | — |
+| `phone` | Телефон, связанный с записью. | `string` | необязательное | — |
+| `revision` | Версия записи для выгрузки изменений и синхронизации. | `integer` | необязательное | — |
+| `supplier` | Признак — поставщик. | `boolean` | необязательное | — |
+| `supplierType` | Вид — поставщик. | `string` | необязательное | — |
+| `taxpayerIdNumber` | Номер — `taxpayerid`. | `string` | необязательное | — |
+
+Пример структуры JSON. Значения демонстрационные.
+
+```json
+{
+  "id": "example",
+  "name": "example"
+}
+```
 
 ## ListInventoryCounteragentsV1
 
@@ -211,13 +240,15 @@ ListInventoryCounteragentsV1(ctx context.Context, request InventoryV1Counteragen
 
 OpenAPI требует JSON-тело.
 
-| JSON-поле | Тип | Наличие | Ограничения |
-| --- | --- | --- | --- |
-| `isDeleted` | `boolean` | необязательное | — |
-| `limit` | `integer` | необязательное | — |
-| `offset` | `integer` | необязательное | — |
-| `revision` | `integer` | необязательное | — |
-| `type` | массив `string` | необязательное | — |
+Модель JSON — [`GetCounteragentsRequest`](models-get.md#getcounteragentsrequest).
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `isDeleted` | Указывает, помечена ли запись как удалённая. | `boolean` | необязательное | — |
+| `limit` | Верхняя граница числа элементов в одной странице выдачи. | `integer` | необязательное | — |
+| `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
+| `revision` | Версия записи для выгрузки изменений и синхронизации. | `integer` | необязательное | — |
+| `type` | Вид записи или операции. Его значение выбирает допустимую модель либо вариант обработки. | массив `string` | необязательное | — |
 
 ### Пример тела
 
@@ -237,28 +268,41 @@ if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
 result, err := conn.ListInventoryCounteragentsV1(ctx, request, nil)
+if err != nil {
+    return err
+}
+// Здесь можно работать с result.
 ```
 
 ### Ответы
 
-| HTTP | Результат | Модель JSON по OpenAPI |
-| --- | --- | --- |
-| 200 OK | [`*GetCounteragentsResponse`](../../api.gen.go#L5553) | [`GetCounteragentsResponse`](../../api.gen.go#L5553) |
-| 400 Bad Request | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 401 Unauthorized | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 403 Forbidden | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 405 Method Not Allowed | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 429 Too Many Requests | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 500 Internal Server Error | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-
-При ошибке HTTP SDK возвращает [`APIError`](../client.md#ошибки-и-повторы).
-
-Поля ответа HTTP 200.
-
-| JSON-поле | Тип | Наличие | Ограничения |
+| HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| `counteragents` | массив [`Counteragent`](../../api.gen.go#L3533) | необязательное | — |
-| `totalCount` | `integer` | необязательное | — |
+| 200 OK | Запрос обработан. Формат результата указан ниже. | [`GetCounteragentsResponse`](models-get.md#getcounteragentsresponse) | [`*GetCounteragentsResponse`](../../api.gen.go#L5553) |
+| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [403 Forbidden](../errors.md#http-403) | Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [405 Method Not Allowed](../errors.md#http-405) | HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+
+Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
+[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+
+#### Тело успешного ответа HTTP 200
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `counteragents` | Подробности приведены в описании схемы OpenAPI. | массив [`Counteragent`](models-counteragent.md#counteragent) | необязательное | — |
+| `totalCount` | Общее число записей, удовлетворяющих запросу, до разбиения на страницы. | `integer` | необязательное | — |
+
+Пример структуры JSON. Значения демонстрационные.
+
+```json
+{
+  "totalCount": 1
+}
+```
 
 ## CreateInventoryCounteragentsPricelistV1
 
@@ -280,15 +324,17 @@ CreateInventoryCounteragentsPricelistV1(ctx context.Context, request InventoryV1
 
 OpenAPI требует JSON-тело.
 
-| JSON-поле | Тип | Наличие | Ограничения |
-| --- | --- | --- | --- |
-| `counteragentId` | `string` (`uuid`) | необязательное | — |
-| `dateFrom` | `string` (`date`) | необязательное | — |
-| `dateTo` | `string` (`date`) | необязательное | — |
-| `deleteWithSameDate` | `boolean` | необязательное | — |
-| `items` | массив [`SupplierPriceListItemRequest`](../../api.gen.go#L13375) | необязательное | — |
-| `organizationId` | `string` (`uuid`) | необязательное | — |
-| `saveWithErrors` | `boolean` | необязательное | — |
+Модель JSON — [`SupplierPriceListCreateRequest`](models-supplier.md#supplierpricelistcreaterequest).
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `counteragentId` | Идентификатор — контрагент. | `string` (`uuid`) | необязательное | — |
+| `dateFrom` | Начальная граница периода. | `string` (`date`) | необязательное | — |
+| `dateTo` | Конечная граница периода. | `string` (`date`) | необязательное | — |
+| `deleteWithSameDate` | Дата — `deletewithsame`. | `boolean` | необязательное | — |
+| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`SupplierPriceListItemRequest`](models-supplier.md#supplierpricelistitemrequest) | необязательное | — |
+| `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | необязательное | — |
+| `saveWithErrors` | Подробности приведены в описании схемы OpenAPI. | `boolean` | необязательное | — |
 
 ### Пример тела
 
@@ -308,31 +354,42 @@ if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
 result, err := conn.CreateInventoryCounteragentsPricelistV1(ctx, request, nil)
+if err != nil {
+    return err
+}
+// Здесь можно работать с result.
 ```
 
 ### Ответы
 
-| HTTP | Результат | Модель JSON по OpenAPI |
-| --- | --- | --- |
-| 200 OK | [`*SupplierPriceListSaveResponse`](../../api.gen.go#L13393) | [`SupplierPriceListSaveResponse`](../../api.gen.go#L13393) |
-| 400 Bad Request | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 401 Unauthorized | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 403 Forbidden | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 404 Not Found | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 405 Method Not Allowed | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 429 Too Many Requests | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 500 Internal Server Error | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 502 Bad Gateway | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 504 Gateway Timeout | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-
-При ошибке HTTP SDK возвращает [`APIError`](../client.md#ошибки-и-повторы).
-
-Поля ответа HTTP 200.
-
-| JSON-поле | Тип | Наличие | Ограничения |
+| HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| `messages` | массив `string` | необязательное | — |
-| `priceListId` | `string` (`uuid`) | необязательное | — |
+| 200 OK | Запрос обработан. Формат результата указан ниже. | [`SupplierPriceListSaveResponse`](models-supplier.md#supplierpricelistsaveresponse) | [`*SupplierPriceListSaveResponse`](../../api.gen.go#L13393) |
+| [400 Bad Request](../errors.md#http-400) | iiko отклонила входные данные или содержимое прайс-листа. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [403 Forbidden](../errors.md#http-403) | Переданная организация недоступна с текущим API-ключом. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [404 Not Found](../errors.md#http-404) | Не найдена сущность «контрагент». Проверьте идентификатор и организацию. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [405 Method Not Allowed](../errors.md#http-405) | HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [502 Bad Gateway](../errors.md#http-502) | Ошибка шлюза или внутреннего сервиса iiko. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [504 Gateway Timeout](../errors.md#http-504) | Шлюз не дождался ответа внутреннего сервиса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+
+Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
+[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+
+#### Тело успешного ответа HTTP 200
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `messages` | Подробности приведены в описании схемы OpenAPI. | массив `string` | необязательное | — |
+| `priceListId` | Идентификатор — цена / `list`. | `string` (`uuid`) | необязательное | — |
+
+Пример структуры JSON. Значения демонстрационные.
+
+```json
+{}
+```
 
 ## DeleteInventoryCounteragentsPricelistV1
 
@@ -354,10 +411,12 @@ DeleteInventoryCounteragentsPricelistV1(ctx context.Context, request InventoryV1
 
 OpenAPI требует JSON-тело.
 
-| JSON-поле | Тип | Наличие | Ограничения |
-| --- | --- | --- | --- |
-| `organizationId` | `string` (`uuid`) | необязательное | — |
-| `priceListId` | `string` (`uuid`) | необязательное | — |
+Модель JSON — [`SupplierPriceListDeleteRequest`](models-supplier.md#supplierpricelistdeleterequest).
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | необязательное | — |
+| `priceListId` | Идентификатор — цена / `list`. | `string` (`uuid`) | необязательное | — |
 
 ### Пример тела
 
@@ -377,30 +436,41 @@ if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
 result, err := conn.DeleteInventoryCounteragentsPricelistV1(ctx, request, nil)
+if err != nil {
+    return err
+}
+// Здесь можно работать с result.
 ```
 
 ### Ответы
 
-| HTTP | Результат | Модель JSON по OpenAPI |
-| --- | --- | --- |
-| 200 OK | [`*SupplierPriceListDeleteResponse`](../../api.gen.go#L13369) | [`SupplierPriceListDeleteResponse`](../../api.gen.go#L13369) |
-| 400 Bad Request | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 401 Unauthorized | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 403 Forbidden | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 404 Not Found | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 405 Method Not Allowed | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 429 Too Many Requests | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 500 Internal Server Error | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 502 Bad Gateway | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 504 Gateway Timeout | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-
-При ошибке HTTP SDK возвращает [`APIError`](../client.md#ошибки-и-повторы).
-
-Поля ответа HTTP 200.
-
-| JSON-поле | Тип | Наличие | Ограничения |
+| HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| `priceListId` | `string` (`uuid`) | необязательное | — |
+| 200 OK | Запрос обработан. Формат результата указан ниже. | [`SupplierPriceListDeleteResponse`](models-supplier.md#supplierpricelistdeleteresponse) | [`*SupplierPriceListDeleteResponse`](../../api.gen.go#L13369) |
+| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [403 Forbidden](../errors.md#http-403) | Переданная организация недоступна с текущим API-ключом. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [404 Not Found](../errors.md#http-404) | Не найдена сущность «прайс-лист». Проверьте идентификатор и организацию. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [405 Method Not Allowed](../errors.md#http-405) | HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [502 Bad Gateway](../errors.md#http-502) | Ошибка шлюза или внутреннего сервиса iiko. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [504 Gateway Timeout](../errors.md#http-504) | Шлюз не дождался ответа внутреннего сервиса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+
+Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
+[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+
+#### Тело успешного ответа HTTP 200
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `priceListId` | Идентификатор — цена / `list`. | `string` (`uuid`) | необязательное | — |
+
+Пример структуры JSON. Значения демонстрационные.
+
+```json
+{}
+```
 
 ## ListInventoryCounteragentsPricelistsV1
 
@@ -422,9 +492,11 @@ ListInventoryCounteragentsPricelistsV1(ctx context.Context, request InventoryV1C
 
 OpenAPI требует JSON-тело.
 
-| JSON-поле | Тип | Наличие | Ограничения |
-| --- | --- | --- | --- |
-| `counteragentId` | `string` | обязательное | — |
+Модель JSON — [`GetPriceListRequest`](models-get.md#getpricelistrequest).
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `counteragentId` | Идентификатор — контрагент. | `string` | обязательное | — |
 
 ### Пример тела
 
@@ -444,28 +516,43 @@ if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
 result, err := conn.ListInventoryCounteragentsPricelistsV1(ctx, request, nil)
+if err != nil {
+    return err
+}
+// Здесь можно работать с result.
 ```
 
 ### Ответы
 
-| HTTP | Результат | Модель JSON по OpenAPI |
-| --- | --- | --- |
-| 200 OK | [`*GetPriceListResponse`](../../api.gen.go#L5631) | [`GetPriceListResponse`](../../api.gen.go#L5631) |
-| 400 Bad Request | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 401 Unauthorized | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 403 Forbidden | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 404 Not Found | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 405 Method Not Allowed | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 429 Too Many Requests | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 500 Internal Server Error | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-
-При ошибке HTTP SDK возвращает [`APIError`](../client.md#ошибки-и-повторы).
-
-Поля ответа HTTP 200.
-
-| JSON-поле | Тип | Наличие | Ограничения |
+| HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| `items` | массив [`PriceListItem`](../../api.gen.go#L11178) | необязательное | — |
+| 200 OK | Запрос обработан. Формат результата указан ниже. | [`GetPriceListResponse`](models-get.md#getpricelistresponse) | [`*GetPriceListResponse`](../../api.gen.go#L5631) |
+| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [403 Forbidden](../errors.md#http-403) | Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [404 Not Found](../errors.md#http-404) | Не найдена сущность «контрагент». Проверьте идентификатор и организацию. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [405 Method Not Allowed](../errors.md#http-405) | HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+
+Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
+[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+
+#### Тело успешного ответа HTTP 200
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`PriceListItem`](models-price.md#pricelistitem) | необязательное | — |
+
+Пример структуры JSON. Значения демонстрационные.
+
+```json
+{
+  "items": [
+    {}
+  ]
+}
+```
 
 ## UpdateInventoryCounteragentsPricelistV1
 
@@ -487,15 +574,17 @@ UpdateInventoryCounteragentsPricelistV1(ctx context.Context, request InventoryV1
 
 OpenAPI требует JSON-тело.
 
-| JSON-поле | Тип | Наличие | Ограничения |
-| --- | --- | --- | --- |
-| `counteragentId` | `string` (`uuid`) | необязательное | — |
-| `dateFrom` | `string` (`date`) | необязательное | — |
-| `dateTo` | `string` (`date`) | необязательное | — |
-| `items` | массив [`SupplierPriceListItemRequest`](../../api.gen.go#L13375) | необязательное | — |
-| `organizationId` | `string` (`uuid`) | необязательное | — |
-| `priceListId` | `string` (`uuid`) | необязательное | — |
-| `saveWithErrors` | `boolean` | необязательное | — |
+Модель JSON — [`SupplierPriceListUpdateRequest`](models-supplier.md#supplierpricelistupdaterequest).
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `counteragentId` | Идентификатор — контрагент. | `string` (`uuid`) | необязательное | — |
+| `dateFrom` | Начальная граница периода. | `string` (`date`) | необязательное | — |
+| `dateTo` | Конечная граница периода. | `string` (`date`) | необязательное | — |
+| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`SupplierPriceListItemRequest`](models-supplier.md#supplierpricelistitemrequest) | необязательное | — |
+| `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | необязательное | — |
+| `priceListId` | Идентификатор — цена / `list`. | `string` (`uuid`) | необязательное | — |
+| `saveWithErrors` | Подробности приведены в описании схемы OpenAPI. | `boolean` | необязательное | — |
 
 ### Пример тела
 
@@ -515,31 +604,42 @@ if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
 result, err := conn.UpdateInventoryCounteragentsPricelistV1(ctx, request, nil)
+if err != nil {
+    return err
+}
+// Здесь можно работать с result.
 ```
 
 ### Ответы
 
-| HTTP | Результат | Модель JSON по OpenAPI |
-| --- | --- | --- |
-| 200 OK | [`*SupplierPriceListSaveResponse`](../../api.gen.go#L13393) | [`SupplierPriceListSaveResponse`](../../api.gen.go#L13393) |
-| 400 Bad Request | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 401 Unauthorized | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 403 Forbidden | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 404 Not Found | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 405 Method Not Allowed | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 429 Too Many Requests | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 500 Internal Server Error | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 502 Bad Gateway | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 504 Gateway Timeout | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-
-При ошибке HTTP SDK возвращает [`APIError`](../client.md#ошибки-и-повторы).
-
-Поля ответа HTTP 200.
-
-| JSON-поле | Тип | Наличие | Ограничения |
+| HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| `messages` | массив `string` | необязательное | — |
-| `priceListId` | `string` (`uuid`) | необязательное | — |
+| 200 OK | Запрос обработан. Формат результата указан ниже. | [`SupplierPriceListSaveResponse`](models-supplier.md#supplierpricelistsaveresponse) | [`*SupplierPriceListSaveResponse`](../../api.gen.go#L13393) |
+| [400 Bad Request](../errors.md#http-400) | iiko отклонила входные данные или содержимое прайс-листа. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [403 Forbidden](../errors.md#http-403) | Переданная организация недоступна с текущим API-ключом. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [404 Not Found](../errors.md#http-404) | Не найдена сущность «прайс-лист». Проверьте идентификатор и организацию. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [405 Method Not Allowed](../errors.md#http-405) | HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [502 Bad Gateway](../errors.md#http-502) | Ошибка шлюза или внутреннего сервиса iiko. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [504 Gateway Timeout](../errors.md#http-504) | Шлюз не дождался ответа внутреннего сервиса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+
+Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
+[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+
+#### Тело успешного ответа HTTP 200
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `messages` | Подробности приведены в описании схемы OpenAPI. | массив `string` | необязательное | — |
+| `priceListId` | Идентификатор — цена / `list`. | `string` (`uuid`) | необязательное | — |
+
+Пример структуры JSON. Значения демонстрационные.
+
+```json
+{}
+```
 
 ## UpdateInventoryCounteragentsV1
 
@@ -561,45 +661,47 @@ UpdateInventoryCounteragentsV1(ctx context.Context, request InventoryV1Counterag
 
 OpenAPI требует JSON-тело.
 
-| JSON-поле | Тип | Наличие | Ограничения |
-| --- | --- | --- | --- |
-| `actualAddress` | `string` | необязательное | — |
-| `address` | `string` | необязательное | — |
-| `bank` | `string` | необязательное | — |
-| `bankCity` | `string` | необязательное | — |
-| `bik` | `string` | необязательное | — |
-| `cellPhone` | `string` | необязательное | — |
-| `client` | `boolean` | необязательное | — |
-| `code` | `string` | обязательное | — |
-| `company` | `string` | необязательное | — |
-| `correspondentAccount` | `string` | необязательное | — |
-| `counteragentId` | `string` (`uuid`) | обязательное | — |
-| `departmentCodes` | массив `string` (`uuid`) | необязательное | — |
-| `email` | `string` | необязательное | — |
-| `employee` | `boolean` | необязательное | — |
-| `firstName` | `string` | необязательное | — |
-| `gln` | `string` | необязательное | — |
-| `iban` | `string` | необязательное | — |
-| `inn` | `string` | необязательное | — |
-| `kpp` | `string` | необязательное | — |
-| `lastName` | `string` | необязательное | — |
-| `legalAddress` | `string` | необязательное | — |
-| `middleName` | `string` | необязательное | — |
-| `name` | `string` | обязательное | — |
-| `note` | `string` | необязательное | — |
-| `okdp` | `string` | необязательное | — |
-| `okpo` | `string` | необязательное | — |
-| `organizationId` | `string` (`uuid`) | обязательное | — |
-| `phone` | `string` | необязательное | — |
-| `preferredDepartmentCode` | `string` (`uuid`) | необязательное | — |
-| `registrationNumber` | `string` | необязательное | — |
-| `responsibleForDepartmentCodes` | массив `string` (`uuid`) | необязательное | — |
-| `settlementAccount` | `string` | необязательное | — |
-| `snils` | `string` | необязательное | — |
-| `supplier` | `boolean` | необязательное | — |
-| `supplierType` | `string` | необязательное | — |
-| `swiftBic` | `string` | необязательное | — |
-| `taxpayerIdNumber` | `string` | необязательное | — |
+Модель JSON — [`UpdateCounteragentRequest`](models-update.md#updatecounteragentrequest).
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `actualAddress` | Данные — `actual` / адрес. | `string` | необязательное | — |
+| `address` | Адрес объекта. Состав адреса зависит от связанной модели. | `string` | необязательное | — |
+| `bank` | Данные — банк. | `string` | необязательное | — |
+| `bankCity` | Данные — банк / город. | `string` | необязательное | — |
+| `bik` | Подробности приведены в описании схемы OpenAPI. | `string` | необязательное | — |
+| `cellPhone` | Данные — `cell` / телефон. | `string` | необязательное | — |
+| `client` | Признак — клиент интеграции. | `boolean` | необязательное | — |
+| `code` | Код записи в соответствующем справочнике. Для ошибок назначение указано в модели ошибки. | `string` | обязательное | — |
+| `company` | Данные — компания. | `string` | необязательное | — |
+| `correspondentAccount` | Данные — `correspondent` / счёт. | `string` | необязательное | — |
+| `counteragentId` | Идентификатор — контрагент. См. [ListInventoryCounteragentsV1](inventory-counteragents.md#listinventorycounteragentsv1). | `string` (`uuid`) | обязательное | — |
+| `departmentCodes` | Список — подразделение / `codes`. См. [GetInventoryOrganizationsTreeV1](inventory-organizations.md#getinventoryorganizationstreev1). | массив `string` (`uuid`) | необязательное | — |
+| `email` | Адрес электронной почты. | `string` | необязательное | — |
+| `employee` | Признак — сотрудник. | `boolean` | необязательное | — |
+| `firstName` | Название — `first`. | `string` | необязательное | — |
+| `gln` | Глобальный номер местоположения контрагента. Null обозначает, что номер не задан. | `string` | необязательное | — |
+| `iban` | Подробности приведены в описании схемы OpenAPI. | `string` | необязательное | — |
+| `inn` | Подробности приведены в описании схемы OpenAPI. | `string` | необязательное | — |
+| `kpp` | Подробности приведены в описании схемы OpenAPI. | `string` | необязательное | — |
+| `lastName` | Название — `last`. | `string` | необязательное | — |
+| `legalAddress` | Данные — `legal` / адрес. | `string` | необязательное | — |
+| `middleName` | Отчество или среднее имя. | `string` | необязательное | — |
+| `name` | Отображаемое наименование записи. | `string` | обязательное | — |
+| `note` | Данные — заметка. | `string` | необязательное | — |
+| `okdp` | Подробности приведены в описании схемы OpenAPI. | `string` | необязательное | — |
+| `okpo` | Подробности приведены в описании схемы OpenAPI. | `string` | необязательное | — |
+| `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | обязательное | — |
+| `phone` | Телефон, связанный с записью. | `string` | необязательное | — |
+| `preferredDepartmentCode` | Код — `preferred` / подразделение. См. [GetInventoryOrganizationsTreeV1](inventory-organizations.md#getinventoryorganizationstreev1). | `string` (`uuid`) | необязательное | — |
+| `registrationNumber` | Номер — `registration`. | `string` | необязательное | — |
+| `responsibleForDepartmentCodes` | Список — `responsible` / `for` / подразделение / `codes`. См. [GetInventoryOrganizationsTreeV1](inventory-organizations.md#getinventoryorganizationstreev1). | массив `string` (`uuid`) | необязательное | — |
+| `settlementAccount` | Данные — `settlement` / счёт. | `string` | необязательное | — |
+| `snils` | Подробности приведены в описании схемы OpenAPI. | `string` | необязательное | — |
+| `supplier` | Признак — поставщик. | `boolean` | необязательное | — |
+| `supplierType` | Вид — поставщик. | `string` | необязательное | — |
+| `swiftBic` | Подробности приведены в описании схемы OpenAPI. | `string` | необязательное | — |
+| `taxpayerIdNumber` | Номер — `taxpayerid`. | `string` | необязательное | — |
 
 ### Пример тела
 
@@ -622,27 +724,38 @@ if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
 result, err := conn.UpdateInventoryCounteragentsV1(ctx, request, nil)
+if err != nil {
+    return err
+}
+// Здесь можно работать с result.
 ```
 
 ### Ответы
 
-| HTTP | Результат | Модель JSON по OpenAPI |
-| --- | --- | --- |
-| 200 OK | [`*SaveCounteragentResponse`](../../api.gen.go#L12556) | [`SaveCounteragentResponse`](../../api.gen.go#L12556) |
-| 400 Bad Request | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 401 Unauthorized | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 403 Forbidden | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 404 Not Found | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 405 Method Not Allowed | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 409 Conflict | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 429 Too Many Requests | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 500 Internal Server Error | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-| 502 Bad Gateway | `APIError` | [`ErrorResponse`](../../api.gen.go#L4550) |
-
-При ошибке HTTP SDK возвращает [`APIError`](../client.md#ошибки-и-повторы).
-
-Поля ответа HTTP 200.
-
-| JSON-поле | Тип | Наличие | Ограничения |
+| HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| `counteragentId` | `string` (`uuid`) | необязательное | — |
+| 200 OK | Запрос обработан. Формат результата указан ниже. | [`SaveCounteragentResponse`](models-save.md#savecounteragentresponse) | [`*SaveCounteragentResponse`](../../api.gen.go#L12556) |
+| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [403 Forbidden](../errors.md#http-403) | Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [404 Not Found](../errors.md#http-404) | Не найдена сущность «контрагент». Проверьте идентификатор и организацию. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [405 Method Not Allowed](../errors.md#http-405) | HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [409 Conflict](../errors.md#http-409) | Контрагент с совпадающими уникальными реквизитами уже существует. Проверьте код, GLN, ИНН и имя. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [502 Bad Gateway](../errors.md#http-502) | Ошибка шлюза или внутреннего сервиса iiko. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+
+Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
+[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+
+#### Тело успешного ответа HTTP 200
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `counteragentId` | Идентификатор — контрагент. См. [GetInventoryCounteragentsV1](inventory-counteragents.md#getinventorycounteragentsv1). | `string` (`uuid`) | необязательное | — |
+
+Пример структуры JSON. Значения демонстрационные.
+
+```json
+{}
+```

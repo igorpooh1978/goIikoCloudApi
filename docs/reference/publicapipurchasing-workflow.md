@@ -22,9 +22,11 @@ ActivatePurchasingWorkflowsV1(ctx context.Context, request PurchasingV1Workflows
 
 OpenAPI требует JSON-тело.
 
-| JSON-поле | Тип | Наличие | Ограничения |
-| --- | --- | --- | --- |
-| `id` | `integer` | необязательное | — |
+Модель JSON — [`InternalWorkflowWorkflowToggleRequest`](models-internal-workflow.md#internal-workflow-workflowtogglerequest).
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `id` | Идентификатор этой записи в iikoCloud. | `integer` | необязательное | — |
 
 ### Пример тела
 
@@ -42,25 +44,38 @@ if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
 result, err := conn.ActivatePurchasingWorkflowsV1(ctx, request)
+if err != nil {
+    return err
+}
+// Здесь можно работать с result.
 ```
 
 ### Ответы
 
-| HTTP | Результат | Модель JSON по OpenAPI |
-| --- | --- | --- |
-| 200 OK | [`*InternalWorkflowWorkflowStatusToggleResponse`](../../api.gen.go#L25524) | [`InternalWorkflowWorkflowStatusToggleResponse`](../../api.gen.go#L25524) |
-| 400 Bad Request | `APIError` | [`ApiPurchasingPkgResponseErrorResponse`](../../api.gen.go#L2614) |
-| 429 Too Many Requests | `APIError` | [`ApiPurchasingPkgResponseErrorResponse`](../../api.gen.go#L2614) |
-| 500 Internal Server Error | `APIError` | [`ApiPurchasingPkgResponseErrorResponse`](../../api.gen.go#L2614) |
-
-При ошибке HTTP SDK возвращает [`APIError`](../client.md#ошибки-и-повторы).
-
-Поля ответа HTTP 200.
-
-| JSON-поле | Тип | Наличие | Ограничения |
+| HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| `active` | `boolean` | необязательное | — |
-| `id` | `integer` | необязательное | — |
+| 200 OK | Запрос обработан. Формат результата указан ниже. | [`InternalWorkflowWorkflowStatusToggleResponse`](models-internal-workflow.md#internal-workflow-workflowstatustoggleresponse) | [`*InternalWorkflowWorkflowStatusToggleResponse`](../../api.gen.go#L25524) |
+| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+
+Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
+[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+
+#### Тело успешного ответа HTTP 200
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `active` | Признак — активность. | `boolean` | необязательное | — |
+| `id` | Идентификатор этой записи в iikoCloud. | `integer` | необязательное | — |
+
+Пример структуры JSON. Значения демонстрационные.
+
+```json
+{
+  "id": 1
+}
+```
 
 ## DeactivatePurchasingWorkflowsV1
 
@@ -80,9 +95,11 @@ DeactivatePurchasingWorkflowsV1(ctx context.Context, request PurchasingV1Workflo
 
 OpenAPI требует JSON-тело.
 
-| JSON-поле | Тип | Наличие | Ограничения |
-| --- | --- | --- | --- |
-| `id` | `integer` | необязательное | — |
+Модель JSON — [`InternalWorkflowWorkflowToggleRequest`](models-internal-workflow.md#internal-workflow-workflowtogglerequest).
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `id` | Идентификатор этой записи в iikoCloud. | `integer` | необязательное | — |
 
 ### Пример тела
 
@@ -100,25 +117,38 @@ if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
 result, err := conn.DeactivatePurchasingWorkflowsV1(ctx, request)
+if err != nil {
+    return err
+}
+// Здесь можно работать с result.
 ```
 
 ### Ответы
 
-| HTTP | Результат | Модель JSON по OpenAPI |
-| --- | --- | --- |
-| 200 OK | [`*InternalWorkflowWorkflowStatusToggleResponse`](../../api.gen.go#L25524) | [`InternalWorkflowWorkflowStatusToggleResponse`](../../api.gen.go#L25524) |
-| 400 Bad Request | `APIError` | [`ApiPurchasingPkgResponseErrorResponse`](../../api.gen.go#L2614) |
-| 429 Too Many Requests | `APIError` | [`ApiPurchasingPkgResponseErrorResponse`](../../api.gen.go#L2614) |
-| 500 Internal Server Error | `APIError` | [`ApiPurchasingPkgResponseErrorResponse`](../../api.gen.go#L2614) |
-
-При ошибке HTTP SDK возвращает [`APIError`](../client.md#ошибки-и-повторы).
-
-Поля ответа HTTP 200.
-
-| JSON-поле | Тип | Наличие | Ограничения |
+| HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| `active` | `boolean` | необязательное | — |
-| `id` | `integer` | необязательное | — |
+| 200 OK | Запрос обработан. Формат результата указан ниже. | [`InternalWorkflowWorkflowStatusToggleResponse`](models-internal-workflow.md#internal-workflow-workflowstatustoggleresponse) | [`*InternalWorkflowWorkflowStatusToggleResponse`](../../api.gen.go#L25524) |
+| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+
+Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
+[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+
+#### Тело успешного ответа HTTP 200
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `active` | Признак — активность. | `boolean` | необязательное | — |
+| `id` | Идентификатор этой записи в iikoCloud. | `integer` | необязательное | — |
+
+Пример структуры JSON. Значения демонстрационные.
+
+```json
+{
+  "id": 1
+}
+```
 
 ## GetPurchasingWorkflowsV1
 
@@ -138,9 +168,11 @@ GetPurchasingWorkflowsV1(ctx context.Context, request PurchasingV1WorkflowsGetJS
 
 OpenAPI требует JSON-тело.
 
-| JSON-поле | Тип | Наличие | Ограничения |
-| --- | --- | --- | --- |
-| `id` | `integer` | необязательное | — |
+Модель JSON — [`InternalWorkflowWorkflowGetRequest`](models-internal-workflow.md#internal-workflow-workflowgetrequest).
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `id` | Идентификатор этой записи в iikoCloud. | `integer` | необязательное | — |
 
 ### Пример тела
 
@@ -158,37 +190,51 @@ if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
 result, err := conn.GetPurchasingWorkflowsV1(ctx, request)
+if err != nil {
+    return err
+}
+// Здесь можно работать с result.
 ```
 
 ### Ответы
 
-| HTTP | Результат | Модель JSON по OpenAPI |
-| --- | --- | --- |
-| 200 OK | [`*Workflow`](../../api.gen.go#L14002) | [`Workflow`](../../api.gen.go#L14002) |
-| 400 Bad Request | `APIError` | [`ApiPurchasingPkgResponseErrorResponse`](../../api.gen.go#L2614) |
-| 404 Not Found | `APIError` | [`ApiPurchasingPkgResponseErrorResponse`](../../api.gen.go#L2614) |
-| 429 Too Many Requests | `APIError` | [`ApiPurchasingPkgResponseErrorResponse`](../../api.gen.go#L2614) |
-| 500 Internal Server Error | `APIError` | [`ApiPurchasingPkgResponseErrorResponse`](../../api.gen.go#L2614) |
-
-При ошибке HTTP SDK возвращает [`APIError`](../client.md#ошибки-и-повторы).
-
-Поля ответа HTTP 200.
-
-| JSON-поле | Тип | Наличие | Ограничения |
+| HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| `account` | `integer` | необязательное | — |
-| `active` | `boolean` | необязательное | — |
-| `createdAt` | `string` | необязательное | — |
-| `createdBy` | `string` | необязательное | — |
-| `deleted` | `boolean` | необязательное | — |
-| `description` | `string` | необязательное | — |
-| `id` | `integer` | необязательное | — |
-| `name` | `string` | необязательное | — |
-| `orderType` | `string` | необязательное | — |
-| `settings` | `string` | необязательное | — |
-| `updatedAt` | `string` | необязательное | — |
-| `updatedBy` | `string` | необязательное | — |
-| `workflowType` | `string` | необязательное | — |
+| 200 OK | Запрос обработан. Формат результата указан ниже. | [`Workflow`](models-workflow.md#workflow) | [`*Workflow`](../../api.gen.go#L14002) |
+| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [404 Not Found](../errors.md#http-404) | Ресурс не найден. Что именно отсутствует, уточняет ответ iiko. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+
+Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
+[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+
+#### Тело успешного ответа HTTP 200
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `account` | Данные — счёт. | `integer` | необязательное | — |
+| `active` | Признак — активность. | `boolean` | необязательное | — |
+| `createdAt` | Дата и время создания записи. | `string` | необязательное | — |
+| `createdBy` | Данные — создание / `by`. | `string` | необязательное | — |
+| `deleted` | Указывает, помечена ли запись как удалённая. | `boolean` | необязательное | — |
+| `description` | Текстовое описание записи. | `string` | необязательное | — |
+| `id` | Идентификатор этой записи в iikoCloud. | `integer` | необязательное | — |
+| `name` | Отображаемое наименование записи. | `string` | необязательное | — |
+| `orderType` | Вид — заказ. | `string` | необязательное | — |
+| `settings` | Данные — настройки. | `string` | необязательное | — |
+| `updatedAt` | Данные — обновление / `at`. | `string` | необязательное | — |
+| `updatedBy` | Данные — обновление / `by`. | `string` | необязательное | — |
+| `workflowType` | Вид — `workflow`. | `string` | необязательное | — |
+
+Пример структуры JSON. Значения демонстрационные.
+
+```json
+{
+  "id": 1,
+  "name": "example"
+}
+```
 
 ## ListPurchasingWorkflowsV1
 
@@ -208,10 +254,12 @@ ListPurchasingWorkflowsV1(ctx context.Context, request PurchasingV1WorkflowsList
 
 OpenAPI требует JSON-тело.
 
-| JSON-поле | Тип | Наличие | Ограничения |
-| --- | --- | --- | --- |
-| `limit` | `integer` | необязательное | — |
-| `offset` | `integer` | необязательное | — |
+Модель JSON — [`InternalWorkflowWorkflowListRequest`](models-internal-workflow.md#internal-workflow-workflowlistrequest).
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `limit` | Верхняя граница числа элементов в одной странице выдачи. | `integer` | необязательное | — |
+| `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
 
 ### Пример тела
 
@@ -231,21 +279,32 @@ if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
 result, err := conn.ListPurchasingWorkflowsV1(ctx, request)
+if err != nil {
+    return err
+}
+// Здесь можно работать с result.
 ```
 
 ### Ответы
 
-| HTTP | Результат | Модель JSON по OpenAPI |
-| --- | --- | --- |
-| 200 OK | [`*InternalWorkflowWorkflowListResponse`](../../api.gen.go#L25518) | [`InternalWorkflowWorkflowListResponse`](../../api.gen.go#L25518) |
-| 400 Bad Request | `APIError` | [`ApiPurchasingPkgResponseErrorResponse`](../../api.gen.go#L2614) |
-| 429 Too Many Requests | `APIError` | [`ApiPurchasingPkgResponseErrorResponse`](../../api.gen.go#L2614) |
-| 500 Internal Server Error | `APIError` | [`ApiPurchasingPkgResponseErrorResponse`](../../api.gen.go#L2614) |
-
-При ошибке HTTP SDK возвращает [`APIError`](../client.md#ошибки-и-повторы).
-
-Поля ответа HTTP 200.
-
-| JSON-поле | Тип | Наличие | Ограничения |
+| HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| `workflows` | массив [`ShortWorkflow`](../../api.gen.go#L12667) | необязательное | — |
+| 200 OK | Запрос обработан. Формат результата указан ниже. | [`InternalWorkflowWorkflowListResponse`](models-internal-workflow.md#internal-workflow-workflowlistresponse) | [`*InternalWorkflowWorkflowListResponse`](../../api.gen.go#L25518) |
+| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+
+Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
+[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+
+#### Тело успешного ответа HTTP 200
+
+| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| --- | --- | --- | --- | --- |
+| `workflows` | iiko не уточняет назначение поля в OpenAPI. | массив [`ShortWorkflow`](models-short.md#shortworkflow) | необязательное | — |
+
+Пример структуры JSON. Значения демонстрационные.
+
+```json
+{}
+```

@@ -5,6 +5,13 @@
       "connection": "GetOrganizationsLegacyV1",
       "deprecated": true,
       "go": "V1OrganizationsGet",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "408",
+        "500"
+      ],
       "sha256": "5f2dd5783d7c264ee4335dfcd2c446e4361a9e1db810e8e5b59a0d4e93e7ad78",
       "tags": [
         "Deprecated"
@@ -14,6 +21,13 @@
       "connection": "GetCancelCausesV1",
       "deprecated": false,
       "go": "V1CancelCauses",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "408",
+        "500"
+      ],
       "sha256": "d021215ce19681dff5dad5b980e4c5f0c4846997b46a51d4c9c47e6fbe42e8de",
       "tags": [
         "Dictionaries"
@@ -23,6 +37,13 @@
       "connection": "GetCitiesV1",
       "deprecated": false,
       "go": "V1Cities",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "408",
+        "500"
+      ],
       "sha256": "52e7391cae46a8b61ec28b7ca329499189cf2356aec076d7ca7552507a768673",
       "tags": [
         "Addresses"
@@ -32,6 +53,13 @@
       "connection": "GetComboV1",
       "deprecated": false,
       "go": "V1Combo",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "408",
+        "500"
+      ],
       "sha256": "75757785d857aa3c6d677332e3f058f94e22b57c52d89e675ad5209122a18942",
       "tags": [
         "Menu"
@@ -41,6 +69,13 @@
       "connection": "CalculateComboV1",
       "deprecated": false,
       "go": "V1ComboCalculate",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "408",
+        "500"
+      ],
       "sha256": "a5cd2c1f2f1d9ba96c13c088e15d3b1fff154b2a46ee278365ba90afe7aa311b",
       "tags": [
         "Menu"
@@ -50,6 +85,14 @@
       "connection": "GetCommandStatusV1",
       "deprecated": false,
       "go": "V1CommandsStatus",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "408",
+        "410",
+        "500"
+      ],
       "sha256": "53f3313a80364c4b1d61757cc0d37343441f20c1955e5f14adc2642dce1ef55d",
       "tags": [
         "Operations"
@@ -59,6 +102,13 @@
       "connection": "AddDeliveriesItemsV1",
       "deprecated": false,
       "go": "V1DeliveriesAddItems",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "408",
+        "500"
+      ],
       "sha256": "fb9114c9e108bf419d066bf59cfacbc18f9af5267055c8e68e8032482cf72081",
       "tags": [
         "Deliveries: Create and update"
@@ -68,6 +118,13 @@
       "connection": "AddDeliveriesPaymentsV1",
       "deprecated": false,
       "go": "V1DeliveriesAddPayments",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "408",
+        "500"
+      ],
       "sha256": "670bce7709a4186efa1340d045f3455e9fa62aa2439d078899f6e66fb2da4a06",
       "tags": [
         "Deliveries: Create and update"
@@ -77,6 +134,13 @@
       "connection": "GetDeliveriesByDeliveryDateAndPhoneV1",
       "deprecated": false,
       "go": "V1DeliveriesByDeliveryDateAndPhone",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "408",
+        "500"
+      ],
       "sha256": "3657c410f792d06db2447659d6d67d976b0fa3ad82824053fa3adb6aa9734367",
       "tags": [
         "Deliveries: Retrieve"
@@ -86,6 +150,13 @@
       "connection": "GetDeliveriesByDeliveryDateAndSourceKeyAndFilterV1",
       "deprecated": false,
       "go": "V1DeliveriesByDeliveryDateAndSourceKeyAndFilter",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "408",
+        "500"
+      ],
       "sha256": "c886f5350b8f200862c7d533fd359220e8a71d67d2f19eb1653fd7aaa9415020",
       "tags": [
         "Deliveries: Retrieve"
@@ -95,6 +166,13 @@
       "connection": "GetDeliveriesByDeliveryDateAndStatusV1",
       "deprecated": false,
       "go": "V1DeliveriesByDeliveryDateAndStatus",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "408",
+        "500"
+      ],
       "sha256": "165445072a7e0a4634e0e5032d6df122532cf821b0dc3b4be0a08dc31daa384a",
       "tags": [
         "Deliveries: Retrieve"
@@ -104,6 +182,13 @@
       "connection": "GetDeliveriesByIDV1",
       "deprecated": false,
       "go": "V1DeliveriesById",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "408",
+        "500"
+      ],
       "sha256": "b96aeab8f2103c8f14652537ea572acd28988deea02a0f512e0ec30179274b0c",
       "tags": [
         "Deliveries: Retrieve"
@@ -113,6 +198,13 @@
       "connection": "GetDeliveriesByRevisionV1",
       "deprecated": false,
       "go": "V1DeliveriesByRevision",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "408",
+        "500"
+      ],
       "sha256": "e3a506683f8613ce3d74e298fcfc135ea8bc021d2ccc9d6655fe23c1c162c092",
       "tags": [
         "Deliveries: Retrieve"
@@ -122,6 +214,13 @@
       "connection": "CancelDeliveriesV1",
       "deprecated": false,
       "go": "V1DeliveriesCancel",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "408",
+        "500"
+      ],
       "sha256": "3fe1ed7b42ea9318bec6638ef5f8a64cf9df1171bbe447f9629b1c1ee87439d0",
       "tags": [
         "Deliveries: Create and update"
@@ -131,6 +230,13 @@
       "connection": "CancelDeliveriesConfirmationV1",
       "deprecated": false,
       "go": "V1DeliveriesCancelConfirmation",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "408",
+        "500"
+      ],
       "sha256": "16f88302f0c086589d69b9ca84f9b0ee830f864abb579b999edd2bba801b9d9f",
       "tags": [
         "Deliveries: Create and update"
@@ -140,6 +246,13 @@
       "connection": "ChangeDeliveriesCommentV1",
       "deprecated": false,
       "go": "V1DeliveriesChangeComment",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "408",
+        "500"
+      ],
       "sha256": "9b2b931f14b5ab1457e2920f5897bb3c8d1de40d1426ac024492d2a0deec3db3",
       "tags": [
         "Deliveries: Create and update"
@@ -149,6 +262,13 @@
       "connection": "ChangeDeliveriesCompleteBeforeV1",
       "deprecated": false,
       "go": "V1DeliveriesChangeCompleteBefore",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "408",
+        "500"
+      ],
       "sha256": "4952ebb13d07e3293cc6c4412033d91dc742e8036db8077366e32720f27630c6",
       "tags": [
         "Deliveries: Create and update"
@@ -158,6 +278,13 @@
       "connection": "ChangeDeliveriesDeliveryPointV1",
       "deprecated": false,
       "go": "V1DeliveriesChangeDeliveryPoint",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "408",
+        "500"
+      ],
       "sha256": "31500aef18ec0aa5040cb217d9c766d645bf5359937cb771be51b0bbb53b335a",
       "tags": [
         "Deliveries: Create and update"
@@ -167,6 +294,13 @@
       "connection": "ChangeDeliveriesDriverInfoV1",
       "deprecated": false,
       "go": "V1DeliveriesChangeDriverInfo",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "408",
+        "500"
+      ],
       "sha256": "bfc8fbecefb7819b4cc0598d768495a6438caf0211e0d135d2419933a10bfde9",
       "tags": [
         "Deliveries: Create and update"
@@ -176,6 +310,13 @@
       "connection": "ChangeDeliveriesExternalDataV1",
       "deprecated": false,
       "go": "V1DeliveriesChangeExternalData",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "408",
+        "500"
+      ],
       "sha256": "1d0e88f865f1e19ffa1fac6db1b6572947cd2ed104318b2a285d972c8e83de9f",
       "tags": [
         "Deliveries: Create and update"
@@ -185,6 +326,13 @@
       "connection": "ChangeDeliveriesOperatorV1",
       "deprecated": false,
       "go": "V1DeliveriesChangeOperator",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "408",
+        "500"
+      ],
       "sha256": "4ccba7e25d475e19a3229ff8765a347125bad4ae576b4a430178b08251461043",
       "tags": [
         "Deliveries: Create and update"
@@ -194,6 +342,13 @@
       "connection": "ChangeDeliveriesPaymentsV1",
       "deprecated": false,
       "go": "V1DeliveriesChangePayments",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "408",
+        "500"
+      ],
       "sha256": "987260a07423f71f277588089ca273dbf906d44163afca74be47f0639fb503ce",
       "tags": [
         "Deliveries: Create and update"
@@ -203,6 +358,13 @@
       "connection": "ChangeDeliveriesServiceTypeV1",
       "deprecated": false,
       "go": "V1DeliveriesChangeServiceType",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "408",
+        "500"
+      ],
       "sha256": "f0cfe5b42e3e826e9c074158c8bef4eb18fcb2e0af224cf7951238d32486c4d3",
       "tags": [
         "Deliveries: Create and update"
@@ -212,6 +374,13 @@
       "connection": "CloseDeliveriesV1",
       "deprecated": false,
       "go": "V1DeliveriesClose",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "408",
+        "500"
+      ],
       "sha256": "7d03be01c7f80cea279cdaf0d1fbd4a0f4b70930d99947aa78ba38c67411532f",
       "tags": [
         "Deliveries: Create and update"
@@ -221,6 +390,13 @@
       "connection": "ConfirmDeliveriesV1",
       "deprecated": false,
       "go": "V1DeliveriesConfirm",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "408",
+        "500"
+      ],
       "sha256": "b267b693f5fe894a6fe1473e7792aa9908b63a90b9e6420177bcb9e2ea0e46f8",
       "tags": [
         "Deliveries: Create and update"
@@ -230,6 +406,13 @@
       "connection": "CreateDeliveryV1",
       "deprecated": false,
       "go": "V1DeliveriesCreate",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "408",
+        "500"
+      ],
       "sha256": "2a973c7f32d01a4e7a086efb34c873dc896a0992f97fd4fe72a7f06ac9c5ce91",
       "tags": [
         "Deliveries: Create and update"
@@ -239,6 +422,13 @@
       "connection": "GetDeliveriesDraftsByFilterV1",
       "deprecated": false,
       "go": "V1DeliveriesDraftsByFilter",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "408",
+        "500"
+      ],
       "sha256": "aed706fe0c0225f12aa298f9743ab59457d205f6e539ceb833eb7c7bfab53c02",
       "tags": [
         "Drafts"
@@ -248,6 +438,13 @@
       "connection": "GetDeliveriesDraftsByIDV1",
       "deprecated": false,
       "go": "V1DeliveriesDraftsById",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "408",
+        "500"
+      ],
       "sha256": "daa99885977ab4a6d33b22076eb7c062f0639b150aa60833b3b683321add97ab",
       "tags": [
         "Drafts"
@@ -257,6 +454,13 @@
       "connection": "GetDeliveriesDraftsCommitV1",
       "deprecated": false,
       "go": "V1DeliveriesDraftsCommit",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "408",
+        "500"
+      ],
       "sha256": "be6f58856f1a945f7f18886ce77dcafae638c0277cedf3c2882947fa794d0f27",
       "tags": [
         "Drafts"
@@ -266,6 +470,13 @@
       "connection": "CreateDeliveriesDraftsV1",
       "deprecated": false,
       "go": "V1DeliveriesDraftsCreate",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "408",
+        "500"
+      ],
       "sha256": "6fc2c9c7dc65bf9d03bebd46e3b62a67dabc4a2dfe292f254dec11c691f20cb5",
       "tags": [
         "Drafts"
@@ -275,6 +486,13 @@
       "connection": "DeleteDeliveriesDraftsV1",
       "deprecated": false,
       "go": "V1DeliveriesDraftsDelete",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "408",
+        "500"
+      ],
       "sha256": "b2e4cd07fc2b7e925b269a3efd9edf92381a24a5ac666a29680ac3606d9b5ba2",
       "tags": [
         "Drafts"
@@ -284,6 +502,13 @@
       "connection": "GetDeliveriesDraftsLockV1",
       "deprecated": false,
       "go": "V1DeliveriesDraftsLock",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "408",
+        "500"
+      ],
       "sha256": "e1e1569ab47b9a42f09025edbf1cd4e9f128f638a3980d27f330b1cde4c0b399",
       "tags": [
         "Drafts"
@@ -293,6 +518,13 @@
       "connection": "GetDeliveriesDraftsSaveV1",
       "deprecated": false,
       "go": "V1DeliveriesDraftsSave",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "408",
+        "500"
+      ],
       "sha256": "b8260d014d9628fbb71aee254a84929dc43065a08dad0cf0dc44bd8efb27dbb4",
       "tags": [
         "Drafts"
@@ -302,6 +534,13 @@
       "connection": "GetDeliveriesDraftsUnlockV1",
       "deprecated": false,
       "go": "V1DeliveriesDraftsUnlock",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "408",
+        "500"
+      ],
       "sha256": "e1e1569ab47b9a42f09025edbf1cd4e9f128f638a3980d27f330b1cde4c0b399",
       "tags": [
         "Drafts"
@@ -311,6 +550,13 @@
       "connection": "GetDeliveriesHistoryByDeliveryDateAndPhoneV1",
       "deprecated": false,
       "go": "V1DeliveriesHistoryByDeliveryDateAndPhone",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "408",
+        "500"
+      ],
       "sha256": "2b1e6d590eb158fa690f9dfc04b362a777b7919d8c37bbbed54f2cdae17cb9e7",
       "tags": [
         "Deliveries: Retrieve"
@@ -320,6 +566,13 @@
       "connection": "GetDeliveriesOrderTypesV1",
       "deprecated": false,
       "go": "V1DeliveriesOrderTypes",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "408",
+        "500"
+      ],
       "sha256": "d803819cc01a5e0a9ffe1565f184431f933185c2f5fb0b13d0b1dff030b9e19d",
       "tags": [
         "Dictionaries"
@@ -329,6 +582,13 @@
       "connection": "PrintDeliveriesDeliveryBillV1",
       "deprecated": false,
       "go": "V1DeliveriesPrintDeliveryBill",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "408",
+        "500"
+      ],
       "sha256": "3887dfd4fccb8cd2ac461e059c620a6cd3f868ca37691089bac6ad65fe85c460",
       "tags": [
         "Deliveries: Create and update"
@@ -338,6 +598,13 @@
       "connection": "UpdateDeliveriesOrderCourierV1",
       "deprecated": true,
       "go": "V1DeliveriesUpdateOrderCourier",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "408",
+        "500"
+      ],
       "sha256": "b941555d28ac798c6990324ab6aa5910d58b3b8ad01b68c9aba942206605076a",
       "tags": [
         "Deliveries: Create and update"
@@ -347,6 +614,13 @@
       "connection": "UpdateDeliveriesOrderDeliveryStatusV1",
       "deprecated": false,
       "go": "V1DeliveriesUpdateOrderDeliveryStatus",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "408",
+        "500"
+      ],
       "sha256": "c79109051351037da4b1b4898f6f34287379cd29f3874ac7f087e0c99f743cf0",
       "tags": [
         "Deliveries: Create and update"
@@ -356,6 +630,13 @@
       "connection": "UpdateDeliveriesOrderPaymentsV1",
       "deprecated": true,
       "go": "V1DeliveriesUpdateOrderPayments",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "408",
+        "500"
+      ],
       "sha256": "dd26e21017470c2879cb75f4f3af16d0e90ab89d022a0446e146d4683e0ffe8b",
       "tags": [
         "Deliveries: Create and update",
@@ -366,6 +647,13 @@
       "connection": "UpdateDeliveriesOrderProblemV1",
       "deprecated": false,
       "go": "V1DeliveriesUpdateOrderProblem",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "408",
+        "500"
+      ],
       "sha256": "b073aaf58fea33b1dde6d28e5a512e52033e3b60cf3670ab64753f1493428b55",
       "tags": [
         "Deliveries: Create and update"
@@ -375,6 +663,13 @@
       "connection": "UpdateDeliveryTrackingLinkV1",
       "deprecated": false,
       "go": "V1DeliveriesUpdateTrackingLink",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "408",
+        "500"
+      ],
       "sha256": "648c8692b9ead42b53dae4c44b80c18f19da3b725cad7054e3efa9eb97f821c5",
       "tags": [
         "Deliveries: Create and update"
@@ -384,6 +679,13 @@
       "connection": "GetDeliveryRestrictionsV1",
       "deprecated": false,
       "go": "V1DeliveryRestrictions",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "408",
+        "500"
+      ],
       "sha256": "560f7e0043d009e2c4b4dcdf43c4b1726fd4c10c5198cf4acefb62c8791ff439",
       "tags": [
         "Delivery restrictions"
@@ -393,6 +695,13 @@
       "connection": "AllowedDeliveryRestrictionsV1",
       "deprecated": false,
       "go": "V1DeliveryRestrictionsAllowed",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "408",
+        "500"
+      ],
       "sha256": "4d08a8d2378bea7148e9ece5d4a7bcc6c7ad5a6d6bac9e9ca0e2804d79d6057d",
       "tags": [
         "Delivery restrictions"
@@ -402,6 +711,13 @@
       "connection": "GetDiscountsV1",
       "deprecated": false,
       "go": "V1Discounts",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "408",
+        "500"
+      ],
       "sha256": "905076d48d0a51f3db7e4196e8ef030eadd4fcc8afb69ab5af026b06f9967bd7",
       "tags": [
         "Dictionaries"
@@ -411,6 +727,13 @@
       "connection": "GetEmployeesCouriersV1",
       "deprecated": false,
       "go": "V1EmployeesCouriers",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "408",
+        "500"
+      ],
       "sha256": "d22f7267d1c04acd4637ba2de167a2321d433022e9a472adf15f8cc1d11630d3",
       "tags": [
         "Couriers"
@@ -420,6 +743,13 @@
       "connection": "GetEmployeesCouriersActiveLocationV1",
       "deprecated": false,
       "go": "V1EmployeesCouriersActiveLocation",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "408",
+        "500"
+      ],
       "sha256": "e1b789d6bd696ff13cd95238b3dc3c6a9028b4bb65934e263e32c0a6c622e383",
       "tags": [
         "Couriers"
@@ -429,6 +759,13 @@
       "connection": "GetEmployeesCouriersActiveLocationByTerminalV1",
       "deprecated": false,
       "go": "V1EmployeesCouriersActiveLocationByTerminal",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "408",
+        "500"
+      ],
       "sha256": "156f5ba5f1b4b8d9bf7a0323e9f76147e26cfe41115b942f99d0dcd81d6d1a76",
       "tags": [
         "Couriers"
@@ -438,6 +775,13 @@
       "connection": "GetEmployeesCouriersByRoleV1",
       "deprecated": false,
       "go": "V1EmployeesCouriersByRole",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "408",
+        "500"
+      ],
       "sha256": "22cdab0038187996f3d8eacb56156eb1fd225433d57ee2213ea3b1d68833910e",
       "tags": [
         "Couriers"
@@ -447,6 +791,13 @@
       "connection": "GetEmployeesCouriersLocationsByTimeOffsetV1",
       "deprecated": false,
       "go": "V1EmployeesCouriersLocationsByTimeOffset",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "408",
+        "500"
+      ],
       "sha256": "e4a30a7fac21cbde87193571dc1c38b365cee10fe19b2a14296aea911d49b58e",
       "tags": [
         "Couriers"
@@ -456,6 +807,13 @@
       "connection": "GetEmployeesInfoV1",
       "deprecated": false,
       "go": "V1EmployeesInfo",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "408",
+        "500"
+      ],
       "sha256": "a32d445450fac9b6c0b592a9b7be61ef738ba863e4399f3c8cc1658795068a7d",
       "tags": [
         "Couriers"
@@ -465,6 +823,13 @@
       "connection": "GetEmployeesShiftClockinV1",
       "deprecated": false,
       "go": "V1EmployeesShiftClockin",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "408",
+        "500"
+      ],
       "sha256": "55485cac2360658c823b082a49b877b7bac8ec9a415125b5b3ffcfd046e826e6",
       "tags": [
         "Couriers"
@@ -474,6 +839,13 @@
       "connection": "GetEmployeesShiftClockoutV1",
       "deprecated": false,
       "go": "V1EmployeesShiftClockout",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "408",
+        "500"
+      ],
       "sha256": "6a824f2b34702d340c4cc72af4ad3d8278b950abe858ed4cac4deeaac0531b60",
       "tags": [
         "Couriers"
@@ -483,6 +855,13 @@
       "connection": "GetEmployeesShiftIsOpenV1",
       "deprecated": false,
       "go": "V1EmployeesShiftIsOpen",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "408",
+        "500"
+      ],
       "sha256": "848f2746e704ff04073f8a619c268a2514c99f70ed08866c3a527124ae872281",
       "tags": [
         "Couriers"
@@ -492,6 +871,13 @@
       "connection": "GetEmployeesShiftsByCourierV1",
       "deprecated": false,
       "go": "V1EmployeesShiftsByCourier",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "408",
+        "500"
+      ],
       "sha256": "08936887db7aeeec4ada5b4ae4f01106d53af2ba2f1a41520b76c160110597e0",
       "tags": [
         "Couriers"
@@ -501,6 +887,13 @@
       "connection": "CalculateLoyaltyIikoV1",
       "deprecated": false,
       "go": "V1LoyaltyIikoCalculate",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "408",
+        "500"
+      ],
       "sha256": "b31b25731f62d779580e05a51f16ad465bb0a4c6b20a9f2a649669b5439f5577",
       "tags": [
         "Discounts and promotions"
@@ -510,6 +903,13 @@
       "connection": "CheckLoyaltyIikoSmsSendingPossibilityV1",
       "deprecated": false,
       "go": "V1LoyaltyIikoCheckSmsSendingPossibility",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "408",
+        "500"
+      ],
       "sha256": "fa3a3eedcd805d45619e1bc722ce40c37a36636f32bb0de496da6e3b640ef352",
       "tags": [
         "Messages"
@@ -519,6 +919,13 @@
       "connection": "CheckLoyaltyIikoSmsStatusV1",
       "deprecated": false,
       "go": "V1LoyaltyIikoCheckSmsStatus",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "408",
+        "500"
+      ],
       "sha256": "d2c8d9eed2880b79cfc9d15a424b4d173aad87c94d9970f1a7b098912e9e4d44",
       "tags": [
         "Messages"
@@ -528,6 +935,13 @@
       "connection": "GetLoyaltyIikoCouponsBySeriesV1",
       "deprecated": false,
       "go": "V1LoyaltyIikoCouponsBySeries",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "408",
+        "500"
+      ],
       "sha256": "d7120d7c6c4b1cd6ab7c7f97eb3b1d011a191027519acfdb15b7fc0eee08055e",
       "tags": [
         "Discounts and promotions"
@@ -537,6 +951,13 @@
       "connection": "GetLoyaltyIikoCouponsInfoV1",
       "deprecated": false,
       "go": "V1LoyaltyIikoCouponsInfo",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "408",
+        "500"
+      ],
       "sha256": "d0618c78132798e15af727f995f31249db5043dbd143fff2fa70354ff83bc4bb",
       "tags": [
         "Discounts and promotions"
@@ -546,6 +967,13 @@
       "connection": "GetLoyaltyIikoCouponsSeriesV1",
       "deprecated": false,
       "go": "V1LoyaltyIikoCouponsSeries",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "408",
+        "500"
+      ],
       "sha256": "7c49e75e719860262af54b27f211723bda15665267c8cb3d4cbab888fcce4c00",
       "tags": [
         "Discounts and promotions"
@@ -555,6 +983,13 @@
       "connection": "AddLoyaltyIikoCustomerCardV1",
       "deprecated": false,
       "go": "V1LoyaltyIikoCustomerCardAdd",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "408",
+        "500"
+      ],
       "sha256": "24c0b81a23093f1888e21ce94a109c3e81357a8eebc577a205aa264cd01446e7",
       "tags": [
         "Customers"
@@ -564,6 +999,13 @@
       "connection": "RemoveLoyaltyIikoCustomerCardV1",
       "deprecated": false,
       "go": "V1LoyaltyIikoCustomerCardRemove",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "408",
+        "500"
+      ],
       "sha256": "073e77a4087d1876c7cefde3624743597938b750678c2d97e0477b14b176dcd0",
       "tags": [
         "Customers"
@@ -573,6 +1015,13 @@
       "connection": "CreateLoyaltyIikoCustomerOrUpdateV1",
       "deprecated": false,
       "go": "V1LoyaltyIikoCustomerCreateOrUpdate",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "408",
+        "500"
+      ],
       "sha256": "d63bc0b2b23b4569e55d33dac3579b8d1049e6eb0d69af1faf1b239886d1fe74",
       "tags": [
         "Customers"
@@ -582,6 +1031,13 @@
       "connection": "GetLoyaltyIikoCustomerInfoV1",
       "deprecated": false,
       "go": "V1LoyaltyIikoCustomerInfo",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "408",
+        "500"
+      ],
       "sha256": "feaf06634633cd25c7ab2b3995d4d652cb9b6e7590dea699f8031aca54627594",
       "tags": [
         "Customers"
@@ -591,6 +1047,13 @@
       "connection": "AddLoyaltyIikoCustomerProgramV1",
       "deprecated": false,
       "go": "V1LoyaltyIikoCustomerProgramAdd",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "408",
+        "500"
+      ],
       "sha256": "99c4dedab1a71bf5bb6f1b213a6d7bc709c2930d7b07c1c8b0d11b247863a0e5",
       "tags": [
         "Customers"
@@ -600,6 +1063,13 @@
       "connection": "GetLoyaltyIikoCustomerTransactionsByDateV1",
       "deprecated": false,
       "go": "V1LoyaltyIikoCustomerTransactionsByDate",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "408",
+        "500"
+      ],
       "sha256": "74f531c74749c7aead02e59fc3d9c8c207947e2ead004806a5727f586a638c6b",
       "tags": [
         "Report"
@@ -609,6 +1079,13 @@
       "connection": "GetLoyaltyIikoCustomerTransactionsByRevisionV1",
       "deprecated": false,
       "go": "V1LoyaltyIikoCustomerTransactionsByRevision",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "408",
+        "500"
+      ],
       "sha256": "8ca2fb3abdcaa58ff8c3c641e8207262b6c1ae5ba89d28a7b07e2064f4782ad5",
       "tags": [
         "Report"
@@ -618,6 +1095,13 @@
       "connection": "CancelLoyaltyIikoCustomerWalletHoldV1",
       "deprecated": false,
       "go": "V1LoyaltyIikoCustomerWalletCancelHold",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "408",
+        "500"
+      ],
       "sha256": "2f867efc2d0a0d65b9dae4a832bc99c929eb5d9cd3e3463a725cb816499b0d93",
       "tags": [
         "Customers"
@@ -627,6 +1111,13 @@
       "connection": "GetLoyaltyIikoCustomerWalletChargeoffV1",
       "deprecated": false,
       "go": "V1LoyaltyIikoCustomerWalletChargeoff",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "408",
+        "500"
+      ],
       "sha256": "03be8d7a32ec8328b3bd1703f90630c1490fbbcac41506a9f4be8f6aa5e2ae8e",
       "tags": [
         "Customers"
@@ -636,6 +1127,13 @@
       "connection": "GetLoyaltyIikoCustomerWalletHoldV1",
       "deprecated": false,
       "go": "V1LoyaltyIikoCustomerWalletHold",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "408",
+        "500"
+      ],
       "sha256": "f4600a52184ef7d32652ef67688fd27961f538e2b932351cbfc409c22e2b2cda",
       "tags": [
         "Customers"
@@ -645,6 +1143,13 @@
       "connection": "GetLoyaltyIikoCustomerWalletTopupV1",
       "deprecated": false,
       "go": "V1LoyaltyIikoCustomerWalletTopup",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "408",
+        "500"
+      ],
       "sha256": "d3d8f3549955a58fff2194cd6d8a6be0d3790fb76ef80c4bae20aa09d0d3de80",
       "tags": [
         "Customers"
@@ -654,6 +1159,13 @@
       "connection": "GetLoyaltyIikoCustomerCategoryV1",
       "deprecated": false,
       "go": "V1LoyaltyIikoCustomerCategory",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "408",
+        "500"
+      ],
       "sha256": "c2b635e021ac9e7c9449d01bac35d14183c25ad612227b5f73286226722664d4",
       "tags": [
         "Customer categories"
@@ -663,6 +1175,13 @@
       "connection": "AddLoyaltyIikoCustomerCategoryV1",
       "deprecated": false,
       "go": "V1LoyaltyIikoCustomerCategoryAdd",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "408",
+        "500"
+      ],
       "sha256": "d15da86a8a7f28f1ed2b76e00306cee4600f49cb67f124c31062cf06c43877b8",
       "tags": [
         "Customer categories"
@@ -672,6 +1191,13 @@
       "connection": "RemoveLoyaltyIikoCustomerCategoryV1",
       "deprecated": false,
       "go": "V1LoyaltyIikoCustomerCategoryRemove",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "408",
+        "500"
+      ],
       "sha256": "d15da86a8a7f28f1ed2b76e00306cee4600f49cb67f124c31062cf06c43877b8",
       "tags": [
         "Customer categories"
@@ -681,6 +1207,13 @@
       "connection": "DeleteLoyaltyIikoCustomersV1",
       "deprecated": false,
       "go": "V1LoyaltyIikoDeleteCustomers",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "408",
+        "500"
+      ],
       "sha256": "15249e53994f963ca0e1dfee6c188788e81374a8332a248f0ba2f304ba19e2c4",
       "tags": [
         "Customers"
@@ -690,6 +1223,13 @@
       "connection": "GetLoyaltyIikoCountersV1",
       "deprecated": false,
       "go": "V1LoyaltyIikoGetCounters",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "408",
+        "500"
+      ],
       "sha256": "e0efded2294becd15ab708036b392ef00322542c5a8fd74318aa543d2d521554",
       "tags": [
         "Customers"
@@ -699,6 +1239,13 @@
       "connection": "GetLoyaltyIikoManualConditionV1",
       "deprecated": false,
       "go": "V1LoyaltyIikoManualCondition",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "408",
+        "500"
+      ],
       "sha256": "3801109c5207e5a5947b250884c8b8b7af97da1a7f78556631842a285eefd54a",
       "tags": [
         "Discounts and promotions"
@@ -708,6 +1255,13 @@
       "connection": "SendLoyaltyIikoMessageEmailV1",
       "deprecated": false,
       "go": "V1LoyaltyIikoMessageSendEmail",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "408",
+        "500"
+      ],
       "sha256": "7aef276593e311b17a7a43f6f2fd265def71ce19dc305301c36f462452b6b21a",
       "tags": [
         "Messages"
@@ -717,6 +1271,13 @@
       "connection": "SendLoyaltyIikoMessageSmsV1",
       "deprecated": false,
       "go": "V1LoyaltyIikoMessageSendSms",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "408",
+        "500"
+      ],
       "sha256": "988f3fdf543e92b42026c55bdfa15128c70a952a641172f628de57005c72f740",
       "tags": [
         "Messages"
@@ -726,6 +1287,13 @@
       "connection": "GetLoyaltyIikoProgramV1",
       "deprecated": false,
       "go": "V1LoyaltyIikoProgram",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "408",
+        "500"
+      ],
       "sha256": "91ddf0bb8747aa27b723eefbba1046de29a602327d726195b8778f99b286bcad",
       "tags": [
         "Discounts and promotions"
@@ -735,6 +1303,13 @@
       "connection": "RestoreLoyaltyIikoCustomersV1",
       "deprecated": false,
       "go": "V1LoyaltyIikoRestoreCustomers",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "408",
+        "500"
+      ],
       "sha256": "3fb7441c22d9a62647592a88cfea4bd74ef394f2ee23414402c2fcafed8ce2a1",
       "tags": [
         "Customers"
@@ -744,6 +1319,13 @@
       "connection": "GetMarketingSourcesV1",
       "deprecated": false,
       "go": "V1MarketingSources",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "408",
+        "500"
+      ],
       "sha256": "2bc01ceeeed164dcc49279016216a06d6a080fb42bc6f5adfad8d9c5f4106339",
       "tags": [
         "Marketing sources"
@@ -753,6 +1335,13 @@
       "connection": "SendNotificationsV1",
       "deprecated": false,
       "go": "V1NotificationsSend",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "408",
+        "500"
+      ],
       "sha256": "02cb522d3d424848d5b8b3d4f5de216e1b64070b9df639114c78d478b8c89300",
       "tags": [
         "Notifications"
@@ -762,6 +1351,13 @@
       "connection": "AddOrderCustomerV1",
       "deprecated": false,
       "go": "V1OrderAddCustomer",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "408",
+        "500"
+      ],
       "sha256": "55eaea3e1ebeaee144c365565f169c959c8e995ba9af7290050c293a5f0e6e26",
       "tags": [
         "Orders"
@@ -771,6 +1367,13 @@
       "connection": "AddOrderItemsV1",
       "deprecated": false,
       "go": "V1OrderAddItems",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "408",
+        "500"
+      ],
       "sha256": "53af6f2c9dc2382d0362f4e5b887a9d14ff5eafdf822c1ad7ef6a331b6015b89",
       "tags": [
         "Orders"
@@ -780,6 +1383,13 @@
       "connection": "AddOrderPaymentsV1",
       "deprecated": false,
       "go": "V1OrderAddPayments",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "408",
+        "500"
+      ],
       "sha256": "6b0ff2b642eee481182bef000facfe82549ca70ae94f1810aca64c12995b5d5c",
       "tags": [
         "Orders"
@@ -789,6 +1399,13 @@
       "connection": "GetOrderByIDV1",
       "deprecated": false,
       "go": "V1OrderById",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "408",
+        "500"
+      ],
       "sha256": "99deb7ca25455b1d0e1f19922e8af6d21dac47109c122e9371d9db9d45d976de",
       "tags": [
         "Orders"
@@ -798,6 +1415,13 @@
       "connection": "GetOrderByTableV1",
       "deprecated": false,
       "go": "V1OrderByTable",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "408",
+        "500"
+      ],
       "sha256": "320de9728e308f201c79f29935b5a389053c52148ce82bd3c608423fa2e24365",
       "tags": [
         "Orders"
@@ -807,6 +1431,13 @@
       "connection": "CancelOrderV1",
       "deprecated": false,
       "go": "V1OrderCancel",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "408",
+        "500"
+      ],
       "sha256": "52d483840506be9f0096cdeb8482487b784319ef814138d7dda1d70a2f16b4e0",
       "tags": [
         "Orders"
@@ -816,6 +1447,13 @@
       "connection": "ChangeOrderExternalDataV1",
       "deprecated": false,
       "go": "V1OrderChangeExternalData",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "408",
+        "500"
+      ],
       "sha256": "1bb4102540848ee3a2520da8364f7e2053565a4ad5b8a1fd043dccbce0f53d80",
       "tags": [
         "Orders"
@@ -825,6 +1463,13 @@
       "connection": "ChangeOrderPaymentsV1",
       "deprecated": false,
       "go": "V1OrderChangePayments",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "408",
+        "500"
+      ],
       "sha256": "a5c7f7bf440db17779a7b02756ebf4e0d8dac19c28c3e9b97c065c135916047c",
       "tags": [
         "Orders"
@@ -834,6 +1479,13 @@
       "connection": "CloseOrderV1",
       "deprecated": false,
       "go": "V1OrderClose",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "408",
+        "500"
+      ],
       "sha256": "752e2092ff61fc0b13e750c81e394e95a98c87288fd064c83b2112db27592cd6",
       "tags": [
         "Orders"
@@ -843,6 +1495,13 @@
       "connection": "CreateOrderV1",
       "deprecated": false,
       "go": "V1OrderCreate",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "408",
+        "500"
+      ],
       "sha256": "1968baae3d1c4c2831e85842dd4a4ecae09f9063accde84c0e0a32703701de54",
       "tags": [
         "Orders"
@@ -852,6 +1511,13 @@
       "connection": "InitOrderByPosorderV1",
       "deprecated": false,
       "go": "V1OrderInitByPosOrder",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "408",
+        "500"
+      ],
       "sha256": "e871f62e07571be2dbaeb7a1a6c46c147a4b3a50157ddb19af8393d164bac9ab",
       "tags": [
         "Orders"
@@ -861,6 +1527,13 @@
       "connection": "InitOrderByTableV1",
       "deprecated": false,
       "go": "V1OrderInitByTable",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "408",
+        "500"
+      ],
       "sha256": "fc38daed66975747dac7a8647772551b352d3b3e83f60cb2bbc6d7a3c4e03424",
       "tags": [
         "Orders"
@@ -870,6 +1543,13 @@
       "connection": "PrintOrderBillV1",
       "deprecated": false,
       "go": "V1OrderPrintBill",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "408",
+        "500"
+      ],
       "sha256": "3e4b00459ac77bfbea7aa2d932ae97cf140554e22a216ed6df3ce3636531d542",
       "tags": [
         "Deliveries: Create and update"
@@ -879,6 +1559,13 @@
       "connection": "GetOrganizations",
       "deprecated": false,
       "go": "V1Organizations",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "408",
+        "500"
+      ],
       "sha256": "f1b8f442b872161ede04b04a6a805aa94f738e95aa1e8c8b9ea84838b699f3f8",
       "tags": [
         "Organizations"
@@ -888,6 +1575,13 @@
       "connection": "GetOrganizationsSettings",
       "deprecated": false,
       "go": "V1OrganizationsSettings",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "408",
+        "500"
+      ],
       "sha256": "a36bca523a027cd123d7ab987bda415345d2c41529930a19fc55687562e25339",
       "tags": [
         "Organizations"
@@ -897,6 +1591,13 @@
       "connection": "GetPaymentTypesV1",
       "deprecated": false,
       "go": "V1PaymentTypes",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "408",
+        "500"
+      ],
       "sha256": "beb2d5d5babf62168a17fc02dfaa0077acd920ac176b36b4ff5c79b7d845351f",
       "tags": [
         "Dictionaries"
@@ -906,6 +1607,13 @@
       "connection": "GetRegionsV1",
       "deprecated": false,
       "go": "V1Regions",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "408",
+        "500"
+      ],
       "sha256": "dc0eb364d78a76486447fff7b2f4f778b0ab1fea9531575800db2c0e6a271022",
       "tags": [
         "Addresses"
@@ -915,6 +1623,13 @@
       "connection": "GetRemovalTypesV1",
       "deprecated": false,
       "go": "V1RemovalTypes",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "408",
+        "500"
+      ],
       "sha256": "285e61cbead6b444d97a1301bd78422b0c07e7a2a6f814046b99403260bf4ca3",
       "tags": [
         "Dictionaries"
@@ -924,6 +1639,13 @@
       "connection": "AddReserveItemsV1",
       "deprecated": false,
       "go": "V1ReserveAddItems",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "408",
+        "500"
+      ],
       "sha256": "2d91a12ea28a90b6adba5a84f232c1216cac1da0d4db6218506426ed5377177b",
       "tags": [
         "Banquets/reserves"
@@ -933,6 +1655,13 @@
       "connection": "AddReservePaymentsV1",
       "deprecated": false,
       "go": "V1ReserveAddPayments",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "408",
+        "500"
+      ],
       "sha256": "3b2e2b9194cbc031285060138f96a232e76d50b6315fa5e7f2e7c53da05f4c0d",
       "tags": [
         "Banquets/reserves"
@@ -942,6 +1671,13 @@
       "connection": "GetReserveAvailableOrganizationsV1",
       "deprecated": false,
       "go": "V1ReserveAvailableOrganizations",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "408",
+        "500"
+      ],
       "sha256": "c0db070f1c5491a49644fe17dc6b0294b4f2db71268bcfed5698f7bd30e1e35e",
       "tags": [
         "Banquets/reserves"
@@ -951,6 +1687,13 @@
       "connection": "GetReserveAvailableRestaurantSectionsV1",
       "deprecated": false,
       "go": "V1ReserveAvailableRestaurantSections",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "408",
+        "500"
+      ],
       "sha256": "856ab5485e8c59fa21d4a7c06989abf7a19a97de55f877f4dea7e46f0f9dfa53",
       "tags": [
         "Banquets/reserves"
@@ -960,6 +1703,13 @@
       "connection": "GetReserveAvailableTerminalGroupsV1",
       "deprecated": false,
       "go": "V1ReserveAvailableTerminalGroups",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "408",
+        "500"
+      ],
       "sha256": "4f7a876833e30044c37d11497e9c3d04bf39ac016723abed18ddcce1639ceb21",
       "tags": [
         "Banquets/reserves"
@@ -969,6 +1719,13 @@
       "connection": "CancelReserveV1",
       "deprecated": false,
       "go": "V1ReserveCancel",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "408",
+        "500"
+      ],
       "sha256": "92927041a90d4dd0f3d61ae3117cfc76d4f85d9a8d37336a4872c3e4f1166c44",
       "tags": [
         "Banquets/reserves"
@@ -978,6 +1735,13 @@
       "connection": "ChangeReserveEstimatedStartTimeV1",
       "deprecated": false,
       "go": "V1ReserveChangeEstimatedStartTime",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "408",
+        "500"
+      ],
       "sha256": "c4332bf562e954cc7e1464dda4292b7001728a3cdea928c0abed2f483b2cf527",
       "tags": [
         "Banquets/reserves"
@@ -987,6 +1751,13 @@
       "connection": "ChangeReserveItemsV1",
       "deprecated": false,
       "go": "V1ReserveChangeItems",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "408",
+        "500"
+      ],
       "sha256": "8979bd2ec632da1b452b0f512af43aeb635efcece0e2b1de846069deaedbb3af",
       "tags": [
         "Banquets/reserves"
@@ -996,6 +1767,13 @@
       "connection": "ChangeReserveTablesV1",
       "deprecated": false,
       "go": "V1ReserveChangeTables",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "408",
+        "500"
+      ],
       "sha256": "5bd15d991a4469e2599cccc59b15935d7b9d56343c417a3c88ddd11d16f25a93",
       "tags": [
         "Banquets/reserves"
@@ -1005,6 +1783,13 @@
       "connection": "CreateReserveV1",
       "deprecated": false,
       "go": "V1ReserveCreate",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "408",
+        "500"
+      ],
       "sha256": "8ea1b45e05f5a92aadec1cc0dc67b287dfad8d1fea6c5a026de7aa1b610f671e",
       "tags": [
         "Banquets/reserves"
@@ -1014,6 +1799,13 @@
       "connection": "GetReserveRestaurantSectionsWorkloadV1",
       "deprecated": false,
       "go": "V1ReserveRestaurantSectionsWorkload",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "408",
+        "500"
+      ],
       "sha256": "4db23ecc4d3100719127f31aee9b1128cfc5e9fce611194e273649f9ea4414cc",
       "tags": [
         "Banquets/reserves"
@@ -1023,6 +1815,13 @@
       "connection": "GetReserveStatusByIDV1",
       "deprecated": false,
       "go": "V1ReserveStatusById",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "408",
+        "500"
+      ],
       "sha256": "b5f495fe2ad429b475748f61cf2a0d0812cb88a80723086d91866f271f696b41",
       "tags": [
         "Banquets/reserves"
@@ -1032,6 +1831,13 @@
       "connection": "GetStopListsV1",
       "deprecated": false,
       "go": "V1StopLists",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "408",
+        "500"
+      ],
       "sha256": "1f0aab2434eeb641830f3d1c172d0e73557a9ff3f61104d17dd76f1c09860215",
       "tags": [
         "Menu"
@@ -1041,6 +1847,13 @@
       "connection": "AddStopListsV1",
       "deprecated": false,
       "go": "V1StopListsAdd",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "408",
+        "500"
+      ],
       "sha256": "7a4dec4284466a6966ce75a91b0000fa5474b291b44c34ef62735d1a61a3898d",
       "tags": [
         "Menu"
@@ -1050,6 +1863,13 @@
       "connection": "CheckStopListsV1",
       "deprecated": false,
       "go": "V1StopListsCheck",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "408",
+        "500"
+      ],
       "sha256": "90006909cda72db31c0544e893f14377c0ef922d4e7440b3fcbcd33309783ac4",
       "tags": [
         "Menu"
@@ -1059,6 +1879,13 @@
       "connection": "GetStopListsClearV1",
       "deprecated": false,
       "go": "V1StopListsClear",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "408",
+        "500"
+      ],
       "sha256": "49df33efeeed035a6c1986ec13f7282fed58cc8f489cede0478ef6b9660e70a4",
       "tags": [
         "Menu"
@@ -1068,6 +1895,13 @@
       "connection": "RemoveStopListsV1",
       "deprecated": false,
       "go": "V1StopListsRemove",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "408",
+        "500"
+      ],
       "sha256": "2f1b389984cb254ae8cf4cbc3cf1088d799ae1ffb218aff3a23b529ef047904b",
       "tags": [
         "Menu"
@@ -1077,6 +1911,13 @@
       "connection": "GetStreetsByCityV1",
       "deprecated": false,
       "go": "V1StreetsByCity",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "408",
+        "500"
+      ],
       "sha256": "66226bc0e9db0a6d1917d4cd9f2554f9cae3b08fa56ca479d2181e4c3c494cb5",
       "tags": [
         "Addresses"
@@ -1086,6 +1927,13 @@
       "connection": "GetStreetsByIDV1",
       "deprecated": false,
       "go": "V1StreetsById",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "408",
+        "500"
+      ],
       "sha256": "81b946b8e0e6d519c6425358888e1606618307dd6d1d94817e77fe2ff8598a4e",
       "tags": [
         "Addresses"
@@ -1095,6 +1943,13 @@
       "connection": "GetTerminalGroupsV1",
       "deprecated": false,
       "go": "V1TerminalGroups",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "408",
+        "500"
+      ],
       "sha256": "2de4d0e207f1ea22ad023aeccd0d62598459045e10982fa52c8b9cfd7d24c5da",
       "tags": [
         "Terminal groups"
@@ -1104,6 +1959,13 @@
       "connection": "AwakeTerminalGroupsV1",
       "deprecated": false,
       "go": "V1TerminalGroupsAwake",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "408",
+        "500"
+      ],
       "sha256": "12fbf5df23da2c64b78a4ced03aa32f679ff1d8ad0d724536cf2fb6888f6d38b",
       "tags": [
         "Terminal groups"
@@ -1113,6 +1975,13 @@
       "connection": "GetTerminalGroupsIsAliveV1",
       "deprecated": false,
       "go": "V1TerminalGroupsIsAlive",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "408",
+        "500"
+      ],
       "sha256": "9316721faf45710f0de587c39b008057dd168a1a3600053b1dc3fdb313dace67",
       "tags": [
         "Terminal groups"
@@ -1122,6 +1991,13 @@
       "connection": "GetTipsTypesV1",
       "deprecated": false,
       "go": "V1TipsTypes",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "408",
+        "500"
+      ],
       "sha256": "803dbaac16beee0637c511498eabc841550528e848a04f6e0d589cbb3ee37efa",
       "tags": [
         "Dictionaries"
@@ -1131,6 +2007,13 @@
       "connection": "GetWebhooksSettingsV1",
       "deprecated": false,
       "go": "V1WebhooksSettings",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "408",
+        "500"
+      ],
       "sha256": "5e37ee57b8fdc9ac5c62a79bd7a58a9304df4e03cbdce5b0ca621bc65c037604",
       "tags": [
         "Webhooks"
@@ -1140,6 +2023,13 @@
       "connection": "UpdateWebhooksSettingsV1",
       "deprecated": false,
       "go": "V1WebhooksUpdateSettings",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "408",
+        "500"
+      ],
       "sha256": "8f4862850361994bbb8a1f5d99c4636fb8cddda1683fe3f247ced74c45c13304",
       "tags": [
         "Webhooks"
@@ -1149,6 +2039,13 @@
       "connection": "ListExternalMenusV2",
       "deprecated": false,
       "go": "V2Menu",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "408",
+        "500"
+      ],
       "sha256": "6fe26c59307ad83a114b68a588c018bf34ac62790bffdfb8603ea79fd9e8a6d0",
       "tags": [
         "Menu"
@@ -1158,6 +2055,14 @@
       "connection": "GetExternalMenuByIDV2",
       "deprecated": true,
       "go": "V2MenuById",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "402",
+        "408",
+        "500"
+      ],
       "sha256": "8cf5583720ca920b606cc1aa349314f12884a6f7c35743736fabbf6bd2a53449",
       "tags": [
         "Menu"
@@ -1167,6 +2072,13 @@
       "connection": "AllowedBusinessHoursAndMappingV2",
       "deprecated": false,
       "go": "BusinessHoursAndMappingV2Allowed",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "408",
+        "500"
+      ],
       "sha256": "1043efc49fbdcda0f8c10a54c62b9b839577aacd7773f7d7b24ca33d1c655e40",
       "tags": [
         "Delivery restrictions"
@@ -1176,6 +2088,13 @@
       "connection": "ListBusinessHoursAndMappingsV2",
       "deprecated": false,
       "go": "BusinessHoursAndMappingV2List",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "408",
+        "500"
+      ],
       "sha256": "6dec1282d15e76a5c0718e3df8f4ec09303d3d1404a9e40abf1bead4a49bf079",
       "tags": [
         "Delivery restrictions"
@@ -1185,6 +2104,16 @@
       "connection": "ListEmployeesAttendanceTypesV1",
       "deprecated": false,
       "go": "EmployeesV1AttendanceTypeList",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "403",
+        "404",
+        "429",
+        "500",
+        "502"
+      ],
       "sha256": "cea4d4997344ecc7e4f3e6fd2e11ddcab1b36c7460688b90383a4737a1f72cd5",
       "tags": [
         "Employees.Attendance"
@@ -1194,6 +2123,16 @@
       "connection": "ListEmployeesAttendanceAvailabilitiesV1",
       "deprecated": false,
       "go": "EmployeesV1AttendanceAvailabilityList",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "403",
+        "404",
+        "429",
+        "500",
+        "502"
+      ],
       "sha256": "d67ffd90b4df72e6ed95add783c0aa9206abc60582578090e158d2b3d036fb45",
       "tags": [
         "Employees.Attendance"
@@ -1203,6 +2142,18 @@
       "connection": "CreateEmployeesAttendanceV1",
       "deprecated": false,
       "go": "EmployeesV1AttendanceCreate",
+      "responses": [
+        "201",
+        "400",
+        "401",
+        "403",
+        "404",
+        "409",
+        "422",
+        "429",
+        "500",
+        "502"
+      ],
       "sha256": "aecde226186454603c6eb449a74740b0e3114de68641359994332a951a9582c9",
       "tags": [
         "Employees.Attendance"
@@ -1212,6 +2163,18 @@
       "connection": "DeleteEmployeesAttendanceV1",
       "deprecated": false,
       "go": "EmployeesV1AttendanceDelete",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "403",
+        "404",
+        "409",
+        "422",
+        "429",
+        "500",
+        "502"
+      ],
       "sha256": "cae758115f894b537b913c47eb183627f3a5d7e8cfb4ff1f279e60d5641ae83f",
       "tags": [
         "Employees.Attendance"
@@ -1221,6 +2184,16 @@
       "connection": "ListEmployeesAttendancesV1",
       "deprecated": false,
       "go": "EmployeesV1AttendanceList",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "403",
+        "404",
+        "429",
+        "500",
+        "502"
+      ],
       "sha256": "32912bff03678f3866aaa51a377751f2e2f15c521cf2875217b02aabbde64c25",
       "tags": [
         "Employees.Attendance"
@@ -1230,6 +2203,18 @@
       "connection": "UpdateEmployeesAttendanceV1",
       "deprecated": false,
       "go": "EmployeesV1AttendanceUpdate",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "403",
+        "404",
+        "409",
+        "422",
+        "429",
+        "500",
+        "502"
+      ],
       "sha256": "40bd1bed8fa7edbb509019dc16c9259c6fede70d06b1d8e14566ee42a05f5374",
       "tags": [
         "Employees.Attendance"
@@ -1239,6 +2224,18 @@
       "connection": "CreateEmployeesEmployeeV1",
       "deprecated": false,
       "go": "EmployeesV1EmployeeCreate",
+      "responses": [
+        "201",
+        "400",
+        "401",
+        "403",
+        "404",
+        "409",
+        "422",
+        "429",
+        "500",
+        "502"
+      ],
       "sha256": "52092025a487f79a08958b9220d8a8efba1b981ca649675c456d2a3f404fa15d",
       "tags": [
         "Employees.Employees"
@@ -1248,6 +2245,16 @@
       "connection": "FireEmployeesEmployeeV1",
       "deprecated": false,
       "go": "EmployeesV1EmployeeFire",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "403",
+        "404",
+        "429",
+        "500",
+        "502"
+      ],
       "sha256": "65051e62bc28e27d945176afa76695b7680b0158fcdc634f89c0b99b366057fa",
       "tags": [
         "Employees.Employees"
@@ -1257,6 +2264,16 @@
       "connection": "GetEmployeesEmployeeV1",
       "deprecated": false,
       "go": "EmployeesV1EmployeeGet",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "403",
+        "404",
+        "429",
+        "500",
+        "502"
+      ],
       "sha256": "a517391cce8575b7b5fcf9a4793ed744691c89aba54d5ce16090dd77250480c4",
       "tags": [
         "Employees.Employees"
@@ -1266,6 +2283,15 @@
       "connection": "ListEmployeesEmployeesV1",
       "deprecated": false,
       "go": "EmployeesV1EmployeeList",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "403",
+        "429",
+        "500",
+        "502"
+      ],
       "sha256": "bdd98c32c16b169ef3d3c4e9b5964e5dd2fa5a8718c773cb57c82e607ef75355",
       "tags": [
         "Employees.Employees"
@@ -1275,6 +2301,16 @@
       "connection": "RestoreEmployeesEmployeeV1",
       "deprecated": false,
       "go": "EmployeesV1EmployeeRestore",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "403",
+        "404",
+        "429",
+        "500",
+        "502"
+      ],
       "sha256": "4aa8703fa9078606c08007f80a877e1fd8c16e2b2c269ecd246b5f7dd680b018",
       "tags": [
         "Employees.Employees"
@@ -1284,6 +2320,18 @@
       "connection": "UpdateEmployeesEmployeeV1",
       "deprecated": false,
       "go": "EmployeesV1EmployeeUpdate",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "403",
+        "404",
+        "409",
+        "422",
+        "429",
+        "500",
+        "502"
+      ],
       "sha256": "87dec9960770137b1ad736fa4b480bf4c25bcf1d15e8addd8a3a659c5b568dec",
       "tags": [
         "Employees.Employees"
@@ -1293,6 +2341,16 @@
       "connection": "GetEmployeesPositionsV1",
       "deprecated": false,
       "go": "EmployeesV1PositionsGet",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "403",
+        "404",
+        "405",
+        "429",
+        "500"
+      ],
       "sha256": "bd7f051f146fb5820aa1da147c2df48e9f959f27cc3c0188e01808df891275d5",
       "tags": [
         "Employees.Positions"
@@ -1302,6 +2360,14 @@
       "connection": "ListEmployeesPositionsV1",
       "deprecated": false,
       "go": "EmployeesV1PositionsList",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "405",
+        "429",
+        "500"
+      ],
       "sha256": "4b43b4a07c6c4d18c8a691022de435b6b577e8b60c947f9a3b2ace48e9e1feaf",
       "tags": [
         "Employees.Positions"
@@ -1311,6 +2377,16 @@
       "connection": "GetEmployeesReportsPersonalV1",
       "deprecated": false,
       "go": "EmployeesV1ReportsPersonal",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "403",
+        "404",
+        "429",
+        "500",
+        "502"
+      ],
       "sha256": "7556445dd5c1210320bb1ea623e1a37aeba49b6a9b980fa8bc488a0ae20611c0",
       "tags": [
         "Employees.Reports"
@@ -1320,6 +2396,16 @@
       "connection": "GetEmployeesReportsTransactionTotalsV1",
       "deprecated": false,
       "go": "EmployeesV1ReportsTransactionTotals",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "403",
+        "404",
+        "429",
+        "500",
+        "502"
+      ],
       "sha256": "fae92caeaba2d1c8eebb794753ffa428c13fb4c4fa03ec00a43a4955e3076f43",
       "tags": [
         "Employees.Reports"
@@ -1329,6 +2415,16 @@
       "connection": "GetEmployeesSalaryV1",
       "deprecated": false,
       "go": "EmployeesV1SalaryGet",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "403",
+        "404",
+        "429",
+        "500",
+        "502"
+      ],
       "sha256": "edebb029daa84d5922d5f5ed253a1163dc281fa6db9c5ca599e106e617ba5628",
       "tags": [
         "Employees.Salary"
@@ -1338,6 +2434,16 @@
       "connection": "ListEmployeesSalariesV1",
       "deprecated": false,
       "go": "EmployeesV1SalaryList",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "403",
+        "404",
+        "429",
+        "500",
+        "502"
+      ],
       "sha256": "5b55d20f87913d9c0db8edac5b57472a57bc297172b56498b6f5e0d2c0f65f21",
       "tags": [
         "Employees.Salary"
@@ -1347,6 +2453,18 @@
       "connection": "SetEmployeesSalaryV1",
       "deprecated": false,
       "go": "EmployeesV1SalarySet",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "403",
+        "404",
+        "409",
+        "422",
+        "429",
+        "500",
+        "502"
+      ],
       "sha256": "c0d6642209025666cb647b37a2a66209b8571803c89959191aac4b04d00ee0f9",
       "tags": [
         "Employees.Salary"
@@ -1356,6 +2474,18 @@
       "connection": "CreateEmployeesScheduleV1",
       "deprecated": false,
       "go": "EmployeesV1ScheduleCreate",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "403",
+        "404",
+        "409",
+        "422",
+        "429",
+        "500",
+        "502"
+      ],
       "sha256": "45f50e38d1f97f0d234ca88ae61108b266efa3cb557e73c89fd6721027e2d79b",
       "tags": [
         "Employees.Schedule"
@@ -1365,6 +2495,18 @@
       "connection": "DeleteEmployeesScheduleV1",
       "deprecated": false,
       "go": "EmployeesV1ScheduleDelete",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "403",
+        "404",
+        "409",
+        "422",
+        "429",
+        "500",
+        "502"
+      ],
       "sha256": "5a7019abed08328353cd12000108e32e26c88407e9f60f9e34a871efb7983901",
       "tags": [
         "Employees.Schedule"
@@ -1374,6 +2516,17 @@
       "connection": "ListEmployeesSchedulesV1",
       "deprecated": false,
       "go": "EmployeesV1ScheduleList",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "403",
+        "404",
+        "409",
+        "429",
+        "500",
+        "502"
+      ],
       "sha256": "3fa0f9bba684e9548f3a9743e8cc661d3a9d006ed5688db5746fe543574b2c82",
       "tags": [
         "Employees.Schedule"
@@ -1383,6 +2536,16 @@
       "connection": "ListEmployeesScheduleScheduleTypesV1",
       "deprecated": false,
       "go": "EmployeesV1ScheduleScheduleTypesList",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "403",
+        "404",
+        "429",
+        "500",
+        "502"
+      ],
       "sha256": "b13f4b933c6da87cf175e239eda1e0e9df79df05c201edaf44ec4b989ab2358d",
       "tags": [
         "Employees.Schedule"
@@ -1392,6 +2555,18 @@
       "connection": "UpdateEmployeesScheduleV1",
       "deprecated": false,
       "go": "EmployeesV1ScheduleUpdate",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "403",
+        "404",
+        "409",
+        "422",
+        "429",
+        "500",
+        "502"
+      ],
       "sha256": "3eb2c0b428db1038598ee7b030dc39c2bf5c3f01f00fd329e94829f4284848e4",
       "tags": [
         "Employees.Schedule"
@@ -1401,6 +2576,16 @@
       "connection": "ListFinanceAccountPostingsV1",
       "deprecated": false,
       "go": "FinanceV1AccountPostingList",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "403",
+        "404",
+        "429",
+        "500",
+        "502"
+      ],
       "sha256": "2467241b7d3d8b0ed1f5141feaa591c5ff2fa151dfc5af192065467e7c394132",
       "tags": [
         "Finance.AccountPosting"
@@ -1410,6 +2595,14 @@
       "connection": "ListFinanceAccountTypesV1",
       "deprecated": false,
       "go": "FinanceV1AccountTypeList",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "403",
+        "429",
+        "500"
+      ],
       "sha256": "be96893b578a5f4689cd20e80503b7a5c567607cced7b6feb38d28a2b8717bd9",
       "tags": [
         "Finance.AccountType"
@@ -1419,6 +2612,18 @@
       "connection": "CreateFinanceAccountV1",
       "deprecated": false,
       "go": "FinanceV1AccountCreate",
+      "responses": [
+        "201",
+        "400",
+        "401",
+        "403",
+        "404",
+        "409",
+        "422",
+        "429",
+        "500",
+        "502"
+      ],
       "sha256": "5026c9495cfb84328b290250b25f36f188829f6150faed4917f49234129e7629",
       "tags": [
         "Finance.Account"
@@ -1428,6 +2633,18 @@
       "connection": "DeleteFinanceAccountV1",
       "deprecated": false,
       "go": "FinanceV1AccountDelete",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "403",
+        "404",
+        "409",
+        "422",
+        "429",
+        "500",
+        "502"
+      ],
       "sha256": "1fe67f6c966e816dab81a27bb80816c061b794147756750b7981bc1d3f52af34",
       "tags": [
         "Finance.Account"
@@ -1437,6 +2654,16 @@
       "connection": "GetFinanceAccountV1",
       "deprecated": false,
       "go": "FinanceV1AccountGet",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "403",
+        "404",
+        "429",
+        "500",
+        "502"
+      ],
       "sha256": "f8b5014dd986f1516c4ec2cd8bd0cafb9fa5ecc4e4977493c1aee84378b2c829",
       "tags": [
         "Finance.Account"
@@ -1446,6 +2673,15 @@
       "connection": "ListFinanceAccountsV1",
       "deprecated": false,
       "go": "FinanceV1AccountList",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "403",
+        "429",
+        "500",
+        "502"
+      ],
       "sha256": "fd374eae02e4e82d59e5546b51154076e1815bca3bc08b15d3fdf9682d92fdba",
       "tags": [
         "Finance.Account"
@@ -1455,6 +2691,18 @@
       "connection": "RestoreFinanceAccountV1",
       "deprecated": false,
       "go": "FinanceV1AccountRestore",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "403",
+        "404",
+        "409",
+        "422",
+        "429",
+        "500",
+        "502"
+      ],
       "sha256": "f5d6a82dc890bfdf2d85c0a1e095698ef1390d7166842a7f09524d052bff8ecd",
       "tags": [
         "Finance.Account"
@@ -1464,6 +2712,18 @@
       "connection": "UpdateFinanceAccountV1",
       "deprecated": false,
       "go": "FinanceV1AccountUpdate",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "403",
+        "404",
+        "409",
+        "422",
+        "429",
+        "500",
+        "502"
+      ],
       "sha256": "905abd92460a8304f48720ee427ede866355e52c850497d3fb56625b85728866",
       "tags": [
         "Finance.Account"
@@ -1473,6 +2733,9 @@
       "connection": "ListFinanceAccountTransactionsV1",
       "deprecated": false,
       "go": "FinanceV1AccountTransactionsList",
+      "responses": [
+        "200"
+      ],
       "sha256": "9129b63e1f8f3d4e4945aee87789725d7f459d2267f30978b597488dddd1815f",
       "tags": [
         "Finance.AccountTransactions"
@@ -1482,6 +2745,16 @@
       "connection": "ListFinanceBalanceSheetsV1",
       "deprecated": false,
       "go": "FinanceV1BalanceSheetList",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "403",
+        "404",
+        "429",
+        "500",
+        "502"
+      ],
       "sha256": "e680017c3a5e63b84d32093cd6a899e333accd54477656058ea6ef1c22783951",
       "tags": [
         "Finance.BalanceSheet"
@@ -1491,6 +2764,18 @@
       "connection": "CreateFinanceCashFlowCategoryV1",
       "deprecated": false,
       "go": "FinanceV1CashFlowCategoryCreate",
+      "responses": [
+        "201",
+        "400",
+        "401",
+        "403",
+        "404",
+        "409",
+        "422",
+        "429",
+        "500",
+        "502"
+      ],
       "sha256": "063b6aca97bb44dc3b1ace65e3564a43f3fe4fd8dc2b243203a69ec01a40892d",
       "tags": [
         "Finance.CashFlowCategory"
@@ -1500,6 +2785,18 @@
       "connection": "DeleteFinanceCashFlowCategoryV1",
       "deprecated": false,
       "go": "FinanceV1CashFlowCategoryDelete",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "403",
+        "404",
+        "409",
+        "422",
+        "429",
+        "500",
+        "502"
+      ],
       "sha256": "4b3dcbb529fcbacc9a95253e9a718ea17836db20bfed46d5d948bee242403b72",
       "tags": [
         "Finance.CashFlowCategory"
@@ -1509,6 +2806,16 @@
       "connection": "GetFinanceCashFlowCategoryV1",
       "deprecated": false,
       "go": "FinanceV1CashFlowCategoryGet",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "403",
+        "404",
+        "429",
+        "500",
+        "502"
+      ],
       "sha256": "fc71dcea1e1a1f2c10c1ea25504a91ba2f4f36d05970a44db45c4774fb79c891",
       "tags": [
         "Finance.CashFlowCategory"
@@ -1518,6 +2825,15 @@
       "connection": "ListFinanceCashFlowCategoriesV1",
       "deprecated": false,
       "go": "FinanceV1CashFlowCategoryList",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "403",
+        "429",
+        "500",
+        "502"
+      ],
       "sha256": "a233352dff3e2f7da6998c3f40c17c915e44d231c5a6a0956fe62971f97d81ab",
       "tags": [
         "Finance.CashFlowCategory"
@@ -1527,6 +2843,18 @@
       "connection": "RestoreFinanceCashFlowCategoryV1",
       "deprecated": false,
       "go": "FinanceV1CashFlowCategoryRestore",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "403",
+        "404",
+        "409",
+        "422",
+        "429",
+        "500",
+        "502"
+      ],
       "sha256": "57871edbe9ef1ea70544516cb27a58ff8a7346f1c0314cb39960a4fe96c5b711",
       "tags": [
         "Finance.CashFlowCategory"
@@ -1536,6 +2864,18 @@
       "connection": "UpdateFinanceCashFlowCategoryV1",
       "deprecated": false,
       "go": "FinanceV1CashFlowCategoryUpdate",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "403",
+        "404",
+        "409",
+        "422",
+        "429",
+        "500",
+        "502"
+      ],
       "sha256": "0fb9008194e2d6e336f953a25b57cd9de9ba0b94e2fd40eaf0f3fa88435cf703",
       "tags": [
         "Finance.CashFlowCategory"
@@ -1545,6 +2885,15 @@
       "connection": "ListFinanceChartOfAccountsV1",
       "deprecated": false,
       "go": "FinanceV1ChartOfAccountsList",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "403",
+        "429",
+        "500",
+        "502"
+      ],
       "sha256": "d6cf6a69f69181c6cbb31143618e0443679a9a729070462d43f85a948f0c8b89",
       "tags": [
         "Finance.ChartOfAccounts"
@@ -1554,6 +2903,9 @@
       "connection": "ListFinanceDocumentTransactionsV1",
       "deprecated": false,
       "go": "FinanceV1DocumentTransactionsList",
+      "responses": [
+        "200"
+      ],
       "sha256": "f0a3327e235a7b122abff3a33ff3654df5753e9941207ac99b35844152f26179",
       "tags": [
         "Finance.DocumentTransactions"
@@ -1563,6 +2915,14 @@
       "connection": "CancelFinanceIncomingServiceV1",
       "deprecated": false,
       "go": "FinanceV1IncomingServiceCancel",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "405",
+        "429",
+        "500"
+      ],
       "sha256": "cd7460e0885ccd0e57119d1c6a3187e7f4f6975c5b9fe4ff9589f68ee2ae82c1",
       "tags": [
         "Finance.IncomingService"
@@ -1572,6 +2932,14 @@
       "connection": "CreateFinanceIncomingServiceV1",
       "deprecated": false,
       "go": "FinanceV1IncomingServiceCreate",
+      "responses": [
+        "201",
+        "400",
+        "401",
+        "405",
+        "429",
+        "500"
+      ],
       "sha256": "2f020f01afc69525d69a606719f5db8bf00178415f272ae022d273be2be5776b",
       "tags": [
         "Finance.IncomingService"
@@ -1581,6 +2949,14 @@
       "connection": "GetFinanceIncomingServiceV1",
       "deprecated": false,
       "go": "FinanceV1IncomingServiceGet",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "405",
+        "429",
+        "500"
+      ],
       "sha256": "5bdb1438e9d9f94057e57f2d5eb77904ea7acec11c8eff689e898049cfae487a",
       "tags": [
         "Finance.IncomingService"
@@ -1590,6 +2966,14 @@
       "connection": "ListFinanceIncomingServicesV1",
       "deprecated": false,
       "go": "FinanceV1IncomingServiceList",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "405",
+        "429",
+        "500"
+      ],
       "sha256": "fc334c32f8995f949fb87fcaa6c583e9ff0808c595a7136ab9fe1bdcc45ec775",
       "tags": [
         "Finance.IncomingService"
@@ -1599,6 +2983,14 @@
       "connection": "PostFinanceIncomingServiceV1",
       "deprecated": false,
       "go": "FinanceV1IncomingServicePost",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "405",
+        "429",
+        "500"
+      ],
       "sha256": "cd7460e0885ccd0e57119d1c6a3187e7f4f6975c5b9fe4ff9589f68ee2ae82c1",
       "tags": [
         "Finance.IncomingService"
@@ -1608,6 +3000,14 @@
       "connection": "UnpostFinanceIncomingServiceV1",
       "deprecated": false,
       "go": "FinanceV1IncomingServiceUnpost",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "405",
+        "429",
+        "500"
+      ],
       "sha256": "cd7460e0885ccd0e57119d1c6a3187e7f4f6975c5b9fe4ff9589f68ee2ae82c1",
       "tags": [
         "Finance.IncomingService"
@@ -1617,6 +3017,14 @@
       "connection": "UpdateFinanceIncomingServiceV1",
       "deprecated": false,
       "go": "FinanceV1IncomingServiceUpdate",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "405",
+        "429",
+        "500"
+      ],
       "sha256": "4c73aa34e90358691ac97959f63f72ed96661dccd5424269dd5fcc7d9f63873d",
       "tags": [
         "Finance.IncomingService"
@@ -1626,6 +3034,14 @@
       "connection": "ListFinanceItemCategoriesV1",
       "deprecated": false,
       "go": "FinanceV1ItemCategoryList",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "403",
+        "429",
+        "500"
+      ],
       "sha256": "552086e6df7468a4b844ab45dd38026c4052b378c8b40e7e3c837098c3b6f4b1",
       "tags": [
         "Finance.Directories"
@@ -1635,6 +3051,14 @@
       "connection": "CancelFinanceOutgoingServiceV1",
       "deprecated": false,
       "go": "FinanceV1OutgoingServiceCancel",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "405",
+        "429",
+        "500"
+      ],
       "sha256": "a89b897928691aaebd22e5451329868ce6da08646f7684f9d66f9e504ab1ba96",
       "tags": [
         "Finance.OutgoingService"
@@ -1644,6 +3068,14 @@
       "connection": "CreateFinanceOutgoingServiceV1",
       "deprecated": false,
       "go": "FinanceV1OutgoingServiceCreate",
+      "responses": [
+        "201",
+        "400",
+        "401",
+        "405",
+        "429",
+        "500"
+      ],
       "sha256": "33137ee40b61d4766a90ed6c3d3b33b87beb9e44355061fe046ecf5506fa02a6",
       "tags": [
         "Finance.OutgoingService"
@@ -1653,6 +3085,14 @@
       "connection": "GetFinanceOutgoingServiceV1",
       "deprecated": false,
       "go": "FinanceV1OutgoingServiceGet",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "405",
+        "429",
+        "500"
+      ],
       "sha256": "b16d2e4d227d590030e0c2107cbc7d6fb0409673cdd4d17b8cd9e1f5bd828b7c",
       "tags": [
         "Finance.OutgoingService"
@@ -1662,6 +3102,14 @@
       "connection": "ListFinanceOutgoingServicesV1",
       "deprecated": false,
       "go": "FinanceV1OutgoingServiceList",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "405",
+        "429",
+        "500"
+      ],
       "sha256": "a2772acf5f7371ca7bd14976437208e644c28b06f03caf2a3da87075927eeb1f",
       "tags": [
         "Finance.OutgoingService"
@@ -1671,6 +3119,14 @@
       "connection": "PostFinanceOutgoingServiceV1",
       "deprecated": false,
       "go": "FinanceV1OutgoingServicePost",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "405",
+        "429",
+        "500"
+      ],
       "sha256": "a89b897928691aaebd22e5451329868ce6da08646f7684f9d66f9e504ab1ba96",
       "tags": [
         "Finance.OutgoingService"
@@ -1680,6 +3136,14 @@
       "connection": "UnpostFinanceOutgoingServiceV1",
       "deprecated": false,
       "go": "FinanceV1OutgoingServiceUnpost",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "405",
+        "429",
+        "500"
+      ],
       "sha256": "a89b897928691aaebd22e5451329868ce6da08646f7684f9d66f9e504ab1ba96",
       "tags": [
         "Finance.OutgoingService"
@@ -1689,6 +3153,14 @@
       "connection": "UpdateFinanceOutgoingServiceV1",
       "deprecated": false,
       "go": "FinanceV1OutgoingServiceUpdate",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "405",
+        "429",
+        "500"
+      ],
       "sha256": "bf33552f85539878e5f0cb4c88d8ff740ba88e34aa397e3b4f7c7e9e0ef1524c",
       "tags": [
         "Finance.OutgoingService"
@@ -1698,6 +3170,14 @@
       "connection": "ListFinanceTaxCategoriesV1",
       "deprecated": false,
       "go": "FinanceV1TaxCategoryList",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "403",
+        "429",
+        "500"
+      ],
       "sha256": "7fb3c43e5dec6b92ff75a672c048b0fc23fc92a67e50081f12c2b564413c0ecf",
       "tags": [
         "Finance.Directories"
@@ -1707,6 +3187,14 @@
       "connection": "GetInventoryAccountingCategoriesV1",
       "deprecated": false,
       "go": "InventoryV1AccountingCategoriesGet",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "404",
+        "429",
+        "500"
+      ],
       "sha256": "e66da4e301029bd95d5c5a4d25e6b24cba7e1cd93dabfb28c0f9308e3a46fae3",
       "tags": [
         "Inventory.Catalogs"
@@ -1716,6 +3204,13 @@
       "connection": "ListInventoryAccountingCategoriesV1",
       "deprecated": false,
       "go": "InventoryV1AccountingCategoriesList",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "429",
+        "500"
+      ],
       "sha256": "e8075cc96fdbe1142f4f16a4a0de45e13ff2a05312ef8eca23f00285e451dc5f",
       "tags": [
         "Inventory.Catalogs"
@@ -1725,6 +3220,14 @@
       "connection": "GetInventoryConceptionsV1",
       "deprecated": false,
       "go": "InventoryV1ConceptionsGet",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "404",
+        "429",
+        "500"
+      ],
       "sha256": "931bc89d804c8682cb167543ee9db4542858ceceebc5827ba9200f635f5bff52",
       "tags": [
         "Inventory.Catalogs"
@@ -1734,6 +3237,13 @@
       "connection": "ListInventoryConceptionsV1",
       "deprecated": false,
       "go": "InventoryV1ConceptionsList",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "429",
+        "500"
+      ],
       "sha256": "0b16cb2cf070b4a506e31886c865e2bd38e79a243648f44a158dabce9b7af96b",
       "tags": [
         "Inventory.Catalogs"
@@ -1743,6 +3253,14 @@
       "connection": "CalculateInventoryCostingsV1",
       "deprecated": true,
       "go": "InventoryV1CostingsCalculate",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "405",
+        "429",
+        "500"
+      ],
       "sha256": "9fa4034398b748324db58a20980f9fd4b1eedda1b5973b4f62388fb1376c4c95",
       "tags": [
         "Inventory.CostPrices"
@@ -1752,6 +3270,17 @@
       "connection": "CreateInventoryCounteragentsV1",
       "deprecated": false,
       "go": "InventoryV1CounteragentsCreate",
+      "responses": [
+        "201",
+        "400",
+        "401",
+        "403",
+        "405",
+        "409",
+        "429",
+        "500",
+        "502"
+      ],
       "sha256": "ff3e1867c1e1c9f7439aece068816c6a3f1b9790c6f504a77262962f38890f15",
       "tags": [
         "Inventory.Counteragents"
@@ -1761,6 +3290,16 @@
       "connection": "GetInventoryCounteragentsV1",
       "deprecated": false,
       "go": "InventoryV1CounteragentsGet",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "403",
+        "404",
+        "405",
+        "429",
+        "500"
+      ],
       "sha256": "65bd649f36bf64893c0f352d448deca18d25f49d4a774d39bf8de99bae03d323",
       "tags": [
         "Inventory.Counteragents"
@@ -1770,6 +3309,15 @@
       "connection": "ListInventoryCounteragentsV1",
       "deprecated": false,
       "go": "InventoryV1CounteragentsList",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "403",
+        "405",
+        "429",
+        "500"
+      ],
       "sha256": "e781fddb590e5c96972d04d86ccf48f9dd0135e1665a821670ac3c161eb1d353",
       "tags": [
         "Inventory.Counteragents"
@@ -1779,6 +3327,18 @@
       "connection": "CreateInventoryCounteragentsPricelistV1",
       "deprecated": false,
       "go": "InventoryV1CounteragentsPricelistCreate",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "403",
+        "404",
+        "405",
+        "429",
+        "500",
+        "502",
+        "504"
+      ],
       "sha256": "0f5eb67334cd8e29a65d57d947c50bc33242d940cfc219df3251ca615ebca159",
       "tags": [
         "Inventory.Counteragents"
@@ -1788,6 +3348,18 @@
       "connection": "DeleteInventoryCounteragentsPricelistV1",
       "deprecated": false,
       "go": "InventoryV1CounteragentsPricelistDelete",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "403",
+        "404",
+        "405",
+        "429",
+        "500",
+        "502",
+        "504"
+      ],
       "sha256": "9ef0006ac5daf4c8adee127a46bd6716709d3dc77775228665290c144f0ba128",
       "tags": [
         "Inventory.Counteragents"
@@ -1797,6 +3369,16 @@
       "connection": "ListInventoryCounteragentsPricelistsV1",
       "deprecated": false,
       "go": "InventoryV1CounteragentsPricelistList",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "403",
+        "404",
+        "405",
+        "429",
+        "500"
+      ],
       "sha256": "000710bc3d7822a6c23deeab144fb89755067db5be0b1711835beed9a5b3141f",
       "tags": [
         "Inventory.Counteragents"
@@ -1806,6 +3388,18 @@
       "connection": "UpdateInventoryCounteragentsPricelistV1",
       "deprecated": false,
       "go": "InventoryV1CounteragentsPricelistUpdate",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "403",
+        "404",
+        "405",
+        "429",
+        "500",
+        "502",
+        "504"
+      ],
       "sha256": "8a6e7d6a3f29c0358028e6c7bb2d42b01f0add86b15ec39a51b7fd3da95b45ec",
       "tags": [
         "Inventory.Counteragents"
@@ -1815,6 +3409,18 @@
       "connection": "UpdateInventoryCounteragentsV1",
       "deprecated": false,
       "go": "InventoryV1CounteragentsUpdate",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "403",
+        "404",
+        "405",
+        "409",
+        "429",
+        "500",
+        "502"
+      ],
       "sha256": "a96942d1e48aaa5e9f3c3e9d8462bc3adb59df5c721e43c70318895f0cf6660e",
       "tags": [
         "Inventory.Counteragents"
@@ -1824,6 +3430,14 @@
       "connection": "CancelInventoryDisassembleDocumentV1",
       "deprecated": true,
       "go": "InventoryV1DisassembleDocumentCancel",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "405",
+        "429",
+        "500"
+      ],
       "sha256": "b4a63d0f0d6f63da73db18c34dc395c9280b9c8d30888225eb0f2b787d2c38c4",
       "tags": [
         "Inventory.DisassembleDocument"
@@ -1833,6 +3447,15 @@
       "connection": "CreateInventoryDisassembleDocumentV1",
       "deprecated": true,
       "go": "InventoryV1DisassembleDocumentCreate",
+      "responses": [
+        "201",
+        "400",
+        "401",
+        "403",
+        "429",
+        "500",
+        "502"
+      ],
       "sha256": "40ca9005fa0c3eaa3c19fbfc2bf33ace24e6fc4c4e632c7c16c9052081b558a8",
       "tags": [
         "Inventory.DisassembleDocument"
@@ -1842,6 +3465,16 @@
       "connection": "GetInventoryDisassembleDocumentV1",
       "deprecated": true,
       "go": "InventoryV1DisassembleDocumentGet",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "403",
+        "404",
+        "429",
+        "500",
+        "502"
+      ],
       "sha256": "5d50d2c6d287d2a0d5a2c13be16497616846c093709722bf3a9f1bd0d7106192",
       "tags": [
         "Inventory.DisassembleDocument"
@@ -1851,6 +3484,10 @@
       "connection": "ListInventoryDisassembleDocumentsV1",
       "deprecated": true,
       "go": "InventoryV1DisassembleDocumentList",
+      "responses": [
+        "200",
+        "400"
+      ],
       "sha256": "f8d25971a2ef60cb2ab30c91ddb4c13cdb79e7f302fadc95a9149e7f71e84f91",
       "tags": [
         "Inventory.DisassembleDocument"
@@ -1860,6 +3497,14 @@
       "connection": "PostInventoryDisassembleDocumentV1",
       "deprecated": false,
       "go": "InventoryV1DisassembleDocumentPost",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "405",
+        "429",
+        "500"
+      ],
       "sha256": "14147d99002f38a7740cacd47b5bb42cebbc90080c69b43aa428e4ba013f2275",
       "tags": [
         "Inventory.DisassembleDocument"
@@ -1869,6 +3514,14 @@
       "connection": "UnpostInventoryDisassembleDocumentV1",
       "deprecated": false,
       "go": "InventoryV1DisassembleDocumentUnpost",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "405",
+        "429",
+        "500"
+      ],
       "sha256": "14147d99002f38a7740cacd47b5bb42cebbc90080c69b43aa428e4ba013f2275",
       "tags": [
         "Inventory.DisassembleDocument"
@@ -1878,6 +3531,16 @@
       "connection": "UpdateInventoryDisassembleDocumentV1",
       "deprecated": true,
       "go": "InventoryV1DisassembleDocumentUpdate",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "403",
+        "409",
+        "429",
+        "500",
+        "502"
+      ],
       "sha256": "288211da2bfa5e1ec8e6cbedb28a087390c6b36bbaea3e0aca90168f2e6885f4",
       "tags": [
         "Inventory.DisassembleDocument"
@@ -1887,6 +3550,14 @@
       "connection": "CancelInventoryIncomingInventoryV1",
       "deprecated": true,
       "go": "InventoryV1IncomingInventoryCancel",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "405",
+        "429",
+        "500"
+      ],
       "sha256": "517088970896a1d36ead88e7bf32fe73ea7d245442aa3a84e0e5832b7daa0e8a",
       "tags": [
         "Inventory.IncomingInventory"
@@ -1896,6 +3567,14 @@
       "connection": "CreateInventoryIncomingInventoryV1",
       "deprecated": false,
       "go": "InventoryV1IncomingInventoryCreate",
+      "responses": [
+        "201",
+        "400",
+        "401",
+        "405",
+        "429",
+        "500"
+      ],
       "sha256": "7ac6022be5ed426241087c7bf569bd780b76e17b15874661f5b586ed777fa4fc",
       "tags": [
         "Inventory.IncomingInventory"
@@ -1905,6 +3584,14 @@
       "connection": "GetInventoryIncomingInventoryV1",
       "deprecated": false,
       "go": "InventoryV1IncomingInventoryGet",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "405",
+        "429",
+        "500"
+      ],
       "sha256": "01ffdc40844ce99fbcb399f3d6ba42a782e115a99bf6b0d51dd3bd1ab2cbd8fa",
       "tags": [
         "Inventory.IncomingInventory"
@@ -1914,6 +3601,14 @@
       "connection": "ListInventoryIncomingInventoriesV1",
       "deprecated": true,
       "go": "InventoryV1IncomingInventoryList",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "405",
+        "429",
+        "500"
+      ],
       "sha256": "03058571cb9c9fd36b5831667f8f21e0058c8ea64b0b9b999ad4e6ee7061ef52",
       "tags": [
         "Inventory.IncomingInventory"
@@ -1923,6 +3618,14 @@
       "connection": "PostInventoryIncomingInventoryV1",
       "deprecated": false,
       "go": "InventoryV1IncomingInventoryPost",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "405",
+        "429",
+        "500"
+      ],
       "sha256": "bcc7da60adaae7d11aed95b9d3ad7e319092c8cfe899b07675e8fb275e48ffa9",
       "tags": [
         "Inventory.IncomingInventory"
@@ -1932,6 +3635,14 @@
       "connection": "UnpostInventoryIncomingInventoryV1",
       "deprecated": false,
       "go": "InventoryV1IncomingInventoryUnpost",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "405",
+        "429",
+        "500"
+      ],
       "sha256": "bcc7da60adaae7d11aed95b9d3ad7e319092c8cfe899b07675e8fb275e48ffa9",
       "tags": [
         "Inventory.IncomingInventory"
@@ -1941,6 +3652,15 @@
       "connection": "UpdateInventoryIncomingInventoryV1",
       "deprecated": false,
       "go": "InventoryV1IncomingInventoryUpdate",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "405",
+        "409",
+        "429",
+        "500"
+      ],
       "sha256": "961d09c69b33112c6b8936ce48a403774c79f50b2a0da6ee27295aa4da8ae41c",
       "tags": [
         "Inventory.IncomingInventory"
@@ -1950,6 +3670,14 @@
       "connection": "CancelInventoryIncomingInvoiceV1",
       "deprecated": true,
       "go": "InventoryV1IncomingInvoiceCancel",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "405",
+        "429",
+        "500"
+      ],
       "sha256": "54262f2809511b3d514b89b7045d5d10584dd3da0f79baae55fb5eaff16b021e",
       "tags": [
         "Inventory.IncomingInvoices"
@@ -1959,6 +3687,13 @@
       "connection": "CreateInventoryIncomingInvoiceV1",
       "deprecated": false,
       "go": "InventoryV1IncomingInvoiceCreate",
+      "responses": [
+        "201",
+        "400",
+        "401",
+        "429",
+        "500"
+      ],
       "sha256": "d96fede503c5965e9293200b06a9a9d825e17b84305937f1d109e8cf2bf34100",
       "tags": [
         "Inventory.IncomingInvoices"
@@ -1968,6 +3703,14 @@
       "connection": "GetInventoryIncomingInvoiceV1",
       "deprecated": false,
       "go": "InventoryV1IncomingInvoiceGet",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "404",
+        "429",
+        "500"
+      ],
       "sha256": "592874d08ea6dbaf0267af6bb157827fc88aa63ec8269fc47dd5a0263bcfba50",
       "tags": [
         "Inventory.IncomingInvoices"
@@ -1977,6 +3720,13 @@
       "connection": "ListInventoryIncomingInvoicesV1",
       "deprecated": false,
       "go": "InventoryV1IncomingInvoiceList",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "429",
+        "500"
+      ],
       "sha256": "25267db98e0df431ea2c3dd407e38e4dde2de2beb8896a9a852011116e0aa509",
       "tags": [
         "Inventory.IncomingInvoices"
@@ -1986,6 +3736,14 @@
       "connection": "AddInventoryIncomingInvoiceModifyPaymentV1",
       "deprecated": false,
       "go": "InventoryV1IncomingInvoiceModifyAddPayment",
+      "responses": [
+        "201",
+        "400",
+        "401",
+        "405",
+        "429",
+        "500"
+      ],
       "sha256": "f49f203b08d88fde6a104829d6bdd72c5be4a9975133fc86ebd4f1d217cdf145",
       "tags": [
         "Inventory.IncomingInvoices"
@@ -1995,6 +3753,14 @@
       "connection": "SetInventoryIncomingInvoicePatchPaymentDateV1",
       "deprecated": false,
       "go": "InventoryV1IncomingInvoicePatchSetPaymentDate",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "405",
+        "429",
+        "500"
+      ],
       "sha256": "96541427b9c0f71fc7c7176bd3dafe9c6351de31c241e90e3b3bb22c5a1d076c",
       "tags": [
         "Inventory.IncomingInvoices"
@@ -2004,6 +3770,14 @@
       "connection": "PostInventoryIncomingInvoiceV1",
       "deprecated": false,
       "go": "InventoryV1IncomingInvoicePost",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "405",
+        "429",
+        "500"
+      ],
       "sha256": "4b7cdcb78fcc3df2ca273f5d38df43da29805207e7f59b7eac0ca578d21420a3",
       "tags": [
         "Inventory.IncomingInvoices"
@@ -2013,6 +3787,14 @@
       "connection": "UnpostInventoryIncomingInvoiceV1",
       "deprecated": false,
       "go": "InventoryV1IncomingInvoiceUnpost",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "405",
+        "429",
+        "500"
+      ],
       "sha256": "4b7cdcb78fcc3df2ca273f5d38df43da29805207e7f59b7eac0ca578d21420a3",
       "tags": [
         "Inventory.IncomingInvoices"
@@ -2022,6 +3804,14 @@
       "connection": "UpdateInventoryIncomingInvoiceV1",
       "deprecated": false,
       "go": "InventoryV1IncomingInvoiceUpdate",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "409",
+        "429",
+        "500"
+      ],
       "sha256": "53078c238c42fc2c5bfe5bf4400f4086f534df7b1b0a60762c49165c1423e3bb",
       "tags": [
         "Inventory.IncomingInvoices"
@@ -2031,6 +3821,14 @@
       "connection": "CancelInventoryIncomingReturnedInvoiceV1",
       "deprecated": true,
       "go": "InventoryV1IncomingReturnedInvoiceCancel",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "405",
+        "429",
+        "500"
+      ],
       "sha256": "af75ee79b241d5433fa7f2d9c68cef55954a6df19dd471d2c7816c1e57344f8a",
       "tags": [
         "Inventory.IncomingReturnedInvoice"
@@ -2040,6 +3838,15 @@
       "connection": "CreateInventoryIncomingReturnedInvoiceV1",
       "deprecated": false,
       "go": "InventoryV1IncomingReturnedInvoiceCreate",
+      "responses": [
+        "201",
+        "400",
+        "401",
+        "403",
+        "429",
+        "500",
+        "502"
+      ],
       "sha256": "6de17b37d69aa823b111b3a67173b7022e5cef29fe4fdbf3dfcb8ac64c616aa9",
       "tags": [
         "Inventory.IncomingReturnedInvoice"
@@ -2049,6 +3856,11 @@
       "connection": "GetInventoryIncomingReturnedInvoiceV1",
       "deprecated": false,
       "go": "InventoryV1IncomingReturnedInvoiceGet",
+      "responses": [
+        "200",
+        "400",
+        "404"
+      ],
       "sha256": "46d916eb056f04b40fadf7aa80b3e6aa6fde5b356c224b4047fc8d216cf26758",
       "tags": [
         "Inventory.IncomingReturnedInvoice"
@@ -2058,6 +3870,10 @@
       "connection": "ListInventoryIncomingReturnedInvoicesV1",
       "deprecated": false,
       "go": "InventoryV1IncomingReturnedInvoiceList",
+      "responses": [
+        "200",
+        "400"
+      ],
       "sha256": "ad6ff592097afbcda276472e3b28f00472ec6551becedc1dbbdb2a89badaa8ea",
       "tags": [
         "Inventory.IncomingReturnedInvoice"
@@ -2067,6 +3883,14 @@
       "connection": "PostInventoryIncomingReturnedInvoiceV1",
       "deprecated": false,
       "go": "InventoryV1IncomingReturnedInvoicePost",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "405",
+        "429",
+        "500"
+      ],
       "sha256": "4f208b202c036c3c8beebdbe603105eefa235885518df7a43ef638194f5540ea",
       "tags": [
         "Inventory.IncomingReturnedInvoice"
@@ -2076,6 +3900,14 @@
       "connection": "UnpostInventoryIncomingReturnedInvoiceV1",
       "deprecated": false,
       "go": "InventoryV1IncomingReturnedInvoiceUnpost",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "405",
+        "429",
+        "500"
+      ],
       "sha256": "4f208b202c036c3c8beebdbe603105eefa235885518df7a43ef638194f5540ea",
       "tags": [
         "Inventory.IncomingReturnedInvoice"
@@ -2085,6 +3917,16 @@
       "connection": "UpdateInventoryIncomingReturnedInvoiceV1",
       "deprecated": false,
       "go": "InventoryV1IncomingReturnedInvoiceUpdate",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "403",
+        "409",
+        "429",
+        "500",
+        "502"
+      ],
       "sha256": "2d45a35e13f0d5c2cb4b5b25aebdcc444756f7c1b7762ebeaf27249fe33f14e6",
       "tags": [
         "Inventory.IncomingReturnedInvoice"
@@ -2094,6 +3936,17 @@
       "connection": "CreateInventoryIndependentPriceListV1",
       "deprecated": false,
       "go": "InventoryV1IndependentPriceListCreate",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "403",
+        "405",
+        "429",
+        "500",
+        "502",
+        "504"
+      ],
       "sha256": "4cd52817ae6a169b9b209dfefb152c572cb83014dcdcd110ed2844d822471da5",
       "tags": [
         "Inventory.IndependentPriceList"
@@ -2103,6 +3956,18 @@
       "connection": "DeleteInventoryIndependentPriceListV1",
       "deprecated": false,
       "go": "InventoryV1IndependentPriceListDelete",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "403",
+        "404",
+        "405",
+        "429",
+        "500",
+        "502",
+        "504"
+      ],
       "sha256": "b7b5bf11dc3b8e69d2bfc0689a14910194ad8df296de02ef6d4b3f30b7078889",
       "tags": [
         "Inventory.IndependentPriceList"
@@ -2112,6 +3977,17 @@
       "connection": "ListInventoryIndependentPriceListsV1",
       "deprecated": false,
       "go": "InventoryV1IndependentPriceListList",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "403",
+        "405",
+        "429",
+        "500",
+        "502",
+        "504"
+      ],
       "sha256": "767cf7cf02ded42ce1891f66a708ea204f531113c7187f7bb8a90db4d33f4f4b",
       "tags": [
         "Inventory.IndependentPriceList"
@@ -2121,6 +3997,18 @@
       "connection": "UpdateInventoryIndependentPriceListV1",
       "deprecated": false,
       "go": "InventoryV1IndependentPriceListUpdate",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "403",
+        "404",
+        "405",
+        "429",
+        "500",
+        "502",
+        "504"
+      ],
       "sha256": "bdff6afa3a014a74b549329fa448ab5f14d5b5bdec80f0b2a0d605121240c546",
       "tags": [
         "Inventory.IndependentPriceList"
@@ -2130,6 +4018,14 @@
       "connection": "CancelInventoryInternalTransferV1",
       "deprecated": true,
       "go": "InventoryV1InternalTransferCancel",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "405",
+        "429",
+        "500"
+      ],
       "sha256": "f02527190ee2b24c22f8370fd972254f595e559c507bb36be762780f29bf0b1a",
       "tags": [
         "Inventory.InternalTransfer"
@@ -2139,6 +4035,14 @@
       "connection": "CreateInventoryInternalTransferV1",
       "deprecated": true,
       "go": "InventoryV1InternalTransferCreate",
+      "responses": [
+        "201",
+        "400",
+        "401",
+        "405",
+        "429",
+        "500"
+      ],
       "sha256": "27f01f39842c941601bb91af4c45c49bba0113061c51287c37a15e085b4201de",
       "tags": [
         "Inventory.InternalTransfer"
@@ -2148,6 +4052,16 @@
       "connection": "GetInventoryInternalTransferV1",
       "deprecated": true,
       "go": "InventoryV1InternalTransferGet",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "403",
+        "405",
+        "429",
+        "500",
+        "502"
+      ],
       "sha256": "0251b1dceca7315641ccee1e48d8364064766894d96520b9778c3c08b78da8dd",
       "tags": [
         "Inventory.InternalTransfer"
@@ -2157,6 +4071,14 @@
       "connection": "ListInventoryInternalTransfersV1",
       "deprecated": true,
       "go": "InventoryV1InternalTransferList",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "405",
+        "429",
+        "500"
+      ],
       "sha256": "6b89ff79f417f41be8a4e7ce4080e2e6fa7d29e5bdc89ddc71d172230a772a3e",
       "tags": [
         "Inventory.InternalTransfer"
@@ -2166,6 +4088,14 @@
       "connection": "PostInventoryInternalTransferV1",
       "deprecated": false,
       "go": "InventoryV1InternalTransferPost",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "405",
+        "429",
+        "500"
+      ],
       "sha256": "0930726ee3811fdc0ab0a7c694ffb6135868b9169bca9ba3406327a57d088e89",
       "tags": [
         "Inventory.InternalTransfer"
@@ -2175,6 +4105,14 @@
       "connection": "UnpostInventoryInternalTransferV1",
       "deprecated": false,
       "go": "InventoryV1InternalTransferUnpost",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "405",
+        "429",
+        "500"
+      ],
       "sha256": "0930726ee3811fdc0ab0a7c694ffb6135868b9169bca9ba3406327a57d088e89",
       "tags": [
         "Inventory.InternalTransfer"
@@ -2184,6 +4122,15 @@
       "connection": "UpdateInventoryInternalTransferV1",
       "deprecated": true,
       "go": "InventoryV1InternalTransferUpdate",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "405",
+        "409",
+        "429",
+        "500"
+      ],
       "sha256": "62abb278d0b45513f88eb483a4e3e083eb473ee1e498b4fb5615a0565dab36de",
       "tags": [
         "Inventory.InternalTransfer"
@@ -2193,6 +4140,14 @@
       "connection": "GetInventoryMeasureUnitsV1",
       "deprecated": false,
       "go": "InventoryV1MeasureUnitsGet",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "404",
+        "429",
+        "500"
+      ],
       "sha256": "105b9427c7ecbb899f1b84acc3a2b223eadd0df518668546a36fb15376bcb5f6",
       "tags": [
         "Inventory.Catalogs"
@@ -2202,6 +4157,13 @@
       "connection": "ListInventoryMeasureUnitsV1",
       "deprecated": false,
       "go": "InventoryV1MeasureUnitsList",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "429",
+        "500"
+      ],
       "sha256": "470fc68f0058c50ff185b23bc1702df4cbda97efbb8c466f32eb7ffa9a1a494f",
       "tags": [
         "Inventory.Catalogs"
@@ -2211,6 +4173,13 @@
       "connection": "ListInventoryOrganizationsSettingsV1",
       "deprecated": false,
       "go": "InventoryV1OrganizationsSettingsList",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "429",
+        "500"
+      ],
       "sha256": "1c6da086c3d04b8905ce9a7727d1273774c2738c7af3dbecb0ba7adaeebba26c",
       "tags": [
         "Inventory.Organizations"
@@ -2220,6 +4189,13 @@
       "connection": "GetInventoryOrganizationsTreeV1",
       "deprecated": true,
       "go": "InventoryV1OrganizationsTree",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "429",
+        "500"
+      ],
       "sha256": "e810e69d227f71da76df25b68e8a8db8ef4688cc4d532e3cde476d790928fb79",
       "tags": [
         "Inventory.Organizations"
@@ -2229,6 +4205,14 @@
       "connection": "CancelInventoryOutgoingInvoiceV1",
       "deprecated": true,
       "go": "InventoryV1OutgoingInvoiceCancel",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "405",
+        "429",
+        "500"
+      ],
       "sha256": "f3417ab75f3ebfd0bb9523a7f721724ef863915f6665a20944c947f5799e98f0",
       "tags": [
         "Inventory.OutgoingInvoices"
@@ -2238,6 +4222,14 @@
       "connection": "CreateInventoryOutgoingInvoiceV1",
       "deprecated": false,
       "go": "InventoryV1OutgoingInvoiceCreate",
+      "responses": [
+        "201",
+        "400",
+        "401",
+        "403",
+        "429",
+        "500"
+      ],
       "sha256": "f01dda632662ef76f8f2c816fb6459e9ec2312f7d2323a4f9ea7ed1c27d779d3",
       "tags": [
         "Inventory.OutgoingInvoices"
@@ -2247,6 +4239,14 @@
       "connection": "GetInventoryOutgoingInvoiceV1",
       "deprecated": false,
       "go": "InventoryV1OutgoingInvoiceGet",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "404",
+        "429",
+        "500"
+      ],
       "sha256": "612ee19d7d0d51e0f60a4285d63474532ebc141a8e169034f638edaac1631ccf",
       "tags": [
         "Inventory.OutgoingInvoices"
@@ -2256,6 +4256,13 @@
       "connection": "ListInventoryOutgoingInvoicesV1",
       "deprecated": false,
       "go": "InventoryV1OutgoingInvoiceList",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "429",
+        "500"
+      ],
       "sha256": "340ab3514a856cf5a5c8cee1988024fb58dd14a3b307e6fa7bdec6419a989136",
       "tags": [
         "Inventory.OutgoingInvoices"
@@ -2265,6 +4272,14 @@
       "connection": "AddInventoryOutgoingInvoiceModifyPaymentV1",
       "deprecated": false,
       "go": "InventoryV1OutgoingInvoiceModifyAddPayment",
+      "responses": [
+        "201",
+        "400",
+        "401",
+        "405",
+        "429",
+        "500"
+      ],
       "sha256": "3eb0b412c64c0ca3902c52c731194c060438aef714ccffffadd0a3c116d13a2d",
       "tags": [
         "Inventory.OutgoingInvoices"
@@ -2274,6 +4289,14 @@
       "connection": "SetInventoryOutgoingInvoicePatchPaymentDateV1",
       "deprecated": false,
       "go": "InventoryV1OutgoingInvoicePatchSetPaymentDate",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "405",
+        "429",
+        "500"
+      ],
       "sha256": "9200a7a32b542113c31c68ef3f0929ecd470c037016b8150729e8d67cc4dbc2e",
       "tags": [
         "Inventory.OutgoingInvoices"
@@ -2283,6 +4306,14 @@
       "connection": "PostInventoryOutgoingInvoiceV1",
       "deprecated": false,
       "go": "InventoryV1OutgoingInvoicePost",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "405",
+        "429",
+        "500"
+      ],
       "sha256": "e8d909a151baf616c726baa1b999ad5f9b03dd0784d50922d78f8b943addebd4",
       "tags": [
         "Inventory.OutgoingInvoices"
@@ -2292,6 +4323,14 @@
       "connection": "UnpostInventoryOutgoingInvoiceV1",
       "deprecated": false,
       "go": "InventoryV1OutgoingInvoiceUnpost",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "405",
+        "429",
+        "500"
+      ],
       "sha256": "e8d909a151baf616c726baa1b999ad5f9b03dd0784d50922d78f8b943addebd4",
       "tags": [
         "Inventory.OutgoingInvoices"
@@ -2301,6 +4340,15 @@
       "connection": "UpdateInventoryOutgoingInvoiceV1",
       "deprecated": false,
       "go": "InventoryV1OutgoingInvoiceUpdate",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "403",
+        "409",
+        "429",
+        "500"
+      ],
       "sha256": "f8320e4f02da0e76d5ee8a79cd55198b2189d570d21e1b63d37c524ff8fff2d2",
       "tags": [
         "Inventory.OutgoingInvoices"
@@ -2310,6 +4358,14 @@
       "connection": "GetInventoryPaymentTypesV1",
       "deprecated": false,
       "go": "InventoryV1PaymentTypesGet",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "404",
+        "429",
+        "500"
+      ],
       "sha256": "6a946abb19079da0d3b6ae4a4efce363d485a7c1b1f22a08cf6d1a9ec59fbb94",
       "tags": [
         "Inventory.Catalogs"
@@ -2319,6 +4375,13 @@
       "connection": "ListInventoryPaymentTypesV1",
       "deprecated": false,
       "go": "InventoryV1PaymentTypesList",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "429",
+        "500"
+      ],
       "sha256": "db08bc685ccfc44007dfce28ad4c1685876273e37cc93c75b15a68dcedccc41e",
       "tags": [
         "Inventory.Catalogs"
@@ -2328,6 +4391,17 @@
       "connection": "ListInventoryPriceListsV1",
       "deprecated": false,
       "go": "InventoryV1PriceListList",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "403",
+        "405",
+        "429",
+        "500",
+        "502",
+        "504"
+      ],
       "sha256": "35f20d16bdab9eff2b632f6a87d0e4cb85651265cf715fdc889b29543b5d229c",
       "tags": [
         "Inventory.PriceList"
@@ -2337,6 +4411,14 @@
       "connection": "CancelInventoryProductionDocumentV1",
       "deprecated": true,
       "go": "InventoryV1ProductionDocumentCancel",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "405",
+        "429",
+        "500"
+      ],
       "sha256": "7ae46ad4b16c1830c0123864b8772f229a398c7632552deecc5cb7c88007e043",
       "tags": [
         "Inventory.ProductionDocument"
@@ -2346,6 +4428,14 @@
       "connection": "CreateInventoryProductionDocumentV1",
       "deprecated": true,
       "go": "InventoryV1ProductionDocumentCreate",
+      "responses": [
+        "201",
+        "400",
+        "401",
+        "405",
+        "429",
+        "500"
+      ],
       "sha256": "1e474406d8d36c3f5e57a1f639c55b0ef65461384b6a2a870cc4bac76a3d5d35",
       "tags": [
         "Inventory.ProductionDocument"
@@ -2355,6 +4445,14 @@
       "connection": "GetInventoryProductionDocumentV1",
       "deprecated": true,
       "go": "InventoryV1ProductionDocumentGet",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "405",
+        "429",
+        "500"
+      ],
       "sha256": "0a1eca4980a1d32217b50b0a310eea952d59d263269bfd3ddf171f67e04a8598",
       "tags": [
         "Inventory.ProductionDocument"
@@ -2364,6 +4462,14 @@
       "connection": "ListInventoryProductionDocumentsV1",
       "deprecated": true,
       "go": "InventoryV1ProductionDocumentList",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "405",
+        "429",
+        "500"
+      ],
       "sha256": "aae029a9f85f7afc34f936b5039036e4804c1bb811a424d04bcd70a6cc6ff3b6",
       "tags": [
         "Inventory.ProductionDocument"
@@ -2373,6 +4479,14 @@
       "connection": "PostInventoryProductionDocumentV1",
       "deprecated": false,
       "go": "InventoryV1ProductionDocumentPost",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "405",
+        "429",
+        "500"
+      ],
       "sha256": "666661caec57881f470edf774738cd19fe2b54e76a5139388dd06cdae5418a28",
       "tags": [
         "Inventory.ProductionDocument"
@@ -2382,6 +4496,14 @@
       "connection": "UnpostInventoryProductionDocumentV1",
       "deprecated": false,
       "go": "InventoryV1ProductionDocumentUnpost",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "405",
+        "429",
+        "500"
+      ],
       "sha256": "666661caec57881f470edf774738cd19fe2b54e76a5139388dd06cdae5418a28",
       "tags": [
         "Inventory.ProductionDocument"
@@ -2391,6 +4513,15 @@
       "connection": "UpdateInventoryProductionDocumentV1",
       "deprecated": true,
       "go": "InventoryV1ProductionDocumentUpdate",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "405",
+        "409",
+        "429",
+        "500"
+      ],
       "sha256": "ca6cdf0cd2fed14b6a07323592f6aa8ae1191747ab27cd1c4950328a35f96e69",
       "tags": [
         "Inventory.ProductionDocument"
@@ -2400,6 +4531,14 @@
       "connection": "CancelInventoryReturnedInvoiceV1",
       "deprecated": true,
       "go": "InventoryV1ReturnedInvoiceCancel",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "405",
+        "429",
+        "500"
+      ],
       "sha256": "e151fc035453153b023f2114af619167aa144c69a3ce4b340f4f14d9a81af5e8",
       "tags": [
         "Inventory.ReturnedInvoice"
@@ -2409,6 +4548,15 @@
       "connection": "CreateInventoryReturnedInvoiceV1",
       "deprecated": false,
       "go": "InventoryV1ReturnedInvoiceCreate",
+      "responses": [
+        "201",
+        "400",
+        "401",
+        "403",
+        "429",
+        "500",
+        "502"
+      ],
       "sha256": "a72dba230195257c74ad7705b027c6a29c27b0df0d1f509ad5c9abfc45e48a75",
       "tags": [
         "Inventory.ReturnedInvoice"
@@ -2418,6 +4566,11 @@
       "connection": "GetInventoryReturnedInvoiceV1",
       "deprecated": false,
       "go": "InventoryV1ReturnedInvoiceGet",
+      "responses": [
+        "200",
+        "400",
+        "404"
+      ],
       "sha256": "ba7189896461281a86d830333669eb3e867f447e7ec4429bc8796e2ec1373d50",
       "tags": [
         "Inventory.ReturnedInvoice"
@@ -2427,6 +4580,10 @@
       "connection": "ListInventoryReturnedInvoicesV1",
       "deprecated": false,
       "go": "InventoryV1ReturnedInvoiceList",
+      "responses": [
+        "200",
+        "400"
+      ],
       "sha256": "c28abfa4eea21b5aa6c7c95575ea3412f2b4d04b5c29394968701ce60a0e0aa9",
       "tags": [
         "Inventory.ReturnedInvoice"
@@ -2436,6 +4593,14 @@
       "connection": "PostInventoryReturnedInvoiceV1",
       "deprecated": false,
       "go": "InventoryV1ReturnedInvoicePost",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "405",
+        "429",
+        "500"
+      ],
       "sha256": "ca1b1794ba99624896b2b580e3cb96eed2c5ab1142253bde5854638fdc2598c6",
       "tags": [
         "Inventory.ReturnedInvoice"
@@ -2445,6 +4610,14 @@
       "connection": "UnpostInventoryReturnedInvoiceV1",
       "deprecated": false,
       "go": "InventoryV1ReturnedInvoiceUnpost",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "405",
+        "429",
+        "500"
+      ],
       "sha256": "ca1b1794ba99624896b2b580e3cb96eed2c5ab1142253bde5854638fdc2598c6",
       "tags": [
         "Inventory.ReturnedInvoice"
@@ -2454,6 +4627,16 @@
       "connection": "UpdateInventoryReturnedInvoiceV1",
       "deprecated": false,
       "go": "InventoryV1ReturnedInvoiceUpdate",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "403",
+        "409",
+        "429",
+        "500",
+        "502"
+      ],
       "sha256": "104ec17ec29f38849bbe07cb97b70d4e3d370f5faf999c4f9f00cb82f1814c6a",
       "tags": [
         "Inventory.ReturnedInvoice"
@@ -2463,6 +4646,14 @@
       "connection": "CancelInventorySalesDocumentV1",
       "deprecated": true,
       "go": "InventoryV1SalesDocumentCancel",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "405",
+        "429",
+        "500"
+      ],
       "sha256": "807b70b5b1ddef95888dd9742ca52b12cfd8cb8c6cb3228bedc78ee10d8f19bc",
       "tags": [
         "Inventory.SalesDocument"
@@ -2472,6 +4663,15 @@
       "connection": "CreateInventorySalesDocumentV1",
       "deprecated": false,
       "go": "InventoryV1SalesDocumentCreate",
+      "responses": [
+        "201",
+        "400",
+        "401",
+        "403",
+        "429",
+        "500",
+        "502"
+      ],
       "sha256": "bee584db910cba55c58778bafc34e6b94331385cb86007e6f4678e723696ba0c",
       "tags": [
         "Inventory.SalesDocument"
@@ -2481,6 +4681,14 @@
       "connection": "GetInventorySalesDocumentV1",
       "deprecated": false,
       "go": "InventoryV1SalesDocumentGet",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "404",
+        "429",
+        "500"
+      ],
       "sha256": "da7c05c0efc17897c986adf00a87b00cb28b8959325d5249874fea379096608e",
       "tags": [
         "Inventory.SalesDocument"
@@ -2490,6 +4698,13 @@
       "connection": "ListInventorySalesDocumentsV1",
       "deprecated": false,
       "go": "InventoryV1SalesDocumentList",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "429",
+        "500"
+      ],
       "sha256": "3b6e2bc5c003a4e2f967d55bd7cb78c6bd679191660928d18f4cab6293acd8a5",
       "tags": [
         "Inventory.SalesDocument"
@@ -2499,6 +4714,14 @@
       "connection": "PostInventorySalesDocumentV1",
       "deprecated": false,
       "go": "InventoryV1SalesDocumentPost",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "405",
+        "429",
+        "500"
+      ],
       "sha256": "0a9d8363d2bf84d5ad864545e8d02a9c11c9a4c3e8fbb0f7d25547470ed4e787",
       "tags": [
         "Inventory.SalesDocument"
@@ -2508,6 +4731,14 @@
       "connection": "UnpostInventorySalesDocumentV1",
       "deprecated": false,
       "go": "InventoryV1SalesDocumentUnpost",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "405",
+        "429",
+        "500"
+      ],
       "sha256": "0a9d8363d2bf84d5ad864545e8d02a9c11c9a4c3e8fbb0f7d25547470ed4e787",
       "tags": [
         "Inventory.SalesDocument"
@@ -2517,6 +4748,16 @@
       "connection": "UpdateInventorySalesDocumentV1",
       "deprecated": false,
       "go": "InventoryV1SalesDocumentUpdate",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "405",
+        "409",
+        "429",
+        "500",
+        "502"
+      ],
       "sha256": "c310990446c9d14deac2e818b753f497c3e50d920fd124e4e86b3fea2428a3f3",
       "tags": [
         "Inventory.SalesDocument"
@@ -2526,6 +4767,16 @@
       "connection": "CalculateInventoryStockOperationsV1",
       "deprecated": false,
       "go": "InventoryV1StockOperationsCalculate",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "403",
+        "429",
+        "500",
+        "502",
+        "504"
+      ],
       "sha256": "84e9332527c5abd6bb7df5bb641c9ba93547980e3e02bfd1aec91d158c4b122a",
       "tags": [
         "Inventory.StockOperations"
@@ -2535,6 +4786,16 @@
       "connection": "ListInventoryStockBalancesV1",
       "deprecated": false,
       "go": "InventoryV1StockBalanceList",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "403",
+        "429",
+        "500",
+        "502",
+        "504"
+      ],
       "sha256": "1383bf8194de01cbb78f0d4038f691ece5aa7235c30cf88a8d2e78d2a4959829",
       "tags": [
         "Inventory.StockBalance"
@@ -2544,6 +4805,13 @@
       "connection": "ListInventoryStoresV1",
       "deprecated": true,
       "go": "InventoryV1StoresList",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "429",
+        "500"
+      ],
       "sha256": "b9a9b8259501a1184a38b91128b5dab604b778cde39d235a53ff66a5bef41cc3",
       "tags": [
         "Inventory.Organizations"
@@ -2553,6 +4821,14 @@
       "connection": "CancelInventoryTransformationDocumentV1",
       "deprecated": true,
       "go": "InventoryV1TransformationDocumentCancel",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "405",
+        "429",
+        "500"
+      ],
       "sha256": "353955f9ad348836fbbd5cabb3e59a0a89def0cdb96403b181ed428a52b15fcd",
       "tags": [
         "Inventory.TransformationDocument"
@@ -2562,6 +4838,14 @@
       "connection": "CreateInventoryTransformationDocumentV1",
       "deprecated": true,
       "go": "InventoryV1TransformationDocumentCreate",
+      "responses": [
+        "201",
+        "400",
+        "401",
+        "405",
+        "429",
+        "500"
+      ],
       "sha256": "b213eff039ec335eeadd3c424a15c41cbc7e75a999b99d3c7fcdb5258b6c5e82",
       "tags": [
         "Inventory.TransformationDocument"
@@ -2571,6 +4855,14 @@
       "connection": "GetInventoryTransformationDocumentV1",
       "deprecated": true,
       "go": "InventoryV1TransformationDocumentGet",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "405",
+        "429",
+        "500"
+      ],
       "sha256": "60d50435fab90d5757bea8b1abe613d88ec7b70245e6bc4888d5824336325286",
       "tags": [
         "Inventory.TransformationDocument"
@@ -2580,6 +4872,14 @@
       "connection": "ListInventoryTransformationDocumentsV1",
       "deprecated": true,
       "go": "InventoryV1TransformationDocumentList",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "405",
+        "429",
+        "500"
+      ],
       "sha256": "473ca10e087fdd03532418052e12d03744c8e8be9a92a2cdf7cc772512ee3729",
       "tags": [
         "Inventory.TransformationDocument"
@@ -2589,6 +4889,14 @@
       "connection": "PostInventoryTransformationDocumentV1",
       "deprecated": true,
       "go": "InventoryV1TransformationDocumentPost",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "405",
+        "429",
+        "500"
+      ],
       "sha256": "353955f9ad348836fbbd5cabb3e59a0a89def0cdb96403b181ed428a52b15fcd",
       "tags": [
         "Inventory.TransformationDocument"
@@ -2598,6 +4906,14 @@
       "connection": "UnpostInventoryTransformationDocumentV1",
       "deprecated": true,
       "go": "InventoryV1TransformationDocumentUnpost",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "405",
+        "429",
+        "500"
+      ],
       "sha256": "353955f9ad348836fbbd5cabb3e59a0a89def0cdb96403b181ed428a52b15fcd",
       "tags": [
         "Inventory.TransformationDocument"
@@ -2607,6 +4923,15 @@
       "connection": "UpdateInventoryTransformationDocumentV1",
       "deprecated": true,
       "go": "InventoryV1TransformationDocumentUpdate",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "405",
+        "409",
+        "429",
+        "500"
+      ],
       "sha256": "9119e2326f2c0f057b42a0e1cba9b188bf2cc91457a80536ac708cf40c2cb114",
       "tags": [
         "Inventory.TransformationDocument"
@@ -2616,6 +4941,14 @@
       "connection": "CancelInventoryWriteoffDocumentV1",
       "deprecated": true,
       "go": "InventoryV1WriteoffDocumentCancel",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "405",
+        "429",
+        "500"
+      ],
       "sha256": "b190db3aa18b12f0373d157c7556ce802cd20f11d2b7f04406a7f26d4b7db240",
       "tags": [
         "Inventory.WriteoffDocument"
@@ -2625,6 +4958,15 @@
       "connection": "CreateInventoryWriteoffDocumentV1",
       "deprecated": true,
       "go": "InventoryV1WriteoffDocumentCreate",
+      "responses": [
+        "201",
+        "400",
+        "401",
+        "405",
+        "429",
+        "500",
+        "502"
+      ],
       "sha256": "3acd35348b6cadd029ac9718ca064e587af6655e816efddfb572049ec99c91a4",
       "tags": [
         "Inventory.WriteoffDocument"
@@ -2634,6 +4976,17 @@
       "connection": "GetInventoryWriteoffDocumentV1",
       "deprecated": true,
       "go": "InventoryV1WriteoffDocumentGet",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "403",
+        "404",
+        "405",
+        "429",
+        "500",
+        "502"
+      ],
       "sha256": "55f5ae333c6b60988d3d06d32e696793efa35f0eec354f83b98a05a37cb453dc",
       "tags": [
         "Inventory.WriteoffDocument"
@@ -2643,6 +4996,14 @@
       "connection": "ListInventoryWriteoffDocumentsV1",
       "deprecated": true,
       "go": "InventoryV1WriteoffDocumentList",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "405",
+        "429",
+        "500"
+      ],
       "sha256": "4f9a38e7a8161a95f58614a63cbfa50efd0f6359fa09c228bd07cff60b28e467",
       "tags": [
         "Inventory.WriteoffDocument"
@@ -2652,6 +5013,14 @@
       "connection": "PostInventoryWriteoffDocumentV1",
       "deprecated": false,
       "go": "InventoryV1WriteoffDocumentPost",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "405",
+        "429",
+        "500"
+      ],
       "sha256": "aa7e4fa529d2ed359a09df01626171dc1421d64b6cd6fa55f0c4ef57749bb0ef",
       "tags": [
         "Inventory.WriteoffDocument"
@@ -2661,6 +5030,14 @@
       "connection": "UnpostInventoryWriteoffDocumentV1",
       "deprecated": false,
       "go": "InventoryV1WriteoffDocumentUnpost",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "405",
+        "429",
+        "500"
+      ],
       "sha256": "aa7e4fa529d2ed359a09df01626171dc1421d64b6cd6fa55f0c4ef57749bb0ef",
       "tags": [
         "Inventory.WriteoffDocument"
@@ -2670,6 +5047,15 @@
       "connection": "UpdateInventoryWriteoffDocumentV1",
       "deprecated": true,
       "go": "InventoryV1WriteoffDocumentUpdate",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "405",
+        "409",
+        "429",
+        "500"
+      ],
       "sha256": "aa625da156cd19ee0a055b0634f075e87d9c0d9ac860129b9b73e33df7ed1029",
       "tags": [
         "Inventory.WriteoffDocument"
@@ -2679,6 +5065,14 @@
       "connection": "CalculateInventoryCostingsV2",
       "deprecated": false,
       "go": "InventoryV2CostingsCalculate",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "405",
+        "429",
+        "500"
+      ],
       "sha256": "ca53af8f4b2e8ac01807e87babdad2eee6df6712dbad1d489aa8d437352aaeb0",
       "tags": [
         "Inventory.CostPrices"
@@ -2688,6 +5082,13 @@
       "connection": "CreateInventoryDisassembleDocumentV2",
       "deprecated": false,
       "go": "InventoryV2DisassembleDocumentCreate",
+      "responses": [
+        "201",
+        "400",
+        "401",
+        "429",
+        "500"
+      ],
       "sha256": "f5510521c2b41cf15804405f8c0a2d93248e435c80268a05092250de549f6993",
       "tags": [
         "Inventory.DisassembleDocument"
@@ -2697,6 +5098,14 @@
       "connection": "DeleteInventoryDisassembleDocumentV2",
       "deprecated": false,
       "go": "InventoryV2DisassembleDocumentDelete",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "405",
+        "429",
+        "500"
+      ],
       "sha256": "14147d99002f38a7740cacd47b5bb42cebbc90080c69b43aa428e4ba013f2275",
       "tags": [
         "Inventory.DisassembleDocument"
@@ -2706,6 +5115,14 @@
       "connection": "GetInventoryDisassembleDocumentV2",
       "deprecated": false,
       "go": "InventoryV2DisassembleDocumentGet",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "404",
+        "429",
+        "500"
+      ],
       "sha256": "177a610691953fdffb8a048d3f7e1cb857ad6e62798494b074fbc1eae287b0bb",
       "tags": [
         "Inventory.DisassembleDocument"
@@ -2715,6 +5132,12 @@
       "connection": "ListInventoryDisassembleDocumentsV2",
       "deprecated": false,
       "go": "InventoryV2DisassembleDocumentList",
+      "responses": [
+        "200",
+        "400",
+        "429",
+        "500"
+      ],
       "sha256": "9747bc920d73cf0c60ceee184eb12273af2cf8c521ec6de2931fbe7638bb8309",
       "tags": [
         "Inventory.DisassembleDocument"
@@ -2724,6 +5147,14 @@
       "connection": "RestoreInventoryDisassembleDocumentV2",
       "deprecated": false,
       "go": "InventoryV2DisassembleDocumentRestore",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "405",
+        "429",
+        "500"
+      ],
       "sha256": "14147d99002f38a7740cacd47b5bb42cebbc90080c69b43aa428e4ba013f2275",
       "tags": [
         "Inventory.DisassembleDocument"
@@ -2733,6 +5164,14 @@
       "connection": "UpdateInventoryDisassembleDocumentV2",
       "deprecated": false,
       "go": "InventoryV2DisassembleDocumentUpdate",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "409",
+        "429",
+        "500"
+      ],
       "sha256": "ec5adab9aef4700637f0e21a1ab0c8ee0715566db4ee046aab9eba412d2cbf8f",
       "tags": [
         "Inventory.DisassembleDocument"
@@ -2742,6 +5181,14 @@
       "connection": "CreateInventoryIncomingInventoryV2",
       "deprecated": false,
       "go": "InventoryV2IncomingInventoryCreate",
+      "responses": [
+        "201",
+        "400",
+        "401",
+        "405",
+        "429",
+        "500"
+      ],
       "sha256": "7ac6022be5ed426241087c7bf569bd780b76e17b15874661f5b586ed777fa4fc",
       "tags": [
         "Inventory.IncomingInventory"
@@ -2751,6 +5198,14 @@
       "connection": "DeleteInventoryIncomingInventoryV2",
       "deprecated": false,
       "go": "InventoryV2IncomingInventoryDelete",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "405",
+        "429",
+        "500"
+      ],
       "sha256": "bcc7da60adaae7d11aed95b9d3ad7e319092c8cfe899b07675e8fb275e48ffa9",
       "tags": [
         "Inventory.IncomingInventory"
@@ -2760,6 +5215,14 @@
       "connection": "GetInventoryIncomingInventoryV2",
       "deprecated": false,
       "go": "InventoryV2IncomingInventoryGet",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "405",
+        "429",
+        "500"
+      ],
       "sha256": "01ffdc40844ce99fbcb399f3d6ba42a782e115a99bf6b0d51dd3bd1ab2cbd8fa",
       "tags": [
         "Inventory.IncomingInventory"
@@ -2769,6 +5232,13 @@
       "connection": "ListInventoryIncomingInventoriesV2",
       "deprecated": false,
       "go": "InventoryV2IncomingInventoryList",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "429",
+        "500"
+      ],
       "sha256": "1a2015d2bb3456b6ee10c64df0fdb784e6ae20d499b74e525a7b16fa0d8e8c89",
       "tags": [
         "Inventory.IncomingInventory"
@@ -2778,6 +5248,14 @@
       "connection": "PostInventoryIncomingInventoryV2",
       "deprecated": false,
       "go": "InventoryV2IncomingInventoryPost",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "405",
+        "429",
+        "500"
+      ],
       "sha256": "bcc7da60adaae7d11aed95b9d3ad7e319092c8cfe899b07675e8fb275e48ffa9",
       "tags": [
         "Inventory.IncomingInventory"
@@ -2787,6 +5265,14 @@
       "connection": "RestoreInventoryIncomingInventoryV2",
       "deprecated": false,
       "go": "InventoryV2IncomingInventoryRestore",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "405",
+        "429",
+        "500"
+      ],
       "sha256": "bcc7da60adaae7d11aed95b9d3ad7e319092c8cfe899b07675e8fb275e48ffa9",
       "tags": [
         "Inventory.IncomingInventory"
@@ -2796,6 +5282,14 @@
       "connection": "UnpostInventoryIncomingInventoryV2",
       "deprecated": false,
       "go": "InventoryV2IncomingInventoryUnpost",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "405",
+        "429",
+        "500"
+      ],
       "sha256": "bcc7da60adaae7d11aed95b9d3ad7e319092c8cfe899b07675e8fb275e48ffa9",
       "tags": [
         "Inventory.IncomingInventory"
@@ -2805,6 +5299,15 @@
       "connection": "UpdateInventoryIncomingInventoryV2",
       "deprecated": false,
       "go": "InventoryV2IncomingInventoryUpdate",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "405",
+        "409",
+        "429",
+        "500"
+      ],
       "sha256": "961d09c69b33112c6b8936ce48a403774c79f50b2a0da6ee27295aa4da8ae41c",
       "tags": [
         "Inventory.IncomingInventory"
@@ -2814,6 +5317,13 @@
       "connection": "CreateInventoryIncomingInvoiceV2",
       "deprecated": false,
       "go": "InventoryV2IncomingInvoiceCreate",
+      "responses": [
+        "201",
+        "400",
+        "401",
+        "429",
+        "500"
+      ],
       "sha256": "d96fede503c5965e9293200b06a9a9d825e17b84305937f1d109e8cf2bf34100",
       "tags": [
         "Inventory.IncomingInvoices"
@@ -2823,6 +5333,14 @@
       "connection": "DeleteInventoryIncomingInvoiceV2",
       "deprecated": false,
       "go": "InventoryV2IncomingInvoiceDelete",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "405",
+        "429",
+        "500"
+      ],
       "sha256": "4b7cdcb78fcc3df2ca273f5d38df43da29805207e7f59b7eac0ca578d21420a3",
       "tags": [
         "Inventory.IncomingInvoices"
@@ -2832,6 +5350,14 @@
       "connection": "GetInventoryIncomingInvoiceV2",
       "deprecated": false,
       "go": "InventoryV2IncomingInvoiceGet",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "404",
+        "429",
+        "500"
+      ],
       "sha256": "592874d08ea6dbaf0267af6bb157827fc88aa63ec8269fc47dd5a0263bcfba50",
       "tags": [
         "Inventory.IncomingInvoices"
@@ -2841,6 +5367,13 @@
       "connection": "ListInventoryIncomingInvoicesV2",
       "deprecated": false,
       "go": "InventoryV2IncomingInvoiceList",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "429",
+        "500"
+      ],
       "sha256": "25267db98e0df431ea2c3dd407e38e4dde2de2beb8896a9a852011116e0aa509",
       "tags": [
         "Inventory.IncomingInvoices"
@@ -2850,6 +5383,14 @@
       "connection": "AddInventoryIncomingInvoiceModifyPaymentV2",
       "deprecated": false,
       "go": "InventoryV2IncomingInvoiceModifyAddPayment",
+      "responses": [
+        "201",
+        "400",
+        "401",
+        "405",
+        "429",
+        "500"
+      ],
       "sha256": "f49f203b08d88fde6a104829d6bdd72c5be4a9975133fc86ebd4f1d217cdf145",
       "tags": [
         "Inventory.IncomingInvoices"
@@ -2859,6 +5400,14 @@
       "connection": "SetInventoryIncomingInvoicePatchPaymentDateV2",
       "deprecated": false,
       "go": "InventoryV2IncomingInvoicePatchSetPaymentDate",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "405",
+        "429",
+        "500"
+      ],
       "sha256": "96541427b9c0f71fc7c7176bd3dafe9c6351de31c241e90e3b3bb22c5a1d076c",
       "tags": [
         "Inventory.IncomingInvoices"
@@ -2868,6 +5417,14 @@
       "connection": "PostInventoryIncomingInvoiceV2",
       "deprecated": false,
       "go": "InventoryV2IncomingInvoicePost",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "405",
+        "429",
+        "500"
+      ],
       "sha256": "4b7cdcb78fcc3df2ca273f5d38df43da29805207e7f59b7eac0ca578d21420a3",
       "tags": [
         "Inventory.IncomingInvoices"
@@ -2877,6 +5434,14 @@
       "connection": "RestoreInventoryIncomingInvoiceV2",
       "deprecated": false,
       "go": "InventoryV2IncomingInvoiceRestore",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "405",
+        "429",
+        "500"
+      ],
       "sha256": "4b7cdcb78fcc3df2ca273f5d38df43da29805207e7f59b7eac0ca578d21420a3",
       "tags": [
         "Inventory.IncomingInvoices"
@@ -2886,6 +5451,14 @@
       "connection": "UnpostInventoryIncomingInvoiceV2",
       "deprecated": false,
       "go": "InventoryV2IncomingInvoiceUnpost",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "405",
+        "429",
+        "500"
+      ],
       "sha256": "4b7cdcb78fcc3df2ca273f5d38df43da29805207e7f59b7eac0ca578d21420a3",
       "tags": [
         "Inventory.IncomingInvoices"
@@ -2895,6 +5468,14 @@
       "connection": "UpdateInventoryIncomingInvoiceV2",
       "deprecated": false,
       "go": "InventoryV2IncomingInvoiceUpdate",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "409",
+        "429",
+        "500"
+      ],
       "sha256": "53078c238c42fc2c5bfe5bf4400f4086f534df7b1b0a60762c49165c1423e3bb",
       "tags": [
         "Inventory.IncomingInvoices"
@@ -2904,6 +5485,15 @@
       "connection": "CreateInventoryIncomingReturnedInvoiceV2",
       "deprecated": false,
       "go": "InventoryV2IncomingReturnedInvoiceCreate",
+      "responses": [
+        "201",
+        "400",
+        "401",
+        "403",
+        "429",
+        "500",
+        "502"
+      ],
       "sha256": "6de17b37d69aa823b111b3a67173b7022e5cef29fe4fdbf3dfcb8ac64c616aa9",
       "tags": [
         "Inventory.IncomingReturnedInvoice"
@@ -2913,6 +5503,14 @@
       "connection": "DeleteInventoryIncomingReturnedInvoiceV2",
       "deprecated": false,
       "go": "InventoryV2IncomingReturnedInvoiceDelete",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "405",
+        "429",
+        "500"
+      ],
       "sha256": "4f208b202c036c3c8beebdbe603105eefa235885518df7a43ef638194f5540ea",
       "tags": [
         "Inventory.IncomingReturnedInvoice"
@@ -2922,6 +5520,11 @@
       "connection": "GetInventoryIncomingReturnedInvoiceV2",
       "deprecated": false,
       "go": "InventoryV2IncomingReturnedInvoiceGet",
+      "responses": [
+        "200",
+        "400",
+        "404"
+      ],
       "sha256": "46d916eb056f04b40fadf7aa80b3e6aa6fde5b356c224b4047fc8d216cf26758",
       "tags": [
         "Inventory.IncomingReturnedInvoice"
@@ -2931,6 +5534,10 @@
       "connection": "ListInventoryIncomingReturnedInvoicesV2",
       "deprecated": false,
       "go": "InventoryV2IncomingReturnedInvoiceList",
+      "responses": [
+        "200",
+        "400"
+      ],
       "sha256": "ad6ff592097afbcda276472e3b28f00472ec6551becedc1dbbdb2a89badaa8ea",
       "tags": [
         "Inventory.IncomingReturnedInvoice"
@@ -2940,6 +5547,14 @@
       "connection": "PostInventoryIncomingReturnedInvoiceV2",
       "deprecated": false,
       "go": "InventoryV2IncomingReturnedInvoicePost",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "405",
+        "429",
+        "500"
+      ],
       "sha256": "4f208b202c036c3c8beebdbe603105eefa235885518df7a43ef638194f5540ea",
       "tags": [
         "Inventory.IncomingReturnedInvoice"
@@ -2949,6 +5564,14 @@
       "connection": "RestoreInventoryIncomingReturnedInvoiceV2",
       "deprecated": false,
       "go": "InventoryV2IncomingReturnedInvoiceRestore",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "405",
+        "429",
+        "500"
+      ],
       "sha256": "4f208b202c036c3c8beebdbe603105eefa235885518df7a43ef638194f5540ea",
       "tags": [
         "Inventory.IncomingReturnedInvoice"
@@ -2958,6 +5581,14 @@
       "connection": "UnpostInventoryIncomingReturnedInvoiceV2",
       "deprecated": false,
       "go": "InventoryV2IncomingReturnedInvoiceUnpost",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "405",
+        "429",
+        "500"
+      ],
       "sha256": "4f208b202c036c3c8beebdbe603105eefa235885518df7a43ef638194f5540ea",
       "tags": [
         "Inventory.IncomingReturnedInvoice"
@@ -2967,6 +5598,16 @@
       "connection": "UpdateInventoryIncomingReturnedInvoiceV2",
       "deprecated": false,
       "go": "InventoryV2IncomingReturnedInvoiceUpdate",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "403",
+        "409",
+        "429",
+        "500",
+        "502"
+      ],
       "sha256": "2d45a35e13f0d5c2cb4b5b25aebdcc444756f7c1b7762ebeaf27249fe33f14e6",
       "tags": [
         "Inventory.IncomingReturnedInvoice"
@@ -2976,6 +5617,13 @@
       "connection": "CreateInventoryInternalTransferV2",
       "deprecated": false,
       "go": "InventoryV2InternalTransferCreate",
+      "responses": [
+        "201",
+        "400",
+        "401",
+        "429",
+        "500"
+      ],
       "sha256": "5e7d6503b1a083f14bb9d805b8d1e7df141bfdef7942a0d51b73b040548fd626",
       "tags": [
         "Inventory.InternalTransfer"
@@ -2985,6 +5633,14 @@
       "connection": "DeleteInventoryInternalTransferV2",
       "deprecated": false,
       "go": "InventoryV2InternalTransferDelete",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "405",
+        "429",
+        "500"
+      ],
       "sha256": "0930726ee3811fdc0ab0a7c694ffb6135868b9169bca9ba3406327a57d088e89",
       "tags": [
         "Inventory.InternalTransfer"
@@ -2994,6 +5650,14 @@
       "connection": "GetInventoryInternalTransferV2",
       "deprecated": false,
       "go": "InventoryV2InternalTransferGet",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "404",
+        "429",
+        "500"
+      ],
       "sha256": "3240e6e2d151379da30bb05f172a5ab6b24e1704ee4c99a9725e6d02a82832f7",
       "tags": [
         "Inventory.InternalTransfer"
@@ -3003,6 +5667,12 @@
       "connection": "ListInventoryInternalTransfersV2",
       "deprecated": false,
       "go": "InventoryV2InternalTransferList",
+      "responses": [
+        "200",
+        "400",
+        "429",
+        "500"
+      ],
       "sha256": "050de6db24150631c973ac25c6a9817be2c3532ce0b1ebead67c3062438b468c",
       "tags": [
         "Inventory.InternalTransfer"
@@ -3012,6 +5682,14 @@
       "connection": "RestoreInventoryInternalTransferV2",
       "deprecated": false,
       "go": "InventoryV2InternalTransferRestore",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "405",
+        "429",
+        "500"
+      ],
       "sha256": "0930726ee3811fdc0ab0a7c694ffb6135868b9169bca9ba3406327a57d088e89",
       "tags": [
         "Inventory.InternalTransfer"
@@ -3021,6 +5699,14 @@
       "connection": "UpdateInventoryInternalTransferV2",
       "deprecated": false,
       "go": "InventoryV2InternalTransferUpdate",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "409",
+        "429",
+        "500"
+      ],
       "sha256": "ae999bf00a39a87d4f69bf92c88ecdc81214fe81841403b7ea9b370d64e22b15",
       "tags": [
         "Inventory.InternalTransfer"
@@ -3030,6 +5716,13 @@
       "connection": "GetInventoryOrganizationsTreeV2",
       "deprecated": false,
       "go": "InventoryV2OrganizationsTree",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "429",
+        "500"
+      ],
       "sha256": "5874fdfcb5bb815a509ad7cc877281ffc558ac2c457349a18ddd4d31a8e276fc",
       "tags": [
         "Inventory.Organizations"
@@ -3039,6 +5732,14 @@
       "connection": "CreateInventoryOutgoingInvoiceV2",
       "deprecated": false,
       "go": "InventoryV2OutgoingInvoiceCreate",
+      "responses": [
+        "201",
+        "400",
+        "401",
+        "403",
+        "429",
+        "500"
+      ],
       "sha256": "f01dda632662ef76f8f2c816fb6459e9ec2312f7d2323a4f9ea7ed1c27d779d3",
       "tags": [
         "Inventory.OutgoingInvoices"
@@ -3048,6 +5749,14 @@
       "connection": "DeleteInventoryOutgoingInvoiceV2",
       "deprecated": false,
       "go": "InventoryV2OutgoingInvoiceDelete",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "405",
+        "429",
+        "500"
+      ],
       "sha256": "e8d909a151baf616c726baa1b999ad5f9b03dd0784d50922d78f8b943addebd4",
       "tags": [
         "Inventory.OutgoingInvoices"
@@ -3057,6 +5766,14 @@
       "connection": "GetInventoryOutgoingInvoiceV2",
       "deprecated": false,
       "go": "InventoryV2OutgoingInvoiceGet",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "404",
+        "429",
+        "500"
+      ],
       "sha256": "612ee19d7d0d51e0f60a4285d63474532ebc141a8e169034f638edaac1631ccf",
       "tags": [
         "Inventory.OutgoingInvoices"
@@ -3066,6 +5783,13 @@
       "connection": "ListInventoryOutgoingInvoicesV2",
       "deprecated": false,
       "go": "InventoryV2OutgoingInvoiceList",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "429",
+        "500"
+      ],
       "sha256": "340ab3514a856cf5a5c8cee1988024fb58dd14a3b307e6fa7bdec6419a989136",
       "tags": [
         "Inventory.OutgoingInvoices"
@@ -3075,6 +5799,14 @@
       "connection": "AddInventoryOutgoingInvoiceModifyPaymentV2",
       "deprecated": false,
       "go": "InventoryV2OutgoingInvoiceModifyAddPayment",
+      "responses": [
+        "201",
+        "400",
+        "401",
+        "405",
+        "429",
+        "500"
+      ],
       "sha256": "3eb0b412c64c0ca3902c52c731194c060438aef714ccffffadd0a3c116d13a2d",
       "tags": [
         "Inventory.OutgoingInvoices"
@@ -3084,6 +5816,14 @@
       "connection": "SetInventoryOutgoingInvoicePatchPaymentDateV2",
       "deprecated": false,
       "go": "InventoryV2OutgoingInvoicePatchSetPaymentDate",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "405",
+        "429",
+        "500"
+      ],
       "sha256": "9200a7a32b542113c31c68ef3f0929ecd470c037016b8150729e8d67cc4dbc2e",
       "tags": [
         "Inventory.OutgoingInvoices"
@@ -3093,6 +5833,14 @@
       "connection": "PostInventoryOutgoingInvoiceV2",
       "deprecated": false,
       "go": "InventoryV2OutgoingInvoicePost",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "405",
+        "429",
+        "500"
+      ],
       "sha256": "e8d909a151baf616c726baa1b999ad5f9b03dd0784d50922d78f8b943addebd4",
       "tags": [
         "Inventory.OutgoingInvoices"
@@ -3102,6 +5850,14 @@
       "connection": "RestoreInventoryOutgoingInvoiceV2",
       "deprecated": false,
       "go": "InventoryV2OutgoingInvoiceRestore",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "405",
+        "429",
+        "500"
+      ],
       "sha256": "e8d909a151baf616c726baa1b999ad5f9b03dd0784d50922d78f8b943addebd4",
       "tags": [
         "Inventory.OutgoingInvoices"
@@ -3111,6 +5867,14 @@
       "connection": "UnpostInventoryOutgoingInvoiceV2",
       "deprecated": false,
       "go": "InventoryV2OutgoingInvoiceUnpost",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "405",
+        "429",
+        "500"
+      ],
       "sha256": "e8d909a151baf616c726baa1b999ad5f9b03dd0784d50922d78f8b943addebd4",
       "tags": [
         "Inventory.OutgoingInvoices"
@@ -3120,6 +5884,15 @@
       "connection": "UpdateInventoryOutgoingInvoiceV2",
       "deprecated": false,
       "go": "InventoryV2OutgoingInvoiceUpdate",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "403",
+        "409",
+        "429",
+        "500"
+      ],
       "sha256": "f8320e4f02da0e76d5ee8a79cd55198b2189d570d21e1b63d37c524ff8fff2d2",
       "tags": [
         "Inventory.OutgoingInvoices"
@@ -3129,6 +5902,13 @@
       "connection": "CreateInventoryProductionDocumentV2",
       "deprecated": false,
       "go": "InventoryV2ProductionDocumentCreate",
+      "responses": [
+        "201",
+        "400",
+        "401",
+        "429",
+        "500"
+      ],
       "sha256": "f70a915f776961414d3903319d6471cf6717ba86326029582867310924c1267f",
       "tags": [
         "Inventory.ProductionDocument"
@@ -3138,6 +5918,14 @@
       "connection": "DeleteInventoryProductionDocumentV2",
       "deprecated": false,
       "go": "InventoryV2ProductionDocumentDelete",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "405",
+        "429",
+        "500"
+      ],
       "sha256": "666661caec57881f470edf774738cd19fe2b54e76a5139388dd06cdae5418a28",
       "tags": [
         "Inventory.ProductionDocument"
@@ -3147,6 +5935,14 @@
       "connection": "GetInventoryProductionDocumentV2",
       "deprecated": false,
       "go": "InventoryV2ProductionDocumentGet",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "404",
+        "429",
+        "500"
+      ],
       "sha256": "c4b7d5aa778664446307c39fc05816a1a5b6022d2ec5e8726d3c4f2fa6a1a5ab",
       "tags": [
         "Inventory.ProductionDocument"
@@ -3156,6 +5952,12 @@
       "connection": "ListInventoryProductionDocumentsV2",
       "deprecated": false,
       "go": "InventoryV2ProductionDocumentList",
+      "responses": [
+        "200",
+        "400",
+        "429",
+        "500"
+      ],
       "sha256": "5663b398d00aa344bcc8bbdf8b67f3eaf55cb1bdb9392550639f2d6029c9dd87",
       "tags": [
         "Inventory.ProductionDocument"
@@ -3165,6 +5967,14 @@
       "connection": "RestoreInventoryProductionDocumentV2",
       "deprecated": false,
       "go": "InventoryV2ProductionDocumentRestore",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "405",
+        "429",
+        "500"
+      ],
       "sha256": "666661caec57881f470edf774738cd19fe2b54e76a5139388dd06cdae5418a28",
       "tags": [
         "Inventory.ProductionDocument"
@@ -3174,6 +5984,14 @@
       "connection": "UpdateInventoryProductionDocumentV2",
       "deprecated": false,
       "go": "InventoryV2ProductionDocumentUpdate",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "409",
+        "429",
+        "500"
+      ],
       "sha256": "5fb82519993560a738f8595ff91443d0ebee53860f59513ad846275245428829",
       "tags": [
         "Inventory.ProductionDocument"
@@ -3183,6 +6001,15 @@
       "connection": "CreateInventoryReturnedInvoiceV2",
       "deprecated": false,
       "go": "InventoryV2ReturnedInvoiceCreate",
+      "responses": [
+        "201",
+        "400",
+        "401",
+        "403",
+        "429",
+        "500",
+        "502"
+      ],
       "sha256": "a72dba230195257c74ad7705b027c6a29c27b0df0d1f509ad5c9abfc45e48a75",
       "tags": [
         "Inventory.ReturnedInvoice"
@@ -3192,6 +6019,14 @@
       "connection": "DeleteInventoryReturnedInvoiceV2",
       "deprecated": false,
       "go": "InventoryV2ReturnedInvoiceDelete",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "405",
+        "429",
+        "500"
+      ],
       "sha256": "ca1b1794ba99624896b2b580e3cb96eed2c5ab1142253bde5854638fdc2598c6",
       "tags": [
         "Inventory.ReturnedInvoice"
@@ -3201,6 +6036,11 @@
       "connection": "GetInventoryReturnedInvoiceV2",
       "deprecated": false,
       "go": "InventoryV2ReturnedInvoiceGet",
+      "responses": [
+        "200",
+        "400",
+        "404"
+      ],
       "sha256": "ba7189896461281a86d830333669eb3e867f447e7ec4429bc8796e2ec1373d50",
       "tags": [
         "Inventory.ReturnedInvoice"
@@ -3210,6 +6050,10 @@
       "connection": "ListInventoryReturnedInvoicesV2",
       "deprecated": false,
       "go": "InventoryV2ReturnedInvoiceList",
+      "responses": [
+        "200",
+        "400"
+      ],
       "sha256": "c28abfa4eea21b5aa6c7c95575ea3412f2b4d04b5c29394968701ce60a0e0aa9",
       "tags": [
         "Inventory.ReturnedInvoice"
@@ -3219,6 +6063,14 @@
       "connection": "PostInventoryReturnedInvoiceV2",
       "deprecated": false,
       "go": "InventoryV2ReturnedInvoicePost",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "405",
+        "429",
+        "500"
+      ],
       "sha256": "ca1b1794ba99624896b2b580e3cb96eed2c5ab1142253bde5854638fdc2598c6",
       "tags": [
         "Inventory.ReturnedInvoice"
@@ -3228,6 +6080,14 @@
       "connection": "RestoreInventoryReturnedInvoiceV2",
       "deprecated": false,
       "go": "InventoryV2ReturnedInvoiceRestore",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "405",
+        "429",
+        "500"
+      ],
       "sha256": "ca1b1794ba99624896b2b580e3cb96eed2c5ab1142253bde5854638fdc2598c6",
       "tags": [
         "Inventory.ReturnedInvoice"
@@ -3237,6 +6097,14 @@
       "connection": "UnpostInventoryReturnedInvoiceV2",
       "deprecated": false,
       "go": "InventoryV2ReturnedInvoiceUnpost",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "405",
+        "429",
+        "500"
+      ],
       "sha256": "ca1b1794ba99624896b2b580e3cb96eed2c5ab1142253bde5854638fdc2598c6",
       "tags": [
         "Inventory.ReturnedInvoice"
@@ -3246,6 +6114,16 @@
       "connection": "UpdateInventoryReturnedInvoiceV2",
       "deprecated": false,
       "go": "InventoryV2ReturnedInvoiceUpdate",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "403",
+        "409",
+        "429",
+        "500",
+        "502"
+      ],
       "sha256": "104ec17ec29f38849bbe07cb97b70d4e3d370f5faf999c4f9f00cb82f1814c6a",
       "tags": [
         "Inventory.ReturnedInvoice"
@@ -3255,6 +6133,15 @@
       "connection": "CreateInventorySalesDocumentV2",
       "deprecated": false,
       "go": "InventoryV2SalesDocumentCreate",
+      "responses": [
+        "201",
+        "400",
+        "401",
+        "403",
+        "429",
+        "500",
+        "502"
+      ],
       "sha256": "bee584db910cba55c58778bafc34e6b94331385cb86007e6f4678e723696ba0c",
       "tags": [
         "Inventory.SalesDocument"
@@ -3264,6 +6151,14 @@
       "connection": "DeleteInventorySalesDocumentV2",
       "deprecated": false,
       "go": "InventoryV2SalesDocumentDelete",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "405",
+        "429",
+        "500"
+      ],
       "sha256": "0a9d8363d2bf84d5ad864545e8d02a9c11c9a4c3e8fbb0f7d25547470ed4e787",
       "tags": [
         "Inventory.SalesDocument"
@@ -3273,6 +6168,14 @@
       "connection": "GetInventorySalesDocumentV2",
       "deprecated": false,
       "go": "InventoryV2SalesDocumentGet",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "404",
+        "429",
+        "500"
+      ],
       "sha256": "da7c05c0efc17897c986adf00a87b00cb28b8959325d5249874fea379096608e",
       "tags": [
         "Inventory.SalesDocument"
@@ -3282,6 +6185,13 @@
       "connection": "ListInventorySalesDocumentsV2",
       "deprecated": false,
       "go": "InventoryV2SalesDocumentList",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "429",
+        "500"
+      ],
       "sha256": "3b6e2bc5c003a4e2f967d55bd7cb78c6bd679191660928d18f4cab6293acd8a5",
       "tags": [
         "Inventory.SalesDocument"
@@ -3291,6 +6201,14 @@
       "connection": "PostInventorySalesDocumentV2",
       "deprecated": false,
       "go": "InventoryV2SalesDocumentPost",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "405",
+        "429",
+        "500"
+      ],
       "sha256": "0a9d8363d2bf84d5ad864545e8d02a9c11c9a4c3e8fbb0f7d25547470ed4e787",
       "tags": [
         "Inventory.SalesDocument"
@@ -3300,6 +6218,14 @@
       "connection": "RestoreInventorySalesDocumentV2",
       "deprecated": false,
       "go": "InventoryV2SalesDocumentRestore",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "405",
+        "429",
+        "500"
+      ],
       "sha256": "0a9d8363d2bf84d5ad864545e8d02a9c11c9a4c3e8fbb0f7d25547470ed4e787",
       "tags": [
         "Inventory.SalesDocument"
@@ -3309,6 +6235,14 @@
       "connection": "UnpostInventorySalesDocumentV2",
       "deprecated": false,
       "go": "InventoryV2SalesDocumentUnpost",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "405",
+        "429",
+        "500"
+      ],
       "sha256": "0a9d8363d2bf84d5ad864545e8d02a9c11c9a4c3e8fbb0f7d25547470ed4e787",
       "tags": [
         "Inventory.SalesDocument"
@@ -3318,6 +6252,16 @@
       "connection": "UpdateInventorySalesDocumentV2",
       "deprecated": false,
       "go": "InventoryV2SalesDocumentUpdate",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "405",
+        "409",
+        "429",
+        "500",
+        "502"
+      ],
       "sha256": "c310990446c9d14deac2e818b753f497c3e50d920fd124e4e86b3fea2428a3f3",
       "tags": [
         "Inventory.SalesDocument"
@@ -3327,6 +6271,13 @@
       "connection": "ListInventoryStoragesV2",
       "deprecated": false,
       "go": "InventoryV2StoragesList",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "429",
+        "500"
+      ],
       "sha256": "3e7735e08bc0fb6cc8afbe24e27d38493b2d612cec39099bb9dcf0b38dc8cf42",
       "tags": [
         "Inventory.Storages"
@@ -3336,6 +6287,14 @@
       "connection": "CreateInventoryTransformationDocumentV2",
       "deprecated": false,
       "go": "InventoryV2TransformationDocumentCreate",
+      "responses": [
+        "201",
+        "400",
+        "401",
+        "405",
+        "429",
+        "500"
+      ],
       "sha256": "8d33e6ea32c60e6aa1bf8db88af3645db84caeed598b9753292a8f81a1325ec6",
       "tags": [
         "Inventory.TransformationDocument"
@@ -3345,6 +6304,14 @@
       "connection": "DeleteInventoryTransformationDocumentV2",
       "deprecated": false,
       "go": "InventoryV2TransformationDocumentDelete",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "405",
+        "429",
+        "500"
+      ],
       "sha256": "acb1a99dba15af7fa6b4abad557fdca3469280c8a933b3fbd348f84a514e0751",
       "tags": [
         "Inventory.TransformationDocument"
@@ -3354,6 +6321,14 @@
       "connection": "GetInventoryTransformationDocumentV2",
       "deprecated": false,
       "go": "InventoryV2TransformationDocumentGet",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "405",
+        "429",
+        "500"
+      ],
       "sha256": "0cf81d190a4ed4f77f23cd142d9e2766770c35be247408a84832691fb73aa4db",
       "tags": [
         "Inventory.TransformationDocument"
@@ -3363,6 +6338,14 @@
       "connection": "ListInventoryTransformationDocumentsV2",
       "deprecated": false,
       "go": "InventoryV2TransformationDocumentList",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "405",
+        "429",
+        "500"
+      ],
       "sha256": "ec532674ba4fb00f414ee923b900a30c923f694b5d93ca316b4fa2e177da771b",
       "tags": [
         "Inventory.TransformationDocument"
@@ -3372,6 +6355,14 @@
       "connection": "PostInventoryTransformationDocumentV2",
       "deprecated": false,
       "go": "InventoryV2TransformationDocumentPost",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "405",
+        "429",
+        "500"
+      ],
       "sha256": "acb1a99dba15af7fa6b4abad557fdca3469280c8a933b3fbd348f84a514e0751",
       "tags": [
         "Inventory.TransformationDocument"
@@ -3381,6 +6372,14 @@
       "connection": "RestoreInventoryTransformationDocumentV2",
       "deprecated": false,
       "go": "InventoryV2TransformationDocumentRestore",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "405",
+        "429",
+        "500"
+      ],
       "sha256": "acb1a99dba15af7fa6b4abad557fdca3469280c8a933b3fbd348f84a514e0751",
       "tags": [
         "Inventory.TransformationDocument"
@@ -3390,6 +6389,14 @@
       "connection": "UnpostInventoryTransformationDocumentV2",
       "deprecated": false,
       "go": "InventoryV2TransformationDocumentUnpost",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "405",
+        "429",
+        "500"
+      ],
       "sha256": "acb1a99dba15af7fa6b4abad557fdca3469280c8a933b3fbd348f84a514e0751",
       "tags": [
         "Inventory.TransformationDocument"
@@ -3399,6 +6406,15 @@
       "connection": "UpdateInventoryTransformationDocumentV2",
       "deprecated": false,
       "go": "InventoryV2TransformationDocumentUpdate",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "405",
+        "409",
+        "429",
+        "500"
+      ],
       "sha256": "518759438b3ec192b6ab8a1b32079f155c04401ff780994d9ab378c1aa22c4bb",
       "tags": [
         "Inventory.TransformationDocument"
@@ -3408,6 +6424,13 @@
       "connection": "CreateInventoryWriteoffDocumentV2",
       "deprecated": false,
       "go": "InventoryV2WriteoffDocumentCreate",
+      "responses": [
+        "201",
+        "400",
+        "401",
+        "429",
+        "500"
+      ],
       "sha256": "e13b4ca5664ec075d78237ed07655cf291e41fea887dcd9ed985a00d20beb909",
       "tags": [
         "Inventory.WriteoffDocument"
@@ -3417,6 +6440,14 @@
       "connection": "DeleteInventoryWriteoffDocumentV2",
       "deprecated": false,
       "go": "InventoryV2WriteoffDocumentDelete",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "405",
+        "429",
+        "500"
+      ],
       "sha256": "aa7e4fa529d2ed359a09df01626171dc1421d64b6cd6fa55f0c4ef57749bb0ef",
       "tags": [
         "Inventory.WriteoffDocument"
@@ -3426,6 +6457,14 @@
       "connection": "GetInventoryWriteoffDocumentV2",
       "deprecated": false,
       "go": "InventoryV2WriteoffDocumentGet",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "404",
+        "429",
+        "500"
+      ],
       "sha256": "6a7bb3ba6cfa904f036d8b998e7fbc11225d14981d48f1546fff09ba36f84536",
       "tags": [
         "Inventory.WriteoffDocument"
@@ -3435,6 +6474,12 @@
       "connection": "ListInventoryWriteoffDocumentsV2",
       "deprecated": false,
       "go": "InventoryV2WriteoffDocumentList",
+      "responses": [
+        "200",
+        "400",
+        "429",
+        "500"
+      ],
       "sha256": "2077289504af3afea45c398e24c78fd2a3f8fd93659c919c8400f4d897ea9514",
       "tags": [
         "Inventory.WriteoffDocument"
@@ -3444,6 +6489,14 @@
       "connection": "RestoreInventoryWriteoffDocumentV2",
       "deprecated": false,
       "go": "InventoryV2WriteoffDocumentRestore",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "405",
+        "429",
+        "500"
+      ],
       "sha256": "aa7e4fa529d2ed359a09df01626171dc1421d64b6cd6fa55f0c4ef57749bb0ef",
       "tags": [
         "Inventory.WriteoffDocument"
@@ -3453,6 +6506,14 @@
       "connection": "UpdateInventoryWriteoffDocumentV2",
       "deprecated": false,
       "go": "InventoryV2WriteoffDocumentUpdate",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "409",
+        "429",
+        "500"
+      ],
       "sha256": "dad4dbdb85d21942b3038fbe28a541f8aeed974f8584f7ae97d1e33515c807d1",
       "tags": [
         "Inventory.WriteoffDocument"
@@ -3462,6 +6523,13 @@
       "connection": "ListLicensesV2",
       "deprecated": false,
       "go": "LicensesV2List",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "408",
+        "500"
+      ],
       "sha256": "64dc2a3bf5846498ad989099adfdfa0e8d214c38db82df8cfd1c9349b84d1c19",
       "tags": [
         "Licenses"
@@ -3471,6 +6539,13 @@
       "connection": "GetMenuByIDV3",
       "deprecated": false,
       "go": "MenuV3ById",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "408",
+        "500"
+      ],
       "sha256": "6d4b9bae80754a221f53df4d58a8fadbbf19f16cb413e45ed6b58c2036fbeb25",
       "tags": [
         "Menu"
@@ -3480,6 +6555,14 @@
       "connection": "ListNomenclatureAlcoholClassesV1",
       "deprecated": false,
       "go": "NomenclatureV1AlcoholClassList",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "403",
+        "429",
+        "500"
+      ],
       "sha256": "d1da676ec6ef5783c28718ce074220089696f5dd9baeef8a130c2e95f59fdd69",
       "tags": [
         "Nomenclature.Directories"
@@ -3489,6 +6572,14 @@
       "connection": "ListNomenclatureAllergenGroupsV1",
       "deprecated": false,
       "go": "NomenclatureV1AllergenGroupList",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "403",
+        "429",
+        "500"
+      ],
       "sha256": "89069a29426405c457cb352d8b6d0e4a5dd6fd689dca2b29fd422d8b831090ee",
       "tags": [
         "Nomenclature.Directories"
@@ -3498,6 +6589,14 @@
       "connection": "ListNomenclatureAmountUnitsV1",
       "deprecated": false,
       "go": "NomenclatureV1AmountUnitList",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "403",
+        "429",
+        "500"
+      ],
       "sha256": "cb6cc7cdb105ff50ef3b5bc297fbff0008dd3edaf3c5279fdc6d637948d5ccf4",
       "tags": [
         "Nomenclature.Directories"
@@ -3507,6 +6606,15 @@
       "connection": "CreateNomenclatureAssemblyChartV1",
       "deprecated": true,
       "go": "NomenclatureV1AssemblyChartCreate",
+      "responses": [
+        "201",
+        "400",
+        "401",
+        "403",
+        "429",
+        "500",
+        "502"
+      ],
       "sha256": "f4825fdb9d42014485871907e6d3531aa2f04935d81c5a9ab81bff732f2ee936",
       "tags": [
         "Nomenclature.AssemblyChart"
@@ -3516,6 +6624,15 @@
       "connection": "DeleteNomenclatureAssemblyChartV1",
       "deprecated": true,
       "go": "NomenclatureV1AssemblyChartDelete",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "403",
+        "429",
+        "500",
+        "502"
+      ],
       "sha256": "c3d2bcc0acd5a55103fff617a4e36473a33facfe29717e7bfb631819e38758c4",
       "tags": [
         "Nomenclature.AssemblyChart"
@@ -3525,6 +6642,15 @@
       "connection": "GetNomenclatureAssemblyChartV1",
       "deprecated": true,
       "go": "NomenclatureV1AssemblyChartGet",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "403",
+        "429",
+        "500",
+        "502"
+      ],
       "sha256": "3a7b43a1158e211a8a9c338f2f64dda0efa9db444a5a46007bdd871b0cd5c563",
       "tags": [
         "Nomenclature.AssemblyChart"
@@ -3534,6 +6660,15 @@
       "connection": "ListNomenclatureAssemblyChartsV1",
       "deprecated": true,
       "go": "NomenclatureV1AssemblyChartList",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "403",
+        "429",
+        "500",
+        "502"
+      ],
       "sha256": "693c30a7a85d56e7cd0ffc924b6cb4b5830914abbb0eff8285494c9b5139f1eb",
       "tags": [
         "Nomenclature.AssemblyChart"
@@ -3543,6 +6678,15 @@
       "connection": "UpdateNomenclatureAssemblyChartV1",
       "deprecated": true,
       "go": "NomenclatureV1AssemblyChartUpdate",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "403",
+        "429",
+        "500",
+        "502"
+      ],
       "sha256": "d5418e75748e637e6fafe042e5b34697ea8f70e3995b8bb62ae73c6be9c45c72",
       "tags": [
         "Nomenclature.AssemblyChart"
@@ -3552,6 +6696,15 @@
       "connection": "CreateNomenclatureCategoryV1",
       "deprecated": false,
       "go": "NomenclatureV1CategoryCreate",
+      "responses": [
+        "201",
+        "400",
+        "401",
+        "403",
+        "429",
+        "500",
+        "502"
+      ],
       "sha256": "372268ca49b587708b39643223f9c406dc69c04d7932417e8e8e1b8c0e59d51b",
       "tags": [
         "Nomenclature.NomenclatureCategory"
@@ -3561,6 +6714,15 @@
       "connection": "DeleteNomenclatureCategoryV1",
       "deprecated": false,
       "go": "NomenclatureV1CategoryDelete",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "403",
+        "429",
+        "500",
+        "502"
+      ],
       "sha256": "c9488f8c0d71484cc0a0d83f42d04d3e14271c8d98c23764cf2005941563076f",
       "tags": [
         "Nomenclature.NomenclatureCategory"
@@ -3570,6 +6732,15 @@
       "connection": "ListNomenclatureCategoriesV1",
       "deprecated": false,
       "go": "NomenclatureV1CategoryList",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "403",
+        "429",
+        "500",
+        "502"
+      ],
       "sha256": "f4fb17d7da1c2ea27c2b0cdda2824b8a16d1c991baab9b921fcbcfb6d62cc470",
       "tags": [
         "Nomenclature.NomenclatureCategory"
@@ -3579,6 +6750,15 @@
       "connection": "RestoreNomenclatureCategoryV1",
       "deprecated": false,
       "go": "NomenclatureV1CategoryRestore",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "403",
+        "429",
+        "500",
+        "502"
+      ],
       "sha256": "3aea5c72fe32d503769ce1466a29f8a7018f430c3e3b8b00e9feb78d9a77d7c9",
       "tags": [
         "Nomenclature.NomenclatureCategory"
@@ -3588,6 +6768,15 @@
       "connection": "UpdateNomenclatureCategoryV1",
       "deprecated": false,
       "go": "NomenclatureV1CategoryUpdate",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "403",
+        "429",
+        "500",
+        "502"
+      ],
       "sha256": "28c765b5d1f3df60819f53b3a2b2e51ac632ff02d7ac6dcda1f7864e4494b8e3",
       "tags": [
         "Nomenclature.NomenclatureCategory"
@@ -3597,6 +6786,14 @@
       "connection": "ListNomenclatureContainersV1",
       "deprecated": false,
       "go": "NomenclatureV1ContainerList",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "403",
+        "429",
+        "500"
+      ],
       "sha256": "06d7931022024d26df37af81838d3be9e6f1827a2b3830889d194ab1ddaa22f1",
       "tags": [
         "Nomenclature.Directories"
@@ -3606,6 +6803,14 @@
       "connection": "ListNomenclatureCustomCategoriesV1",
       "deprecated": false,
       "go": "NomenclatureV1CustomCategoryList",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "403",
+        "429",
+        "500"
+      ],
       "sha256": "e14bc27a3afa687aa8cb1c190fcd1d9175d4682a0875d9898e54149ea279210d",
       "tags": [
         "Nomenclature.Directories"
@@ -3615,6 +6820,14 @@
       "connection": "ListNomenclatureDiscountTypesV1",
       "deprecated": false,
       "go": "NomenclatureV1DiscountTypeList",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "403",
+        "429",
+        "500"
+      ],
       "sha256": "651dfd44ffef7f781c56c2b771a730e3418b3c201ea748b800642b958e8d6d20",
       "tags": [
         "Nomenclature.Directories"
@@ -3624,6 +6837,15 @@
       "connection": "CreateNomenclatureGroupV1",
       "deprecated": true,
       "go": "NomenclatureV1GroupCreate",
+      "responses": [
+        "201",
+        "400",
+        "401",
+        "403",
+        "429",
+        "500",
+        "502"
+      ],
       "sha256": "9ef61dfff5dad187efbf8d9482e0042a413aed876c6fd647ef07a3f74911f786",
       "tags": [
         "Nomenclature.NomenclatureGroup"
@@ -3633,6 +6855,15 @@
       "connection": "DeleteNomenclatureGroupV1",
       "deprecated": true,
       "go": "NomenclatureV1GroupDelete",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "403",
+        "429",
+        "500",
+        "502"
+      ],
       "sha256": "a85619e55065b159a82a908e65bd82125d58554ea1139009d33f67e9d490e83b",
       "tags": [
         "Nomenclature.NomenclatureGroup"
@@ -3642,6 +6873,14 @@
       "connection": "ListNomenclatureGroupsV1",
       "deprecated": true,
       "go": "NomenclatureV1GroupList",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "403",
+        "429",
+        "500"
+      ],
       "sha256": "489e308756723756047151f2502b26f1246553b8935e5a60e49f0468e54ba297",
       "tags": [
         "Nomenclature.NomenclatureGroup"
@@ -3651,6 +6890,15 @@
       "connection": "RestoreNomenclatureGroupV1",
       "deprecated": true,
       "go": "NomenclatureV1GroupRestore",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "403",
+        "429",
+        "500",
+        "502"
+      ],
       "sha256": "23dc87fe4ed53cef46b33988a22628e160f3ab1525e34953e430d1d631c3449b",
       "tags": [
         "Nomenclature.NomenclatureGroup"
@@ -3660,6 +6908,15 @@
       "connection": "UpdateNomenclatureGroupV1",
       "deprecated": true,
       "go": "NomenclatureV1GroupUpdate",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "403",
+        "429",
+        "500",
+        "502"
+      ],
       "sha256": "81c20e17ac51a384449cf4e14c2eaa13b3f0f3f20e6091db8bcea06e25abac05",
       "tags": [
         "Nomenclature.NomenclatureGroup"
@@ -3669,6 +6926,14 @@
       "connection": "ListNomenclatureMenusV1",
       "deprecated": false,
       "go": "NomenclatureV1MenuList",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "403",
+        "429",
+        "500"
+      ],
       "sha256": "4e90ba4735b30986198ad1bbab9db028de0d94d7418756b29f93c72e4daf40dc",
       "tags": [
         "Nomenclature.Directories"
@@ -3678,6 +6943,14 @@
       "connection": "ListNomenclatureModifierSchemasV1",
       "deprecated": false,
       "go": "NomenclatureV1ModifierSchemaList",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "403",
+        "429",
+        "500"
+      ],
       "sha256": "13b4e11b518e420246796ed537314576ae6f41a7857c5f31cd517ae3e69594e9",
       "tags": [
         "Nomenclature.Directories"
@@ -3687,6 +6960,14 @@
       "connection": "ListNomenclatureNutritionComponentsV1",
       "deprecated": false,
       "go": "NomenclatureV1NutritionComponentList",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "403",
+        "429",
+        "500"
+      ],
       "sha256": "514987e620b004300686289a725936e3e7f056844598bea326fae0a3bedfa6fc",
       "tags": [
         "Nomenclature.Directories"
@@ -3696,6 +6977,16 @@
       "connection": "GetNomenclatureOuterEconomicActivityNomenclatureCodesV1",
       "deprecated": false,
       "go": "NomenclatureV1OuterEconomicActivityNomenclatureCodesGet",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "403",
+        "404",
+        "429",
+        "500",
+        "502"
+      ],
       "sha256": "9193ff319dfadd0ddb14b167f8770c146be17444fa23ebd582d4fc0aee2e8950",
       "tags": [
         "Nomenclature.Directories"
@@ -3705,6 +6996,15 @@
       "connection": "ListNomenclatureOuterEconomicActivityNomenclatureCodesV1",
       "deprecated": false,
       "go": "NomenclatureV1OuterEconomicActivityNomenclatureCodesList",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "403",
+        "429",
+        "500",
+        "502"
+      ],
       "sha256": "afde331d8f020cc067bbab3b09dd5755960b58b5170cafb27a93e0cf3fc9d60d",
       "tags": [
         "Nomenclature.Directories"
@@ -3714,6 +7014,14 @@
       "connection": "ListNomenclaturePayInOutTypesV1",
       "deprecated": false,
       "go": "NomenclatureV1PayInOutTypeList",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "403",
+        "429",
+        "500"
+      ],
       "sha256": "f40cabd875639bcd99025374f955e8b213c20cd96e7f2229ef6489dd9ca229b1",
       "tags": [
         "Nomenclature.Directories"
@@ -3723,6 +7031,14 @@
       "connection": "ListNomenclaturePlaceTypesV1",
       "deprecated": false,
       "go": "NomenclatureV1PlaceTypeList",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "403",
+        "429",
+        "500"
+      ],
       "sha256": "fde9e7dd7fcff45f9437bff2d16430f08921d6e28db6bc58cd94dfd9fe711511",
       "tags": [
         "Nomenclature.Directories"
@@ -3732,6 +7048,14 @@
       "connection": "ListNomenclatureProducersV1",
       "deprecated": false,
       "go": "NomenclatureV1ProducerList",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "403",
+        "429",
+        "500"
+      ],
       "sha256": "5890566f988d41f9a967528db97a94d7814d76d59839a87f7bf07664940d1c09",
       "tags": [
         "Nomenclature.Directories"
@@ -3741,6 +7065,15 @@
       "connection": "CreateNomenclatureProductScaleV1",
       "deprecated": false,
       "go": "NomenclatureV1ProductScaleCreate",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "403",
+        "429",
+        "500",
+        "502"
+      ],
       "sha256": "5a44b206a7604869ead65541ccee0fb8c4048c93a3e220d02e383ac28d18d840",
       "tags": [
         "Nomenclature.NomenclatureProductScale"
@@ -3750,6 +7083,16 @@
       "connection": "DeleteNomenclatureProductScaleV1",
       "deprecated": false,
       "go": "NomenclatureV1ProductScaleDelete",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "403",
+        "404",
+        "429",
+        "500",
+        "502"
+      ],
       "sha256": "3dfacd5457609bdc10346809447c41ac03eca8b394355f7da697873b2f7496e8",
       "tags": [
         "Nomenclature.NomenclatureProductScale"
@@ -3759,6 +7102,16 @@
       "connection": "GetNomenclatureProductScaleV1",
       "deprecated": false,
       "go": "NomenclatureV1ProductScaleGet",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "403",
+        "404",
+        "429",
+        "500",
+        "502"
+      ],
       "sha256": "0fa4205bc0d1812fbbc7f57d0496dfc18ba4fe593b393b64844f11833aec6e57",
       "tags": [
         "Nomenclature.NomenclatureProductScale"
@@ -3768,6 +7121,15 @@
       "connection": "ListNomenclatureProductScalesV1",
       "deprecated": false,
       "go": "NomenclatureV1ProductScaleList",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "403",
+        "429",
+        "500",
+        "502"
+      ],
       "sha256": "f17b3369fa61b13bbcfafc8b7d40408cd7bf4a2e9cfb1aa03c9644f0d95a5c46",
       "tags": [
         "Nomenclature.NomenclatureProductScale"
@@ -3777,6 +7139,16 @@
       "connection": "UpdateNomenclatureProductScaleV1",
       "deprecated": false,
       "go": "NomenclatureV1ProductScaleUpdate",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "403",
+        "404",
+        "429",
+        "500",
+        "502"
+      ],
       "sha256": "e5aac9ce1ecbeecfbfd974d2b719cce451e641dd18aa59f9c7b1efa4dd9fffc6",
       "tags": [
         "Nomenclature.NomenclatureProductScale"
@@ -3786,6 +7158,14 @@
       "connection": "ListNomenclatureProductSizesV1",
       "deprecated": false,
       "go": "NomenclatureV1ProductSizeList",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "403",
+        "429",
+        "500"
+      ],
       "sha256": "fb312c9cba93bd866d5b75c70baa0f08329e211aa84b8f6962901869ac0fb95c",
       "tags": [
         "Nomenclature.Directories"
@@ -3795,6 +7175,14 @@
       "connection": "ListNomenclatureProductTagsV1",
       "deprecated": false,
       "go": "NomenclatureV1ProductTagList",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "403",
+        "429",
+        "500"
+      ],
       "sha256": "ab8cb32c7365dee6a1a0be489266537d2b9f6f3b0bf8a820acb64ec0e81a915e",
       "tags": [
         "Nomenclature.Directories"
@@ -3804,6 +7192,15 @@
       "connection": "CreateNomenclatureProductV1",
       "deprecated": true,
       "go": "NomenclatureV1ProductCreate",
+      "responses": [
+        "201",
+        "400",
+        "401",
+        "403",
+        "429",
+        "500",
+        "502"
+      ],
       "sha256": "ad72c327fe1a95422bd95374426923863ad780347aef2267550a40ce54ee0150",
       "tags": [
         "Nomenclature.NomenclatureProduct"
@@ -3813,6 +7210,15 @@
       "connection": "DeleteNomenclatureProductV1",
       "deprecated": true,
       "go": "NomenclatureV1ProductDelete",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "403",
+        "429",
+        "500",
+        "502"
+      ],
       "sha256": "d8588000a11cbb5e7d55827c831024ac2a99c97ce7bbf699cbf94bd3a0f10513",
       "tags": [
         "Nomenclature.NomenclatureProduct"
@@ -3822,6 +7228,14 @@
       "connection": "ListNomenclatureProductsV1",
       "deprecated": true,
       "go": "NomenclatureV1ProductList",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "403",
+        "429",
+        "500"
+      ],
       "sha256": "74e3525ccb051675088d4ee9756cc98191b1ea106cd5ba71db0bfcb36aede06c",
       "tags": [
         "Nomenclature.NomenclatureProduct"
@@ -3831,6 +7245,15 @@
       "connection": "RestoreNomenclatureProductV1",
       "deprecated": true,
       "go": "NomenclatureV1ProductRestore",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "403",
+        "429",
+        "500",
+        "502"
+      ],
       "sha256": "d95e3e00163537843abe3f2bd6ee7aeb968c872379748e582102abfce1e1a38a",
       "tags": [
         "Nomenclature.NomenclatureProduct"
@@ -3840,6 +7263,15 @@
       "connection": "UpdateNomenclatureProductV1",
       "deprecated": true,
       "go": "NomenclatureV1ProductUpdate",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "403",
+        "429",
+        "500",
+        "502"
+      ],
       "sha256": "a0496810bb7148de1a8910d3e96212cf621f4fb80f1ffe2a238f247c298293f1",
       "tags": [
         "Nomenclature.NomenclatureProduct"
@@ -3849,6 +7281,18 @@
       "connection": "UpdateNomenclatureProductBarcodesV1",
       "deprecated": true,
       "go": "NomenclatureV1ProductUpdateBarcodes",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "403",
+        "404",
+        "405",
+        "409",
+        "429",
+        "500",
+        "502"
+      ],
       "sha256": "46e1ec6ed71c00a2c97290ae1c0fefad213baa212d55847516b0c4c83acf24e7",
       "tags": [
         "Nomenclature.NomenclatureProduct"
@@ -3858,6 +7302,14 @@
       "connection": "ListNomenclatureScheduleTypesV1",
       "deprecated": false,
       "go": "NomenclatureV1ScheduleTypeList",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "403",
+        "429",
+        "500"
+      ],
       "sha256": "2b05b0bb1f45bf0e254a9fd7ea3b7743a874b30cb0b1a1ef98f953ecde6b9786",
       "tags": [
         "Nomenclature.Directories"
@@ -3867,6 +7319,15 @@
       "connection": "GetNomenclatureAssemblyChartAssembledV2",
       "deprecated": false,
       "go": "NomenclatureV2AssemblyChartAssembled",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "403",
+        "429",
+        "500",
+        "502"
+      ],
       "sha256": "8eab47116e92f9bb93506d001867e8e93abe73b194d2f3b77f0ace6739fad96f",
       "tags": [
         "Nomenclature.AssemblyChart"
@@ -3876,6 +7337,15 @@
       "connection": "CreateNomenclatureAssemblyChartV2",
       "deprecated": false,
       "go": "NomenclatureV2AssemblyChartCreate",
+      "responses": [
+        "201",
+        "400",
+        "401",
+        "403",
+        "429",
+        "500",
+        "502"
+      ],
       "sha256": "7681c9ceea98209c39d009b9ceb07d9849f6cefac0690187d67d6bbb91852852",
       "tags": [
         "Nomenclature.AssemblyChart"
@@ -3885,6 +7355,15 @@
       "connection": "DeleteNomenclatureAssemblyChartV2",
       "deprecated": false,
       "go": "NomenclatureV2AssemblyChartDelete",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "403",
+        "429",
+        "500",
+        "502"
+      ],
       "sha256": "dee6b33c81a8995e6e9c27e7855b0f631c1a81da91cac029400e94968bfe9dbb",
       "tags": [
         "Nomenclature.AssemblyChart"
@@ -3894,6 +7373,15 @@
       "connection": "GetNomenclatureAssemblyChartV2",
       "deprecated": false,
       "go": "NomenclatureV2AssemblyChartGet",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "403",
+        "429",
+        "500",
+        "502"
+      ],
       "sha256": "a9a3c6c7c30706fee389be1b24a14a5362158661e2b15e15a152e5482b07bbaf",
       "tags": [
         "Nomenclature.AssemblyChart"
@@ -3903,6 +7391,15 @@
       "connection": "ListNomenclatureAssemblyChartsV2",
       "deprecated": false,
       "go": "NomenclatureV2AssemblyChartList",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "403",
+        "429",
+        "500",
+        "502"
+      ],
       "sha256": "c551d0426334d7d73f148bddd03a01be07fea23bd1594157ba4bd1d60bd1d1d5",
       "tags": [
         "Nomenclature.AssemblyChart"
@@ -3912,6 +7409,15 @@
       "connection": "GetNomenclatureAssemblyChartPreparedV2",
       "deprecated": false,
       "go": "NomenclatureV2AssemblyChartPrepared",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "403",
+        "429",
+        "500",
+        "502"
+      ],
       "sha256": "409e39a479bb4c814170dee60e3d3c2b3b58b2afcd488c741dfa163a6a1e4f6a",
       "tags": [
         "Nomenclature.AssemblyChart"
@@ -3921,6 +7427,15 @@
       "connection": "GetNomenclatureAssemblyChartTreeV2",
       "deprecated": false,
       "go": "NomenclatureV2AssemblyChartTree",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "403",
+        "429",
+        "500",
+        "502"
+      ],
       "sha256": "1536748e1604eda8612837d8cf68a89250fd4ff09609d331088a122da2763eca",
       "tags": [
         "Nomenclature.AssemblyChart"
@@ -3930,6 +7445,15 @@
       "connection": "UpdateNomenclatureAssemblyChartV2",
       "deprecated": false,
       "go": "NomenclatureV2AssemblyChartUpdate",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "403",
+        "429",
+        "500",
+        "502"
+      ],
       "sha256": "1090be04e7431433fb052237ce6669d7eee19023b262b930592bf3f02aa3c20c",
       "tags": [
         "Nomenclature.AssemblyChart"
@@ -3939,6 +7463,15 @@
       "connection": "CreateNomenclatureGroupV2",
       "deprecated": false,
       "go": "NomenclatureV2GroupCreate",
+      "responses": [
+        "201",
+        "400",
+        "401",
+        "403",
+        "429",
+        "500",
+        "502"
+      ],
       "sha256": "0735092e11766994778fca7b90f27a5bcaa21f5312bb6f29af03246dc7907121",
       "tags": [
         "Nomenclature.NomenclatureGroup"
@@ -3948,6 +7481,15 @@
       "connection": "DeleteNomenclatureGroupV2",
       "deprecated": false,
       "go": "NomenclatureV2GroupDelete",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "403",
+        "429",
+        "500",
+        "502"
+      ],
       "sha256": "b687e5d09e2ee880e8a3c0f02060bea4b2adba80176afad9c9dfdc4b38e4f4d0",
       "tags": [
         "Nomenclature.NomenclatureGroup"
@@ -3957,6 +7499,14 @@
       "connection": "ListNomenclatureGroupsV2",
       "deprecated": false,
       "go": "NomenclatureV2GroupList",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "403",
+        "429",
+        "500"
+      ],
       "sha256": "bb767bacdd492aaed2786bc18d5004aa8c5928f765976a4a7064272358173fcf",
       "tags": [
         "Nomenclature.NomenclatureGroup"
@@ -3966,6 +7516,15 @@
       "connection": "RestoreNomenclatureGroupV2",
       "deprecated": false,
       "go": "NomenclatureV2GroupRestore",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "403",
+        "429",
+        "500",
+        "502"
+      ],
       "sha256": "d9a4058f2ac11d7f585513246d8a9b8afeaf9e10aaff92a4a03a43400c916ae6",
       "tags": [
         "Nomenclature.NomenclatureGroup"
@@ -3975,6 +7534,15 @@
       "connection": "UpdateNomenclatureGroupV2",
       "deprecated": false,
       "go": "NomenclatureV2GroupUpdate",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "403",
+        "429",
+        "500",
+        "502"
+      ],
       "sha256": "0709d2054ef4c2d59f384e617407851a1c818e6f4cd922b3e4ebc56f922389c9",
       "tags": [
         "Nomenclature.NomenclatureGroup"
@@ -3984,6 +7552,15 @@
       "connection": "CreateNomenclatureProductV2",
       "deprecated": false,
       "go": "NomenclatureV2ProductCreate",
+      "responses": [
+        "201",
+        "400",
+        "401",
+        "403",
+        "429",
+        "500",
+        "502"
+      ],
       "sha256": "a95d3fa66f5b7cab636227520a8e6850d8b009570dc7d248a4962443f93735a1",
       "tags": [
         "Nomenclature.NomenclatureProduct"
@@ -3993,6 +7570,15 @@
       "connection": "DeleteNomenclatureProductV2",
       "deprecated": false,
       "go": "NomenclatureV2ProductDelete",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "403",
+        "429",
+        "500",
+        "502"
+      ],
       "sha256": "c641b79130f245542d5c5d49fc4b28dc1193a2c725b12c143771a2450cac4001",
       "tags": [
         "Nomenclature.NomenclatureProduct"
@@ -4002,6 +7588,14 @@
       "connection": "ListNomenclatureProductsV2",
       "deprecated": false,
       "go": "NomenclatureV2ProductList",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "403",
+        "429",
+        "500"
+      ],
       "sha256": "bce6efcd444885558540c787eeecb6a198f320a4daf523cca2e2aadff0b0c2e9",
       "tags": [
         "Nomenclature.NomenclatureProduct"
@@ -4011,6 +7605,15 @@
       "connection": "RestoreNomenclatureProductV2",
       "deprecated": false,
       "go": "NomenclatureV2ProductRestore",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "403",
+        "429",
+        "500",
+        "502"
+      ],
       "sha256": "ec29317824aa81e2734ea4e5b660665af97ecb61618fe9b9654eebe861e859f9",
       "tags": [
         "Nomenclature.NomenclatureProduct"
@@ -4020,6 +7623,15 @@
       "connection": "UpdateNomenclatureProductV2",
       "deprecated": false,
       "go": "NomenclatureV2ProductUpdate",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "403",
+        "429",
+        "500",
+        "502"
+      ],
       "sha256": "866e0d1027007d26013cbd257c22fc87a2f7f5cb644b130be5fa426af77c166a",
       "tags": [
         "Nomenclature.NomenclatureProduct"
@@ -4029,6 +7641,18 @@
       "connection": "UpdateNomenclatureProductBarcodesV2",
       "deprecated": false,
       "go": "NomenclatureV2ProductUpdateBarcodes",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "403",
+        "404",
+        "405",
+        "409",
+        "429",
+        "500",
+        "502"
+      ],
       "sha256": "f8957125a3bac1b0a5cd8844e435b8e999491b85b0d044ce4565a105196c48e3",
       "tags": [
         "Nomenclature.NomenclatureProduct"
@@ -4038,6 +7662,15 @@
       "connection": "CreateNomenclatureAssemblyChartV3",
       "deprecated": false,
       "go": "NomenclatureV3AssemblyChartCreate",
+      "responses": [
+        "201",
+        "400",
+        "401",
+        "403",
+        "429",
+        "500",
+        "502"
+      ],
       "sha256": "4e412697ee4f41ec70b106ec106b2f2e83c52e7a24c0e9d3f22987ec3446332a",
       "tags": [
         "Nomenclature.AssemblyChart"
@@ -4047,6 +7680,15 @@
       "connection": "DeleteNomenclatureAssemblyChartV3",
       "deprecated": false,
       "go": "NomenclatureV3AssemblyChartDelete",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "403",
+        "429",
+        "500",
+        "502"
+      ],
       "sha256": "823efa52dc973c074bb0270b2a7db5276ec2ece3a78fac166a92f220244dedde",
       "tags": [
         "Nomenclature.AssemblyChart"
@@ -4056,6 +7698,15 @@
       "connection": "GetNomenclatureAssemblyChartV3",
       "deprecated": false,
       "go": "NomenclatureV3AssemblyChartGet",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "403",
+        "429",
+        "500",
+        "502"
+      ],
       "sha256": "e40c979688c2cac7ef146c63f693b41a4cf6a47a031be84b402d5396fe991855",
       "tags": [
         "Nomenclature.AssemblyChart"
@@ -4065,6 +7716,15 @@
       "connection": "ListNomenclatureAssemblyChartsV3",
       "deprecated": false,
       "go": "NomenclatureV3AssemblyChartList",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "403",
+        "429",
+        "500",
+        "502"
+      ],
       "sha256": "3ce45cf83f3d44d0d07e567929f707e747cef91a41f6d2f692e7e3a164b25a66",
       "tags": [
         "Nomenclature.AssemblyChart"
@@ -4074,6 +7734,16 @@
       "connection": "GetNomenclatureAssemblyChartResolveV3",
       "deprecated": false,
       "go": "NomenclatureV3AssemblyChartResolve",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "403",
+        "404",
+        "429",
+        "500",
+        "502"
+      ],
       "sha256": "1790f20fccc570da6f6c5b9be77113f4887e91ab83bcd48204dff85ce2b06464",
       "tags": [
         "Nomenclature.AssemblyChart"
@@ -4083,6 +7753,15 @@
       "connection": "UpdateNomenclatureAssemblyChartV3",
       "deprecated": false,
       "go": "NomenclatureV3AssemblyChartUpdate",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "403",
+        "429",
+        "500",
+        "502"
+      ],
       "sha256": "a8e90673d41a5ac6971459eb268894f11c862c432970c81e764ee7c760441a2e",
       "tags": [
         "Nomenclature.AssemblyChart"
@@ -4092,6 +7771,15 @@
       "connection": "ListPlatformEventsV1",
       "deprecated": false,
       "go": "PlatformV1EventsList",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "403",
+        "429",
+        "500",
+        "502"
+      ],
       "sha256": "dca2d03e4915efc089e3b9ff843c100f596f8ca6596119e79312ababe0886435",
       "tags": [
         "Platform.Events"
@@ -4101,6 +7789,15 @@
       "connection": "ListPlatformEventsMetadatasV1",
       "deprecated": false,
       "go": "PlatformV1EventsMetadataList",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "403",
+        "429",
+        "500",
+        "502"
+      ],
       "sha256": "f9d0ae601b6f09d1cad41a2845cc71b1e4340fe09af4e5601ecc8e03284e034d",
       "tags": [
         "Platform.Events"
@@ -4110,6 +7807,13 @@
       "connection": "CreatePurchasingOrdersV1",
       "deprecated": false,
       "go": "PurchasingV1OrdersCreate",
+      "responses": [
+        "200",
+        "400",
+        "403",
+        "429",
+        "500"
+      ],
       "sha256": "0d9d670879569723c380960df1eab7814bf933d540ef108284f0e33ba50f520a",
       "tags": [
         "PublicApiPurchasing.Order"
@@ -4119,6 +7823,14 @@
       "connection": "GetPurchasingOrdersV1",
       "deprecated": false,
       "go": "PurchasingV1OrdersGet",
+      "responses": [
+        "200",
+        "400",
+        "403",
+        "404",
+        "429",
+        "500"
+      ],
       "sha256": "374e7e6b6bb2e5a02185481ea5918caed93c0cf011eaa53acdbf93ca0b8a2138",
       "tags": [
         "PublicApiPurchasing.Order"
@@ -4128,6 +7840,13 @@
       "connection": "ListPurchasingOrdersV1",
       "deprecated": false,
       "go": "PurchasingV1OrdersList",
+      "responses": [
+        "200",
+        "400",
+        "403",
+        "429",
+        "500"
+      ],
       "sha256": "de5987231215d5ef0a239021afe19df5ec60b6af9b72926977d2784f5c4cd099",
       "tags": [
         "PublicApiPurchasing.Order"
@@ -4137,6 +7856,13 @@
       "connection": "AddPurchasingOrdersProductsV1",
       "deprecated": false,
       "go": "PurchasingV1OrdersProductsAdd",
+      "responses": [
+        "200",
+        "400",
+        "403",
+        "429",
+        "500"
+      ],
       "sha256": "384aa4aa8886d4f6b0cb4a172af5f93edc1f93e7c36f50a5e5292f48970e0d73",
       "tags": [
         "PublicApiPurchasing.Order"
@@ -4146,6 +7872,13 @@
       "connection": "SelectPurchasingOrdersSupplierV1",
       "deprecated": false,
       "go": "PurchasingV1OrdersSupplierSelect",
+      "responses": [
+        "200",
+        "400",
+        "403",
+        "429",
+        "500"
+      ],
       "sha256": "58426c0e28ecb50b23cf37efe7b29b6090137e27b4f6672bda3968d3fc6f6ad4",
       "tags": [
         "PublicApiPurchasing.Order"
@@ -4155,6 +7888,13 @@
       "connection": "GetPurchasingOrdersTaskStatusV1",
       "deprecated": false,
       "go": "PurchasingV1OrdersTaskStatus",
+      "responses": [
+        "200",
+        "400",
+        "403",
+        "429",
+        "500"
+      ],
       "sha256": "c5df3c34955148f1e0cafa7a3718557aaeab8163a13236505dfde59bd85d0d32",
       "tags": [
         "PublicApiPurchasing.Order"
@@ -4164,6 +7904,13 @@
       "connection": "SelectPurchasingOrdersUnitsV1",
       "deprecated": false,
       "go": "PurchasingV1OrdersUnitsSelect",
+      "responses": [
+        "200",
+        "400",
+        "403",
+        "429",
+        "500"
+      ],
       "sha256": "7f7150f121d87a098ccdd37c44b89331b3a3094c212bdae6a1f823fcda2587e2",
       "tags": [
         "PublicApiPurchasing.Order"
@@ -4173,6 +7920,12 @@
       "connection": "ActivatePurchasingWorkflowsV1",
       "deprecated": false,
       "go": "PurchasingV1WorkflowsActivate",
+      "responses": [
+        "200",
+        "400",
+        "429",
+        "500"
+      ],
       "sha256": "90ae351c97474e01689da81c130279148c3053c0d282129b5eaf1ac737a20755",
       "tags": [
         "PublicApiPurchasing.Workflow"
@@ -4182,6 +7935,12 @@
       "connection": "DeactivatePurchasingWorkflowsV1",
       "deprecated": false,
       "go": "PurchasingV1WorkflowsDeactivate",
+      "responses": [
+        "200",
+        "400",
+        "429",
+        "500"
+      ],
       "sha256": "90ae351c97474e01689da81c130279148c3053c0d282129b5eaf1ac737a20755",
       "tags": [
         "PublicApiPurchasing.Workflow"
@@ -4191,6 +7950,13 @@
       "connection": "GetPurchasingWorkflowsV1",
       "deprecated": false,
       "go": "PurchasingV1WorkflowsGet",
+      "responses": [
+        "200",
+        "400",
+        "404",
+        "429",
+        "500"
+      ],
       "sha256": "fa5c13cf2700473107208f5d3c31e1d4a3b0360d11e27ed4bacb40c1890b7700",
       "tags": [
         "PublicApiPurchasing.Workflow"
@@ -4200,6 +7966,12 @@
       "connection": "ListPurchasingWorkflowsV1",
       "deprecated": false,
       "go": "PurchasingV1WorkflowsList",
+      "responses": [
+        "200",
+        "400",
+        "429",
+        "500"
+      ],
       "sha256": "ae034afe042d7cbe95ff9a7b60a3ab57d38ef7e222aea51abae3cc8959b04d55",
       "tags": [
         "PublicApiPurchasing.Workflow"
@@ -4209,6 +7981,16 @@
       "connection": "ListReportingIncomePlansV1",
       "deprecated": false,
       "go": "ReportingV1IncomePlanList",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "403",
+        "429",
+        "500",
+        "502",
+        "504"
+      ],
       "sha256": "c4b0abf7c70d548f1d0545505fe5ff514d41ebf91a07c462a0e6b24e60a5fdc2",
       "tags": [
         "Reporting.IncomePlan"
@@ -4218,6 +8000,16 @@
       "connection": "GetReportingOLAPColumnsV1",
       "deprecated": false,
       "go": "ReportingV1OlapColumnsGet",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "403",
+        "429",
+        "500",
+        "502",
+        "504"
+      ],
       "sha256": "cebafd519d55aa4892f20fdaf3886aa1daa6fbafeab4c96f6348934a5d13ce53",
       "tags": [
         "Reporting.Olap"
@@ -4227,6 +8019,16 @@
       "connection": "GetReportingOLAPV1",
       "deprecated": false,
       "go": "ReportingV1OlapGet",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "403",
+        "429",
+        "500",
+        "502",
+        "504"
+      ],
       "sha256": "e50eb5d315969e63fa4dd03cb48f28ce5e3f42b7f88a6f2f14ddef8ee4e84909",
       "tags": [
         "Reporting.Olap"
@@ -4236,6 +8038,17 @@
       "connection": "GetReportingOLAPPresetsV1",
       "deprecated": false,
       "go": "ReportingV1OlapPresetsGet",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "403",
+        "404",
+        "429",
+        "500",
+        "502",
+        "504"
+      ],
       "sha256": "736c5791d1c2b9d78254890dec42677a6547f3b6f63e47f1582412c14012cffb",
       "tags": [
         "Reporting.Olap"
@@ -4245,6 +8058,16 @@
       "connection": "ListReportingOLAPPresetsV1",
       "deprecated": false,
       "go": "ReportingV1OlapPresetsList",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "403",
+        "429",
+        "500",
+        "502",
+        "504"
+      ],
       "sha256": "931edbc4f316b99cfa0b618d01472e5307c6f3fb828a59f7b576100fc3888208",
       "tags": [
         "Reporting.Olap"
@@ -4254,6 +8077,15 @@
       "connection": "ListTerminalsCashRegistersV1",
       "deprecated": false,
       "go": "TerminalsV1CashRegistersList",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "403",
+        "429",
+        "500",
+        "502"
+      ],
       "sha256": "a0fb7bd3c26d185f33f680c41ca69d5a405ad1b7417e471889b5faf14990aca1",
       "tags": [
         "Terminals.CashRegisters"
@@ -4263,6 +8095,15 @@
       "connection": "ListTerminalsTerminalsV1",
       "deprecated": false,
       "go": "TerminalsV1TerminalsList",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "403",
+        "429",
+        "500",
+        "502"
+      ],
       "sha256": "0b797c86a9845ebdc48ef107204e7b5b71876f370d7fbdcbd4af867b8c21c790",
       "tags": [
         "Terminals.Terminals"
@@ -4272,6 +8113,13 @@
       "connection": "RefreshAccessToken",
       "deprecated": false,
       "go": "V2AccessToken",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "408",
+        "500"
+      ],
       "sha256": "0d6ba847d4cd68ba9498b9574f4e3e7115d22c1d557ac6bfc53f2e9d8d3f9a59",
       "tags": [
         "Authorization"

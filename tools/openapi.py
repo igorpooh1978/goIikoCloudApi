@@ -82,6 +82,7 @@ def snapshot(spec):
                 "connection": conn_name,
                 "tags": operation.get("tags", []),
                 "deprecated": operation.get("deprecated", False),
+                "responses": sorted(operation["responses"]),
                 "sha256": fingerprint({
                     "pathParameters": contract_node(path_item.get("parameters", [])),
                     "operation": contract_node(operation),
