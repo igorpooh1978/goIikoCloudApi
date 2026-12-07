@@ -25,6 +25,10 @@ OpenAPI `NutritionComponentListRequest`. Go [`NutritionComponentListRequest`](..
 | `limit` | Верхняя граница числа элементов в одной странице выдачи. Допустимые значения от 1 до 1000. | `integer` | необязательное | — |
 | `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
 
+Используется в операциях
+
+- [`ListNomenclatureNutritionComponentsV1` Request](nomenclature-directories.md#listnomenclaturenutritioncomponentsv1-request)
+
 ## nutritioncomponentlistresponse
 
 OpenAPI `NutritionComponentListResponse`. Go [`NutritionComponentListResponse`](../../api.gen.go#L9744).
@@ -35,6 +39,10 @@ OpenAPI `NutritionComponentListResponse`. Go [`NutritionComponentListResponse`](
 | `limit` | Верхняя граница числа элементов в одной странице выдачи. Допустимые значения от 1 до 1000. | `integer` | необязательное | — |
 | `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
 | `totalCount` | Общее число записей, удовлетворяющих запросу, до разбиения на страницы. | `integer` | необязательное | — |
+
+Используется в операциях
+
+- [`ListNomenclatureNutritionComponentsV1` HTTP 200](nomenclature-directories.md#listnomenclaturenutritioncomponentsv1-http-200)
 
 ## nutritioninfodto
 

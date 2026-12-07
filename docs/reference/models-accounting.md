@@ -15,6 +15,10 @@ OpenAPI `AccountingCategory`. Go [`AccountingCategory`](../../api.gen.go#L2410).
 | `isDeleted` | Указывает, помечена ли запись как удалённая. | `boolean` | необязательное | — |
 | `name` | Отображаемое наименование записи. | `string` | необязательное | — |
 
+Используется в операциях
+
+- [`GetInventoryAccountingCategoriesV1` HTTP 200](inventory-catalogs.md#getinventoryaccountingcategoriesv1-http-200)
+
 ## accountingcategorygetbyidrequest
 
 OpenAPI `AccountingCategoryGetByIDRequest`. Go [`AccountingCategoryGetByIDRequest`](../../api.gen.go#L2425).
@@ -22,6 +26,10 @@ OpenAPI `AccountingCategoryGetByIDRequest`. Go [`AccountingCategoryGetByIDReques
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
 | `id` | Идентификатор этой записи в iikoCloud. | `string` | необязательное | — |
+
+Используется в операциях
+
+- [`GetInventoryAccountingCategoriesV1` Request](inventory-catalogs.md#getinventoryaccountingcategoriesv1-request)
 
 ## accountingcategorylistrequest
 
@@ -34,6 +42,10 @@ OpenAPI `AccountingCategoryListRequest`. Go [`AccountingCategoryListRequest`](..
 | `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
 | `revision` | Версия записи для выгрузки изменений и синхронизации. | `integer` | необязательное | — |
 
+Используется в операциях
+
+- [`ListInventoryAccountingCategoriesV1` Request](inventory-catalogs.md#listinventoryaccountingcategoriesv1-request)
+
 ## accountingcategorylistresponse
 
 OpenAPI `AccountingCategoryListResponse`. Go [`AccountingCategoryListResponse`](../../api.gen.go#L2446).
@@ -45,6 +57,10 @@ OpenAPI `AccountingCategoryListResponse`. Go [`AccountingCategoryListResponse`](
 | `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
 | `totalCount` | Общее число записей, удовлетворяющих запросу, до разбиения на страницы. | `integer` | необязательное | — |
 
+Используется в операциях
+
+- [`ListInventoryAccountingCategoriesV1` HTTP 200](inventory-catalogs.md#listinventoryaccountingcategoriesv1-http-200)
+
 ## accountingtransactionuserresponse
 
 OpenAPI `AccountingTransactionUserResponse`. Go [`AccountingTransactionUserResponse`](../../api.gen.go#L2461).
@@ -54,3 +70,10 @@ OpenAPI `AccountingTransactionUserResponse`. Go [`AccountingTransactionUserRespo
 | `accountingTransactionId` | Идентификатор — учёт / транзакция. | `string` | необязательное | — |
 | `message` | Текст, которым iiko поясняет результат операции. | `string` | необязательное | — |
 | `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` | необязательное | — |
+
+Используется в операциях
+
+- [`AddInventoryIncomingInvoiceModifyPaymentV1` HTTP 201](inventory-incominginvoices.md#addinventoryincominginvoicemodifypaymentv1-http-201)
+- [`AddInventoryOutgoingInvoiceModifyPaymentV1` HTTP 201](inventory-outgoinginvoices.md#addinventoryoutgoinginvoicemodifypaymentv1-http-201)
+- [`AddInventoryIncomingInvoiceModifyPaymentV2` HTTP 201](inventory-incominginvoices.md#addinventoryincominginvoicemodifypaymentv2-http-201)
+- [`AddInventoryOutgoingInvoiceModifyPaymentV2` HTTP 201](inventory-outgoinginvoices.md#addinventoryoutgoinginvoicemodifypaymentv2-http-201)

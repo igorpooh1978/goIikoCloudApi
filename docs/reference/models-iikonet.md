@@ -44,6 +44,10 @@ OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.Common.GetByOrganizationIdR
 | --- | --- | --- | --- | --- |
 | `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | необязательное | — |
 
+Используется в операциях
+
+- [`GetLoyaltyIikoManualConditionV1` Request](discounts-and-promotions.md#getloyaltyiikomanualconditionv1-request)
+
 ## iikonet-service-contracts-api-iikotransport-customer-addcustomertoprogramrequest
 
 OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.Customer.AddCustomerToProgramRequest`. Go [`IikoNetServiceContractsApiIikoTransportCustomerAddCustomerToProgramRequest`](../../api.gen.go#L14479).
@@ -54,6 +58,10 @@ OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.Customer.AddCustomerToProgr
 | `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | обязательное | — |
 | `programId` | Идентификатор — `program`. | `string` (`uuid`) | необязательное | — |
 
+Используется в операциях
+
+- [`AddLoyaltyIikoCustomerProgramV1` Request](customers.md#addloyaltyiikocustomerprogramv1-request)
+
 ## iikonet-service-contracts-api-iikotransport-customer-addcustomertoprogramresponse
 
 OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.Customer.AddCustomerToProgramResponse`. Go [`IikoNetServiceContractsApiIikoTransportCustomerAddCustomerToProgramResponse`](../../api.gen.go#L14491).
@@ -62,6 +70,10 @@ OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.Customer.AddCustomerToProgr
 | --- | --- | --- | --- | --- |
 | `userWalletId` | Идентификатор — пользователь / `wallet`. | `string` (`uuid`) | необязательное | — |
 | `walletId` | Идентификатор — `wallet`. | `string` (`uuid`) | необязательное | — |
+
+Используется в операциях
+
+- [`AddLoyaltyIikoCustomerProgramV1` HTTP 200](customers.md#addloyaltyiikocustomerprogramv1-http-200)
 
 ## iikonet-service-contracts-api-iikotransport-customer-addmagnetcardrequest
 
@@ -74,11 +86,19 @@ OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.Customer.AddMagnetCardReque
 | `customerId` | Идентификатор — гость. | `string` (`uuid`) | обязательное | — |
 | `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | обязательное | — |
 
+Используется в операциях
+
+- [`AddLoyaltyIikoCustomerCardV1` Request](customers.md#addloyaltyiikocustomercardv1-request)
+
 ## iikonet-service-contracts-api-iikotransport-customer-addmagnetcardresponse
 
 OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.Customer.AddMagnetCardResponse`. Go [`IikoNetServiceContractsApiIikoTransportCustomerAddMagnetCardResponse`](../../api.gen.go#L14515).
 
 Тип JSON — `object`.
+
+Используется в операциях
+
+- [`AddLoyaltyIikoCustomerCardV1` HTTP 200](customers.md#addloyaltyiikocustomercardv1-http-200)
 
 ## iikonet-service-contracts-api-iikotransport-customer-cancelholdmoneyrequest
 
@@ -89,11 +109,19 @@ OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.Customer.CancelHoldMoneyReq
 | `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | обязательное | — |
 | `transactionId` | Идентификатор — транзакция. | `string` (`uuid`) | обязательное | — |
 
+Используется в операциях
+
+- [`CancelLoyaltyIikoCustomerWalletHoldV1` Request](customers.md#cancelloyaltyiikocustomerwalletholdv1-request)
+
 ## iikonet-service-contracts-api-iikotransport-customer-cancelholdmoneyresponse
 
 OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.Customer.CancelHoldMoneyResponse`. Go [`IikoNetServiceContractsApiIikoTransportCustomerCancelHoldMoneyResponse`](../../api.gen.go#L14527).
 
 Тип JSON — `object`.
+
+Используется в операциях
+
+- [`CancelLoyaltyIikoCustomerWalletHoldV1` HTTP 200](customers.md#cancelloyaltyiikocustomerwalletholdv1-http-200)
 
 ## iikonet-service-contracts-api-iikotransport-customer-changecategoryforcustomerrequest
 
@@ -105,11 +133,21 @@ OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.Customer.ChangeCategoryForC
 | `customerId` | Идентификатор — гость. | `string` (`uuid`) | обязательное | — |
 | `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | обязательное | — |
 
+Используется в операциях
+
+- [`AddLoyaltyIikoCustomerCategoryV1` Request](customer-categories.md#addloyaltyiikocustomercategoryv1-request)
+- [`RemoveLoyaltyIikoCustomerCategoryV1` Request](customer-categories.md#removeloyaltyiikocustomercategoryv1-request)
+
 ## iikonet-service-contracts-api-iikotransport-customer-changecategoryforcustomerresponse
 
 OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.Customer.ChangeCategoryForCustomerResponse`. Go [`IikoNetServiceContractsApiIikoTransportCustomerChangeCategoryForCustomerResponse`](../../api.gen.go#L14542).
 
 Тип JSON — `object`.
+
+Используется в операциях
+
+- [`AddLoyaltyIikoCustomerCategoryV1` HTTP 200](customer-categories.md#addloyaltyiikocustomercategoryv1-http-200)
+- [`RemoveLoyaltyIikoCustomerCategoryV1` HTTP 200](customer-categories.md#removeloyaltyiikocustomercategoryv1-http-200)
 
 ## iikonet-service-contracts-api-iikotransport-customer-changeuserbalancerequest
 
@@ -122,6 +160,11 @@ OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.Customer.ChangeUserBalanceR
 | `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | обязательное | — |
 | `sum` | Денежная сумма по позиции или документу. | `number` (`double`) | необязательное | — |
 | `walletId` | Идентификатор — `wallet`. | `string` (`uuid`) | необязательное | — |
+
+Используется в операциях
+
+- [`GetLoyaltyIikoCustomerWalletChargeoffV1` Request](customers.md#getloyaltyiikocustomerwalletchargeoffv1-request)
+- [`GetLoyaltyIikoCustomerWalletTopupV1` Request](customers.md#getloyaltyiikocustomerwallettopupv1-request)
 
 ## iikonet-service-contracts-api-iikotransport-customer-createorupdatecustomerrequest
 
@@ -150,6 +193,10 @@ OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.Customer.CreateOrUpdateCust
 | `surName` | Название — `sur`. | `string` | необязательное | — |
 | `userData` | Данные — пользователь / данные. | `string` | необязательное | — |
 
+Используется в операциях
+
+- [`CreateLoyaltyIikoCustomerOrUpdateV1` Request](customers.md#createloyaltyiikocustomerorupdatev1-request)
+
 ## iikonet-service-contracts-api-iikotransport-customer-createorupdatecustomerresponse
 
 OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.Customer.CreateOrUpdateCustomerResponse`. Go [`IikoNetServiceContractsApiIikoTransportCustomerCreateOrUpdateCustomerResponse`](../../api.gen.go#L14626).
@@ -157,6 +204,10 @@ OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.Customer.CreateOrUpdateCust
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
 | `id` | Идентификатор этой записи в iikoCloud. | `string` (`uuid`) | необязательное | — |
+
+Используется в операциях
+
+- [`CreateLoyaltyIikoCustomerOrUpdateV1` HTTP 200](customers.md#createloyaltyiikocustomerorupdatev1-http-200)
 
 ## iikonet-service-contracts-api-iikotransport-customer-deletecustomersrequest
 
@@ -166,6 +217,10 @@ OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.Customer.DeleteCustomersReq
 | --- | --- | --- | --- | --- |
 | `customerIds` | Список идентификаторов — гость. | массив `string` (`uuid`) | обязательное | — |
 | `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | обязательное | — |
+
+Используется в операциях
+
+- [`DeleteLoyaltyIikoCustomersV1` Request](customers.md#deleteloyaltyiikocustomersv1-request)
 
 ## iikonet-service-contracts-api-iikotransport-customer-deletecustomersresponse
 
@@ -177,6 +232,10 @@ OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.Customer.DeleteCustomersRes
 | `notFound` | Подробности приведены в описании схемы OpenAPI. | `integer` (`int32`) | необязательное | — |
 | `total` | Данные — итоговое значение. | `integer` (`int32`) | необязательное | — |
 
+Используется в операциях
+
+- [`DeleteLoyaltyIikoCustomersV1` HTTP 200](customers.md#deleteloyaltyiikocustomersv1-http-200)
+
 ## iikonet-service-contracts-api-iikotransport-customer-deletemagnetcardrequest
 
 OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.Customer.DeleteMagnetCardRequest`. Go [`IikoNetServiceContractsApiIikoTransportCustomerDeleteMagnetCardRequest`](../../api.gen.go#L14653).
@@ -187,11 +246,19 @@ OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.Customer.DeleteMagnetCardRe
 | `customerId` | Идентификатор — гость. | `string` (`uuid`) | обязательное | — |
 | `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | обязательное | — |
 
+Используется в операциях
+
+- [`RemoveLoyaltyIikoCustomerCardV1` Request](customers.md#removeloyaltyiikocustomercardv1-request)
+
 ## iikonet-service-contracts-api-iikotransport-customer-deletemagnetcardresponse
 
 OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.Customer.DeleteMagnetCardResponse`. Go [`IikoNetServiceContractsApiIikoTransportCustomerDeleteMagnetCardResponse`](../../api.gen.go#L14665).
 
 Тип JSON — `object`.
+
+Используется в операциях
+
+- [`RemoveLoyaltyIikoCustomerCardV1` HTTP 200](customers.md#removeloyaltyiikocustomercardv1-http-200)
 
 ## iikonet-service-contracts-api-iikotransport-customer-getcategoriesrequest
 
@@ -201,6 +268,10 @@ OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.Customer.GetCategoriesReque
 | --- | --- | --- | --- | --- |
 | `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | обязательное | — |
 
+Используется в операциях
+
+- [`GetLoyaltyIikoCustomerCategoryV1` Request](customer-categories.md#getloyaltyiikocustomercategoryv1-request)
+
 ## iikonet-service-contracts-api-iikotransport-customer-getcategoriesresponse
 
 OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.Customer.GetCategoriesResponse`. Go [`IikoNetServiceContractsApiIikoTransportCustomerGetCategoriesResponse`](../../api.gen.go#L14674).
@@ -208,6 +279,10 @@ OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.Customer.GetCategoriesRespo
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
 | `guestCategories` | Список — гость / `categories`. | массив [`IikoNetServiceContractsApiIikoTransportCustomerGuestCategoryShortInfo`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-customer-guestcategoryshortinfo) | необязательное | — |
+
+Используется в операциях
+
+- [`GetLoyaltyIikoCustomerCategoryV1` HTTP 200](customer-categories.md#getloyaltyiikocustomercategoryv1-http-200)
 
 ## iikonet-service-contracts-api-iikotransport-customer-getcustomerinfobycardnumberrequest
 
@@ -268,6 +343,10 @@ OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.Customer.GetCustomerInfoReq
 | `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | необязательное | — |
 | `type` | Вид записи или операции. Его значение выбирает допустимую модель либо вариант обработки. | `string` | обязательное | — |
 
+Используется в операциях
+
+- [`GetLoyaltyIikoCustomerInfoV1` Request](customers.md#getloyaltyiikocustomerinfov1-request)
+
 ## iikonet-service-contracts-api-iikotransport-customer-getcustomerinforesponse
 
 OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.Customer.GetCustomerInfoResponse`. Go [`IikoNetServiceContractsApiIikoTransportCustomerGetCustomerInfoResponse`](../../api.gen.go#L14749).
@@ -304,6 +383,10 @@ OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.Customer.GetCustomerInfoRes
 | `userData` | Данные — пользователь / данные. | `string` | необязательное | — |
 | `walletBalances` | Подробности приведены в описании схемы OpenAPI. | массив [`IikoNetServiceContractsApiIikoTransportCustomerGuestBalanceInfo`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-customer-guestbalanceinfo) | необязательное | — |
 | `whenRegistered` | Подробности приведены в описании схемы OpenAPI. | `string` (`yyyy-MM-dd HH:mm:ss.fff`) | необязательное | — |
+
+Используется в операциях
+
+- [`GetLoyaltyIikoCustomerInfoV1` HTTP 200](customers.md#getloyaltyiikocustomerinfov1-http-200)
 
 ## iikonet-service-contracts-api-iikotransport-customer-guestbalanceinfo
 
@@ -351,6 +434,10 @@ OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.Customer.HoldMoneyRequest`.
 | `transactionId` | Идентификатор — транзакция. | `string` (`uuid`) | необязательное, допускает `null` | — |
 | `walletId` | Идентификатор — `wallet`. | `string` (`uuid`) | обязательное | — |
 
+Используется в операциях
+
+- [`GetLoyaltyIikoCustomerWalletHoldV1` Request](customers.md#getloyaltyiikocustomerwalletholdv1-request)
+
 ## iikonet-service-contracts-api-iikotransport-customer-holdmoneyresponse
 
 OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.Customer.HoldMoneyResponse`. Go [`IikoNetServiceContractsApiIikoTransportCustomerHoldMoneyResponse`](../../api.gen.go#L14908).
@@ -358,6 +445,10 @@ OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.Customer.HoldMoneyResponse`
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
 | `transactionId` | Идентификатор — транзакция. | `string` (`uuid`) | необязательное | — |
+
+Используется в операциях
+
+- [`GetLoyaltyIikoCustomerWalletHoldV1` HTTP 200](customers.md#getloyaltyiikocustomerwalletholdv1-http-200)
 
 ## iikonet-service-contracts-api-iikotransport-customer-iikonetusersex
 
@@ -384,6 +475,10 @@ OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.Customer.RestoreCustomersRe
 | `customerIds` | Список идентификаторов — гость. | массив `string` (`uuid`) | обязательное | — |
 | `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | обязательное | — |
 
+Используется в операциях
+
+- [`RestoreLoyaltyIikoCustomersV1` Request](customers.md#restoreloyaltyiikocustomersv1-request)
+
 ## iikonet-service-contracts-api-iikotransport-customer-restorecustomersresponse
 
 OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.Customer.RestoreCustomersResponse`. Go [`IikoNetServiceContractsApiIikoTransportCustomerRestoreCustomersResponse`](../../api.gen.go#L14929).
@@ -393,6 +488,10 @@ OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.Customer.RestoreCustomersRe
 | `notFound` | Подробности приведены в описании схемы OpenAPI. | `integer` (`int32`) | необязательное | — |
 | `restored` | Подробности приведены в описании схемы OpenAPI. | `integer` (`int32`) | необязательное | — |
 | `total` | Данные — итоговое значение. | `integer` (`int32`) | необязательное | — |
+
+Используется в операциях
+
+- [`RestoreLoyaltyIikoCustomersV1` HTTP 200](customers.md#restoreloyaltyiikocustomersv1-http-200)
 
 ## iikonet-service-contracts-api-iikotransport-loyaltyresult-availablecombo
 
@@ -430,6 +529,10 @@ OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.LoyaltyResult.CalculateChec
 | `referrerId` | Идентификатор — `referrer`. | `string` (`uuid`) | необязательное, допускает `null` | — |
 | `terminalGroupId` | Идентификатор группы терминалов iikoFront. См. [GetTerminalGroupsV1](terminal-groups.md#getterminalgroupsv1). | `string` (`uuid`) | необязательное, допускает `null` | — |
 
+Используется в операциях
+
+- [`CalculateLoyaltyIikoV1` Request](discounts-and-promotions.md#calculateloyaltyiikov1-request)
+
 ## iikonet-service-contracts-api-iikotransport-loyaltyresult-calculatecheckinresponse
 
 OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.LoyaltyResult.CalculateCheckinResponse`. Go [`IikoNetServiceContractsApiIikoTransportLoyaltyResultCalculateCheckinResponse`](../../api.gen.go#L14995).
@@ -442,6 +545,10 @@ OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.LoyaltyResult.CalculateChec
 | `loyaltyTrace` | Данные — лояльность / `trace`. | `string` | необязательное | — |
 | `validationWarnings` | Подробности приведены в описании схемы OpenAPI. | массив `string` | необязательное | — |
 
+Используется в операциях
+
+- [`CalculateLoyaltyIikoV1` HTTP 200](discounts-and-promotions.md#calculateloyaltyiikov1-http-200)
+
 ## iikonet-service-contracts-api-iikotransport-loyaltyresult-calculatecombopricerequest
 
 OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.LoyaltyResult.CalculateComboPriceRequest`. Go [`IikoNetServiceContractsApiIikoTransportLoyaltyResultCalculateComboPriceRequest`](../../api.gen.go#L15013).
@@ -451,6 +558,10 @@ OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.LoyaltyResult.CalculateComb
 | `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`IikoTransportPublicApiContractsDeliveriesRequestCreateOrderOrderItem`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-request-createorder-orderitem) | обязательное | — |
 | `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | обязательное | — |
 
+Используется в операциях
+
+- [`CalculateComboV1` Request](menu.md#calculatecombov1-request)
+
 ## iikonet-service-contracts-api-iikotransport-loyaltyresult-calculatecombopriceresponse
 
 OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.LoyaltyResult.CalculateComboPriceResponse`. Go [`IikoNetServiceContractsApiIikoTransportLoyaltyResultCalculateComboPriceResponse`](../../api.gen.go#L15022).
@@ -459,6 +570,10 @@ OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.LoyaltyResult.CalculateComb
 | --- | --- | --- | --- | --- |
 | `incorrectlyFilledGroups` | Подробности приведены в описании схемы OpenAPI. | массив `string` (`uuid`) | необязательное | — |
 | `price` | Цена позиции в контексте этого документа или каталога. | `number` (`double`) | необязательное | — |
+
+Используется в операциях
+
+- [`CalculateComboV1` HTTP 200](menu.md#calculatecombov1-http-200)
 
 ## iikonet-service-contracts-api-iikotransport-loyaltyresult-combocategory
 
@@ -553,6 +668,10 @@ OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.LoyaltyResult.CouponInfoReq
 | `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | обязательное | — |
 | `series` | Серия документа или идентификатора соответствующей модели. | `string` | необязательное | — |
 
+Используется в операциях
+
+- [`GetLoyaltyIikoCouponsInfoV1` Request](discounts-and-promotions.md#getloyaltyiikocouponsinfov1-request)
+
 ## iikonet-service-contracts-api-iikotransport-loyaltyresult-couponinforesponse
 
 OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.LoyaltyResult.CouponInfoResponse`. Go [`IikoNetServiceContractsApiIikoTransportLoyaltyResultCouponInfoResponse`](../../api.gen.go#L15163).
@@ -560,6 +679,10 @@ OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.LoyaltyResult.CouponInfoRes
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
 | `couponInfo` | Сведения — `coupon`. | массив [`IikoNetServiceContractsApiIikoTransportLoyaltyResultCouponInfo`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-loyaltyresult-couponinfo) | необязательное | — |
+
+Используется в операциях
+
+- [`GetLoyaltyIikoCouponsInfoV1` HTTP 200](discounts-and-promotions.md#getloyaltyiikocouponsinfov1-http-200)
 
 ## iikonet-service-contracts-api-iikotransport-loyaltyresult-discountoperation
 
@@ -622,6 +745,10 @@ OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.LoyaltyResult.GetCombosInfo
 | `extraData` | Признак — `extra` / данные. | `boolean` | необязательное | — |
 | `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | обязательное | — |
 
+Используется в операциях
+
+- [`GetComboV1` Request](menu.md#getcombov1-request)
+
 ## iikonet-service-contracts-api-iikotransport-loyaltyresult-getcombosinforesponse
 
 OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.LoyaltyResult.GetCombosInfoResponse`. Go [`IikoNetServiceContractsApiIikoTransportLoyaltyResultGetCombosInfoResponse`](../../api.gen.go#L15244).
@@ -631,6 +758,10 @@ OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.LoyaltyResult.GetCombosInfo
 | `Warnings` | Подробности приведены в описании схемы OpenAPI. | массив [`IikoNetServiceContractsApiIikoTransportLoyaltyResultWarningInfo`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-loyaltyresult-warninginfo) | необязательное | — |
 | `comboCategories` | Список — комбо / `categories`. | массив [`IikoNetServiceContractsApiIikoTransportLoyaltyResultComboCategory`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-loyaltyresult-combocategory) | необязательное | — |
 | `comboSpecifications` | Список — комбо / `specifications`. | массив [`IikoNetServiceContractsApiIikoTransportLoyaltyResultComboSpecification`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-loyaltyresult-combospecification) | необязательное | — |
+
+Используется в операциях
+
+- [`GetComboV1` HTTP 200](menu.md#getcombov1-http-200)
 
 ## iikonet-service-contracts-api-iikotransport-loyaltyresult-getcountersrequest
 
@@ -643,6 +774,10 @@ OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.LoyaltyResult.GetCountersRe
 | `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | обязательное | — |
 | `periods` | Подробности приведены в описании схемы OpenAPI. | массив [`IikoNetCommonEnumsCounterPeriod`](models-iikonet.md#iikonet-common-enums-counterperiod) | необязательное | — |
 
+Используется в операциях
+
+- [`GetLoyaltyIikoCountersV1` Request](customers.md#getloyaltyiikocountersv1-request)
+
 ## iikonet-service-contracts-api-iikotransport-loyaltyresult-getcountersresponse
 
 OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.LoyaltyResult.GetCountersResponse`. Go [`IikoNetServiceContractsApiIikoTransportLoyaltyResultGetCountersResponse`](../../api.gen.go#L15271).
@@ -651,6 +786,10 @@ OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.LoyaltyResult.GetCountersRe
 | --- | --- | --- | --- | --- |
 | `counters` | Подробности приведены в описании схемы OpenAPI. | массив [`IikoNetServiceContractsApiIikoTransportLoyaltyResultGuestCounter`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-loyaltyresult-guestcounter) | необязательное | — |
 
+Используется в операциях
+
+- [`GetLoyaltyIikoCountersV1` HTTP 200](customers.md#getloyaltyiikocountersv1-http-200)
+
 ## iikonet-service-contracts-api-iikotransport-loyaltyresult-getmanualconditionsresponse
 
 OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.LoyaltyResult.GetManualConditionsResponse`. Go [`IikoNetServiceContractsApiIikoTransportLoyaltyResultGetManualConditionsResponse`](../../api.gen.go#L15277).
@@ -658,6 +797,10 @@ OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.LoyaltyResult.GetManualCond
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
 | `manualConditions` | Список — ручной ввод / `conditions`. | массив [`IikoNetServiceContractsApiIikoTransportLoyaltyResultManualConditionInfo`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-loyaltyresult-manualconditioninfo) | необязательное | — |
+
+Используется в операциях
+
+- [`GetLoyaltyIikoManualConditionV1` HTTP 200](discounts-and-promotions.md#getloyaltyiikomanualconditionv1-http-200)
 
 ## iikonet-service-contracts-api-iikotransport-loyaltyresult-guestcounter
 
@@ -718,6 +861,10 @@ OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.LoyaltyResult.NotActivatedC
 | `pageSize` | Данные — `page` / размер. | `integer` (`int32`) | необязательное | — |
 | `series` | Серия документа или идентификатора соответствующей модели. | `string` | обязательное | — |
 
+Используется в операциях
+
+- [`GetLoyaltyIikoCouponsBySeriesV1` Request](discounts-and-promotions.md#getloyaltyiikocouponsbyseriesv1-request)
+
 ## iikonet-service-contracts-api-iikotransport-loyaltyresult-notactivatedcouponresponse
 
 OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.LoyaltyResult.NotActivatedCouponResponse`. Go [`IikoNetServiceContractsApiIikoTransportLoyaltyResultNotActivatedCouponResponse`](../../api.gen.go#L15370).
@@ -725,6 +872,10 @@ OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.LoyaltyResult.NotActivatedC
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
 | `notActivatedCoupon` | Подробности приведены в описании схемы OpenAPI. | массив [`IikoNetServiceContractsApiIikoTransportLoyaltyResultNotActivatedCoupon`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-loyaltyresult-notactivatedcoupon) | необязательное | — |
+
+Используется в операциях
+
+- [`GetLoyaltyIikoCouponsBySeriesV1` HTTP 200](discounts-and-promotions.md#getloyaltyiikocouponsbyseriesv1-http-200)
 
 ## iikonet-service-contracts-api-iikotransport-loyaltyresult-operationcode
 
@@ -751,6 +902,10 @@ OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.LoyaltyResult.SeriesWithNot
 | --- | --- | --- | --- | --- |
 | `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | обязательное | — |
 
+Используется в операциях
+
+- [`GetLoyaltyIikoCouponsSeriesV1` Request](discounts-and-promotions.md#getloyaltyiikocouponsseriesv1-request)
+
 ## iikonet-service-contracts-api-iikotransport-loyaltyresult-serieswithnotactivatedcouponsresponse
 
 OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.LoyaltyResult.SeriesWithNotActivatedCouponsResponse`. Go [`IikoNetServiceContractsApiIikoTransportLoyaltyResultSeriesWithNotActivatedCouponsResponse`](../../api.gen.go#L15394).
@@ -758,6 +913,10 @@ OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.LoyaltyResult.SeriesWithNot
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
 | `seriesWithNotActivatedCoupons` | Подробности приведены в описании схемы OpenAPI. | массив [`IikoNetServiceContractsApiIikoTransportLoyaltyResultSeriesWithNotActivatedCoupons`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-loyaltyresult-serieswithnotactivatedcoupons) | необязательное | — |
+
+Используется в операциях
+
+- [`GetLoyaltyIikoCouponsSeriesV1` HTTP 200](discounts-and-promotions.md#getloyaltyiikocouponsseriesv1-http-200)
 
 ## iikonet-service-contracts-api-iikotransport-loyaltyresult-upsale
 
@@ -809,6 +968,10 @@ OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.Notification.CheckSmsStatus
 | `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | обязательное | — |
 | `smsIds` | Список идентификаторов — `sms`. | массив `string` (`uuid`) | обязательное | — |
 
+Используется в операциях
+
+- [`CheckLoyaltyIikoSmsStatusV1` Request](messages.md#checkloyaltyiikosmsstatusv1-request)
+
 ## iikonet-service-contracts-api-iikotransport-notification-checksmsstatusresponse
 
 OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.Notification.CheckSmsStatusResponse`. Go [`IikoNetServiceContractsApiIikoTransportNotificationCheckSmsStatusResponse`](../../api.gen.go#L15461).
@@ -816,6 +979,10 @@ OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.Notification.CheckSmsStatus
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
 | `statuses` | Состояния объектов или операций, перечисленные в ответе. | массив [`IikoNetServiceContractsApiIikoTransportNotificationSmsSendingStatusInfo`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-notification-smssendingstatusinfo) | обязательное | — |
+
+Используется в операциях
+
+- [`CheckLoyaltyIikoSmsStatusV1` HTTP 200](messages.md#checkloyaltyiikosmsstatusv1-http-200)
 
 ## iikonet-service-contracts-api-iikotransport-notification-notificationsendingcapabilitycheckstatus
 
@@ -836,11 +1003,19 @@ OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.Notification.SendEmailReque
 | `receiver` | Подробности приведены в описании схемы OpenAPI. | `string` | обязательное | — |
 | `subject` | Подробности приведены в описании схемы OpenAPI. | `string` | обязательное | — |
 
+Используется в операциях
+
+- [`SendLoyaltyIikoMessageEmailV1` Request](messages.md#sendloyaltyiikomessageemailv1-request)
+
 ## iikonet-service-contracts-api-iikotransport-notification-sendemailresponse
 
 OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.Notification.SendEmailResponse`. Go [`IikoNetServiceContractsApiIikoTransportNotificationSendEmailResponse`](../../api.gen.go#L15485).
 
 Тип JSON — `object`.
+
+Используется в операциях
+
+- [`SendLoyaltyIikoMessageEmailV1` HTTP 200](messages.md#sendloyaltyiikomessageemailv1-http-200)
 
 ## iikonet-service-contracts-api-iikotransport-notification-sendsmsrequest
 
@@ -852,6 +1027,10 @@ OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.Notification.SendSmsRequest
 | `phone` | Телефон, связанный с записью. | `string` | обязательное | — |
 | `text` | Данные — текст. | `string` | обязательное | — |
 
+Используется в операциях
+
+- [`SendLoyaltyIikoMessageSmsV1` Request](messages.md#sendloyaltyiikomessagesmsv1-request)
+
 ## iikonet-service-contracts-api-iikotransport-notification-sendsmsresponse
 
 OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.Notification.SendSmsResponse`. Go [`IikoNetServiceContractsApiIikoTransportNotificationSendSmsResponse`](../../api.gen.go#L15500).
@@ -859,6 +1038,10 @@ OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.Notification.SendSmsRespons
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
 | `smsId` | Идентификатор — `sms`. | `string` (`uuid`) | необязательное | — |
+
+Используется в операциях
+
+- [`SendLoyaltyIikoMessageSmsV1` HTTP 200](messages.md#sendloyaltyiikomessagesmsv1-http-200)
 
 ## iikonet-service-contracts-api-iikotransport-notification-smssendingpossibilityrequest
 
@@ -868,6 +1051,10 @@ OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.Notification.SmsSendingPoss
 | --- | --- | --- | --- | --- |
 | `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | обязательное | — |
 
+Используется в операциях
+
+- [`CheckLoyaltyIikoSmsSendingPossibilityV1` Request](messages.md#checkloyaltyiikosmssendingpossibilityv1-request)
+
 ## iikonet-service-contracts-api-iikotransport-notification-smssendingpossibilityresponse
 
 OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.Notification.SmsSendingPossibilityResponse`. Go [`IikoNetServiceContractsApiIikoTransportNotificationSmsSendingPossibilityResponse`](../../api.gen.go#L15512).
@@ -876,6 +1063,10 @@ OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.Notification.SmsSendingPoss
 | --- | --- | --- | --- | --- |
 | `availableSmsCount` | Количество — `availablesms`. | `integer` (`int32`) | необязательное, допускает `null` | — |
 | `status` | Состояние записи в её жизненном цикле. Допустимые значения задаёт модель статуса. | `allOf` ([`IikoNetServiceContractsApiIikoTransportNotificationNotificationSendingCapabilityCheckStatus`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-notification-notificationsendingcapabilitycheckstatus)) | необязательное | — |
+
+Используется в операциях
+
+- [`CheckLoyaltyIikoSmsSendingPossibilityV1` HTTP 200](messages.md#checkloyaltyiikosmssendingpossibilityv1-http-200)
 
 ## iikonet-service-contracts-api-iikotransport-notification-smssendingstatus
 
@@ -904,6 +1095,10 @@ OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.Organization.GetProgramsReq
 | `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | обязательное | — |
 | `withoutMarketingCampaigns` | Подробности приведены в описании схемы OpenAPI. | `boolean` | необязательное, допускает `null` | — |
 
+Используется в операциях
+
+- [`GetLoyaltyIikoProgramV1` Request](discounts-and-promotions.md#getloyaltyiikoprogramv1-request)
+
 ## iikonet-service-contracts-api-iikotransport-organization-getprogramsresponse
 
 OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.Organization.GetProgramsResponse`. Go [`IikoNetServiceContractsApiIikoTransportOrganizationGetProgramsResponse`](../../api.gen.go#L15545).
@@ -911,6 +1106,10 @@ OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.Organization.GetProgramsRes
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
 | `Programs` | Подробности приведены в описании схемы OpenAPI. | массив [`IikoNetServiceContractsApiIikoTransportOrganizationLoyaltyProgram`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-organization-loyaltyprogram) | необязательное | — |
+
+Используется в операциях
+
+- [`GetLoyaltyIikoProgramV1` HTTP 200](discounts-and-promotions.md#getloyaltyiikoprogramv1-http-200)
 
 ## iikonet-service-contracts-api-iikotransport-organization-loyaltyprogram
 
@@ -979,11 +1178,19 @@ OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.Organization.RefillUserBala
 
 Тип JSON — `object`.
 
+Используется в операциях
+
+- [`GetLoyaltyIikoCustomerWalletTopupV1` HTTP 200](customers.md#getloyaltyiikocustomerwallettopupv1-http-200)
+
 ## iikonet-service-contracts-api-iikotransport-organization-withdrawuserbalanceresponse
 
 OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.Organization.WithdrawUserBalanceResponse`. Go [`IikoNetServiceContractsApiIikoTransportOrganizationWithdrawUserBalanceResponse`](../../api.gen.go#L15665).
 
 Тип JSON — `object`.
+
+Используется в операциях
+
+- [`GetLoyaltyIikoCustomerWalletChargeoffV1` HTTP 200](customers.md#getloyaltyiikocustomerwalletchargeoffv1-http-200)
 
 ## iikonet-service-contracts-api-iikotransport-programtype
 
@@ -1014,6 +1221,10 @@ OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.Report.GetTransactionsRepor
 | `pageNumber` | Номер — `page`. | `integer` (`int32`) | обязательное | — |
 | `pageSize` | Данные — `page` / размер. | `integer` (`int32`) | обязательное | — |
 
+Используется в операциях
+
+- [`GetLoyaltyIikoCustomerTransactionsByDateV1` Request](report.md#getloyaltyiikocustomertransactionsbydatev1-request)
+
 ## iikonet-service-contracts-api-iikotransport-report-gettransactionsreportbyperiodresponse
 
 OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.Report.GetTransactionsReportByPeriodResponse`. Go [`IikoNetServiceContractsApiIikoTransportReportGetTransactionsReportByPeriodResponse`](../../api.gen.go#L15695).
@@ -1023,6 +1234,10 @@ OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.Report.GetTransactionsRepor
 | `pageNumber` | Номер — `page`. | `integer` (`int32`) | необязательное | — |
 | `pageSize` | Данные — `page` / размер. | `integer` (`int32`) | необязательное | — |
 | `transactions` | Транзакции, относящиеся к запросу. | массив [`IikoNetServiceContractsApiIikoTransportReportTransportTransactionsReportItem`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-report-transporttransactionsreportitem) | необязательное | — |
+
+Используется в операциях
+
+- [`GetLoyaltyIikoCustomerTransactionsByDateV1` HTTP 200](report.md#getloyaltyiikocustomertransactionsbydatev1-http-200)
 
 ## iikonet-service-contracts-api-iikotransport-report-gettransactionsreportbyrevisionrequest
 
@@ -1036,6 +1251,10 @@ OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.Report.GetTransactionsRepor
 | `pageSize` | Данные — `page` / размер. | `integer` (`int32`) | обязательное | — |
 | `revision` | Версия записи для выгрузки изменений и синхронизации. | `integer` (`int64`) | необязательное | — |
 
+Используется в операциях
+
+- [`GetLoyaltyIikoCustomerTransactionsByRevisionV1` Request](report.md#getloyaltyiikocustomertransactionsbyrevisionv1-request)
+
 ## iikonet-service-contracts-api-iikotransport-report-gettransactionsreportbyrevisionresponse
 
 OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.Report.GetTransactionsReportByRevisionResponse`. Go [`IikoNetServiceContractsApiIikoTransportReportGetTransactionsReportByRevisionResponse`](../../api.gen.go#L15725).
@@ -1046,6 +1265,10 @@ OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.Report.GetTransactionsRepor
 | `lastTransactionId` | Идентификатор — `last` / транзакция. | `string` (`uuid`) | необязательное, допускает `null` | — |
 | `pageSize` | Данные — `page` / размер. | `integer` (`int32`) | необязательное | — |
 | `transactions` | Транзакции, относящиеся к запросу. | массив [`IikoNetServiceContractsApiIikoTransportReportTransportTransactionsReportItem`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-report-transporttransactionsreportitem) | необязательное | — |
+
+Используется в операциях
+
+- [`GetLoyaltyIikoCustomerTransactionsByRevisionV1` HTTP 200](report.md#getloyaltyiikocustomertransactionsbyrevisionv1-http-200)
 
 ## iikonet-service-contracts-api-iikotransport-report-transactiontype
 

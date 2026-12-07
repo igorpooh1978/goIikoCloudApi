@@ -31,6 +31,11 @@ OpenAPI `internal_finance_cashflowcategories.CashFlowCategoryCascadeResponse`. G
 | `id` | Идентификатор этой записи в iikoCloud. | `string` | необязательное | — |
 | `isDeleted` | Указывает, помечена ли запись как удалённая. | `boolean` | необязательное | — |
 
+Используется в операциях
+
+- [`DeleteFinanceCashFlowCategoryV1` HTTP 200](finance-cashflowcategory.md#deletefinancecashflowcategoryv1-http-200)
+- [`RestoreFinanceCashFlowCategoryV1` HTTP 200](finance-cashflowcategory.md#restorefinancecashflowcategoryv1-http-200)
+
 ## internal-finance-cashflowcategories-cashflowcategorycreaterequest
 
 OpenAPI `internal_finance_cashflowcategories.CashFlowCategoryCreateRequest`. Go [`InternalFinanceCashflowcategoriesCashFlowCategoryCreateRequest`](../../api.gen.go#L24642).
@@ -42,6 +47,10 @@ OpenAPI `internal_finance_cashflowcategories.CashFlowCategoryCreateRequest`. Go 
 | `parentId` | Идентификатор родительской записи в иерархии. | `string` | необязательное | — |
 | `type` | Вид записи или операции. Его значение выбирает допустимую модель либо вариант обработки. | `string` | обязательное | — |
 
+Используется в операциях
+
+- [`CreateFinanceCashFlowCategoryV1` Request](finance-cashflowcategory.md#createfinancecashflowcategoryv1-request)
+
 ## internal-finance-cashflowcategories-cashflowcategorydeleterequest
 
 OpenAPI `internal_finance_cashflowcategories.CashFlowCategoryDeleteRequest`. Go [`InternalFinanceCashflowcategoriesCashFlowCategoryDeleteRequest`](../../api.gen.go#L24657).
@@ -50,6 +59,10 @@ OpenAPI `internal_finance_cashflowcategories.CashFlowCategoryDeleteRequest`. Go 
 | --- | --- | --- | --- | --- |
 | `id` | Идентификатор этой записи в iikoCloud. | `string` | обязательное | — |
 
+Используется в операциях
+
+- [`DeleteFinanceCashFlowCategoryV1` Request](finance-cashflowcategory.md#deletefinancecashflowcategoryv1-request)
+
 ## internal-finance-cashflowcategories-cashflowcategorygetrequest
 
 OpenAPI `internal_finance_cashflowcategories.CashFlowCategoryGetRequest`. Go [`InternalFinanceCashflowcategoriesCashFlowCategoryGetRequest`](../../api.gen.go#L24663).
@@ -57,6 +70,10 @@ OpenAPI `internal_finance_cashflowcategories.CashFlowCategoryGetRequest`. Go [`I
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
 | `id` | Идентификатор этой записи в iikoCloud. | `string` | обязательное | — |
+
+Используется в операциях
+
+- [`GetFinanceCashFlowCategoryV1` Request](finance-cashflowcategory.md#getfinancecashflowcategoryv1-request)
 
 ## internal-finance-cashflowcategories-cashflowcategorylistrequest
 
@@ -68,6 +85,10 @@ OpenAPI `internal_finance_cashflowcategories.CashFlowCategoryListRequest`. Go [`
 | `limit` | Верхняя граница числа элементов в одной странице выдачи. | `integer` | обязательное | — |
 | `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | обязательное | — |
 
+Используется в операциях
+
+- [`ListFinanceCashFlowCategoriesV1` Request](finance-cashflowcategory.md#listfinancecashflowcategoriesv1-request)
+
 ## internal-finance-cashflowcategories-cashflowcategorylistresponse
 
 OpenAPI `internal_finance_cashflowcategories.CashFlowCategoryListResponse`. Go [`InternalFinanceCashflowcategoriesCashFlowCategoryListResponse`](../../api.gen.go#L24681).
@@ -78,6 +99,10 @@ OpenAPI `internal_finance_cashflowcategories.CashFlowCategoryListResponse`. Go [
 | `count` | Количество записей или элементов. В ответе списка сопоставьте его с limit и offset. | `integer` | необязательное | — |
 | `limit` | Верхняя граница числа элементов в одной странице выдачи. | `integer` | необязательное | — |
 | `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
+
+Используется в операциях
+
+- [`ListFinanceCashFlowCategoriesV1` HTTP 200](finance-cashflowcategory.md#listfinancecashflowcategoriesv1-http-200)
 
 ## internal-finance-cashflowcategories-cashflowcategoryresponse
 
@@ -96,6 +121,12 @@ OpenAPI `internal_finance_cashflowcategories.CashFlowCategoryResponse`. Go [`Int
 | `revision` | Версия записи для выгрузки изменений и синхронизации. | `integer` | необязательное | — |
 | `type` | Вид записи или операции. Его значение выбирает допустимую модель либо вариант обработки. | `string` | необязательное | — |
 
+Используется в операциях
+
+- [`CreateFinanceCashFlowCategoryV1` HTTP 201](finance-cashflowcategory.md#createfinancecashflowcategoryv1-http-201)
+- [`GetFinanceCashFlowCategoryV1` HTTP 200](finance-cashflowcategory.md#getfinancecashflowcategoryv1-http-200)
+- [`UpdateFinanceCashFlowCategoryV1` HTTP 200](finance-cashflowcategory.md#updatefinancecashflowcategoryv1-http-200)
+
 ## internal-finance-cashflowcategories-cashflowcategoryrestorerequest
 
 OpenAPI `internal_finance_cashflowcategories.CashFlowCategoryRestoreRequest`. Go [`InternalFinanceCashflowcategoriesCashFlowCategoryRestoreRequest`](../../api.gen.go#L24729).
@@ -104,6 +135,10 @@ OpenAPI `internal_finance_cashflowcategories.CashFlowCategoryRestoreRequest`. Go
 | --- | --- | --- | --- | --- |
 | `id` | Идентификатор этой записи в iikoCloud. | `string` | обязательное | — |
 | `restoreDescendants` | Подробности приведены в описании схемы OpenAPI. | `boolean` | обязательное | — |
+
+Используется в операциях
+
+- [`RestoreFinanceCashFlowCategoryV1` Request](finance-cashflowcategory.md#restorefinancecashflowcategoryv1-request)
 
 ## internal-finance-cashflowcategories-cashflowcategoryupdaterequest
 
@@ -116,6 +151,10 @@ OpenAPI `internal_finance_cashflowcategories.CashFlowCategoryUpdateRequest`. Go 
 | `name` | Отображаемое наименование записи. | `string` | обязательное | — |
 | `parentId` | Идентификатор родительской записи в иерархии. | `string` | необязательное | — |
 | `type` | Вид записи или операции. Его значение выбирает допустимую модель либо вариант обработки. | `string` | обязательное | — |
+
+Используется в операциях
+
+- [`UpdateFinanceCashFlowCategoryV1` Request](finance-cashflowcategory.md#updatefinancecashflowcategoryv1-request)
 
 ## internal-finance-cashflowcategories-filter
 

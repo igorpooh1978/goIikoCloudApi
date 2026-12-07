@@ -25,6 +25,10 @@ OpenAPI `ProducerListRequest`. Go [`ProducerListRequest`](../../api.gen.go#L1123
 | `limit` | Верхняя граница числа элементов в одной странице выдачи. Допустимые значения от 1 до 1000. | `integer` | необязательное | — |
 | `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
 
+Используется в операциях
+
+- [`ListNomenclatureProducersV1` Request](nomenclature-directories.md#listnomenclatureproducersv1-request)
+
 ## producerlistresponse
 
 OpenAPI `ProducerListResponse`. Go [`ProducerListResponse`](../../api.gen.go#L11250).
@@ -35,3 +39,7 @@ OpenAPI `ProducerListResponse`. Go [`ProducerListResponse`](../../api.gen.go#L11
 | `limit` | Верхняя граница числа элементов в одной странице выдачи. Допустимые значения от 1 до 1000. | `integer` | необязательное | — |
 | `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
 | `totalCount` | Общее число записей, удовлетворяющих запросу, до разбиения на страницы. | `integer` | необязательное | — |
+
+Используется в операциях
+
+- [`ListNomenclatureProducersV1` HTTP 200](nomenclature-directories.md#listnomenclatureproducersv1-http-200)

@@ -15,6 +15,10 @@ OpenAPI `AccountTransactionsListRequest`. Go [`AccountTransactionsListRequest`](
 | `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` | обязательное | — |
 | `to` | Данные — конечная граница или получатель. | `string` | обязательное | — |
 
+Используется в операциях
+
+- [`ListFinanceAccountTransactionsV1` Request](finance-accounttransactions.md#listfinanceaccounttransactionsv1-request)
+
 ## accounttransactionsresponse
 
 OpenAPI `AccountTransactionsResponse`. Go [`AccountTransactionsResponse`](../../api.gen.go#L2386).
@@ -25,6 +29,10 @@ OpenAPI `AccountTransactionsResponse`. Go [`AccountTransactionsResponse`](../../
 | `startBalance` | Данные — начало / остаток или баланс. | `number` | необязательное | — |
 | `sumTotal` | Данные — сумма / итоговое значение. | `number` | необязательное | — |
 
+Используется в операциях
+
+- [`ListFinanceAccountTransactionsV1` HTTP 200](finance-accounttransactions.md#listfinanceaccounttransactionsv1-http-200)
+
 ## accounttype
 
 OpenAPI `AccountType`. Go [`AccountType`](../../api.gen.go#L2398).
@@ -34,8 +42,16 @@ OpenAPI `AccountType`. Go [`AccountType`](../../api.gen.go#L2398).
 | `code` | Код записи в соответствующем справочнике. Для ошибок назначение указано в модели ошибки. | `string` | необязательное | — |
 | `title` | Подробности приведены в описании схемы OpenAPI. | `string` | необязательное | — |
 
+Используется в операциях
+
+- [`ListFinanceAccountTypesV1` HTTP 200](finance-accounttype.md#listfinanceaccounttypesv1-http-200)
+
 ## accounttypelistrequest
 
 OpenAPI `AccountTypeListRequest`. Go [`AccountTypeListRequest`](../../api.gen.go#L2407).
 
 Тип JSON — `object`.
+
+Используется в операциях
+
+- [`ListFinanceAccountTypesV1` Request](finance-accounttype.md#listfinanceaccounttypesv1-request)

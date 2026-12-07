@@ -44,3 +44,7 @@ OpenAPI `EmployeePositionResponse`. Go [`EmployeePositionResponse`](../../api.ge
 | `paymentPerHour` | Данные — оплата / `per` / час. | `number` | необязательное | — |
 | `scheduleType` | Вид — график. | `string` | необязательное | — |
 | `steadySalary` | Данные — `steady` / зарплата. | `number` | необязательное | — |
+
+Используется в операциях
+
+- [`GetEmployeesPositionsV1` HTTP 200](employees-positions.md#getemployeespositionsv1-http-200)

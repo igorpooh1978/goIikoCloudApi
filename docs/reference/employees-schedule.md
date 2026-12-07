@@ -2,9 +2,21 @@
 
 # Employees.Schedule
 
-[Все операции](../operations.md)
+[Все группы](../operations.md)
+
+## Таблица операций
+
+| HTTP | Метод Connection | Request | Response | Успех | Ошибки по OpenAPI |
+| --- | --- | --- | --- | --- | --- |
+| <a name="index-createemployeesschedulev1"></a> `POST /api/employees/v1/schedule/create` | [`CreateEmployeesScheduleV1`](#createemployeesschedulev1) | [`EmployeesV1ScheduleCreateJSONRequestBody`](models-internal-schedule.md#internal-schedule-schedulecreaterequest) | [`*InternalScheduleScheduleResponse`](models-internal-schedule.md#internal-schedule-scheduleresponse) | [200](#createemployeesschedulev1-http-200) — Поля `created`, `dateFrom`, `dateTo` и ещё 13 | [400](#createemployeesschedulev1-http-400), [401](#createemployeesschedulev1-http-401), [403](#createemployeesschedulev1-http-403), [404](#createemployeesschedulev1-http-404), [409](#createemployeesschedulev1-http-409), [422](#createemployeesschedulev1-http-422), [429](#createemployeesschedulev1-http-429), [500](#createemployeesschedulev1-http-500), [502](#createemployeesschedulev1-http-502) |
+| <a name="index-deleteemployeesschedulev1"></a> `POST /api/employees/v1/schedule/delete` | [`DeleteEmployeesScheduleV1`](#deleteemployeesschedulev1) | [`EmployeesV1ScheduleDeleteJSONRequestBody`](models-internal-schedule.md#internal-schedule-scheduledeleterequest) | [`*InternalScheduleScheduleDeleteResponse`](models-internal-schedule.md#internal-schedule-scheduledeleteresponse) | [200](#deleteemployeesschedulev1-http-200) — Поля `deleted`, `id` | [400](#deleteemployeesschedulev1-http-400), [401](#deleteemployeesschedulev1-http-401), [403](#deleteemployeesschedulev1-http-403), [404](#deleteemployeesschedulev1-http-404), [409](#deleteemployeesschedulev1-http-409), [422](#deleteemployeesschedulev1-http-422), [429](#deleteemployeesschedulev1-http-429), [500](#deleteemployeesschedulev1-http-500), [502](#deleteemployeesschedulev1-http-502) |
+| <a name="index-listemployeesschedulesv1"></a> `POST /api/employees/v1/schedule/list` | [`ListEmployeesSchedulesV1`](#listemployeesschedulesv1) | [`EmployeesV1ScheduleListJSONRequestBody`](models-internal-schedule.md#internal-schedule-schedulelistrequest) | [`*InternalScheduleScheduleListResponse`](models-internal-schedule.md#internal-schedule-schedulelistresponse) | [200](#listemployeesschedulesv1-http-200) — Список в `items` | [400](#listemployeesschedulesv1-http-400), [401](#listemployeesschedulesv1-http-401), [403](#listemployeesschedulesv1-http-403), [404](#listemployeesschedulesv1-http-404), [409](#listemployeesschedulesv1-http-409), [429](#listemployeesschedulesv1-http-429), [500](#listemployeesschedulesv1-http-500), [502](#listemployeesschedulesv1-http-502) |
+| <a name="index-listemployeesschedulescheduletypesv1"></a> `POST /api/employees/v1/schedule/schedule_types/list` | [`ListEmployeesScheduleScheduleTypesV1`](#listemployeesschedulescheduletypesv1) | [`EmployeesV1ScheduleScheduleTypesListJSONRequestBody`](models-internal-schedule.md#internal-schedule-scheduletypelistrequest) | [`*InternalScheduleScheduleTypeListResponse`](models-internal-schedule.md#internal-schedule-scheduletypelistresponse) | [200](#listemployeesschedulescheduletypesv1-http-200) — Список в `items` | [400](#listemployeesschedulescheduletypesv1-http-400), [401](#listemployeesschedulescheduletypesv1-http-401), [403](#listemployeesschedulescheduletypesv1-http-403), [404](#listemployeesschedulescheduletypesv1-http-404), [429](#listemployeesschedulescheduletypesv1-http-429), [500](#listemployeesschedulescheduletypesv1-http-500), [502](#listemployeesschedulescheduletypesv1-http-502) |
+| <a name="index-updateemployeesschedulev1"></a> `POST /api/employees/v1/schedule/update` | [`UpdateEmployeesScheduleV1`](#updateemployeesschedulev1) | [`EmployeesV1ScheduleUpdateJSONRequestBody`](models-internal-schedule.md#internal-schedule-scheduleupdaterequest) | [`*InternalScheduleScheduleResponse`](models-internal-schedule.md#internal-schedule-scheduleresponse) | [200](#updateemployeesschedulev1-http-200) — Поля `created`, `dateFrom`, `dateTo` и ещё 13 | [400](#updateemployeesschedulev1-http-400), [401](#updateemployeesschedulev1-http-401), [403](#updateemployeesschedulev1-http-403), [404](#updateemployeesschedulev1-http-404), [409](#updateemployeesschedulev1-http-409), [422](#updateemployeesschedulev1-http-422), [429](#updateemployeesschedulev1-http-429), [500](#updateemployeesschedulev1-http-500), [502](#updateemployeesschedulev1-http-502) |
 
 ## CreateEmployeesScheduleV1
+
+[К строке в таблице](#index-createemployeesschedulev1)
 
 `POST /api/employees/v1/schedule/create`
 
@@ -17,6 +29,8 @@ CreateEmployeesScheduleV1(ctx context.Context, request EmployeesV1ScheduleCreate
 `Authorization: Bearer …` добавляет `Connection`.
 
 `Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+
+<a name="createemployeesschedulev1-request"></a>
 
 ### Тело запроса
 
@@ -69,15 +83,15 @@ if err != nil {
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
 | [200 OK](#createemployeesschedulev1-http-200) | Поля `created`, `dateFrom`, `dateTo` и ещё 13 | [`InternalScheduleScheduleResponse`](models-internal-schedule.md#internal-schedule-scheduleresponse) | [`*InternalScheduleScheduleResponse`](../../api.gen.go#L25368) |
-| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [404 Not Found](../errors.md#http-404) | Ресурс не найден. Что именно отсутствует, уточняет ответ iiko. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [409 Conflict](../errors.md#http-409) | Запрос конфликтует с существующими данными или состоянием записи. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [422 Unprocessable Content](../errors.md#http-422) | iiko не может обработать переданные данные. Например, выборка может оказаться слишком большой. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [502 Bad Gateway](../errors.md#http-502) | Ошибка шлюза или внутреннего сервиса iiko. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [400 Bad Request](../errors.md#http-400) | <a name="createemployeesschedulev1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="createemployeesschedulev1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [403 Forbidden](../errors.md#http-403) | <a name="createemployeesschedulev1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [404 Not Found](../errors.md#http-404) | <a name="createemployeesschedulev1-http-404"></a> Ресурс не найден. Что именно отсутствует, уточняет ответ iiko. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [409 Conflict](../errors.md#http-409) | <a name="createemployeesschedulev1-http-409"></a> Запрос конфликтует с существующими данными или состоянием записи. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [422 Unprocessable Content](../errors.md#http-422) | <a name="createemployeesschedulev1-http-422"></a> iiko не может обработать переданные данные. Например, выборка может оказаться слишком большой. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="createemployeesschedulev1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="createemployeesschedulev1-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [502 Bad Gateway](../errors.md#http-502) | <a name="createemployeesschedulev1-http-502"></a> Ошибка шлюза или внутреннего сервиса iiko. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
@@ -115,6 +129,8 @@ if err != nil {
 
 ## DeleteEmployeesScheduleV1
 
+[К строке в таблице](#index-deleteemployeesschedulev1)
+
 `POST /api/employees/v1/schedule/delete`
 
 Удаляет данные ресурса `schedule` в группе «Employees.Schedule».
@@ -126,6 +142,8 @@ DeleteEmployeesScheduleV1(ctx context.Context, request EmployeesV1ScheduleDelete
 `Authorization: Bearer …` добавляет `Connection`.
 
 `Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+
+<a name="deleteemployeesschedulev1-request"></a>
 
 ### Тело запроса
 
@@ -170,15 +188,15 @@ if err != nil {
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
 | [200 OK](#deleteemployeesschedulev1-http-200) | Поля `deleted`, `id` | [`InternalScheduleScheduleDeleteResponse`](models-internal-schedule.md#internal-schedule-scheduledeleteresponse) | [`*InternalScheduleScheduleDeleteResponse`](../../api.gen.go#L25296) |
-| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [404 Not Found](../errors.md#http-404) | Ресурс не найден. Что именно отсутствует, уточняет ответ iiko. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [409 Conflict](../errors.md#http-409) | Запрос конфликтует с существующими данными или состоянием записи. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [422 Unprocessable Content](../errors.md#http-422) | iiko не может обработать переданные данные. Например, выборка может оказаться слишком большой. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [502 Bad Gateway](../errors.md#http-502) | Ошибка шлюза или внутреннего сервиса iiko. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [400 Bad Request](../errors.md#http-400) | <a name="deleteemployeesschedulev1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="deleteemployeesschedulev1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [403 Forbidden](../errors.md#http-403) | <a name="deleteemployeesschedulev1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [404 Not Found](../errors.md#http-404) | <a name="deleteemployeesschedulev1-http-404"></a> Ресурс не найден. Что именно отсутствует, уточняет ответ iiko. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [409 Conflict](../errors.md#http-409) | <a name="deleteemployeesschedulev1-http-409"></a> Запрос конфликтует с существующими данными или состоянием записи. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [422 Unprocessable Content](../errors.md#http-422) | <a name="deleteemployeesschedulev1-http-422"></a> iiko не может обработать переданные данные. Например, выборка может оказаться слишком большой. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="deleteemployeesschedulev1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="deleteemployeesschedulev1-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [502 Bad Gateway](../errors.md#http-502) | <a name="deleteemployeesschedulev1-http-502"></a> Ошибка шлюза или внутреннего сервиса iiko. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
@@ -202,6 +220,8 @@ if err != nil {
 
 ## ListEmployeesSchedulesV1
 
+[К строке в таблице](#index-listemployeesschedulesv1)
+
 `POST /api/employees/v1/schedule/list`
 
 Получает список данные ресурса `schedule` в группе «Employees.Schedule».
@@ -213,6 +233,8 @@ ListEmployeesSchedulesV1(ctx context.Context, request EmployeesV1ScheduleListJSO
 `Authorization: Bearer …` добавляет `Connection`.
 
 `Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+
+<a name="listemployeesschedulesv1-request"></a>
 
 ### Тело запроса
 
@@ -266,14 +288,14 @@ if err != nil {
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
 | [200 OK](#listemployeesschedulesv1-http-200) | Список в `items` | [`InternalScheduleScheduleListResponse`](models-internal-schedule.md#internal-schedule-schedulelistresponse) | [`*InternalScheduleScheduleListResponse`](../../api.gen.go#L25329) |
-| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [404 Not Found](../errors.md#http-404) | Ресурс не найден. Что именно отсутствует, уточняет ответ iiko. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [409 Conflict](../errors.md#http-409) | Запрос конфликтует с существующими данными или состоянием записи. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [502 Bad Gateway](../errors.md#http-502) | Ошибка шлюза или внутреннего сервиса iiko. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [400 Bad Request](../errors.md#http-400) | <a name="listemployeesschedulesv1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="listemployeesschedulesv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [403 Forbidden](../errors.md#http-403) | <a name="listemployeesschedulesv1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [404 Not Found](../errors.md#http-404) | <a name="listemployeesschedulesv1-http-404"></a> Ресурс не найден. Что именно отсутствует, уточняет ответ iiko. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [409 Conflict](../errors.md#http-409) | <a name="listemployeesschedulesv1-http-409"></a> Запрос конфликтует с существующими данными или состоянием записи. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="listemployeesschedulesv1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="listemployeesschedulesv1-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [502 Bad Gateway](../errors.md#http-502) | <a name="listemployeesschedulesv1-http-502"></a> Ошибка шлюза или внутреннего сервиса iiko. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
@@ -305,6 +327,8 @@ if err != nil {
 
 ## ListEmployeesScheduleScheduleTypesV1
 
+[К строке в таблице](#index-listemployeesschedulescheduletypesv1)
+
 `POST /api/employees/v1/schedule/schedule_types/list`
 
 Получает список данные ресурса `schedule_types` в группе «Employees.Schedule».
@@ -316,6 +340,8 @@ ListEmployeesScheduleScheduleTypesV1(ctx context.Context, request EmployeesV1Sch
 `Authorization: Bearer …` добавляет `Connection`.
 
 `Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+
+<a name="listemployeesschedulescheduletypesv1-request"></a>
 
 ### Тело запроса
 
@@ -363,13 +389,13 @@ if err != nil {
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
 | [200 OK](#listemployeesschedulescheduletypesv1-http-200) | Список в `items` | [`InternalScheduleScheduleTypeListResponse`](models-internal-schedule.md#internal-schedule-scheduletypelistresponse) | [`*InternalScheduleScheduleTypeListResponse`](../../api.gen.go#L25431) |
-| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [404 Not Found](../errors.md#http-404) | Ресурс не найден. Что именно отсутствует, уточняет ответ iiko. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [502 Bad Gateway](../errors.md#http-502) | Ошибка шлюза или внутреннего сервиса iiko. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [400 Bad Request](../errors.md#http-400) | <a name="listemployeesschedulescheduletypesv1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="listemployeesschedulescheduletypesv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [403 Forbidden](../errors.md#http-403) | <a name="listemployeesschedulescheduletypesv1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [404 Not Found](../errors.md#http-404) | <a name="listemployeesschedulescheduletypesv1-http-404"></a> Ресурс не найден. Что именно отсутствует, уточняет ответ iiko. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="listemployeesschedulescheduletypesv1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="listemployeesschedulescheduletypesv1-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [502 Bad Gateway](../errors.md#http-502) | <a name="listemployeesschedulescheduletypesv1-http-502"></a> Ошибка шлюза или внутреннего сервиса iiko. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
@@ -402,6 +428,8 @@ if err != nil {
 
 ## UpdateEmployeesScheduleV1
 
+[К строке в таблице](#index-updateemployeesschedulev1)
+
 `POST /api/employees/v1/schedule/update`
 
 Обновляет данные ресурса `schedule` в группе «Employees.Schedule».
@@ -413,6 +441,8 @@ UpdateEmployeesScheduleV1(ctx context.Context, request EmployeesV1ScheduleUpdate
 `Authorization: Bearer …` добавляет `Connection`.
 
 `Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+
+<a name="updateemployeesschedulev1-request"></a>
 
 ### Тело запроса
 
@@ -462,15 +492,15 @@ if err != nil {
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
 | [200 OK](#updateemployeesschedulev1-http-200) | Поля `created`, `dateFrom`, `dateTo` и ещё 13 | [`InternalScheduleScheduleResponse`](models-internal-schedule.md#internal-schedule-scheduleresponse) | [`*InternalScheduleScheduleResponse`](../../api.gen.go#L25368) |
-| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [404 Not Found](../errors.md#http-404) | Ресурс не найден. Что именно отсутствует, уточняет ответ iiko. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [409 Conflict](../errors.md#http-409) | Запрос конфликтует с существующими данными или состоянием записи. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [422 Unprocessable Content](../errors.md#http-422) | iiko не может обработать переданные данные. Например, выборка может оказаться слишком большой. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [502 Bad Gateway](../errors.md#http-502) | Ошибка шлюза или внутреннего сервиса iiko. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [400 Bad Request](../errors.md#http-400) | <a name="updateemployeesschedulev1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="updateemployeesschedulev1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [403 Forbidden](../errors.md#http-403) | <a name="updateemployeesschedulev1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [404 Not Found](../errors.md#http-404) | <a name="updateemployeesschedulev1-http-404"></a> Ресурс не найден. Что именно отсутствует, уточняет ответ iiko. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [409 Conflict](../errors.md#http-409) | <a name="updateemployeesschedulev1-http-409"></a> Запрос конфликтует с существующими данными или состоянием записи. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [422 Unprocessable Content](../errors.md#http-422) | <a name="updateemployeesschedulev1-http-422"></a> iiko не может обработать переданные данные. Например, выборка может оказаться слишком большой. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="updateemployeesschedulev1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="updateemployeesschedulev1-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [502 Bad Gateway](../errors.md#http-502) | <a name="updateemployeesschedulev1-http-502"></a> Ошибка шлюза или внутреннего сервиса iiko. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).

@@ -57,6 +57,10 @@ OpenAPI `PriceListDeltaRequest`. Go [`PriceListDeltaRequest`](../../api.gen.go#L
 | `storeIds` | Список идентификаторов — склад. | массив `string` (`uuid`) | необязательное | — |
 | `targetDate` | Дата — `target`. | `string` (`date`) | необязательное | — |
 
+Используется в операциях
+
+- [`ListInventoryPriceListsV1` Request](inventory-pricelist.md#listinventorypricelistsv1-request)
+
 ## pricelistdeltaresponse
 
 OpenAPI `PriceListDeltaResponse`. Go [`PriceListDeltaResponse`](../../api.gen.go#L11157).
@@ -68,6 +72,10 @@ OpenAPI `PriceListDeltaResponse`. Go [`PriceListDeltaResponse`](../../api.gen.go
 | `revision` | Версия записи для выгрузки изменений и синхронизации. | `integer` | необязательное | — |
 | `targetDate` | Дата — `target`. | `string` (`date`) | необязательное | — |
 | `updateType` | Вид — `update`. | `string` | необязательное | Значения `FULL`, `DIFF` |
+
+Используется в операциях
+
+- [`ListInventoryPriceListsV1` HTTP 200](inventory-pricelist.md#listinventorypricelistsv1-http-200)
 
 ## pricelistitem
 

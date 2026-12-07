@@ -2,9 +2,24 @@
 
 # Inventory.Counteragents
 
-[Все операции](../operations.md)
+[Все группы](../operations.md)
+
+## Таблица операций
+
+| HTTP | Метод Connection | Request | Response | Успех | Ошибки по OpenAPI |
+| --- | --- | --- | --- | --- | --- |
+| <a name="index-createinventorycounteragentsv1"></a> `POST /api/inventory/v1/counteragents/create` | [`CreateInventoryCounteragentsV1`](#createinventorycounteragentsv1) | [`InventoryV1CounteragentsCreateJSONRequestBody`](models-create.md#createcounteragentrequest) | [`*SaveCounteragentResponse`](models-save.md#savecounteragentresponse) | [201](#createinventorycounteragentsv1-http-201) — Объект создан, поля `counteragentId` | [400](#createinventorycounteragentsv1-http-400), [401](#createinventorycounteragentsv1-http-401), [403](#createinventorycounteragentsv1-http-403), [405](#createinventorycounteragentsv1-http-405), [409](#createinventorycounteragentsv1-http-409), [429](#createinventorycounteragentsv1-http-429), [500](#createinventorycounteragentsv1-http-500), [502](#createinventorycounteragentsv1-http-502) |
+| <a name="index-getinventorycounteragentsv1"></a> `POST /api/inventory/v1/counteragents/get` | [`GetInventoryCounteragentsV1`](#getinventorycounteragentsv1) | [`InventoryV1CounteragentsGetJSONRequestBody`](models-get.md#getcounteragentrequest) | [`*Counteragent`](models-counteragent.md#counteragent) | [200](#getinventorycounteragentsv1-http-200) — Поля `cardNumber`, `cellPhone`, `client` и ещё 14 | [400](#getinventorycounteragentsv1-http-400), [401](#getinventorycounteragentsv1-http-401), [403](#getinventorycounteragentsv1-http-403), [404](#getinventorycounteragentsv1-http-404), [405](#getinventorycounteragentsv1-http-405), [429](#getinventorycounteragentsv1-http-429), [500](#getinventorycounteragentsv1-http-500) |
+| <a name="index-listinventorycounteragentsv1"></a> `POST /api/inventory/v1/counteragents/list` | [`ListInventoryCounteragentsV1`](#listinventorycounteragentsv1) | [`InventoryV1CounteragentsListJSONRequestBody`](models-get.md#getcounteragentsrequest) | [`*GetCounteragentsResponse`](models-get.md#getcounteragentsresponse) | [200](#listinventorycounteragentsv1-http-200) — Список в `counteragents` | [400](#listinventorycounteragentsv1-http-400), [401](#listinventorycounteragentsv1-http-401), [403](#listinventorycounteragentsv1-http-403), [405](#listinventorycounteragentsv1-http-405), [429](#listinventorycounteragentsv1-http-429), [500](#listinventorycounteragentsv1-http-500) |
+| <a name="index-createinventorycounteragentspricelistv1"></a> `POST /api/inventory/v1/counteragents/pricelist/create` | [`CreateInventoryCounteragentsPricelistV1`](#createinventorycounteragentspricelistv1) | [`InventoryV1CounteragentsPricelistCreateJSONRequestBody`](models-supplier.md#supplierpricelistcreaterequest) | [`*SupplierPriceListSaveResponse`](models-supplier.md#supplierpricelistsaveresponse) | [200](#createinventorycounteragentspricelistv1-http-200) — Поля `messages`, `priceListId` | [400](#createinventorycounteragentspricelistv1-http-400), [401](#createinventorycounteragentspricelistv1-http-401), [403](#createinventorycounteragentspricelistv1-http-403), [404](#createinventorycounteragentspricelistv1-http-404), [405](#createinventorycounteragentspricelistv1-http-405), [429](#createinventorycounteragentspricelistv1-http-429), [500](#createinventorycounteragentspricelistv1-http-500), [502](#createinventorycounteragentspricelistv1-http-502), [504](#createinventorycounteragentspricelistv1-http-504) |
+| <a name="index-deleteinventorycounteragentspricelistv1"></a> `POST /api/inventory/v1/counteragents/pricelist/delete` | [`DeleteInventoryCounteragentsPricelistV1`](#deleteinventorycounteragentspricelistv1) | [`InventoryV1CounteragentsPricelistDeleteJSONRequestBody`](models-supplier.md#supplierpricelistdeleterequest) | [`*SupplierPriceListDeleteResponse`](models-supplier.md#supplierpricelistdeleteresponse) | [200](#deleteinventorycounteragentspricelistv1-http-200) — Поля `priceListId` | [400](#deleteinventorycounteragentspricelistv1-http-400), [401](#deleteinventorycounteragentspricelistv1-http-401), [403](#deleteinventorycounteragentspricelistv1-http-403), [404](#deleteinventorycounteragentspricelistv1-http-404), [405](#deleteinventorycounteragentspricelistv1-http-405), [429](#deleteinventorycounteragentspricelistv1-http-429), [500](#deleteinventorycounteragentspricelistv1-http-500), [502](#deleteinventorycounteragentspricelistv1-http-502), [504](#deleteinventorycounteragentspricelistv1-http-504) |
+| <a name="index-listinventorycounteragentspricelistsv1"></a> `POST /api/inventory/v1/counteragents/pricelist/list` | [`ListInventoryCounteragentsPricelistsV1`](#listinventorycounteragentspricelistsv1) | [`InventoryV1CounteragentsPricelistListJSONRequestBody`](models-get.md#getpricelistrequest) | [`*GetPriceListResponse`](models-get.md#getpricelistresponse) | [200](#listinventorycounteragentspricelistsv1-http-200) — Список в `items` | [400](#listinventorycounteragentspricelistsv1-http-400), [401](#listinventorycounteragentspricelistsv1-http-401), [403](#listinventorycounteragentspricelistsv1-http-403), [404](#listinventorycounteragentspricelistsv1-http-404), [405](#listinventorycounteragentspricelistsv1-http-405), [429](#listinventorycounteragentspricelistsv1-http-429), [500](#listinventorycounteragentspricelistsv1-http-500) |
+| <a name="index-updateinventorycounteragentspricelistv1"></a> `POST /api/inventory/v1/counteragents/pricelist/update` | [`UpdateInventoryCounteragentsPricelistV1`](#updateinventorycounteragentspricelistv1) | [`InventoryV1CounteragentsPricelistUpdateJSONRequestBody`](models-supplier.md#supplierpricelistupdaterequest) | [`*SupplierPriceListSaveResponse`](models-supplier.md#supplierpricelistsaveresponse) | [200](#updateinventorycounteragentspricelistv1-http-200) — Поля `messages`, `priceListId` | [400](#updateinventorycounteragentspricelistv1-http-400), [401](#updateinventorycounteragentspricelistv1-http-401), [403](#updateinventorycounteragentspricelistv1-http-403), [404](#updateinventorycounteragentspricelistv1-http-404), [405](#updateinventorycounteragentspricelistv1-http-405), [429](#updateinventorycounteragentspricelistv1-http-429), [500](#updateinventorycounteragentspricelistv1-http-500), [502](#updateinventorycounteragentspricelistv1-http-502), [504](#updateinventorycounteragentspricelistv1-http-504) |
+| <a name="index-updateinventorycounteragentsv1"></a> `POST /api/inventory/v1/counteragents/update` | [`UpdateInventoryCounteragentsV1`](#updateinventorycounteragentsv1) | [`InventoryV1CounteragentsUpdateJSONRequestBody`](models-update.md#updatecounteragentrequest) | [`*SaveCounteragentResponse`](models-save.md#savecounteragentresponse) | [200](#updateinventorycounteragentsv1-http-200) — Поля `counteragentId` | [400](#updateinventorycounteragentsv1-http-400), [401](#updateinventorycounteragentsv1-http-401), [403](#updateinventorycounteragentsv1-http-403), [404](#updateinventorycounteragentsv1-http-404), [405](#updateinventorycounteragentsv1-http-405), [409](#updateinventorycounteragentsv1-http-409), [429](#updateinventorycounteragentsv1-http-429), [500](#updateinventorycounteragentsv1-http-500), [502](#updateinventorycounteragentsv1-http-502) |
 
 ## CreateInventoryCounteragentsV1
+
+[К строке в таблице](#index-createinventorycounteragentsv1)
 
 `POST /api/inventory/v1/counteragents/create`
 
@@ -17,6 +32,8 @@ CreateInventoryCounteragentsV1(ctx context.Context, request InventoryV1Counterag
 `Authorization: Bearer …` добавляет `Connection`.
 
 `Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+
+<a name="createinventorycounteragentsv1-request"></a>
 
 ### Тело запроса
 
@@ -96,14 +113,14 @@ if err != nil {
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
 | [201 Created](#createinventorycounteragentsv1-http-201) | Объект создан, поля `counteragentId` | [`SaveCounteragentResponse`](models-save.md#savecounteragentresponse) | [`*SaveCounteragentResponse`](../../api.gen.go#L12556) |
-| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [405 Method Not Allowed](../errors.md#http-405) | HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [409 Conflict](../errors.md#http-409) | Контрагент с совпадающими уникальными реквизитами уже существует. Проверьте код, GLN, ИНН и имя. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [502 Bad Gateway](../errors.md#http-502) | Ошибка шлюза или внутреннего сервиса iiko. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [400 Bad Request](../errors.md#http-400) | <a name="createinventorycounteragentsv1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="createinventorycounteragentsv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [403 Forbidden](../errors.md#http-403) | <a name="createinventorycounteragentsv1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [405 Method Not Allowed](../errors.md#http-405) | <a name="createinventorycounteragentsv1-http-405"></a> HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [409 Conflict](../errors.md#http-409) | <a name="createinventorycounteragentsv1-http-409"></a> Контрагент с совпадающими уникальными реквизитами уже существует. Проверьте код, GLN, ИНН и имя. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="createinventorycounteragentsv1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="createinventorycounteragentsv1-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [502 Bad Gateway](../errors.md#http-502) | <a name="createinventorycounteragentsv1-http-502"></a> Ошибка шлюза или внутреннего сервиса iiko. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
@@ -124,6 +141,8 @@ if err != nil {
 
 ## GetInventoryCounteragentsV1
 
+[К строке в таблице](#index-getinventorycounteragentsv1)
+
 `POST /api/inventory/v1/counteragents/get`
 
 Читает данные ресурса `counteragents` в группе «Inventory.Counteragents».
@@ -135,6 +154,8 @@ GetInventoryCounteragentsV1(ctx context.Context, request InventoryV1Counteragent
 `Authorization: Bearer …` добавляет `Connection`.
 
 `Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+
+<a name="getinventorycounteragentsv1-request"></a>
 
 ### Тело запроса
 
@@ -179,13 +200,13 @@ if err != nil {
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
 | [200 OK](#getinventorycounteragentsv1-http-200) | Поля `cardNumber`, `cellPhone`, `client` и ещё 14 | [`Counteragent`](models-counteragent.md#counteragent) | [`*Counteragent`](../../api.gen.go#L3533) |
-| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [404 Not Found](../errors.md#http-404) | Не найдена сущность «контрагент». Проверьте идентификатор и организацию. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [405 Method Not Allowed](../errors.md#http-405) | HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [400 Bad Request](../errors.md#http-400) | <a name="getinventorycounteragentsv1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="getinventorycounteragentsv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [403 Forbidden](../errors.md#http-403) | <a name="getinventorycounteragentsv1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [404 Not Found](../errors.md#http-404) | <a name="getinventorycounteragentsv1-http-404"></a> Не найдена сущность «контрагент». Проверьте идентификатор и организацию. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [405 Method Not Allowed](../errors.md#http-405) | <a name="getinventorycounteragentsv1-http-405"></a> HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="getinventorycounteragentsv1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="getinventorycounteragentsv1-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
@@ -226,6 +247,8 @@ if err != nil {
 
 ## ListInventoryCounteragentsV1
 
+[К строке в таблице](#index-listinventorycounteragentsv1)
+
 `POST /api/inventory/v1/counteragents/list`
 
 Получает список данные ресурса `counteragents` в группе «Inventory.Counteragents».
@@ -237,6 +260,8 @@ ListInventoryCounteragentsV1(ctx context.Context, request InventoryV1Counteragen
 `Authorization: Bearer …` добавляет `Connection`.
 
 `Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+
+<a name="listinventorycounteragentsv1-request"></a>
 
 ### Тело запроса
 
@@ -283,12 +308,12 @@ if err != nil {
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
 | [200 OK](#listinventorycounteragentsv1-http-200) | Список в `counteragents` | [`GetCounteragentsResponse`](models-get.md#getcounteragentsresponse) | [`*GetCounteragentsResponse`](../../api.gen.go#L5553) |
-| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [405 Method Not Allowed](../errors.md#http-405) | HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [400 Bad Request](../errors.md#http-400) | <a name="listinventorycounteragentsv1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="listinventorycounteragentsv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [403 Forbidden](../errors.md#http-403) | <a name="listinventorycounteragentsv1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [405 Method Not Allowed](../errors.md#http-405) | <a name="listinventorycounteragentsv1-http-405"></a> HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="listinventorycounteragentsv1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="listinventorycounteragentsv1-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
@@ -312,6 +337,8 @@ if err != nil {
 
 ## CreateInventoryCounteragentsPricelistV1
 
+[К строке в таблице](#index-createinventorycounteragentspricelistv1)
+
 `POST /api/inventory/v1/counteragents/pricelist/create`
 
 Создаёт данные ресурса `pricelist` в группе «Inventory.Counteragents».
@@ -323,6 +350,8 @@ CreateInventoryCounteragentsPricelistV1(ctx context.Context, request InventoryV1
 `Authorization: Bearer …` добавляет `Connection`.
 
 `Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+
+<a name="createinventorycounteragentspricelistv1-request"></a>
 
 ### Тело запроса
 
@@ -371,15 +400,15 @@ if err != nil {
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
 | [200 OK](#createinventorycounteragentspricelistv1-http-200) | Поля `messages`, `priceListId` | [`SupplierPriceListSaveResponse`](models-supplier.md#supplierpricelistsaveresponse) | [`*SupplierPriceListSaveResponse`](../../api.gen.go#L13393) |
-| [400 Bad Request](../errors.md#http-400) | iiko отклонила входные данные или содержимое прайс-листа. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | Переданная организация недоступна с текущим API-ключом. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [404 Not Found](../errors.md#http-404) | Не найдена сущность «контрагент». Проверьте идентификатор и организацию. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [405 Method Not Allowed](../errors.md#http-405) | HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [502 Bad Gateway](../errors.md#http-502) | Ошибка шлюза или внутреннего сервиса iiko. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [504 Gateway Timeout](../errors.md#http-504) | Шлюз не дождался ответа внутреннего сервиса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [400 Bad Request](../errors.md#http-400) | <a name="createinventorycounteragentspricelistv1-http-400"></a> iiko отклонила входные данные или содержимое прайс-листа. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="createinventorycounteragentspricelistv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [403 Forbidden](../errors.md#http-403) | <a name="createinventorycounteragentspricelistv1-http-403"></a> Переданная организация недоступна с текущим API-ключом. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [404 Not Found](../errors.md#http-404) | <a name="createinventorycounteragentspricelistv1-http-404"></a> Не найдена сущность «контрагент». Проверьте идентификатор и организацию. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [405 Method Not Allowed](../errors.md#http-405) | <a name="createinventorycounteragentspricelistv1-http-405"></a> HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="createinventorycounteragentspricelistv1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="createinventorycounteragentspricelistv1-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [502 Bad Gateway](../errors.md#http-502) | <a name="createinventorycounteragentspricelistv1-http-502"></a> Ошибка шлюза или внутреннего сервиса iiko. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [504 Gateway Timeout](../errors.md#http-504) | <a name="createinventorycounteragentspricelistv1-http-504"></a> Шлюз не дождался ответа внутреннего сервиса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
@@ -401,6 +430,8 @@ if err != nil {
 
 ## DeleteInventoryCounteragentsPricelistV1
 
+[К строке в таблице](#index-deleteinventorycounteragentspricelistv1)
+
 `POST /api/inventory/v1/counteragents/pricelist/delete`
 
 Удаляет данные ресурса `pricelist` в группе «Inventory.Counteragents».
@@ -412,6 +443,8 @@ DeleteInventoryCounteragentsPricelistV1(ctx context.Context, request InventoryV1
 `Authorization: Bearer …` добавляет `Connection`.
 
 `Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+
+<a name="deleteinventorycounteragentspricelistv1-request"></a>
 
 ### Тело запроса
 
@@ -455,15 +488,15 @@ if err != nil {
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
 | [200 OK](#deleteinventorycounteragentspricelistv1-http-200) | Поля `priceListId` | [`SupplierPriceListDeleteResponse`](models-supplier.md#supplierpricelistdeleteresponse) | [`*SupplierPriceListDeleteResponse`](../../api.gen.go#L13369) |
-| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | Переданная организация недоступна с текущим API-ключом. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [404 Not Found](../errors.md#http-404) | Не найдена сущность «прайс-лист». Проверьте идентификатор и организацию. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [405 Method Not Allowed](../errors.md#http-405) | HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [502 Bad Gateway](../errors.md#http-502) | Ошибка шлюза или внутреннего сервиса iiko. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [504 Gateway Timeout](../errors.md#http-504) | Шлюз не дождался ответа внутреннего сервиса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [400 Bad Request](../errors.md#http-400) | <a name="deleteinventorycounteragentspricelistv1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="deleteinventorycounteragentspricelistv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [403 Forbidden](../errors.md#http-403) | <a name="deleteinventorycounteragentspricelistv1-http-403"></a> Переданная организация недоступна с текущим API-ключом. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [404 Not Found](../errors.md#http-404) | <a name="deleteinventorycounteragentspricelistv1-http-404"></a> Не найдена сущность «прайс-лист». Проверьте идентификатор и организацию. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [405 Method Not Allowed](../errors.md#http-405) | <a name="deleteinventorycounteragentspricelistv1-http-405"></a> HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="deleteinventorycounteragentspricelistv1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="deleteinventorycounteragentspricelistv1-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [502 Bad Gateway](../errors.md#http-502) | <a name="deleteinventorycounteragentspricelistv1-http-502"></a> Ошибка шлюза или внутреннего сервиса iiko. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [504 Gateway Timeout](../errors.md#http-504) | <a name="deleteinventorycounteragentspricelistv1-http-504"></a> Шлюз не дождался ответа внутреннего сервиса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
@@ -484,6 +517,8 @@ if err != nil {
 
 ## ListInventoryCounteragentsPricelistsV1
 
+[К строке в таблице](#index-listinventorycounteragentspricelistsv1)
+
 `POST /api/inventory/v1/counteragents/pricelist/list`
 
 Получает список данные ресурса `pricelist` в группе «Inventory.Counteragents».
@@ -495,6 +530,8 @@ ListInventoryCounteragentsPricelistsV1(ctx context.Context, request InventoryV1C
 `Authorization: Bearer …` добавляет `Connection`.
 
 `Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+
+<a name="listinventorycounteragentspricelistsv1-request"></a>
 
 ### Тело запроса
 
@@ -537,13 +574,13 @@ if err != nil {
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
 | [200 OK](#listinventorycounteragentspricelistsv1-http-200) | Список в `items` | [`GetPriceListResponse`](models-get.md#getpricelistresponse) | [`*GetPriceListResponse`](../../api.gen.go#L5631) |
-| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [404 Not Found](../errors.md#http-404) | Не найдена сущность «контрагент». Проверьте идентификатор и организацию. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [405 Method Not Allowed](../errors.md#http-405) | HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [400 Bad Request](../errors.md#http-400) | <a name="listinventorycounteragentspricelistsv1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="listinventorycounteragentspricelistsv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [403 Forbidden](../errors.md#http-403) | <a name="listinventorycounteragentspricelistsv1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [404 Not Found](../errors.md#http-404) | <a name="listinventorycounteragentspricelistsv1-http-404"></a> Не найдена сущность «контрагент». Проверьте идентификатор и организацию. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [405 Method Not Allowed](../errors.md#http-405) | <a name="listinventorycounteragentspricelistsv1-http-405"></a> HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="listinventorycounteragentspricelistsv1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="listinventorycounteragentspricelistsv1-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
@@ -568,6 +605,8 @@ if err != nil {
 
 ## UpdateInventoryCounteragentsPricelistV1
 
+[К строке в таблице](#index-updateinventorycounteragentspricelistv1)
+
 `POST /api/inventory/v1/counteragents/pricelist/update`
 
 Обновляет данные ресурса `pricelist` в группе «Inventory.Counteragents».
@@ -579,6 +618,8 @@ UpdateInventoryCounteragentsPricelistV1(ctx context.Context, request InventoryV1
 `Authorization: Bearer …` добавляет `Connection`.
 
 `Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+
+<a name="updateinventorycounteragentspricelistv1-request"></a>
 
 ### Тело запроса
 
@@ -627,15 +668,15 @@ if err != nil {
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
 | [200 OK](#updateinventorycounteragentspricelistv1-http-200) | Поля `messages`, `priceListId` | [`SupplierPriceListSaveResponse`](models-supplier.md#supplierpricelistsaveresponse) | [`*SupplierPriceListSaveResponse`](../../api.gen.go#L13393) |
-| [400 Bad Request](../errors.md#http-400) | iiko отклонила входные данные или содержимое прайс-листа. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | Переданная организация недоступна с текущим API-ключом. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [404 Not Found](../errors.md#http-404) | Не найдена сущность «прайс-лист». Проверьте идентификатор и организацию. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [405 Method Not Allowed](../errors.md#http-405) | HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [502 Bad Gateway](../errors.md#http-502) | Ошибка шлюза или внутреннего сервиса iiko. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [504 Gateway Timeout](../errors.md#http-504) | Шлюз не дождался ответа внутреннего сервиса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [400 Bad Request](../errors.md#http-400) | <a name="updateinventorycounteragentspricelistv1-http-400"></a> iiko отклонила входные данные или содержимое прайс-листа. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="updateinventorycounteragentspricelistv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [403 Forbidden](../errors.md#http-403) | <a name="updateinventorycounteragentspricelistv1-http-403"></a> Переданная организация недоступна с текущим API-ключом. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [404 Not Found](../errors.md#http-404) | <a name="updateinventorycounteragentspricelistv1-http-404"></a> Не найдена сущность «прайс-лист». Проверьте идентификатор и организацию. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [405 Method Not Allowed](../errors.md#http-405) | <a name="updateinventorycounteragentspricelistv1-http-405"></a> HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="updateinventorycounteragentspricelistv1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="updateinventorycounteragentspricelistv1-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [502 Bad Gateway](../errors.md#http-502) | <a name="updateinventorycounteragentspricelistv1-http-502"></a> Ошибка шлюза или внутреннего сервиса iiko. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [504 Gateway Timeout](../errors.md#http-504) | <a name="updateinventorycounteragentspricelistv1-http-504"></a> Шлюз не дождался ответа внутреннего сервиса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
@@ -657,6 +698,8 @@ if err != nil {
 
 ## UpdateInventoryCounteragentsV1
 
+[К строке в таблице](#index-updateinventorycounteragentsv1)
+
 `POST /api/inventory/v1/counteragents/update`
 
 Обновляет данные ресурса `counteragents` в группе «Inventory.Counteragents».
@@ -668,6 +711,8 @@ UpdateInventoryCounteragentsV1(ctx context.Context, request InventoryV1Counterag
 `Authorization: Bearer …` добавляет `Connection`.
 
 `Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+
+<a name="updateinventorycounteragentsv1-request"></a>
 
 ### Тело запроса
 
@@ -749,15 +794,15 @@ if err != nil {
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
 | [200 OK](#updateinventorycounteragentsv1-http-200) | Поля `counteragentId` | [`SaveCounteragentResponse`](models-save.md#savecounteragentresponse) | [`*SaveCounteragentResponse`](../../api.gen.go#L12556) |
-| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [404 Not Found](../errors.md#http-404) | Не найдена сущность «контрагент». Проверьте идентификатор и организацию. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [405 Method Not Allowed](../errors.md#http-405) | HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [409 Conflict](../errors.md#http-409) | Контрагент с совпадающими уникальными реквизитами уже существует. Проверьте код, GLN, ИНН и имя. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [502 Bad Gateway](../errors.md#http-502) | Ошибка шлюза или внутреннего сервиса iiko. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [400 Bad Request](../errors.md#http-400) | <a name="updateinventorycounteragentsv1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="updateinventorycounteragentsv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [403 Forbidden](../errors.md#http-403) | <a name="updateinventorycounteragentsv1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [404 Not Found](../errors.md#http-404) | <a name="updateinventorycounteragentsv1-http-404"></a> Не найдена сущность «контрагент». Проверьте идентификатор и организацию. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [405 Method Not Allowed](../errors.md#http-405) | <a name="updateinventorycounteragentsv1-http-405"></a> HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [409 Conflict](../errors.md#http-409) | <a name="updateinventorycounteragentsv1-http-409"></a> Контрагент с совпадающими уникальными реквизитами уже существует. Проверьте код, GLN, ИНН и имя. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="updateinventorycounteragentsv1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="updateinventorycounteragentsv1-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [502 Bad Gateway](../errors.md#http-502) | <a name="updateinventorycounteragentsv1-http-502"></a> Ошибка шлюза или внутреннего сервиса iiko. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).

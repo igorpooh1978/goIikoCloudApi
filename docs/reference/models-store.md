@@ -35,6 +35,10 @@ OpenAPI `StoreListResponse`. Go [`StoreListResponse`](../../api.gen.go#L13033).
 | --- | --- | --- | --- | --- |
 | `stores` | iiko не уточняет назначение поля в OpenAPI. | массив [`Store`](models-store.md#store) | необязательное | — |
 
+Используется в операциях
+
+- [`ListInventoryStoresV1` HTTP 200](inventory-organizations.md#listinventorystoresv1-http-200)
+
 ## storespecification
 
 OpenAPI `StoreSpecification`. Go [`StoreSpecification`](../../api.gen.go#L13039).

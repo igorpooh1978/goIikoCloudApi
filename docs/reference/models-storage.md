@@ -34,3 +34,7 @@ OpenAPI `StorageListResponse`. Go [`StorageListResponse`](../../api.gen.go#L1296
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
 | `stores` | iiko не уточняет назначение поля в OpenAPI. | массив [`Storage`](models-storage.md#storage) | необязательное | — |
+
+Используется в операциях
+
+- [`ListInventoryStoragesV2` HTTP 200](inventory-storages.md#listinventorystoragesv2-http-200)

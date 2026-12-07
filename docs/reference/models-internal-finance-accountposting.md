@@ -16,6 +16,10 @@ OpenAPI `internal_finance_accountposting.AccountPostingListRequest`. Go [`Intern
 | `organizationIds` | Организации, по которым запрашиваются данные. См. [GetOrganizations](organizations.md#getorganizations). | массив `string` | необязательное | — |
 | `to` | Данные — конечная граница или получатель. | `string` | необязательное | — |
 
+Используется в операциях
+
+- [`ListFinanceAccountPostingsV1` Request](finance-accountposting.md#listfinanceaccountpostingsv1-request)
+
 ## internal-finance-accountposting-accountpostinglistresponse
 
 OpenAPI `internal_finance_accountposting.AccountPostingListResponse`. Go [`InternalFinanceAccountpostingAccountPostingListResponse`](../../api.gen.go#L24252).
@@ -27,6 +31,10 @@ OpenAPI `internal_finance_accountposting.AccountPostingListResponse`. Go [`Inter
 | `openingBalanceAmount` | Данные — `opening` / остаток или баланс / количество. | `number` | необязательное | — |
 | `periodChangeAmount` | Данные — период / изменение / количество. | `number` | необязательное | — |
 | `postings` | Подробности приведены в описании схемы OpenAPI. | массив [`InternalFinanceAccountpostingPosting`](models-internal-finance-accountposting.md#internal-finance-accountposting-posting) | необязательное | — |
+
+Используется в операциях
+
+- [`ListFinanceAccountPostingsV1` HTTP 200](finance-accountposting.md#listfinanceaccountpostingsv1-http-200)
 
 ## internal-finance-accountposting-posting
 

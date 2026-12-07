@@ -13,3 +13,7 @@ OpenAPI `AssembledRequest`. Go [`AssembledRequest`](../../api.gen.go#L2623).
 | `dateFrom` | Начальная граница периода. | `string` | необязательное | — |
 | `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | необязательное | — |
 | `productId` | Идентификатор карточки товара в номенклатуре. См. [ListNomenclatureProductsV2](nomenclature-nomenclatureproduct.md#listnomenclatureproductsv2). | `string` (`uuid`) | необязательное | — |
+
+Используется в операциях
+
+- [`GetNomenclatureAssemblyChartAssembledV2` Request](nomenclature-assemblychart.md#getnomenclatureassemblychartassembledv2-request)

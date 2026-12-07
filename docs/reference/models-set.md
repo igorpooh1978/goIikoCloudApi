@@ -14,6 +14,11 @@ OpenAPI `SetPaymentDateOutgoingRequest`. Go [`SetPaymentDateOutgoingRequest`](..
 | `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` | обязательное | — |
 | `paymentDate` | Дата — оплата. | `string` | обязательное | — |
 
+Используется в операциях
+
+- [`SetInventoryOutgoingInvoicePatchPaymentDateV1` Request](inventory-outgoinginvoices.md#setinventoryoutgoinginvoicepatchpaymentdatev1-request)
+- [`SetInventoryOutgoingInvoicePatchPaymentDateV2` Request](inventory-outgoinginvoices.md#setinventoryoutgoinginvoicepatchpaymentdatev2-request)
+
 ## setpaymentdateoutgoingresponse
 
 OpenAPI `SetPaymentDateOutgoingResponse`. Go [`SetPaymentDateOutgoingResponse`](../../api.gen.go#L12625).
@@ -21,6 +26,11 @@ OpenAPI `SetPaymentDateOutgoingResponse`. Go [`SetPaymentDateOutgoingResponse`](
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
 | `message` | Текст, которым iiko поясняет результат операции. | `string` | необязательное | — |
+
+Используется в операциях
+
+- [`SetInventoryOutgoingInvoicePatchPaymentDateV1` HTTP 200](inventory-outgoinginvoices.md#setinventoryoutgoinginvoicepatchpaymentdatev1-http-200)
+- [`SetInventoryOutgoingInvoicePatchPaymentDateV2` HTTP 200](inventory-outgoinginvoices.md#setinventoryoutgoinginvoicepatchpaymentdatev2-http-200)
 
 ## setpaymentdaterequest
 
@@ -32,6 +42,11 @@ OpenAPI `SetPaymentDateRequest`. Go [`SetPaymentDateRequest`](../../api.gen.go#L
 | `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` | обязательное | — |
 | `paymentDate` | Дата — оплата. | `string` | обязательное | — |
 
+Используется в операциях
+
+- [`SetInventoryIncomingInvoicePatchPaymentDateV1` Request](inventory-incominginvoices.md#setinventoryincominginvoicepatchpaymentdatev1-request)
+- [`SetInventoryIncomingInvoicePatchPaymentDateV2` Request](inventory-incominginvoices.md#setinventoryincominginvoicepatchpaymentdatev2-request)
+
 ## setpaymentdateresponse
 
 OpenAPI `SetPaymentDateResponse`. Go [`SetPaymentDateResponse`](../../api.gen.go#L12643).
@@ -39,3 +54,8 @@ OpenAPI `SetPaymentDateResponse`. Go [`SetPaymentDateResponse`](../../api.gen.go
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
 | `message` | Текст, которым iiko поясняет результат операции. | `string` | необязательное | — |
+
+Используется в операциях
+
+- [`SetInventoryIncomingInvoicePatchPaymentDateV1` HTTP 200](inventory-incominginvoices.md#setinventoryincominginvoicepatchpaymentdatev1-http-200)
+- [`SetInventoryIncomingInvoicePatchPaymentDateV2` HTTP 200](inventory-incominginvoices.md#setinventoryincominginvoicepatchpaymentdatev2-http-200)

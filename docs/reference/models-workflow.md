@@ -23,3 +23,7 @@ OpenAPI `Workflow`. Go [`Workflow`](../../api.gen.go#L14002).
 | `updatedAt` | Данные — обновление / `at`. | `string` | необязательное | — |
 | `updatedBy` | Данные — обновление / `by`. | `string` | необязательное | — |
 | `workflowType` | Вид — `workflow`. | `string` | необязательное | — |
+
+Используется в операциях
+
+- [`GetPurchasingWorkflowsV1` HTTP 200](publicapipurchasing-workflow.md#getpurchasingworkflowsv1-http-200)

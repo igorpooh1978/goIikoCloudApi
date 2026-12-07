@@ -25,6 +25,10 @@ OpenAPI `AlcoholClassListRequest`. Go [`AlcoholClassListRequest`](../../api.gen.
 | `limit` | Верхняя граница числа элементов в одной странице выдачи. Допустимые значения от 1 до 1000. | `integer` | необязательное | — |
 | `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
 
+Используется в операциях
+
+- [`ListNomenclatureAlcoholClassesV1` Request](nomenclature-directories.md#listnomenclaturealcoholclassesv1-request)
+
 ## alcoholclasslistresponse
 
 OpenAPI `AlcoholClassListResponse`. Go [`AlcoholClassListResponse`](../../api.gen.go#L2500).
@@ -35,3 +39,7 @@ OpenAPI `AlcoholClassListResponse`. Go [`AlcoholClassListResponse`](../../api.ge
 | `limit` | Верхняя граница числа элементов в одной странице выдачи. Допустимые значения от 1 до 1000. | `integer` | необязательное | — |
 | `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
 | `totalCount` | Общее число записей, удовлетворяющих запросу, до разбиения на страницы. | `integer` | необязательное | — |
+
+Используется в операциях
+
+- [`ListNomenclatureAlcoholClassesV1` HTTP 200](nomenclature-directories.md#listnomenclaturealcoholclassesv1-http-200)

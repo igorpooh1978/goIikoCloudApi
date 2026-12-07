@@ -38,6 +38,10 @@ OpenAPI `TransformationDocumentCreateRequest`. Go [`TransformationDocumentCreate
 | `storeFrom` | Склад-источник перемещения. | `string` | обязательное | — |
 | `storeTo` | Склад-получатель перемещения. | `string` | обязательное | — |
 
+Используется в операциях
+
+- [`CreateInventoryTransformationDocumentV1` Request](inventory-transformationdocument.md#createinventorytransformationdocumentv1-request)
+
 ## transformationdocumentgetitem
 
 OpenAPI `TransformationDocumentGetItem`. Go [`TransformationDocumentGetItem`](../../api.gen.go#L13675).
@@ -78,6 +82,10 @@ OpenAPI `TransformationDocumentGetResponse`. Go [`TransformationDocumentGetRespo
 | `userCreated` | Пользователь, создавший запись. | `string` | необязательное | — |
 | `userModified` | Пользователь, изменивший запись последним. | `string` | необязательное | — |
 
+Используется в операциях
+
+- [`GetInventoryTransformationDocumentV1` HTTP 200](inventory-transformationdocument.md#getinventorytransformationdocumentv1-http-200)
+
 ## transformationdocumentlistitem
 
 OpenAPI `TransformationDocumentListItem`. Go [`TransformationDocumentListItem`](../../api.gen.go#L13759).
@@ -103,6 +111,10 @@ OpenAPI `TransformationDocumentListItem`. Go [`TransformationDocumentListItem`](
 | `userCreated` | Пользователь, создавший запись. | `string` | необязательное | — |
 | `userModified` | Пользователь, изменивший запись последним. | `string` | необязательное | — |
 
+Используется в операциях
+
+- [`ListInventoryTransformationDocumentsV1` HTTP 200](inventory-transformationdocument.md#listinventorytransformationdocumentsv1-http-200)
+
 ## transformationdocumentsaveresponse
 
 OpenAPI `TransformationDocumentSaveResponse`. Go [`TransformationDocumentSaveResponse`](../../api.gen.go#L13816).
@@ -112,6 +124,14 @@ OpenAPI `TransformationDocumentSaveResponse`. Go [`TransformationDocumentSaveRes
 | `documentId` | Идентификатор документа. Для изменения существующего документа используйте ID из чтения этого типа документа. | `string` | необязательное | — |
 | `documentNumber` | Номер документа для отображения и поиска. | `string` | необязательное | — |
 | `message` | Текст, которым iiko поясняет результат операции. | `string` | необязательное | — |
+
+Используется в операциях
+
+- [`CancelInventoryTransformationDocumentV1` HTTP 200](inventory-transformationdocument.md#cancelinventorytransformationdocumentv1-http-200)
+- [`CreateInventoryTransformationDocumentV1` HTTP 201](inventory-transformationdocument.md#createinventorytransformationdocumentv1-http-201)
+- [`PostInventoryTransformationDocumentV1` HTTP 200](inventory-transformationdocument.md#postinventorytransformationdocumentv1-http-200)
+- [`UnpostInventoryTransformationDocumentV1` HTTP 200](inventory-transformationdocument.md#unpostinventorytransformationdocumentv1-http-200)
+- [`UpdateInventoryTransformationDocumentV1` HTTP 200](inventory-transformationdocument.md#updateinventorytransformationdocumentv1-http-200)
 
 ## transformationdocumentupdaterequest
 
@@ -134,3 +154,7 @@ OpenAPI `TransformationDocumentUpdateRequest`. Go [`TransformationDocumentUpdate
 | `product` | Товар, к которому относится позиция. | `string` | обязательное | — |
 | `storeFrom` | Склад-источник перемещения. | `string` | обязательное | — |
 | `storeTo` | Склад-получатель перемещения. | `string` | обязательное | — |
+
+Используется в операциях
+
+- [`UpdateInventoryTransformationDocumentV1` Request](inventory-transformationdocument.md#updateinventorytransformationdocumentv1-request)

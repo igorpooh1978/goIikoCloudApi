@@ -2,9 +2,23 @@
 
 # Finance.OutgoingService
 
-[Все операции](../operations.md)
+[Все группы](../operations.md)
+
+## Таблица операций
+
+| HTTP | Метод Connection | Request | Response | Успех | Ошибки по OpenAPI |
+| --- | --- | --- | --- | --- | --- |
+| <a name="index-cancelfinanceoutgoingservicev1"></a> `POST /api/finance/v1/outgoing_service/cancel` | [`CancelFinanceOutgoingServiceV1`](#cancelfinanceoutgoingservicev1) | [`FinanceV1OutgoingServiceCancelJSONRequestBody`](models-get.md#getbyidrequest) | [`*OutgoingServiceSaveResponse`](models-outgoing.md#outgoingservicesaveresponse) | [200](#cancelfinanceoutgoingservicev1-http-200) — Поля `documentId`, `documentNumber`, `message` | [400](#cancelfinanceoutgoingservicev1-http-400), [401](#cancelfinanceoutgoingservicev1-http-401), [405](#cancelfinanceoutgoingservicev1-http-405), [429](#cancelfinanceoutgoingservicev1-http-429), [500](#cancelfinanceoutgoingservicev1-http-500) |
+| <a name="index-createfinanceoutgoingservicev1"></a> `POST /api/finance/v1/outgoing_service/create` | [`CreateFinanceOutgoingServiceV1`](#createfinanceoutgoingservicev1) | [`FinanceV1OutgoingServiceCreateJSONRequestBody`](models-outgoing.md#outgoingservicecreaterequest) | [`*OutgoingServiceSaveResponse`](models-outgoing.md#outgoingservicesaveresponse) | [201](#createfinanceoutgoingservicev1-http-201) — Объект создан, поля `documentId`, `documentNumber`, `message` | [400](#createfinanceoutgoingservicev1-http-400), [401](#createfinanceoutgoingservicev1-http-401), [405](#createfinanceoutgoingservicev1-http-405), [429](#createfinanceoutgoingservicev1-http-429), [500](#createfinanceoutgoingservicev1-http-500) |
+| <a name="index-getfinanceoutgoingservicev1"></a> `POST /api/finance/v1/outgoing_service/get` | [`GetFinanceOutgoingServiceV1`](#getfinanceoutgoingservicev1) | [`FinanceV1OutgoingServiceGetJSONRequestBody`](models-get.md#getbyidrequest) | [`*OutgoingServiceGetResponse`](models-outgoing.md#outgoingservicegetresponse) | [200](#getfinanceoutgoingservicev1-http-200) — Поля `comment`, `conception`, `contractDate` и ещё 17 | [400](#getfinanceoutgoingservicev1-http-400), [401](#getfinanceoutgoingservicev1-http-401), [405](#getfinanceoutgoingservicev1-http-405), [429](#getfinanceoutgoingservicev1-http-429), [500](#getfinanceoutgoingservicev1-http-500) |
+| <a name="index-listfinanceoutgoingservicesv1"></a> `POST /api/finance/v1/outgoing_service/list` | [`ListFinanceOutgoingServicesV1`](#listfinanceoutgoingservicesv1) | [`FinanceV1OutgoingServiceListJSONRequestBody`](models-list.md#listrequest) | [`*[]OutgoingServiceListItem`](models-outgoing.md#outgoingservicelistitem) | [200](#listfinanceoutgoingservicesv1-http-200) — Массив элементов `OutgoingServiceListItem` | [400](#listfinanceoutgoingservicesv1-http-400), [401](#listfinanceoutgoingservicesv1-http-401), [405](#listfinanceoutgoingservicesv1-http-405), [429](#listfinanceoutgoingservicesv1-http-429), [500](#listfinanceoutgoingservicesv1-http-500) |
+| <a name="index-postfinanceoutgoingservicev1"></a> `POST /api/finance/v1/outgoing_service/post` | [`PostFinanceOutgoingServiceV1`](#postfinanceoutgoingservicev1) | [`FinanceV1OutgoingServicePostJSONRequestBody`](models-get.md#getbyidrequest) | [`*OutgoingServiceSaveResponse`](models-outgoing.md#outgoingservicesaveresponse) | [200](#postfinanceoutgoingservicev1-http-200) — Поля `documentId`, `documentNumber`, `message` | [400](#postfinanceoutgoingservicev1-http-400), [401](#postfinanceoutgoingservicev1-http-401), [405](#postfinanceoutgoingservicev1-http-405), [429](#postfinanceoutgoingservicev1-http-429), [500](#postfinanceoutgoingservicev1-http-500) |
+| <a name="index-unpostfinanceoutgoingservicev1"></a> `POST /api/finance/v1/outgoing_service/unpost` | [`UnpostFinanceOutgoingServiceV1`](#unpostfinanceoutgoingservicev1) | [`FinanceV1OutgoingServiceUnpostJSONRequestBody`](models-get.md#getbyidrequest) | [`*OutgoingServiceSaveResponse`](models-outgoing.md#outgoingservicesaveresponse) | [200](#unpostfinanceoutgoingservicev1-http-200) — Поля `documentId`, `documentNumber`, `message` | [400](#unpostfinanceoutgoingservicev1-http-400), [401](#unpostfinanceoutgoingservicev1-http-401), [405](#unpostfinanceoutgoingservicev1-http-405), [429](#unpostfinanceoutgoingservicev1-http-429), [500](#unpostfinanceoutgoingservicev1-http-500) |
+| <a name="index-updatefinanceoutgoingservicev1"></a> `POST /api/finance/v1/outgoing_service/update` | [`UpdateFinanceOutgoingServiceV1`](#updatefinanceoutgoingservicev1) | [`FinanceV1OutgoingServiceUpdateJSONRequestBody`](models-outgoing.md#outgoingserviceupdaterequest) | [`*OutgoingServiceSaveResponse`](models-outgoing.md#outgoingservicesaveresponse) | [200](#updatefinanceoutgoingservicev1-http-200) — Поля `documentId`, `documentNumber`, `message` | [400](#updatefinanceoutgoingservicev1-http-400), [401](#updatefinanceoutgoingservicev1-http-401), [405](#updatefinanceoutgoingservicev1-http-405), [429](#updatefinanceoutgoingservicev1-http-429), [500](#updatefinanceoutgoingservicev1-http-500) |
 
 ## CancelFinanceOutgoingServiceV1
+
+[К строке в таблице](#index-cancelfinanceoutgoingservicev1)
 
 `POST /api/finance/v1/outgoing_service/cancel`
 
@@ -17,6 +31,8 @@ CancelFinanceOutgoingServiceV1(ctx context.Context, request FinanceV1OutgoingSer
 `Authorization: Bearer …` добавляет `Connection`.
 
 `Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+
+<a name="cancelfinanceoutgoingservicev1-request"></a>
 
 ### Тело запроса
 
@@ -62,11 +78,11 @@ if err != nil {
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
 | [200 OK](#cancelfinanceoutgoingservicev1-http-200) | Поля `documentId`, `documentNumber`, `message` | [`OutgoingServiceSaveResponse`](models-outgoing.md#outgoingservicesaveresponse) | [`*OutgoingServiceSaveResponse`](../../api.gen.go#L10707) |
-| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [405 Method Not Allowed](../errors.md#http-405) | HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [400 Bad Request](../errors.md#http-400) | <a name="cancelfinanceoutgoingservicev1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="cancelfinanceoutgoingservicev1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [405 Method Not Allowed](../errors.md#http-405) | <a name="cancelfinanceoutgoingservicev1-http-405"></a> HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="cancelfinanceoutgoingservicev1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="cancelfinanceoutgoingservicev1-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
@@ -91,6 +107,8 @@ if err != nil {
 
 ## CreateFinanceOutgoingServiceV1
 
+[К строке в таблице](#index-createfinanceoutgoingservicev1)
+
 `POST /api/finance/v1/outgoing_service/create`
 
 Создаёт данные ресурса `outgoing_service` в группе «Finance.OutgoingService».
@@ -102,6 +120,8 @@ CreateFinanceOutgoingServiceV1(ctx context.Context, request FinanceV1OutgoingSer
 `Authorization: Bearer …` добавляет `Connection`.
 
 `Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+
+<a name="createfinanceoutgoingservicev1-request"></a>
 
 ### Тело запроса
 
@@ -168,11 +188,11 @@ if err != nil {
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
 | [201 Created](#createfinanceoutgoingservicev1-http-201) | Объект создан, поля `documentId`, `documentNumber`, `message` | [`OutgoingServiceSaveResponse`](models-outgoing.md#outgoingservicesaveresponse) | [`*OutgoingServiceSaveResponse`](../../api.gen.go#L10707) |
-| [400 Bad Request](../errors.md#http-400) | Данные не прошли проверку, тело отсутствует или JSON не разобран. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [405 Method Not Allowed](../errors.md#http-405) | HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [400 Bad Request](../errors.md#http-400) | <a name="createfinanceoutgoingservicev1-http-400"></a> Данные не прошли проверку, тело отсутствует или JSON не разобран. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="createfinanceoutgoingservicev1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [405 Method Not Allowed](../errors.md#http-405) | <a name="createfinanceoutgoingservicev1-http-405"></a> HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="createfinanceoutgoingservicev1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="createfinanceoutgoingservicev1-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
@@ -197,6 +217,8 @@ if err != nil {
 
 ## GetFinanceOutgoingServiceV1
 
+[К строке в таблице](#index-getfinanceoutgoingservicev1)
+
 `POST /api/finance/v1/outgoing_service/get`
 
 Читает данные ресурса `outgoing_service` в группе «Finance.OutgoingService».
@@ -208,6 +230,8 @@ GetFinanceOutgoingServiceV1(ctx context.Context, request FinanceV1OutgoingServic
 `Authorization: Bearer …` добавляет `Connection`.
 
 `Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+
+<a name="getfinanceoutgoingservicev1-request"></a>
 
 ### Тело запроса
 
@@ -253,11 +277,11 @@ if err != nil {
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
 | [200 OK](#getfinanceoutgoingservicev1-http-200) | Поля `comment`, `conception`, `contractDate` и ещё 17 | [`OutgoingServiceGetResponse`](models-outgoing.md#outgoingservicegetresponse) | [`*OutgoingServiceGetResponse`](../../api.gen.go#L10590) |
-| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [405 Method Not Allowed](../errors.md#http-405) | HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [400 Bad Request](../errors.md#http-400) | <a name="getfinanceoutgoingservicev1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="getfinanceoutgoingservicev1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [405 Method Not Allowed](../errors.md#http-405) | <a name="getfinanceoutgoingservicev1-http-405"></a> HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="getfinanceoutgoingservicev1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="getfinanceoutgoingservicev1-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
@@ -301,6 +325,8 @@ if err != nil {
 
 ## ListFinanceOutgoingServicesV1
 
+[К строке в таблице](#index-listfinanceoutgoingservicesv1)
+
 `POST /api/finance/v1/outgoing_service/list`
 
 Получает список данные ресурса `outgoing_service` в группе «Finance.OutgoingService».
@@ -312,6 +338,8 @@ ListFinanceOutgoingServicesV1(ctx context.Context, request FinanceV1OutgoingServ
 `Authorization: Bearer …` добавляет `Connection`.
 
 `Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+
+<a name="listfinanceoutgoingservicesv1-request"></a>
 
 ### Тело запроса
 
@@ -362,11 +390,11 @@ if err != nil {
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
 | [200 OK](#listfinanceoutgoingservicesv1-http-200) | Массив элементов `OutgoingServiceListItem` | массив [`OutgoingServiceListItem`](models-outgoing.md#outgoingservicelistitem) | `*[]OutgoingServiceListItem` |
-| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [405 Method Not Allowed](../errors.md#http-405) | HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [400 Bad Request](../errors.md#http-400) | <a name="listfinanceoutgoingservicesv1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="listfinanceoutgoingservicesv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [405 Method Not Allowed](../errors.md#http-405) | <a name="listfinanceoutgoingservicesv1-http-405"></a> HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="listfinanceoutgoingservicesv1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="listfinanceoutgoingservicesv1-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
@@ -385,6 +413,8 @@ if err != nil {
 
 ## PostFinanceOutgoingServiceV1
 
+[К строке в таблице](#index-postfinanceoutgoingservicev1)
+
 `POST /api/finance/v1/outgoing_service/post`
 
 Проводит данные ресурса `outgoing_service` в группе «Finance.OutgoingService».
@@ -396,6 +426,8 @@ PostFinanceOutgoingServiceV1(ctx context.Context, request FinanceV1OutgoingServi
 `Authorization: Bearer …` добавляет `Connection`.
 
 `Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+
+<a name="postfinanceoutgoingservicev1-request"></a>
 
 ### Тело запроса
 
@@ -441,11 +473,11 @@ if err != nil {
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
 | [200 OK](#postfinanceoutgoingservicev1-http-200) | Поля `documentId`, `documentNumber`, `message` | [`OutgoingServiceSaveResponse`](models-outgoing.md#outgoingservicesaveresponse) | [`*OutgoingServiceSaveResponse`](../../api.gen.go#L10707) |
-| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [405 Method Not Allowed](../errors.md#http-405) | HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [400 Bad Request](../errors.md#http-400) | <a name="postfinanceoutgoingservicev1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="postfinanceoutgoingservicev1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [405 Method Not Allowed](../errors.md#http-405) | <a name="postfinanceoutgoingservicev1-http-405"></a> HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="postfinanceoutgoingservicev1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="postfinanceoutgoingservicev1-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
@@ -470,6 +502,8 @@ if err != nil {
 
 ## UnpostFinanceOutgoingServiceV1
 
+[К строке в таблице](#index-unpostfinanceoutgoingservicev1)
+
 `POST /api/finance/v1/outgoing_service/unpost`
 
 Отменяет проведение данные ресурса `outgoing_service` в группе «Finance.OutgoingService».
@@ -481,6 +515,8 @@ UnpostFinanceOutgoingServiceV1(ctx context.Context, request FinanceV1OutgoingSer
 `Authorization: Bearer …` добавляет `Connection`.
 
 `Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+
+<a name="unpostfinanceoutgoingservicev1-request"></a>
 
 ### Тело запроса
 
@@ -526,11 +562,11 @@ if err != nil {
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
 | [200 OK](#unpostfinanceoutgoingservicev1-http-200) | Поля `documentId`, `documentNumber`, `message` | [`OutgoingServiceSaveResponse`](models-outgoing.md#outgoingservicesaveresponse) | [`*OutgoingServiceSaveResponse`](../../api.gen.go#L10707) |
-| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [405 Method Not Allowed](../errors.md#http-405) | HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [400 Bad Request](../errors.md#http-400) | <a name="unpostfinanceoutgoingservicev1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="unpostfinanceoutgoingservicev1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [405 Method Not Allowed](../errors.md#http-405) | <a name="unpostfinanceoutgoingservicev1-http-405"></a> HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="unpostfinanceoutgoingservicev1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="unpostfinanceoutgoingservicev1-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
@@ -555,6 +591,8 @@ if err != nil {
 
 ## UpdateFinanceOutgoingServiceV1
 
+[К строке в таблице](#index-updatefinanceoutgoingservicev1)
+
 `POST /api/finance/v1/outgoing_service/update`
 
 Обновляет данные ресурса `outgoing_service` в группе «Finance.OutgoingService».
@@ -566,6 +604,8 @@ UpdateFinanceOutgoingServiceV1(ctx context.Context, request FinanceV1OutgoingSer
 `Authorization: Bearer …` добавляет `Connection`.
 
 `Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+
+<a name="updatefinanceoutgoingservicev1-request"></a>
 
 ### Тело запроса
 
@@ -634,11 +674,11 @@ if err != nil {
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
 | [200 OK](#updatefinanceoutgoingservicev1-http-200) | Поля `documentId`, `documentNumber`, `message` | [`OutgoingServiceSaveResponse`](models-outgoing.md#outgoingservicesaveresponse) | [`*OutgoingServiceSaveResponse`](../../api.gen.go#L10707) |
-| [400 Bad Request](../errors.md#http-400) | Ошибка валидации, отсутствие или неверный формат JSON либо документ не найден. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [405 Method Not Allowed](../errors.md#http-405) | HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [400 Bad Request](../errors.md#http-400) | <a name="updatefinanceoutgoingservicev1-http-400"></a> Ошибка валидации, отсутствие или неверный формат JSON либо документ не найден. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="updatefinanceoutgoingservicev1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [405 Method Not Allowed](../errors.md#http-405) | <a name="updatefinanceoutgoingservicev1-http-405"></a> HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="updatefinanceoutgoingservicev1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="updatefinanceoutgoingservicev1-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).

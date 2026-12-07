@@ -12,6 +12,15 @@ OpenAPI `AssemblyChartCommonResponse`. Go [`AssemblyChartCommonResponse`](../../
 | --- | --- | --- | --- | --- |
 | `id` | Идентификатор этой записи в iikoCloud. | `string` (`uuid`) | необязательное | — |
 
+Используется в операциях
+
+- [`CreateNomenclatureAssemblyChartV1` HTTP 201](nomenclature-assemblychart.md#createnomenclatureassemblychartv1-http-201)
+- [`DeleteNomenclatureAssemblyChartV1` HTTP 200](nomenclature-assemblychart.md#deletenomenclatureassemblychartv1-http-200)
+- [`UpdateNomenclatureAssemblyChartV1` HTTP 200](nomenclature-assemblychart.md#updatenomenclatureassemblychartv1-http-200)
+- [`CreateNomenclatureAssemblyChartV2` HTTP 201](nomenclature-assemblychart.md#createnomenclatureassemblychartv2-http-201)
+- [`DeleteNomenclatureAssemblyChartV2` HTTP 200](nomenclature-assemblychart.md#deletenomenclatureassemblychartv2-http-200)
+- [`UpdateNomenclatureAssemblyChartV2` HTTP 200](nomenclature-assemblychart.md#updatenomenclatureassemblychartv2-http-200)
+
 ## assemblychartcommonresponsev3
 
 OpenAPI `AssemblyChartCommonResponseV3`. Go [`AssemblyChartCommonResponseV3`](../../api.gen.go#L2641).
@@ -19,6 +28,12 @@ OpenAPI `AssemblyChartCommonResponseV3`. Go [`AssemblyChartCommonResponseV3`](..
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
 | `id` | Идентификатор этой записи в iikoCloud. | `string` (`uuid`) | необязательное | — |
+
+Используется в операциях
+
+- [`CreateNomenclatureAssemblyChartV3` HTTP 201](nomenclature-assemblychart.md#createnomenclatureassemblychartv3-http-201)
+- [`DeleteNomenclatureAssemblyChartV3` HTTP 200](nomenclature-assemblychart.md#deletenomenclatureassemblychartv3-http-200)
+- [`UpdateNomenclatureAssemblyChartV3` HTTP 200](nomenclature-assemblychart.md#updatenomenclatureassemblychartv3-http-200)
 
 ## assemblychartitem
 
@@ -125,6 +140,10 @@ OpenAPI `AssemblyChartListRequest`. Go [`AssemblyChartListRequest`](../../api.ge
 | `knownRevision` | Ревизия — `known`. | `integer` | необязательное | — |
 | `productId` | Идентификатор карточки товара в номенклатуре. См. [ListNomenclatureProductsV2](nomenclature-nomenclatureproduct.md#listnomenclatureproductsv2). | `string` (`uuid`) | необязательное | — |
 
+Используется в операциях
+
+- [`ListNomenclatureAssemblyChartsV2` Request](nomenclature-assemblychart.md#listnomenclatureassemblychartsv2-request)
+
 ## assemblychartlistrequestv3
 
 OpenAPI `AssemblyChartListRequestV3`. Go [`AssemblyChartListRequestV3`](../../api.gen.go#L2872).
@@ -140,6 +159,10 @@ OpenAPI `AssemblyChartListRequestV3`. Go [`AssemblyChartListRequestV3`](../../ap
 | `limit` | Верхняя граница числа элементов в одной странице выдачи. | `integer` | необязательное | — |
 | `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
 
+Используется в операциях
+
+- [`ListNomenclatureAssemblyChartsV3` Request](nomenclature-assemblychart.md#listnomenclatureassemblychartsv3-request)
+
 ## assemblychartlistresponse
 
 OpenAPI `AssemblyChartListResponse`. Go [`AssemblyChartListResponse`](../../api.gen.go#L2899).
@@ -153,6 +176,10 @@ OpenAPI `AssemblyChartListResponse`. Go [`AssemblyChartListResponse`](../../api.
 | `preparedCharts` | Подробности приведены в описании схемы OpenAPI. | массив [`PreparedChartDto`](models-prepared.md#preparedchartdto) | необязательное | — |
 | `totalCount` | Общее число записей, удовлетворяющих запросу, до разбиения на страницы. | `integer` | необязательное | — |
 
+Используется в операциях
+
+- [`ListNomenclatureAssemblyChartsV2` HTTP 200](nomenclature-assemblychart.md#listnomenclatureassemblychartsv2-http-200)
+
 ## assemblychartlistresponsev3
 
 OpenAPI `AssemblyChartListResponseV3`. Go [`AssemblyChartListResponseV3`](../../api.gen.go#L2920).
@@ -164,6 +191,10 @@ OpenAPI `AssemblyChartListResponseV3`. Go [`AssemblyChartListResponseV3`](../../
 | `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`AssemblyChartResponseV3`](models-assembly.md#assemblychartresponsev3) | необязательное | — |
 | `knownRevision` | Ревизия — `known`. | `integer` | необязательное | — |
 | `preparedCharts` | Подробности приведены в описании схемы OpenAPI. | массив [`PreparedChartDtoV3`](models-prepared.md#preparedchartdtov3) | необязательное | — |
+
+Используется в операциях
+
+- [`ListNomenclatureAssemblyChartsV3` HTTP 200](nomenclature-assemblychart.md#listnomenclatureassemblychartsv3-http-200)
 
 ## assemblychartresponse
 
@@ -186,6 +217,12 @@ OpenAPI `AssemblyChartResponse`. Go [`AssemblyChartResponse`](../../api.gen.go#L
 | `technologyDescription` | Данные — `technology` / описание. | `string` | необязательное | — |
 | `writeoffStrategy` | Данные — списание / правило обработки. | `string` | необязательное | — |
 
+Используется в операциях
+
+- [`GetNomenclatureAssemblyChartV1` HTTP 200](nomenclature-assemblychart.md#getnomenclatureassemblychartv1-http-200)
+- [`GetNomenclatureAssemblyChartAssembledV2` HTTP 200](nomenclature-assemblychart.md#getnomenclatureassemblychartassembledv2-http-200)
+- [`GetNomenclatureAssemblyChartV2` HTTP 200](nomenclature-assemblychart.md#getnomenclatureassemblychartv2-http-200)
+
 ## assemblychartresponsev3
 
 OpenAPI `AssemblyChartResponseV3`. Go [`AssemblyChartResponseV3`](../../api.gen.go#L2983).
@@ -206,3 +243,7 @@ OpenAPI `AssemblyChartResponseV3`. Go [`AssemblyChartResponseV3`](../../api.gen.
 | `productSizeAssemblyStrategy` | Данные — товар / размер / сборка / правило обработки. | `string` | необязательное | — |
 | `technologyDescription` | Данные — `technology` / описание. | `string` | необязательное | — |
 | `writeoffStrategy` | Данные — списание / правило обработки. | `string` | необязательное | — |
+
+Используется в операциях
+
+- [`GetNomenclatureAssemblyChartV3` HTTP 200](nomenclature-assemblychart.md#getnomenclatureassemblychartv3-http-200)

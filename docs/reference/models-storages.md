@@ -13,3 +13,7 @@ OpenAPI `StoragesListRequest`. Go [`StoragesListRequest`](../../api.gen.go#L1297
 | `filters` | Условия, по которым отбираются записи. | массив [`FilterCondition`](models-filter.md#filtercondition) | необязательное | — |
 | `limit` | Верхняя граница числа элементов в одной странице выдачи. | `integer` | необязательное | — |
 | `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
+
+Используется в операциях
+
+- [`ListInventoryStoragesV2` Request](inventory-storages.md#listinventorystoragesv2-request)

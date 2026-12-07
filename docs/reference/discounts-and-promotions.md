@@ -2,9 +2,22 @@
 
 # Discounts and promotions
 
-[Все операции](../operations.md)
+[Все группы](../operations.md)
+
+## Таблица операций
+
+| HTTP | Метод Connection | Request | Response | Успех | Ошибки по OpenAPI |
+| --- | --- | --- | --- | --- | --- |
+| <a name="index-calculateloyaltyiikov1"></a> `POST /api/1/loyalty/iiko/calculate` | [`CalculateLoyaltyIikoV1`](#calculateloyaltyiikov1) | [`*V1LoyaltyIikoCalculateJSONRequestBody`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-loyaltyresult-calculatecheckinrequest) | [`*IikoNetServiceContractsApiIikoTransportLoyaltyResultCalculateCheckinResponse`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-loyaltyresult-calculatecheckinresponse) | [200](#calculateloyaltyiikov1-http-200) — Поля `Warnings`, `availablePayments`, `loyaltyProgramResults` и ещё 2 | [400](#calculateloyaltyiikov1-http-400), [401](#calculateloyaltyiikov1-http-401), [408](#calculateloyaltyiikov1-http-408), [500](#calculateloyaltyiikov1-http-500) |
+| <a name="index-getloyaltyiikocouponsbyseriesv1"></a> `POST /api/1/loyalty/iiko/coupons/by_series` | [`GetLoyaltyIikoCouponsBySeriesV1`](#getloyaltyiikocouponsbyseriesv1) | [`*V1LoyaltyIikoCouponsBySeriesJSONRequestBody`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-loyaltyresult-notactivatedcouponrequest) | [`*IikoNetServiceContractsApiIikoTransportLoyaltyResultNotActivatedCouponResponse`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-loyaltyresult-notactivatedcouponresponse) | [200](#getloyaltyiikocouponsbyseriesv1-http-200) — Список в `notActivatedCoupon` | [400](#getloyaltyiikocouponsbyseriesv1-http-400), [401](#getloyaltyiikocouponsbyseriesv1-http-401), [408](#getloyaltyiikocouponsbyseriesv1-http-408), [500](#getloyaltyiikocouponsbyseriesv1-http-500) |
+| <a name="index-getloyaltyiikocouponsinfov1"></a> `POST /api/1/loyalty/iiko/coupons/info` | [`GetLoyaltyIikoCouponsInfoV1`](#getloyaltyiikocouponsinfov1) | [`*V1LoyaltyIikoCouponsInfoJSONRequestBody`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-loyaltyresult-couponinforequest) | [`*IikoNetServiceContractsApiIikoTransportLoyaltyResultCouponInfoResponse`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-loyaltyresult-couponinforesponse) | [200](#getloyaltyiikocouponsinfov1-http-200) — Список в `couponInfo` | [400](#getloyaltyiikocouponsinfov1-http-400), [401](#getloyaltyiikocouponsinfov1-http-401), [408](#getloyaltyiikocouponsinfov1-http-408), [500](#getloyaltyiikocouponsinfov1-http-500) |
+| <a name="index-getloyaltyiikocouponsseriesv1"></a> `POST /api/1/loyalty/iiko/coupons/series` | [`GetLoyaltyIikoCouponsSeriesV1`](#getloyaltyiikocouponsseriesv1) | [`*V1LoyaltyIikoCouponsSeriesJSONRequestBody`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-loyaltyresult-serieswithnotactivatedcouponsrequest) | [`*IikoNetServiceContractsApiIikoTransportLoyaltyResultSeriesWithNotActivatedCouponsResponse`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-loyaltyresult-serieswithnotactivatedcouponsresponse) | [200](#getloyaltyiikocouponsseriesv1-http-200) — Список в `seriesWithNotActivatedCoupons` | [400](#getloyaltyiikocouponsseriesv1-http-400), [401](#getloyaltyiikocouponsseriesv1-http-401), [408](#getloyaltyiikocouponsseriesv1-http-408), [500](#getloyaltyiikocouponsseriesv1-http-500) |
+| <a name="index-getloyaltyiikomanualconditionv1"></a> `POST /api/1/loyalty/iiko/manual_condition` | [`GetLoyaltyIikoManualConditionV1`](#getloyaltyiikomanualconditionv1) | [`*V1LoyaltyIikoManualConditionJSONRequestBody`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-common-getbyorganizationidrequest) | [`*IikoNetServiceContractsApiIikoTransportLoyaltyResultGetManualConditionsResponse`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-loyaltyresult-getmanualconditionsresponse) | [200](#getloyaltyiikomanualconditionv1-http-200) — Список в `manualConditions` | [400](#getloyaltyiikomanualconditionv1-http-400), [401](#getloyaltyiikomanualconditionv1-http-401), [408](#getloyaltyiikomanualconditionv1-http-408), [500](#getloyaltyiikomanualconditionv1-http-500) |
+| <a name="index-getloyaltyiikoprogramv1"></a> `POST /api/1/loyalty/iiko/program` | [`GetLoyaltyIikoProgramV1`](#getloyaltyiikoprogramv1) | [`*V1LoyaltyIikoProgramJSONRequestBody`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-organization-getprogramsrequest) | [`*IikoNetServiceContractsApiIikoTransportOrganizationGetProgramsResponse`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-organization-getprogramsresponse) | [200](#getloyaltyiikoprogramv1-http-200) — Список в `Programs` | [400](#getloyaltyiikoprogramv1-http-400), [401](#getloyaltyiikoprogramv1-http-401), [408](#getloyaltyiikoprogramv1-http-408), [500](#getloyaltyiikoprogramv1-http-500) |
 
 ## CalculateLoyaltyIikoV1
+
+[К строке в таблице](#index-calculateloyaltyiikov1)
 
 `POST /api/1/loyalty/iiko/calculate`
 
@@ -17,6 +30,8 @@ CalculateLoyaltyIikoV1(ctx context.Context, request *V1LoyaltyIikoCalculateJSONR
 `Authorization: Bearer …` добавляет `Connection`.
 
 `Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+
+<a name="calculateloyaltyiikov1-request"></a>
 
 ### Тело запроса
 
@@ -76,10 +91,10 @@ if err != nil {
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
 | [200 OK](#calculateloyaltyiikov1-http-200) | Поля `Warnings`, `availablePayments`, `loyaltyProgramResults` и ещё 2 | [`IikoNetServiceContractsApiIikoTransportLoyaltyResultCalculateCheckinResponse`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-loyaltyresult-calculatecheckinresponse) | [`*IikoNetServiceContractsApiIikoTransportLoyaltyResultCalculateCheckinResponse`](../../api.gen.go#L14995) |
-| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [408 Request Timeout](../errors.md#http-408) | Истекло время, отведённое на обработку запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [400 Bad Request](../errors.md#http-400) | <a name="calculateloyaltyiikov1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="calculateloyaltyiikov1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [408 Request Timeout](../errors.md#http-408) | <a name="calculateloyaltyiikov1-http-408"></a> Истекло время, отведённое на обработку запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="calculateloyaltyiikov1-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
@@ -104,6 +119,8 @@ if err != nil {
 
 ## GetLoyaltyIikoCouponsBySeriesV1
 
+[К строке в таблице](#index-getloyaltyiikocouponsbyseriesv1)
+
 `POST /api/1/loyalty/iiko/coupons/by_series`
 
 Получает данные для `coupons/by_series` в группе «Discounts and promotions».
@@ -115,6 +132,8 @@ GetLoyaltyIikoCouponsBySeriesV1(ctx context.Context, request *V1LoyaltyIikoCoupo
 `Authorization: Bearer …` добавляет `Connection`.
 
 `Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+
+<a name="getloyaltyiikocouponsbyseriesv1-request"></a>
 
 ### Тело запроса
 
@@ -161,10 +180,10 @@ if err != nil {
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
 | [200 OK](#getloyaltyiikocouponsbyseriesv1-http-200) | Список в `notActivatedCoupon` | [`IikoNetServiceContractsApiIikoTransportLoyaltyResultNotActivatedCouponResponse`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-loyaltyresult-notactivatedcouponresponse) | [`*IikoNetServiceContractsApiIikoTransportLoyaltyResultNotActivatedCouponResponse`](../../api.gen.go#L15370) |
-| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [408 Request Timeout](../errors.md#http-408) | Истекло время, отведённое на обработку запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [400 Bad Request](../errors.md#http-400) | <a name="getloyaltyiikocouponsbyseriesv1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="getloyaltyiikocouponsbyseriesv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [408 Request Timeout](../errors.md#http-408) | <a name="getloyaltyiikocouponsbyseriesv1-http-408"></a> Истекло время, отведённое на обработку запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="getloyaltyiikocouponsbyseriesv1-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
@@ -185,6 +204,8 @@ if err != nil {
 
 ## GetLoyaltyIikoCouponsInfoV1
 
+[К строке в таблице](#index-getloyaltyiikocouponsinfov1)
+
 `POST /api/1/loyalty/iiko/coupons/info`
 
 Получает данные для `coupons/info` в группе «Discounts and promotions».
@@ -196,6 +217,8 @@ GetLoyaltyIikoCouponsInfoV1(ctx context.Context, request *V1LoyaltyIikoCouponsIn
 `Authorization: Bearer …` добавляет `Connection`.
 
 `Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+
+<a name="getloyaltyiikocouponsinfov1-request"></a>
 
 ### Тело запроса
 
@@ -241,10 +264,10 @@ if err != nil {
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
 | [200 OK](#getloyaltyiikocouponsinfov1-http-200) | Список в `couponInfo` | [`IikoNetServiceContractsApiIikoTransportLoyaltyResultCouponInfoResponse`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-loyaltyresult-couponinforesponse) | [`*IikoNetServiceContractsApiIikoTransportLoyaltyResultCouponInfoResponse`](../../api.gen.go#L15163) |
-| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [408 Request Timeout](../errors.md#http-408) | Истекло время, отведённое на обработку запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [400 Bad Request](../errors.md#http-400) | <a name="getloyaltyiikocouponsinfov1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="getloyaltyiikocouponsinfov1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [408 Request Timeout](../errors.md#http-408) | <a name="getloyaltyiikocouponsinfov1-http-408"></a> Истекло время, отведённое на обработку запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="getloyaltyiikocouponsinfov1-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
@@ -265,6 +288,8 @@ if err != nil {
 
 ## GetLoyaltyIikoCouponsSeriesV1
 
+[К строке в таблице](#index-getloyaltyiikocouponsseriesv1)
+
 `POST /api/1/loyalty/iiko/coupons/series`
 
 Получает данные для `coupons/series` в группе «Discounts and promotions».
@@ -276,6 +301,8 @@ GetLoyaltyIikoCouponsSeriesV1(ctx context.Context, request *V1LoyaltyIikoCoupons
 `Authorization: Bearer …` добавляет `Connection`.
 
 `Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+
+<a name="getloyaltyiikocouponsseriesv1-request"></a>
 
 ### Тело запроса
 
@@ -318,10 +345,10 @@ if err != nil {
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
 | [200 OK](#getloyaltyiikocouponsseriesv1-http-200) | Список в `seriesWithNotActivatedCoupons` | [`IikoNetServiceContractsApiIikoTransportLoyaltyResultSeriesWithNotActivatedCouponsResponse`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-loyaltyresult-serieswithnotactivatedcouponsresponse) | [`*IikoNetServiceContractsApiIikoTransportLoyaltyResultSeriesWithNotActivatedCouponsResponse`](../../api.gen.go#L15394) |
-| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [408 Request Timeout](../errors.md#http-408) | Истекло время, отведённое на обработку запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [400 Bad Request](../errors.md#http-400) | <a name="getloyaltyiikocouponsseriesv1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="getloyaltyiikocouponsseriesv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [408 Request Timeout](../errors.md#http-408) | <a name="getloyaltyiikocouponsseriesv1-http-408"></a> Истекло время, отведённое на обработку запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="getloyaltyiikocouponsseriesv1-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
@@ -342,6 +369,8 @@ if err != nil {
 
 ## GetLoyaltyIikoManualConditionV1
 
+[К строке в таблице](#index-getloyaltyiikomanualconditionv1)
+
 `POST /api/1/loyalty/iiko/manual_condition`
 
 Получает данные для `iiko/manual_condition` в группе «Discounts and promotions».
@@ -353,6 +382,8 @@ GetLoyaltyIikoManualConditionV1(ctx context.Context, request *V1LoyaltyIikoManua
 `Authorization: Bearer …` добавляет `Connection`.
 
 `Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+
+<a name="getloyaltyiikomanualconditionv1-request"></a>
 
 ### Тело запроса
 
@@ -395,10 +426,10 @@ if err != nil {
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
 | [200 OK](#getloyaltyiikomanualconditionv1-http-200) | Список в `manualConditions` | [`IikoNetServiceContractsApiIikoTransportLoyaltyResultGetManualConditionsResponse`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-loyaltyresult-getmanualconditionsresponse) | [`*IikoNetServiceContractsApiIikoTransportLoyaltyResultGetManualConditionsResponse`](../../api.gen.go#L15277) |
-| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [408 Request Timeout](../errors.md#http-408) | Истекло время, отведённое на обработку запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [400 Bad Request](../errors.md#http-400) | <a name="getloyaltyiikomanualconditionv1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="getloyaltyiikomanualconditionv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [408 Request Timeout](../errors.md#http-408) | <a name="getloyaltyiikomanualconditionv1-http-408"></a> Истекло время, отведённое на обработку запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="getloyaltyiikomanualconditionv1-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
@@ -419,6 +450,8 @@ if err != nil {
 
 ## GetLoyaltyIikoProgramV1
 
+[К строке в таблице](#index-getloyaltyiikoprogramv1)
+
 `POST /api/1/loyalty/iiko/program`
 
 Получает данные для `iiko/program` в группе «Discounts and promotions».
@@ -430,6 +463,8 @@ GetLoyaltyIikoProgramV1(ctx context.Context, request *V1LoyaltyIikoProgramJSONRe
 `Authorization: Bearer …` добавляет `Connection`.
 
 `Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+
+<a name="getloyaltyiikoprogramv1-request"></a>
 
 ### Тело запроса
 
@@ -473,10 +508,10 @@ if err != nil {
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
 | [200 OK](#getloyaltyiikoprogramv1-http-200) | Список в `Programs` | [`IikoNetServiceContractsApiIikoTransportOrganizationGetProgramsResponse`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-organization-getprogramsresponse) | [`*IikoNetServiceContractsApiIikoTransportOrganizationGetProgramsResponse`](../../api.gen.go#L15545) |
-| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [408 Request Timeout](../errors.md#http-408) | Истекло время, отведённое на обработку запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [400 Bad Request](../errors.md#http-400) | <a name="getloyaltyiikoprogramv1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="getloyaltyiikoprogramv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [408 Request Timeout](../errors.md#http-408) | <a name="getloyaltyiikoprogramv1-http-408"></a> Истекло время, отведённое на обработку запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="getloyaltyiikoprogramv1-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).

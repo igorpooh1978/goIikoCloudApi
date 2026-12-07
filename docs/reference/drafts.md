@@ -2,9 +2,24 @@
 
 # Drafts
 
-[Все операции](../operations.md)
+[Все группы](../operations.md)
+
+## Таблица операций
+
+| HTTP | Метод Connection | Request | Response | Успех | Ошибки по OpenAPI |
+| --- | --- | --- | --- | --- | --- |
+| <a name="index-getdeliveriesdraftsbyfilterv1"></a> `POST /api/1/deliveries/drafts/by_filter` | [`GetDeliveriesDraftsByFilterV1`](#getdeliveriesdraftsbyfilterv1) | [`*V1DeliveriesDraftsByFilterJSONRequestBody`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-drafts-filterdraftsrequest) | [`*IikoTransportPublicApiContractsDeliveriesDraftsFilterDraftsResponse`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-drafts-filterdraftsresponse) | [200](#getdeliveriesdraftsbyfilterv1-http-200) — Список в `drafts` | [400](#getdeliveriesdraftsbyfilterv1-http-400), [401](#getdeliveriesdraftsbyfilterv1-http-401), [408](#getdeliveriesdraftsbyfilterv1-http-408), [500](#getdeliveriesdraftsbyfilterv1-http-500) |
+| <a name="index-getdeliveriesdraftsbyidv1"></a> `POST /api/1/deliveries/drafts/by_id` | [`GetDeliveriesDraftsByIDV1`](#getdeliveriesdraftsbyidv1) | [`*V1DeliveriesDraftsByIdJSONRequestBody`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-drafts-getdraftrequest) | [`*IikoTransportPublicApiContractsDeliveriesDraftsGetDraftResponse`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-drafts-getdraftresponse) | [200](#getdeliveriesdraftsbyidv1-http-200) — Поля `createdAt`, `lockedAt`, `lockedByUser` и ещё 3 | [400](#getdeliveriesdraftsbyidv1-http-400), [401](#getdeliveriesdraftsbyidv1-http-401), [408](#getdeliveriesdraftsbyidv1-http-408), [500](#getdeliveriesdraftsbyidv1-http-500) |
+| <a name="index-getdeliveriesdraftscommitv1"></a> `POST /api/1/deliveries/drafts/commit` | [`GetDeliveriesDraftsCommitV1`](#getdeliveriesdraftscommitv1) | [`*V1DeliveriesDraftsCommitJSONRequestBody`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-drafts-commitdraftrequest) | [`*IikoTransportPublicApiContractsDeliveriesResponseOrderResponse`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-response-orderresponse) | [200](#getdeliveriesdraftscommitv1-http-200) — Поля `orderInfo` | [400](#getdeliveriesdraftscommitv1-http-400), [401](#getdeliveriesdraftscommitv1-http-401), [408](#getdeliveriesdraftscommitv1-http-408), [500](#getdeliveriesdraftscommitv1-http-500) |
+| <a name="index-createdeliveriesdraftsv1"></a> `POST /api/1/deliveries/drafts/create` | [`CreateDeliveriesDraftsV1`](#createdeliveriesdraftsv1) | [`*V1DeliveriesDraftsCreateJSONRequestBody`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-drafts-createdraftrequest) | [`*IikoTransportPublicApiContractsDeliveriesDraftsCreateOrSaveDraftResponse`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-drafts-createorsavedraftresponse) | [200](#createdeliveriesdraftsv1-http-200) — Поля `orderId` | [400](#createdeliveriesdraftsv1-http-400), [401](#createdeliveriesdraftsv1-http-401), [408](#createdeliveriesdraftsv1-http-408), [500](#createdeliveriesdraftsv1-http-500) |
+| <a name="index-deletedeliveriesdraftsv1"></a> `POST /api/1/deliveries/drafts/delete` | [`DeleteDeliveriesDraftsV1`](#deletedeliveriesdraftsv1) | [`*V1DeliveriesDraftsDeleteJSONRequestBody`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-drafts-deletedraftrequest) | [`*IikoTransportPublicApiContractsCommonCorrelationIdResponse`](models-common.md#iikotransport-publicapi-contracts-common-correlationidresponse) | [200](#deletedeliveriesdraftsv1-http-200) — Поля `correlationId` | [400](#deletedeliveriesdraftsv1-http-400), [401](#deletedeliveriesdraftsv1-http-401), [408](#deletedeliveriesdraftsv1-http-408), [500](#deletedeliveriesdraftsv1-http-500) |
+| <a name="index-getdeliveriesdraftslockv1"></a> `POST /api/1/deliveries/drafts/lock` | [`GetDeliveriesDraftsLockV1`](#getdeliveriesdraftslockv1) | [`*V1DeliveriesDraftsLockJSONRequestBody`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-drafts-lockorunlockdraftrequest) | [`*IikoTransportPublicApiContractsCommonCorrelationIdResponse`](models-common.md#iikotransport-publicapi-contracts-common-correlationidresponse) | [200](#getdeliveriesdraftslockv1-http-200) — Поля `correlationId` | [400](#getdeliveriesdraftslockv1-http-400), [401](#getdeliveriesdraftslockv1-http-401), [408](#getdeliveriesdraftslockv1-http-408), [500](#getdeliveriesdraftslockv1-http-500) |
+| <a name="index-getdeliveriesdraftssavev1"></a> `POST /api/1/deliveries/drafts/save` | [`GetDeliveriesDraftsSaveV1`](#getdeliveriesdraftssavev1) | [`*V1DeliveriesDraftsSaveJSONRequestBody`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-drafts-savedraftrequest) | [`*IikoTransportPublicApiContractsDeliveriesDraftsCreateOrSaveDraftResponse`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-drafts-createorsavedraftresponse) | [200](#getdeliveriesdraftssavev1-http-200) — Поля `orderId` | [400](#getdeliveriesdraftssavev1-http-400), [401](#getdeliveriesdraftssavev1-http-401), [408](#getdeliveriesdraftssavev1-http-408), [500](#getdeliveriesdraftssavev1-http-500) |
+| <a name="index-getdeliveriesdraftsunlockv1"></a> `POST /api/1/deliveries/drafts/unlock` | [`GetDeliveriesDraftsUnlockV1`](#getdeliveriesdraftsunlockv1) | [`*V1DeliveriesDraftsUnlockJSONRequestBody`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-drafts-lockorunlockdraftrequest) | [`*IikoTransportPublicApiContractsCommonCorrelationIdResponse`](models-common.md#iikotransport-publicapi-contracts-common-correlationidresponse) | [200](#getdeliveriesdraftsunlockv1-http-200) — Поля `correlationId` | [400](#getdeliveriesdraftsunlockv1-http-400), [401](#getdeliveriesdraftsunlockv1-http-401), [408](#getdeliveriesdraftsunlockv1-http-408), [500](#getdeliveriesdraftsunlockv1-http-500) |
 
 ## GetDeliveriesDraftsByFilterV1
+
+[К строке в таблице](#index-getdeliveriesdraftsbyfilterv1)
 
 `POST /api/1/deliveries/drafts/by_filter`
 
@@ -17,6 +32,8 @@ GetDeliveriesDraftsByFilterV1(ctx context.Context, request *V1DeliveriesDraftsBy
 `Authorization: Bearer …` добавляет `Connection`.
 
 `Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+
+<a name="getdeliveriesdraftsbyfilterv1-request"></a>
 
 ### Тело запроса
 
@@ -74,10 +91,10 @@ if err != nil {
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
 | [200 OK](#getdeliveriesdraftsbyfilterv1-http-200) | Список в `drafts` | [`IikoTransportPublicApiContractsDeliveriesDraftsFilterDraftsResponse`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-drafts-filterdraftsresponse) | [`*IikoTransportPublicApiContractsDeliveriesDraftsFilterDraftsResponse`](../../api.gen.go#L16499) |
-| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [408 Request Timeout](../errors.md#http-408) | Истекло время, отведённое на обработку запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [400 Bad Request](../errors.md#http-400) | <a name="getdeliveriesdraftsbyfilterv1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="getdeliveriesdraftsbyfilterv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [408 Request Timeout](../errors.md#http-408) | <a name="getdeliveriesdraftsbyfilterv1-http-408"></a> Истекло время, отведённое на обработку запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="getdeliveriesdraftsbyfilterv1-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
@@ -118,6 +135,8 @@ if err != nil {
 
 ## GetDeliveriesDraftsByIDV1
 
+[К строке в таблице](#index-getdeliveriesdraftsbyidv1)
+
 `POST /api/1/deliveries/drafts/by_id`
 
 Получает данные для `drafts/by_id` в группе «Drafts».
@@ -129,6 +148,8 @@ GetDeliveriesDraftsByIDV1(ctx context.Context, request *V1DeliveriesDraftsByIdJS
 `Authorization: Bearer …` добавляет `Connection`.
 
 `Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+
+<a name="getdeliveriesdraftsbyidv1-request"></a>
 
 ### Тело запроса
 
@@ -173,10 +194,10 @@ if err != nil {
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
 | [200 OK](#getdeliveriesdraftsbyidv1-http-200) | Поля `createdAt`, `lockedAt`, `lockedByUser` и ещё 3 | [`IikoTransportPublicApiContractsDeliveriesDraftsGetDraftResponse`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-drafts-getdraftresponse) | [`*IikoTransportPublicApiContractsDeliveriesDraftsGetDraftResponse`](../../api.gen.go#L16517) |
-| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [408 Request Timeout](../errors.md#http-408) | Истекло время, отведённое на обработку запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [400 Bad Request](../errors.md#http-400) | <a name="getdeliveriesdraftsbyidv1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="getdeliveriesdraftsbyidv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [408 Request Timeout](../errors.md#http-408) | <a name="getdeliveriesdraftsbyidv1-http-408"></a> Истекло время, отведённое на обработку запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="getdeliveriesdraftsbyidv1-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
@@ -218,6 +239,8 @@ if err != nil {
 
 ## GetDeliveriesDraftsCommitV1
 
+[К строке в таблице](#index-getdeliveriesdraftscommitv1)
+
 `POST /api/1/deliveries/drafts/commit`
 
 Получает данные для `drafts/commit` в группе «Drafts».
@@ -229,6 +252,8 @@ GetDeliveriesDraftsCommitV1(ctx context.Context, request *V1DeliveriesDraftsComm
 `Authorization: Bearer …` добавляет `Connection`.
 
 `Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+
+<a name="getdeliveriesdraftscommitv1-request"></a>
 
 ### Тело запроса
 
@@ -275,10 +300,10 @@ if err != nil {
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
 | [200 OK](#getdeliveriesdraftscommitv1-http-200) | Поля `orderInfo` | [`IikoTransportPublicApiContractsDeliveriesResponseOrderResponse`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-response-orderresponse) | [`*IikoTransportPublicApiContractsDeliveriesResponseOrderResponse`](../../api.gen.go#L18850) |
-| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [408 Request Timeout](../errors.md#http-408) | Истекло время, отведённое на обработку запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [400 Bad Request](../errors.md#http-400) | <a name="getdeliveriesdraftscommitv1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="getdeliveriesdraftscommitv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [408 Request Timeout](../errors.md#http-408) | <a name="getdeliveriesdraftscommitv1-http-408"></a> Истекло время, отведённое на обработку запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="getdeliveriesdraftscommitv1-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
@@ -308,6 +333,8 @@ if err != nil {
 
 ## CreateDeliveriesDraftsV1
 
+[К строке в таблице](#index-createdeliveriesdraftsv1)
+
 `POST /api/1/deliveries/drafts/create`
 
 Создаёт данные ресурса `drafts` в группе «Drafts».
@@ -319,6 +346,8 @@ CreateDeliveriesDraftsV1(ctx context.Context, request *V1DeliveriesDraftsCreateJ
 `Authorization: Bearer …` добавляет `Connection`.
 
 `Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+
+<a name="createdeliveriesdraftsv1-request"></a>
 
 ### Тело запроса
 
@@ -373,10 +402,10 @@ if err != nil {
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
 | [200 OK](#createdeliveriesdraftsv1-http-200) | Поля `orderId` | [`IikoTransportPublicApiContractsDeliveriesDraftsCreateOrSaveDraftResponse`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-drafts-createorsavedraftresponse) | [`*IikoTransportPublicApiContractsDeliveriesDraftsCreateOrSaveDraftResponse`](../../api.gen.go#L16358) |
-| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [408 Request Timeout](../errors.md#http-408) | Истекло время, отведённое на обработку запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [400 Bad Request](../errors.md#http-400) | <a name="createdeliveriesdraftsv1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="createdeliveriesdraftsv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [408 Request Timeout](../errors.md#http-408) | <a name="createdeliveriesdraftsv1-http-408"></a> Истекло время, отведённое на обработку запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="createdeliveriesdraftsv1-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
@@ -401,6 +430,8 @@ if err != nil {
 
 ## DeleteDeliveriesDraftsV1
 
+[К строке в таблице](#index-deletedeliveriesdraftsv1)
+
 `POST /api/1/deliveries/drafts/delete`
 
 Удаляет данные ресурса `drafts` в группе «Drafts».
@@ -412,6 +443,8 @@ DeleteDeliveriesDraftsV1(ctx context.Context, request *V1DeliveriesDraftsDeleteJ
 `Authorization: Bearer …` добавляет `Connection`.
 
 `Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+
+<a name="deletedeliveriesdraftsv1-request"></a>
 
 ### Тело запроса
 
@@ -456,10 +489,10 @@ if err != nil {
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
 | [200 OK](#deletedeliveriesdraftsv1-http-200) | Поля `correlationId` | [`IikoTransportPublicApiContractsCommonCorrelationIdResponse`](models-common.md#iikotransport-publicapi-contracts-common-correlationidresponse) | [`*IikoTransportPublicApiContractsCommonCorrelationIdResponse`](../../api.gen.go#L16115) |
-| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [408 Request Timeout](../errors.md#http-408) | Истекло время, отведённое на обработку запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [400 Bad Request](../errors.md#http-400) | <a name="deletedeliveriesdraftsv1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="deletedeliveriesdraftsv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [408 Request Timeout](../errors.md#http-408) | <a name="deletedeliveriesdraftsv1-http-408"></a> Истекло время, отведённое на обработку запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="deletedeliveriesdraftsv1-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
@@ -482,6 +515,8 @@ if err != nil {
 
 ## GetDeliveriesDraftsLockV1
 
+[К строке в таблице](#index-getdeliveriesdraftslockv1)
+
 `POST /api/1/deliveries/drafts/lock`
 
 Получает данные для `drafts/lock` в группе «Drafts».
@@ -493,6 +528,8 @@ GetDeliveriesDraftsLockV1(ctx context.Context, request *V1DeliveriesDraftsLockJS
 `Authorization: Bearer …` добавляет `Connection`.
 
 `Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+
+<a name="getdeliveriesdraftslockv1-request"></a>
 
 ### Тело запроса
 
@@ -539,10 +576,10 @@ if err != nil {
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
 | [200 OK](#getdeliveriesdraftslockv1-http-200) | Поля `correlationId` | [`IikoTransportPublicApiContractsCommonCorrelationIdResponse`](models-common.md#iikotransport-publicapi-contracts-common-correlationidresponse) | [`*IikoTransportPublicApiContractsCommonCorrelationIdResponse`](../../api.gen.go#L16115) |
-| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [408 Request Timeout](../errors.md#http-408) | Истекло время, отведённое на обработку запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [400 Bad Request](../errors.md#http-400) | <a name="getdeliveriesdraftslockv1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="getdeliveriesdraftslockv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [408 Request Timeout](../errors.md#http-408) | <a name="getdeliveriesdraftslockv1-http-408"></a> Истекло время, отведённое на обработку запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="getdeliveriesdraftslockv1-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
@@ -565,6 +602,8 @@ if err != nil {
 
 ## GetDeliveriesDraftsSaveV1
 
+[К строке в таблице](#index-getdeliveriesdraftssavev1)
+
 `POST /api/1/deliveries/drafts/save`
 
 Получает данные для `drafts/save` в группе «Drafts».
@@ -576,6 +615,8 @@ GetDeliveriesDraftsSaveV1(ctx context.Context, request *V1DeliveriesDraftsSaveJS
 `Authorization: Bearer …` добавляет `Connection`.
 
 `Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+
+<a name="getdeliveriesdraftssavev1-request"></a>
 
 ### Тело запроса
 
@@ -632,10 +673,10 @@ if err != nil {
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
 | [200 OK](#getdeliveriesdraftssavev1-http-200) | Поля `orderId` | [`IikoTransportPublicApiContractsDeliveriesDraftsCreateOrSaveDraftResponse`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-drafts-createorsavedraftresponse) | [`*IikoTransportPublicApiContractsDeliveriesDraftsCreateOrSaveDraftResponse`](../../api.gen.go#L16358) |
-| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [408 Request Timeout](../errors.md#http-408) | Истекло время, отведённое на обработку запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [400 Bad Request](../errors.md#http-400) | <a name="getdeliveriesdraftssavev1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="getdeliveriesdraftssavev1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [408 Request Timeout](../errors.md#http-408) | <a name="getdeliveriesdraftssavev1-http-408"></a> Истекло время, отведённое на обработку запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="getdeliveriesdraftssavev1-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
@@ -660,6 +701,8 @@ if err != nil {
 
 ## GetDeliveriesDraftsUnlockV1
 
+[К строке в таблице](#index-getdeliveriesdraftsunlockv1)
+
 `POST /api/1/deliveries/drafts/unlock`
 
 Получает данные для `drafts/unlock` в группе «Drafts».
@@ -671,6 +714,8 @@ GetDeliveriesDraftsUnlockV1(ctx context.Context, request *V1DeliveriesDraftsUnlo
 `Authorization: Bearer …` добавляет `Connection`.
 
 `Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+
+<a name="getdeliveriesdraftsunlockv1-request"></a>
 
 ### Тело запроса
 
@@ -717,10 +762,10 @@ if err != nil {
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
 | [200 OK](#getdeliveriesdraftsunlockv1-http-200) | Поля `correlationId` | [`IikoTransportPublicApiContractsCommonCorrelationIdResponse`](models-common.md#iikotransport-publicapi-contracts-common-correlationidresponse) | [`*IikoTransportPublicApiContractsCommonCorrelationIdResponse`](../../api.gen.go#L16115) |
-| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [408 Request Timeout](../errors.md#http-408) | Истекло время, отведённое на обработку запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [400 Bad Request](../errors.md#http-400) | <a name="getdeliveriesdraftsunlockv1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="getdeliveriesdraftsunlockv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [408 Request Timeout](../errors.md#http-408) | <a name="getdeliveriesdraftsunlockv1-http-408"></a> Истекло время, отведённое на обработку запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="getdeliveriesdraftsunlockv1-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).

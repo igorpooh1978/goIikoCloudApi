@@ -23,6 +23,10 @@ OpenAPI `ChartTreeNodeDto`. Go [`ChartTreeNodeDto`](../../api.gen.go#L3163).
 | `quantityOut` | Данные — количество / `out`. | `number` | необязательное | — |
 | `writeoffStrategy` | Данные — списание / правило обработки. | `string` | необязательное | — |
 
+Используется в операциях
+
+- [`GetNomenclatureAssemblyChartTreeV2` HTTP 200](nomenclature-assemblychart.md#getnomenclatureassemblycharttreev2-http-200)
+
 ## charttreenodedtov3
 
 OpenAPI `ChartTreeNodeDtoV3`. Go [`ChartTreeNodeDtoV3`](../../api.gen.go#L3202).

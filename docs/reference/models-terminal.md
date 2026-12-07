@@ -26,6 +26,10 @@ OpenAPI `TerminalListRequest`. Go [`TerminalListRequest`](../../api.gen.go#L1350
 | `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | обязательное | — |
 | `search` | Подробности приведены в описании схемы OpenAPI. | `string` | необязательное | — |
 
+Используется в операциях
+
+- [`ListTerminalsTerminalsV1` Request](terminals-terminals.md#listterminalsterminalsv1-request)
+
 ## terminallistresponse
 
 OpenAPI `TerminalListResponse`. Go [`TerminalListResponse`](../../api.gen.go#L13516).
@@ -34,3 +38,7 @@ OpenAPI `TerminalListResponse`. Go [`TerminalListResponse`](../../api.gen.go#L13
 | --- | --- | --- | --- | --- |
 | `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`TerminalListItem`](models-terminal.md#terminallistitem) | необязательное | — |
 | `totalCount` | Общее число записей, удовлетворяющих запросу, до разбиения на страницы. | `integer` | необязательное | — |
+
+Используется в операциях
+
+- [`ListTerminalsTerminalsV1` HTTP 200](terminals-terminals.md#listterminalsterminalsv1-http-200)

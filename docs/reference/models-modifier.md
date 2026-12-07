@@ -48,6 +48,10 @@ OpenAPI `ModifierSchemaListRequest`. Go [`ModifierSchemaListRequest`](../../api.
 | `limit` | Верхняя граница числа элементов в одной странице выдачи. Допустимые значения от 1 до 1000. | `integer` | необязательное | — |
 | `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
 
+Используется в операциях
+
+- [`ListNomenclatureModifierSchemasV1` Request](nomenclature-directories.md#listnomenclaturemodifierschemasv1-request)
+
 ## modifierschemalistresponse
 
 OpenAPI `ModifierSchemaListResponse`. Go [`ModifierSchemaListResponse`](../../api.gen.go#L8037).
@@ -58,3 +62,7 @@ OpenAPI `ModifierSchemaListResponse`. Go [`ModifierSchemaListResponse`](../../ap
 | `limit` | Верхняя граница числа элементов в одной странице выдачи. Допустимые значения от 1 до 1000. | `integer` | необязательное | — |
 | `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
 | `totalCount` | Общее число записей, удовлетворяющих запросу, до разбиения на страницы. | `integer` | необязательное | — |
+
+Используется в операциях
+
+- [`ListNomenclatureModifierSchemasV1` HTTP 200](nomenclature-directories.md#listnomenclaturemodifierschemasv1-http-200)

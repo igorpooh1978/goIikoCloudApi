@@ -74,6 +74,11 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Organizations.GetOrganizationsRequest
 | `returnAdditionalInfo` | Расширяет сведения об организации, например добавляет версию RMS и адрес. | `boolean` | необязательное | — |
 | `returnExternalData` | Ключи внешних данных, которые нужно включить в ответ. | массив `string` | необязательное, допускает `null` | — |
 
+Используется в операциях
+
+- [`GetOrganizations` Request](organizations.md#getorganizations-request)
+- [`GetReserveAvailableOrganizationsV1` Request](banquets-reserves.md#getreserveavailableorganizationsv1-request)
+
 ## iikotransport-publicapi-contracts-organizations-getorganizationsresponse
 
 OpenAPI `iikoTransport.PublicApi.Contracts.Organizations.GetOrganizationsResponse`. Go [`IikoTransportPublicApiContractsOrganizationsGetOrganizationsResponse`](../../api.gen.go#L21517).
@@ -83,6 +88,11 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Organizations.GetOrganizationsRespons
 | `correlationId` | Идентификатор вызова для диагностики и обращения в поддержку. | `string` (`uuid`) | обязательное | — |
 | `organizations` | Организации, попавшие в ответ с учётом прав API-ключа и параметров запроса. См. [GetOrganizations](organizations.md#getorganizations). | массив [`IikoTransportPublicApiContractsOrganizationsOrganizationInfo`](models-organizations.md#iikotransport-publicapi-contracts-organizations-organizationinfo) | обязательное | — |
 
+Используется в операциях
+
+- [`GetOrganizations` HTTP 200](organizations.md#getorganizations-http-200)
+- [`GetReserveAvailableOrganizationsV1` HTTP 200](banquets-reserves.md#getreserveavailableorganizationsv1-http-200)
+
 ## iikotransport-publicapi-contracts-organizations-getsimpleorganizationsresponse
 
 OpenAPI `iikoTransport.PublicApi.Contracts.Organizations.GetSimpleOrganizationsResponse`. Go [`IikoTransportPublicApiContractsOrganizationsGetSimpleOrganizationsResponse`](../../api.gen.go#L21526).
@@ -91,6 +101,10 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Organizations.GetSimpleOrganizationsR
 | --- | --- | --- | --- | --- |
 | `correlationId` | Идентификатор вызова для диагностики и обращения в поддержку. | `string` (`uuid`) | обязательное | — |
 | `organizations` | Организации, попавшие в ответ с учётом прав API-ключа и параметров запроса. См. [GetOrganizations](organizations.md#getorganizations). | массив [`IikoTransportPublicApiContractsOrganizationsSimpleOrganizationInfo`](models-organizations.md#iikotransport-publicapi-contracts-organizations-simpleorganizationinfo) | обязательное | — |
+
+Используется в операциях
+
+- [`GetOrganizationsLegacyV1` HTTP 200](deprecated.md#getorganizationslegacyv1-http-200)
 
 ## iikotransport-publicapi-contracts-organizations-organizationinfo
 
@@ -156,6 +170,10 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Organizations.OrganizationsSettingsRe
 | `parameters` | Список групп настроек, которые требуется включить в ответ. | массив [`IikoTransportPublicApiContractsOrganizationsOrganizationSettingsParameters`](models-organizations.md#iikotransport-publicapi-contracts-organizations-organizationsettingsparameters) | необязательное | — |
 | `returnExternalData` | Ключи внешних данных, которые нужно включить в ответ. | массив `string` | необязательное, допускает `null` | — |
 
+Используется в операциях
+
+- [`GetOrganizationsSettings` Request](organizations.md#getorganizationssettings-request)
+
 ## iikotransport-publicapi-contracts-organizations-organizationssettingsresponse
 
 OpenAPI `iikoTransport.PublicApi.Contracts.Organizations.OrganizationsSettingsResponse`. Go [`IikoTransportPublicApiContractsOrganizationsOrganizationsSettingsResponse`](../../api.gen.go#L21652).
@@ -164,6 +182,10 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Organizations.OrganizationsSettingsRe
 | --- | --- | --- | --- | --- |
 | `correlationId` | Идентификатор вызова для диагностики и обращения в поддержку. | `string` (`uuid`) | обязательное | — |
 | `organizations` | Настройки организаций, выбранных по API-ключу и фильтрам запроса. | массив [`IikoTransportPublicApiContractsOrganizationsOrganizationSettings`](models-organizations.md#iikotransport-publicapi-contracts-organizations-organizationsettings) | обязательное | — |
+
+Используется в операциях
+
+- [`GetOrganizationsSettings` HTTP 200](organizations.md#getorganizationssettings-http-200)
 
 ## iikotransport-publicapi-contracts-organizations-simpleorganizationinfo
 

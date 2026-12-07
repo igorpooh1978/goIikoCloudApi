@@ -15,6 +15,10 @@ OpenAPI `PaymentType`. Go [`PaymentType`](../../api.gen.go#L10860).
 | `isDeleted` | Указывает, помечена ли запись как удалённая. | `boolean` | необязательное | — |
 | `name` | Отображаемое наименование записи. | `string` | необязательное | — |
 
+Используется в операциях
+
+- [`GetInventoryPaymentTypesV1` HTTP 200](inventory-catalogs.md#getinventorypaymenttypesv1-http-200)
+
 ## paymenttypegetbyidrequest
 
 OpenAPI `PaymentTypeGetByIDRequest`. Go [`PaymentTypeGetByIDRequest`](../../api.gen.go#L10875).
@@ -22,6 +26,10 @@ OpenAPI `PaymentTypeGetByIDRequest`. Go [`PaymentTypeGetByIDRequest`](../../api.
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
 | `id` | Идентификатор этой записи в iikoCloud. | `string` | необязательное | — |
+
+Используется в операциях
+
+- [`GetInventoryPaymentTypesV1` Request](inventory-catalogs.md#getinventorypaymenttypesv1-request)
 
 ## paymenttypelistrequest
 
@@ -34,6 +42,10 @@ OpenAPI `PaymentTypeListRequest`. Go [`PaymentTypeListRequest`](../../api.gen.go
 | `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
 | `revision` | Версия записи для выгрузки изменений и синхронизации. | `integer` | необязательное | — |
 
+Используется в операциях
+
+- [`ListInventoryPaymentTypesV1` Request](inventory-catalogs.md#listinventorypaymenttypesv1-request)
+
 ## paymenttypelistresponse
 
 OpenAPI `PaymentTypeListResponse`. Go [`PaymentTypeListResponse`](../../api.gen.go#L10896).
@@ -44,3 +56,7 @@ OpenAPI `PaymentTypeListResponse`. Go [`PaymentTypeListResponse`](../../api.gen.
 | `limit` | Верхняя граница числа элементов в одной странице выдачи. | `integer` | необязательное | — |
 | `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
 | `totalCount` | Общее число записей, удовлетворяющих запросу, до разбиения на страницы. | `integer` | необязательное | — |
+
+Используется в операциях
+
+- [`ListInventoryPaymentTypesV1` HTTP 200](inventory-catalogs.md#listinventorypaymenttypesv1-http-200)

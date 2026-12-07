@@ -16,6 +16,10 @@ OpenAPI `MeasureUnit`. Go [`MeasureUnit`](../../api.gen.go#L7884).
 | `isDeleted` | Указывает, помечена ли запись как удалённая. | `boolean` | необязательное | — |
 | `name` | Отображаемое наименование записи. | `string` | необязательное | — |
 
+Используется в операциях
+
+- [`GetInventoryMeasureUnitsV1` HTTP 200](inventory-catalogs.md#getinventorymeasureunitsv1-http-200)
+
 ## measureunitgetbyidrequest
 
 OpenAPI `MeasureUnitGetByIDRequest`. Go [`MeasureUnitGetByIDRequest`](../../api.gen.go#L7902).
@@ -23,6 +27,10 @@ OpenAPI `MeasureUnitGetByIDRequest`. Go [`MeasureUnitGetByIDRequest`](../../api.
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
 | `id` | Идентификатор этой записи в iikoCloud. | `string` | необязательное | — |
+
+Используется в операциях
+
+- [`GetInventoryMeasureUnitsV1` Request](inventory-catalogs.md#getinventorymeasureunitsv1-request)
 
 ## measureunitlistrequest
 
@@ -35,6 +43,10 @@ OpenAPI `MeasureUnitListRequest`. Go [`MeasureUnitListRequest`](../../api.gen.go
 | `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
 | `revision` | Версия записи для выгрузки изменений и синхронизации. | `integer` | необязательное | — |
 
+Используется в операциях
+
+- [`ListInventoryMeasureUnitsV1` Request](inventory-catalogs.md#listinventorymeasureunitsv1-request)
+
 ## measureunitlistresponse
 
 OpenAPI `MeasureUnitListResponse`. Go [`MeasureUnitListResponse`](../../api.gen.go#L7923).
@@ -45,3 +57,7 @@ OpenAPI `MeasureUnitListResponse`. Go [`MeasureUnitListResponse`](../../api.gen.
 | `limit` | Верхняя граница числа элементов в одной странице выдачи. | `integer` | необязательное | — |
 | `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
 | `totalCount` | Общее число записей, удовлетворяющих запросу, до разбиения на страницы. | `integer` | необязательное | — |
+
+Используется в операциях
+
+- [`ListInventoryMeasureUnitsV1` HTTP 200](inventory-catalogs.md#listinventorymeasureunitsv1-http-200)

@@ -25,6 +25,10 @@ OpenAPI `AmountUnitListRequest`. Go [`AmountUnitListRequest`](../../api.gen.go#L
 | `limit` | Верхняя граница числа элементов в одной странице выдачи. Допустимые значения от 1 до 1000. | `integer` | необязательное | — |
 | `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
 
+Используется в операциях
+
+- [`ListNomenclatureAmountUnitsV1` Request](nomenclature-directories.md#listnomenclatureamountunitsv1-request)
+
 ## amountunitlistresponse
 
 OpenAPI `AmountUnitListResponse`. Go [`AmountUnitListResponse`](../../api.gen.go#L2599).
@@ -35,3 +39,7 @@ OpenAPI `AmountUnitListResponse`. Go [`AmountUnitListResponse`](../../api.gen.go
 | `limit` | Верхняя граница числа элементов в одной странице выдачи. Допустимые значения от 1 до 1000. | `integer` | необязательное | — |
 | `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
 | `totalCount` | Общее число записей, удовлетворяющих запросу, до разбиения на страницы. | `integer` | необязательное | — |
+
+Используется в операциях
+
+- [`ListNomenclatureAmountUnitsV1` HTTP 200](nomenclature-directories.md#listnomenclatureamountunitsv1-http-200)

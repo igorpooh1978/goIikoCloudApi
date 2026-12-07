@@ -25,6 +25,10 @@ OpenAPI `PayInOutTypeListRequest`. Go [`PayInOutTypeListRequest`](../../api.gen.
 | `limit` | Верхняя граница числа элементов в одной странице выдачи. Допустимые значения от 1 до 1000. | `integer` | необязательное | — |
 | `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
 
+Используется в операциях
+
+- [`ListNomenclaturePayInOutTypesV1` Request](nomenclature-directories.md#listnomenclaturepayinouttypesv1-request)
+
 ## payinouttypelistresponse
 
 OpenAPI `PayInOutTypeListResponse`. Go [`PayInOutTypeListResponse`](../../api.gen.go#L10803).
@@ -35,6 +39,10 @@ OpenAPI `PayInOutTypeListResponse`. Go [`PayInOutTypeListResponse`](../../api.ge
 | `limit` | Верхняя граница числа элементов в одной странице выдачи. Допустимые значения от 1 до 1000. | `integer` | необязательное | — |
 | `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
 | `totalCount` | Общее число записей, удовлетворяющих запросу, до разбиения на страницы. | `integer` | необязательное | — |
+
+Используется в операциях
+
+- [`ListNomenclaturePayInOutTypesV1` HTTP 200](nomenclature-directories.md#listnomenclaturepayinouttypesv1-http-200)
 
 ## payoutgoinginvoicerequest
 
@@ -49,6 +57,11 @@ OpenAPI `PayOutgoingInvoiceRequest`. Go [`PayOutgoingInvoiceRequest`](../../api.
 | `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` | обязательное | — |
 | `paymentDate` | Дата — оплата. | `string` | обязательное | — |
 
+Используется в операциях
+
+- [`AddInventoryOutgoingInvoiceModifyPaymentV1` Request](inventory-outgoinginvoices.md#addinventoryoutgoinginvoicemodifypaymentv1-request)
+- [`AddInventoryOutgoingInvoiceModifyPaymentV2` Request](inventory-outgoinginvoices.md#addinventoryoutgoinginvoicemodifypaymentv2-request)
+
 ## payrequest
 
 OpenAPI `PayRequest`. Go [`PayRequest`](../../api.gen.go#L10839).
@@ -61,3 +74,8 @@ OpenAPI `PayRequest`. Go [`PayRequest`](../../api.gen.go#L10839).
 | `documentId` | Идентификатор документа. Для изменения существующего документа используйте ID из чтения этого типа документа. | `string` | обязательное | — |
 | `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` | обязательное | — |
 | `paymentDate` | Дата — оплата. | `string` | обязательное | — |
+
+Используется в операциях
+
+- [`AddInventoryIncomingInvoiceModifyPaymentV1` Request](inventory-incominginvoices.md#addinventoryincominginvoicemodifypaymentv1-request)
+- [`AddInventoryIncomingInvoiceModifyPaymentV2` Request](inventory-incominginvoices.md#addinventoryincominginvoicemodifypaymentv2-request)

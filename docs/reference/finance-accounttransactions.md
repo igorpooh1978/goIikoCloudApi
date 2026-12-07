@@ -2,9 +2,17 @@
 
 # Finance.AccountTransactions
 
-[Все операции](../operations.md)
+[Все группы](../operations.md)
+
+## Таблица операций
+
+| HTTP | Метод Connection | Request | Response | Успех | Ошибки по OpenAPI |
+| --- | --- | --- | --- | --- | --- |
+| <a name="index-listfinanceaccounttransactionsv1"></a> `POST /api/finance/v1/account_transactions/list` | [`ListFinanceAccountTransactionsV1`](#listfinanceaccounttransactionsv1) | [`FinanceV1AccountTransactionsListJSONRequestBody`](models-account.md#accounttransactionslistrequest) | [`*AccountTransactionsResponse`](models-account.md#accounttransactionsresponse) | [200](#listfinanceaccounttransactionsv1-http-200) — Поля `items`, `startBalance`, `sumTotal` | — |
 
 ## ListFinanceAccountTransactionsV1
+
+[К строке в таблице](#index-listfinanceaccounttransactionsv1)
 
 `POST /api/finance/v1/account_transactions/list`
 
@@ -17,6 +25,8 @@ ListFinanceAccountTransactionsV1(ctx context.Context, request FinanceV1AccountTr
 `Authorization: Bearer …` добавляет `Connection`.
 
 `Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+
+<a name="listfinanceaccounttransactionsv1-request"></a>
 
 ### Тело запроса
 

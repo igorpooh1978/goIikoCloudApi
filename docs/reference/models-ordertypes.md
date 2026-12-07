@@ -33,6 +33,10 @@ OpenAPI `iikoTransport.PublicApi.Contracts.OrderTypes.OrderTypesRequest`. Go [`I
 | --- | --- | --- | --- | --- |
 | `organizationIds` | Организации, по которым запрашиваются данные. См. [GetOrganizations](organizations.md#getorganizations). | массив `string` (`uuid`) | обязательное | — |
 
+Используется в операциях
+
+- [`GetDeliveriesOrderTypesV1` Request](dictionaries.md#getdeliveriesordertypesv1-request)
+
 ## iikotransport-publicapi-contracts-ordertypes-ordertypesresponse
 
 OpenAPI `iikoTransport.PublicApi.Contracts.OrderTypes.OrderTypesResponse`. Go [`IikoTransportPublicApiContractsOrderTypesOrderTypesResponse`](../../api.gen.go#L21361).
@@ -41,3 +45,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.OrderTypes.OrderTypesResponse`. Go [`
 | --- | --- | --- | --- | --- |
 | `correlationId` | Идентификатор вызова для диагностики и обращения в поддержку. | `string` (`uuid`) | обязательное | — |
 | `orderTypes` | Список — заказ / `types`. | массив [`IikoTransportPublicApiContractsCommonRmsItemsResponseWrapper1IikoTransportPublicApiContractsOrderTypesOrderTypeIikoTransportPublicApiContractsVersion9952CultureNeutralPublicKeyTokenNull`](models-common.md#iikotransport-publicapi-contracts-common-rmsitemsresponsewrapper-1-iikotransport-publicapi-contracts-ordertypes-ordertype-iikotransport-publicapi-contracts-version-9-9-5-2-culture-neutral-publickeytoken-null) | обязательное | — |
+
+Используется в операциях
+
+- [`GetDeliveriesOrderTypesV1` HTTP 200](dictionaries.md#getdeliveriesordertypesv1-http-200)

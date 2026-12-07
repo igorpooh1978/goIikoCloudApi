@@ -35,6 +35,10 @@ OpenAPI `ProductionDocumentCreateRequest`. Go [`ProductionDocumentCreateRequest`
 | `storeFrom` | Склад-источник перемещения. | `string` | обязательное | — |
 | `storeTo` | Склад-получатель перемещения. | `string` | обязательное | — |
 
+Используется в операциях
+
+- [`CreateInventoryProductionDocumentV1` Request](inventory-productiondocument.md#createinventoryproductiondocumentv1-request)
+
 ## productiondocumentcreaterequestv2
 
 OpenAPI `ProductionDocumentCreateRequestV2`. Go [`ProductionDocumentCreateRequestV2`](../../api.gen.go#L11529).
@@ -52,6 +56,10 @@ OpenAPI `ProductionDocumentCreateRequestV2`. Go [`ProductionDocumentCreateReques
 | `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` | обязательное | — |
 | `storageFrom` | Склад, с которого списывается или перемещается товар. | `string` | обязательное | — |
 | `storageTo` | Склад, на который поступает товар. | `string` | обязательное | — |
+
+Используется в операциях
+
+- [`CreateInventoryProductionDocumentV2` Request](inventory-productiondocument.md#createinventoryproductiondocumentv2-request)
 
 ## productiondocumentgetitem
 
@@ -90,6 +98,10 @@ OpenAPI `ProductionDocumentGetResponse`. Go [`ProductionDocumentGetResponse`](..
 | `userCreated` | Пользователь, создавший запись. | `string` | необязательное | — |
 | `userModified` | Пользователь, изменивший запись последним. | `string` | необязательное | — |
 
+Используется в операциях
+
+- [`GetInventoryProductionDocumentV1` HTTP 200](inventory-productiondocument.md#getinventoryproductiondocumentv1-http-200)
+
 ## productiondocumentgetresponsev2
 
 OpenAPI `ProductionDocumentGetResponseV2`. Go [`ProductionDocumentGetResponseV2`](../../api.gen.go#L11640).
@@ -112,6 +124,10 @@ OpenAPI `ProductionDocumentGetResponseV2`. Go [`ProductionDocumentGetResponseV2`
 | `storageTo` | Склад, на который поступает товар. | `string` | необязательное | — |
 | `userCreated` | Пользователь, создавший запись. | `string` | необязательное | — |
 | `userModified` | Пользователь, изменивший запись последним. | `string` | необязательное | — |
+
+Используется в операциях
+
+- [`GetInventoryProductionDocumentV2` HTTP 200](inventory-productiondocument.md#getinventoryproductiondocumentv2-http-200)
 
 ## productiondocumentlistitem
 
@@ -138,6 +154,10 @@ OpenAPI `ProductionDocumentListItem`. Go [`ProductionDocumentListItem`](../../ap
 | `userCreated` | Пользователь, создавший запись. | `string` | необязательное | — |
 | `userModified` | Пользователь, изменивший запись последним. | `string` | необязательное | — |
 
+Используется в операциях
+
+- [`ListInventoryProductionDocumentsV1` HTTP 200](inventory-productiondocument.md#listinventoryproductiondocumentsv1-http-200)
+
 ## productiondocumentlistitemv2
 
 OpenAPI `ProductionDocumentListItemV2`. Go [`ProductionDocumentListItemV2`](../../api.gen.go#L11748).
@@ -163,6 +183,10 @@ OpenAPI `ProductionDocumentListItemV2`. Go [`ProductionDocumentListItemV2`](../.
 | `userCreated` | Пользователь, создавший запись. | `string` | необязательное | — |
 | `userModified` | Пользователь, изменивший запись последним. | `string` | необязательное | — |
 
+Используется в операциях
+
+- [`ListInventoryProductionDocumentsV2` HTTP 200](inventory-productiondocument.md#listinventoryproductiondocumentsv2-http-200)
+
 ## productiondocumentsaveresponse
 
 OpenAPI `ProductionDocumentSaveResponse`. Go [`ProductionDocumentSaveResponse`](../../api.gen.go#L11805).
@@ -172,6 +196,18 @@ OpenAPI `ProductionDocumentSaveResponse`. Go [`ProductionDocumentSaveResponse`](
 | `documentId` | Идентификатор документа. Для изменения существующего документа используйте ID из чтения этого типа документа. | `string` | необязательное | — |
 | `documentNumber` | Номер документа для отображения и поиска. | `string` | необязательное | — |
 | `message` | Текст, которым iiko поясняет результат операции. | `string` | необязательное | — |
+
+Используется в операциях
+
+- [`CancelInventoryProductionDocumentV1` HTTP 200](inventory-productiondocument.md#cancelinventoryproductiondocumentv1-http-200)
+- [`CreateInventoryProductionDocumentV1` HTTP 201](inventory-productiondocument.md#createinventoryproductiondocumentv1-http-201)
+- [`PostInventoryProductionDocumentV1` HTTP 200](inventory-productiondocument.md#postinventoryproductiondocumentv1-http-200)
+- [`UnpostInventoryProductionDocumentV1` HTTP 200](inventory-productiondocument.md#unpostinventoryproductiondocumentv1-http-200)
+- [`UpdateInventoryProductionDocumentV1` HTTP 200](inventory-productiondocument.md#updateinventoryproductiondocumentv1-http-200)
+- [`CreateInventoryProductionDocumentV2` HTTP 201](inventory-productiondocument.md#createinventoryproductiondocumentv2-http-201)
+- [`DeleteInventoryProductionDocumentV2` HTTP 200](inventory-productiondocument.md#deleteinventoryproductiondocumentv2-http-200)
+- [`RestoreInventoryProductionDocumentV2` HTTP 200](inventory-productiondocument.md#restoreinventoryproductiondocumentv2-http-200)
+- [`UpdateInventoryProductionDocumentV2` HTTP 200](inventory-productiondocument.md#updateinventoryproductiondocumentv2-http-200)
 
 ## productiondocumentupdaterequest
 
@@ -191,6 +227,10 @@ OpenAPI `ProductionDocumentUpdateRequest`. Go [`ProductionDocumentUpdateRequest`
 | `storeFrom` | Склад-источник перемещения. | `string` | обязательное | — |
 | `storeTo` | Склад-получатель перемещения. | `string` | обязательное | — |
 
+Используется в операциях
+
+- [`UpdateInventoryProductionDocumentV1` Request](inventory-productiondocument.md#updateinventoryproductiondocumentv1-request)
+
 ## productiondocumentupdaterequestv2
 
 OpenAPI `ProductionDocumentUpdateRequestV2`. Go [`ProductionDocumentUpdateRequestV2`](../../api.gen.go#L11853).
@@ -208,3 +248,7 @@ OpenAPI `ProductionDocumentUpdateRequestV2`. Go [`ProductionDocumentUpdateReques
 | `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` | обязательное | — |
 | `storageFrom` | Склад, с которого списывается или перемещается товар. | `string` | обязательное | — |
 | `storageTo` | Склад, на который поступает товар. | `string` | обязательное | — |
+
+Используется в операциях
+
+- [`UpdateInventoryProductionDocumentV2` Request](inventory-productiondocument.md#updateinventoryproductiondocumentv2-request)

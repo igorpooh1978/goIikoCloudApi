@@ -19,6 +19,10 @@ OpenAPI `PreparedChartDto`. Go [`PreparedChartDto`](../../api.gen.go#L10965).
 | `productId` | Идентификатор карточки товара в номенклатуре. См. [ListNomenclatureProductsV2](nomenclature-nomenclatureproduct.md#listnomenclatureproductsv2). | `string` (`uuid`) | необязательное | — |
 | `productSizeAssemblyStrategy` | Данные — товар / размер / сборка / правило обработки. | `string` | необязательное | — |
 
+Используется в операциях
+
+- [`GetNomenclatureAssemblyChartPreparedV2` HTTP 200](nomenclature-assemblychart.md#getnomenclatureassemblychartpreparedv2-http-200)
+
 ## preparedchartdtov3
 
 OpenAPI `PreparedChartDtoV3`. Go [`PreparedChartDtoV3`](../../api.gen.go#L10992).
@@ -68,3 +72,7 @@ OpenAPI `PreparedRequest`. Go [`PreparedRequest`](../../api.gen.go#L11058).
 | `dateFrom` | Начальная граница периода. | `string` | необязательное | — |
 | `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | необязательное | — |
 | `productId` | Идентификатор карточки товара в номенклатуре. См. [ListNomenclatureProductsV2](nomenclature-nomenclatureproduct.md#listnomenclatureproductsv2). | `string` (`uuid`) | необязательное | — |
+
+Используется в операциях
+
+- [`GetNomenclatureAssemblyChartPreparedV2` Request](nomenclature-assemblychart.md#getnomenclatureassemblychartpreparedv2-request)

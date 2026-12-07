@@ -2,9 +2,31 @@
 
 # Inventory.IncomingInventory
 
-[Все операции](../operations.md)
+[Все группы](../operations.md)
+
+## Таблица операций
+
+| HTTP | Метод Connection | Request | Response | Успех | Ошибки по OpenAPI |
+| --- | --- | --- | --- | --- | --- |
+| <a name="index-cancelinventoryincominginventoryv1"></a> `POST /api/inventory/v1/incoming_inventory/cancel` | [`CancelInventoryIncomingInventoryV1`](#cancelinventoryincominginventoryv1) · deprecated | [`InventoryV1IncomingInventoryCancelJSONRequestBody`](models-get.md#getbyidrequest) | [`*IncomingInventorySaveResponse`](models-incoming.md#incominginventorysaveresponse) | [200](#cancelinventoryincominginventoryv1-http-200) — Поля `documentId`, `documentNumber`, `message` | [400](#cancelinventoryincominginventoryv1-http-400), [401](#cancelinventoryincominginventoryv1-http-401), [405](#cancelinventoryincominginventoryv1-http-405), [429](#cancelinventoryincominginventoryv1-http-429), [500](#cancelinventoryincominginventoryv1-http-500) |
+| <a name="index-createinventoryincominginventoryv1"></a> `POST /api/inventory/v1/incoming_inventory/create` | [`CreateInventoryIncomingInventoryV1`](#createinventoryincominginventoryv1) | [`InventoryV1IncomingInventoryCreateJSONRequestBody`](models-incoming.md#incominginventorycreaterequest) | [`*IncomingInventorySaveResponse`](models-incoming.md#incominginventorysaveresponse) | [201](#createinventoryincominginventoryv1-http-201) — Объект создан, поля `documentId`, `documentNumber`, `message` | [400](#createinventoryincominginventoryv1-http-400), [401](#createinventoryincominginventoryv1-http-401), [405](#createinventoryincominginventoryv1-http-405), [429](#createinventoryincominginventoryv1-http-429), [500](#createinventoryincominginventoryv1-http-500) |
+| <a name="index-getinventoryincominginventoryv1"></a> `POST /api/inventory/v1/incoming_inventory/get` | [`GetInventoryIncomingInventoryV1`](#getinventoryincominginventoryv1) | [`InventoryV1IncomingInventoryGetJSONRequestBody`](models-get.md#getbyidrequest) | [`*IncomingInventoryGetResponse`](models-incoming.md#incominginventorygetresponse) | [200](#getinventoryincominginventoryv1-http-200) — Поля `accountShortage`, `accountSurplus`, `comment` и ещё 16 | [400](#getinventoryincominginventoryv1-http-400), [401](#getinventoryincominginventoryv1-http-401), [405](#getinventoryincominginventoryv1-http-405), [429](#getinventoryincominginventoryv1-http-429), [500](#getinventoryincominginventoryv1-http-500) |
+| <a name="index-listinventoryincominginventoriesv1"></a> `POST /api/inventory/v1/incoming_inventory/list` | [`ListInventoryIncomingInventoriesV1`](#listinventoryincominginventoriesv1) · deprecated | [`InventoryV1IncomingInventoryListJSONRequestBody`](models-list.md#listrequest) | [`*[]IncomingInventoryListItem`](models-incoming.md#incominginventorylistitem) | [200](#listinventoryincominginventoriesv1-http-200) — Массив элементов `IncomingInventoryListItem` | [400](#listinventoryincominginventoriesv1-http-400), [401](#listinventoryincominginventoriesv1-http-401), [405](#listinventoryincominginventoriesv1-http-405), [429](#listinventoryincominginventoriesv1-http-429), [500](#listinventoryincominginventoriesv1-http-500) |
+| <a name="index-postinventoryincominginventoryv1"></a> `POST /api/inventory/v1/incoming_inventory/post` | [`PostInventoryIncomingInventoryV1`](#postinventoryincominginventoryv1) | [`InventoryV1IncomingInventoryPostJSONRequestBody`](models-get.md#getbyidrequest) | [`*IncomingInventorySaveResponse`](models-incoming.md#incominginventorysaveresponse) | [200](#postinventoryincominginventoryv1-http-200) — Поля `documentId`, `documentNumber`, `message` | [400](#postinventoryincominginventoryv1-http-400), [401](#postinventoryincominginventoryv1-http-401), [405](#postinventoryincominginventoryv1-http-405), [429](#postinventoryincominginventoryv1-http-429), [500](#postinventoryincominginventoryv1-http-500) |
+| <a name="index-unpostinventoryincominginventoryv1"></a> `POST /api/inventory/v1/incoming_inventory/unpost` | [`UnpostInventoryIncomingInventoryV1`](#unpostinventoryincominginventoryv1) | [`InventoryV1IncomingInventoryUnpostJSONRequestBody`](models-get.md#getbyidrequest) | [`*IncomingInventorySaveResponse`](models-incoming.md#incominginventorysaveresponse) | [200](#unpostinventoryincominginventoryv1-http-200) — Поля `documentId`, `documentNumber`, `message` | [400](#unpostinventoryincominginventoryv1-http-400), [401](#unpostinventoryincominginventoryv1-http-401), [405](#unpostinventoryincominginventoryv1-http-405), [429](#unpostinventoryincominginventoryv1-http-429), [500](#unpostinventoryincominginventoryv1-http-500) |
+| <a name="index-updateinventoryincominginventoryv1"></a> `POST /api/inventory/v1/incoming_inventory/update` | [`UpdateInventoryIncomingInventoryV1`](#updateinventoryincominginventoryv1) | [`InventoryV1IncomingInventoryUpdateJSONRequestBody`](models-incoming.md#incominginventoryupdaterequest) | [`*IncomingInventorySaveResponse`](models-incoming.md#incominginventorysaveresponse) | [200](#updateinventoryincominginventoryv1-http-200) — Поля `documentId`, `documentNumber`, `message` | [400](#updateinventoryincominginventoryv1-http-400), [401](#updateinventoryincominginventoryv1-http-401), [405](#updateinventoryincominginventoryv1-http-405), [409](#updateinventoryincominginventoryv1-http-409), [429](#updateinventoryincominginventoryv1-http-429), [500](#updateinventoryincominginventoryv1-http-500) |
+| <a name="index-createinventoryincominginventoryv2"></a> `POST /api/inventory/v2/incoming_inventory/create` | [`CreateInventoryIncomingInventoryV2`](#createinventoryincominginventoryv2) | [`InventoryV2IncomingInventoryCreateJSONRequestBody`](models-incoming.md#incominginventorycreaterequest) | [`*IncomingInventorySaveResponse`](models-incoming.md#incominginventorysaveresponse) | [201](#createinventoryincominginventoryv2-http-201) — Объект создан, поля `documentId`, `documentNumber`, `message` | [400](#createinventoryincominginventoryv2-http-400), [401](#createinventoryincominginventoryv2-http-401), [405](#createinventoryincominginventoryv2-http-405), [429](#createinventoryincominginventoryv2-http-429), [500](#createinventoryincominginventoryv2-http-500) |
+| <a name="index-deleteinventoryincominginventoryv2"></a> `POST /api/inventory/v2/incoming_inventory/delete` | [`DeleteInventoryIncomingInventoryV2`](#deleteinventoryincominginventoryv2) | [`InventoryV2IncomingInventoryDeleteJSONRequestBody`](models-get.md#getbyidrequest) | [`*IncomingInventorySaveResponse`](models-incoming.md#incominginventorysaveresponse) | [200](#deleteinventoryincominginventoryv2-http-200) — Поля `documentId`, `documentNumber`, `message` | [400](#deleteinventoryincominginventoryv2-http-400), [401](#deleteinventoryincominginventoryv2-http-401), [405](#deleteinventoryincominginventoryv2-http-405), [429](#deleteinventoryincominginventoryv2-http-429), [500](#deleteinventoryincominginventoryv2-http-500) |
+| <a name="index-getinventoryincominginventoryv2"></a> `POST /api/inventory/v2/incoming_inventory/get` | [`GetInventoryIncomingInventoryV2`](#getinventoryincominginventoryv2) | [`InventoryV2IncomingInventoryGetJSONRequestBody`](models-get.md#getbyidrequest) | [`*IncomingInventoryGetResponse`](models-incoming.md#incominginventorygetresponse) | [200](#getinventoryincominginventoryv2-http-200) — Поля `accountShortage`, `accountSurplus`, `comment` и ещё 16 | [400](#getinventoryincominginventoryv2-http-400), [401](#getinventoryincominginventoryv2-http-401), [405](#getinventoryincominginventoryv2-http-405), [429](#getinventoryincominginventoryv2-http-429), [500](#getinventoryincominginventoryv2-http-500) |
+| <a name="index-listinventoryincominginventoriesv2"></a> `POST /api/inventory/v2/incoming_inventory/list` | [`ListInventoryIncomingInventoriesV2`](#listinventoryincominginventoriesv2) | [`InventoryV2IncomingInventoryListJSONRequestBody`](models-list.md#listrequest) | [`*[]IncomingInventoryListItemV2`](models-incoming.md#incominginventorylistitemv2) | [200](#listinventoryincominginventoriesv2-http-200) — Массив элементов `IncomingInventoryListItemV2` | [400](#listinventoryincominginventoriesv2-http-400), [401](#listinventoryincominginventoriesv2-http-401), [429](#listinventoryincominginventoriesv2-http-429), [500](#listinventoryincominginventoriesv2-http-500) |
+| <a name="index-postinventoryincominginventoryv2"></a> `POST /api/inventory/v2/incoming_inventory/post` | [`PostInventoryIncomingInventoryV2`](#postinventoryincominginventoryv2) | [`InventoryV2IncomingInventoryPostJSONRequestBody`](models-get.md#getbyidrequest) | [`*IncomingInventorySaveResponse`](models-incoming.md#incominginventorysaveresponse) | [200](#postinventoryincominginventoryv2-http-200) — Поля `documentId`, `documentNumber`, `message` | [400](#postinventoryincominginventoryv2-http-400), [401](#postinventoryincominginventoryv2-http-401), [405](#postinventoryincominginventoryv2-http-405), [429](#postinventoryincominginventoryv2-http-429), [500](#postinventoryincominginventoryv2-http-500) |
+| <a name="index-restoreinventoryincominginventoryv2"></a> `POST /api/inventory/v2/incoming_inventory/restore` | [`RestoreInventoryIncomingInventoryV2`](#restoreinventoryincominginventoryv2) | [`InventoryV2IncomingInventoryRestoreJSONRequestBody`](models-get.md#getbyidrequest) | [`*IncomingInventorySaveResponse`](models-incoming.md#incominginventorysaveresponse) | [200](#restoreinventoryincominginventoryv2-http-200) — Поля `documentId`, `documentNumber`, `message` | [400](#restoreinventoryincominginventoryv2-http-400), [401](#restoreinventoryincominginventoryv2-http-401), [405](#restoreinventoryincominginventoryv2-http-405), [429](#restoreinventoryincominginventoryv2-http-429), [500](#restoreinventoryincominginventoryv2-http-500) |
+| <a name="index-unpostinventoryincominginventoryv2"></a> `POST /api/inventory/v2/incoming_inventory/unpost` | [`UnpostInventoryIncomingInventoryV2`](#unpostinventoryincominginventoryv2) | [`InventoryV2IncomingInventoryUnpostJSONRequestBody`](models-get.md#getbyidrequest) | [`*IncomingInventorySaveResponse`](models-incoming.md#incominginventorysaveresponse) | [200](#unpostinventoryincominginventoryv2-http-200) — Поля `documentId`, `documentNumber`, `message` | [400](#unpostinventoryincominginventoryv2-http-400), [401](#unpostinventoryincominginventoryv2-http-401), [405](#unpostinventoryincominginventoryv2-http-405), [429](#unpostinventoryincominginventoryv2-http-429), [500](#unpostinventoryincominginventoryv2-http-500) |
+| <a name="index-updateinventoryincominginventoryv2"></a> `POST /api/inventory/v2/incoming_inventory/update` | [`UpdateInventoryIncomingInventoryV2`](#updateinventoryincominginventoryv2) | [`InventoryV2IncomingInventoryUpdateJSONRequestBody`](models-incoming.md#incominginventoryupdaterequest) | [`*IncomingInventorySaveResponse`](models-incoming.md#incominginventorysaveresponse) | [200](#updateinventoryincominginventoryv2-http-200) — Поля `documentId`, `documentNumber`, `message` | [400](#updateinventoryincominginventoryv2-http-400), [401](#updateinventoryincominginventoryv2-http-401), [405](#updateinventoryincominginventoryv2-http-405), [409](#updateinventoryincominginventoryv2-http-409), [429](#updateinventoryincominginventoryv2-http-429), [500](#updateinventoryincominginventoryv2-http-500) |
 
 ## CancelInventoryIncomingInventoryV1
+
+[К строке в таблице](#index-cancelinventoryincominginventoryv1)
 
 `POST /api/inventory/v1/incoming_inventory/cancel`
 
@@ -19,6 +41,8 @@ CancelInventoryIncomingInventoryV1(ctx context.Context, request InventoryV1Incom
 `Authorization: Bearer …` добавляет `Connection`.
 
 `Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+
+<a name="cancelinventoryincominginventoryv1-request"></a>
 
 ### Тело запроса
 
@@ -64,11 +88,11 @@ if err != nil {
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
 | [200 OK](#cancelinventoryincominginventoryv1-http-200) | Поля `documentId`, `documentNumber`, `message` | [`IncomingInventorySaveResponse`](models-incoming.md#incominginventorysaveresponse) | [`*IncomingInventorySaveResponse`](../../api.gen.go#L6021) |
-| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [405 Method Not Allowed](../errors.md#http-405) | HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [400 Bad Request](../errors.md#http-400) | <a name="cancelinventoryincominginventoryv1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="cancelinventoryincominginventoryv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [405 Method Not Allowed](../errors.md#http-405) | <a name="cancelinventoryincominginventoryv1-http-405"></a> HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="cancelinventoryincominginventoryv1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="cancelinventoryincominginventoryv1-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
@@ -93,6 +117,8 @@ if err != nil {
 
 ## CreateInventoryIncomingInventoryV1
 
+[К строке в таблице](#index-createinventoryincominginventoryv1)
+
 `POST /api/inventory/v1/incoming_inventory/create`
 
 Создаёт данные ресурса `incoming_inventory` в группе «Inventory.IncomingInventory».
@@ -104,6 +130,8 @@ CreateInventoryIncomingInventoryV1(ctx context.Context, request InventoryV1Incom
 `Authorization: Bearer …` добавляет `Connection`.
 
 `Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+
+<a name="createinventoryincominginventoryv1-request"></a>
 
 ### Тело запроса
 
@@ -174,11 +202,11 @@ if err != nil {
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
 | [201 Created](#createinventoryincominginventoryv1-http-201) | Объект создан, поля `documentId`, `documentNumber`, `message` | [`IncomingInventorySaveResponse`](models-incoming.md#incominginventorysaveresponse) | [`*IncomingInventorySaveResponse`](../../api.gen.go#L6021) |
-| [400 Bad Request](../errors.md#http-400) | Данные не прошли проверку, тело отсутствует или JSON не разобран. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [405 Method Not Allowed](../errors.md#http-405) | HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [400 Bad Request](../errors.md#http-400) | <a name="createinventoryincominginventoryv1-http-400"></a> Данные не прошли проверку, тело отсутствует или JSON не разобран. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="createinventoryincominginventoryv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [405 Method Not Allowed](../errors.md#http-405) | <a name="createinventoryincominginventoryv1-http-405"></a> HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="createinventoryincominginventoryv1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="createinventoryincominginventoryv1-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
@@ -203,6 +231,8 @@ if err != nil {
 
 ## GetInventoryIncomingInventoryV1
 
+[К строке в таблице](#index-getinventoryincominginventoryv1)
+
 `POST /api/inventory/v1/incoming_inventory/get`
 
 Читает данные ресурса `incoming_inventory` в группе «Inventory.IncomingInventory».
@@ -214,6 +244,8 @@ GetInventoryIncomingInventoryV1(ctx context.Context, request InventoryV1Incoming
 `Authorization: Bearer …` добавляет `Connection`.
 
 `Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+
+<a name="getinventoryincominginventoryv1-request"></a>
 
 ### Тело запроса
 
@@ -259,11 +291,11 @@ if err != nil {
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
 | [200 OK](#getinventoryincominginventoryv1-http-200) | Поля `accountShortage`, `accountSurplus`, `comment` и ещё 16 | [`IncomingInventoryGetResponse`](models-incoming.md#incominginventorygetresponse) | [`*IncomingInventoryGetResponse`](../../api.gen.go#L5826) |
-| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [405 Method Not Allowed](../errors.md#http-405) | HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [400 Bad Request](../errors.md#http-400) | <a name="getinventoryincominginventoryv1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="getinventoryincominginventoryv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [405 Method Not Allowed](../errors.md#http-405) | <a name="getinventoryincominginventoryv1-http-405"></a> HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="getinventoryincominginventoryv1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="getinventoryincominginventoryv1-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
@@ -307,6 +339,8 @@ if err != nil {
 
 ## ListInventoryIncomingInventoriesV1
 
+[К строке в таблице](#index-listinventoryincominginventoriesv1)
+
 `POST /api/inventory/v1/incoming_inventory/list`
 
 Получает список данные ресурса `incoming_inventory` в группе «Inventory.IncomingInventory».
@@ -320,6 +354,8 @@ ListInventoryIncomingInventoriesV1(ctx context.Context, request InventoryV1Incom
 `Authorization: Bearer …` добавляет `Connection`.
 
 `Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+
+<a name="listinventoryincominginventoriesv1-request"></a>
 
 ### Тело запроса
 
@@ -370,11 +406,11 @@ if err != nil {
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
 | [200 OK](#listinventoryincominginventoriesv1-http-200) | Массив элементов `IncomingInventoryListItem` | массив [`IncomingInventoryListItem`](models-incoming.md#incominginventorylistitem) | `*[]IncomingInventoryListItem` |
-| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [405 Method Not Allowed](../errors.md#http-405) | HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [400 Bad Request](../errors.md#http-400) | <a name="listinventoryincominginventoriesv1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="listinventoryincominginventoriesv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [405 Method Not Allowed](../errors.md#http-405) | <a name="listinventoryincominginventoriesv1-http-405"></a> HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="listinventoryincominginventoriesv1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="listinventoryincominginventoriesv1-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
@@ -397,6 +433,8 @@ if err != nil {
 
 ## PostInventoryIncomingInventoryV1
 
+[К строке в таблице](#index-postinventoryincominginventoryv1)
+
 `POST /api/inventory/v1/incoming_inventory/post`
 
 Проводит данные ресурса `incoming_inventory` в группе «Inventory.IncomingInventory».
@@ -408,6 +446,8 @@ PostInventoryIncomingInventoryV1(ctx context.Context, request InventoryV1Incomin
 `Authorization: Bearer …` добавляет `Connection`.
 
 `Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+
+<a name="postinventoryincominginventoryv1-request"></a>
 
 ### Тело запроса
 
@@ -453,11 +493,11 @@ if err != nil {
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
 | [200 OK](#postinventoryincominginventoryv1-http-200) | Поля `documentId`, `documentNumber`, `message` | [`IncomingInventorySaveResponse`](models-incoming.md#incominginventorysaveresponse) | [`*IncomingInventorySaveResponse`](../../api.gen.go#L6021) |
-| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [405 Method Not Allowed](../errors.md#http-405) | HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [400 Bad Request](../errors.md#http-400) | <a name="postinventoryincominginventoryv1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="postinventoryincominginventoryv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [405 Method Not Allowed](../errors.md#http-405) | <a name="postinventoryincominginventoryv1-http-405"></a> HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="postinventoryincominginventoryv1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="postinventoryincominginventoryv1-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
@@ -482,6 +522,8 @@ if err != nil {
 
 ## UnpostInventoryIncomingInventoryV1
 
+[К строке в таблице](#index-unpostinventoryincominginventoryv1)
+
 `POST /api/inventory/v1/incoming_inventory/unpost`
 
 Отменяет проведение данные ресурса `incoming_inventory` в группе «Inventory.IncomingInventory».
@@ -493,6 +535,8 @@ UnpostInventoryIncomingInventoryV1(ctx context.Context, request InventoryV1Incom
 `Authorization: Bearer …` добавляет `Connection`.
 
 `Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+
+<a name="unpostinventoryincominginventoryv1-request"></a>
 
 ### Тело запроса
 
@@ -538,11 +582,11 @@ if err != nil {
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
 | [200 OK](#unpostinventoryincominginventoryv1-http-200) | Поля `documentId`, `documentNumber`, `message` | [`IncomingInventorySaveResponse`](models-incoming.md#incominginventorysaveresponse) | [`*IncomingInventorySaveResponse`](../../api.gen.go#L6021) |
-| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [405 Method Not Allowed](../errors.md#http-405) | HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [400 Bad Request](../errors.md#http-400) | <a name="unpostinventoryincominginventoryv1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="unpostinventoryincominginventoryv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [405 Method Not Allowed](../errors.md#http-405) | <a name="unpostinventoryincominginventoryv1-http-405"></a> HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="unpostinventoryincominginventoryv1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="unpostinventoryincominginventoryv1-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
@@ -567,6 +611,8 @@ if err != nil {
 
 ## UpdateInventoryIncomingInventoryV1
 
+[К строке в таблице](#index-updateinventoryincominginventoryv1)
+
 `POST /api/inventory/v1/incoming_inventory/update`
 
 Обновляет данные ресурса `incoming_inventory` в группе «Inventory.IncomingInventory».
@@ -578,6 +624,8 @@ UpdateInventoryIncomingInventoryV1(ctx context.Context, request InventoryV1Incom
 `Authorization: Bearer …` добавляет `Connection`.
 
 `Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+
+<a name="updateinventoryincominginventoryv1-request"></a>
 
 ### Тело запроса
 
@@ -650,12 +698,12 @@ if err != nil {
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
 | [200 OK](#updateinventoryincominginventoryv1-http-200) | Поля `documentId`, `documentNumber`, `message` | [`IncomingInventorySaveResponse`](models-incoming.md#incominginventorysaveresponse) | [`*IncomingInventorySaveResponse`](../../api.gen.go#L6021) |
-| [400 Bad Request](../errors.md#http-400) | Ошибка валидации, отсутствие или неверный формат JSON либо документ не найден. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [405 Method Not Allowed](../errors.md#http-405) | HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [409 Conflict](../errors.md#http-409) | Документ вышел из состояния черновика NEW. Редактирование возможно в состоянии черновика. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [400 Bad Request](../errors.md#http-400) | <a name="updateinventoryincominginventoryv1-http-400"></a> Ошибка валидации, отсутствие или неверный формат JSON либо документ не найден. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="updateinventoryincominginventoryv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [405 Method Not Allowed](../errors.md#http-405) | <a name="updateinventoryincominginventoryv1-http-405"></a> HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [409 Conflict](../errors.md#http-409) | <a name="updateinventoryincominginventoryv1-http-409"></a> Документ вышел из состояния черновика NEW. Редактирование возможно в состоянии черновика. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="updateinventoryincominginventoryv1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="updateinventoryincominginventoryv1-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
@@ -680,6 +728,8 @@ if err != nil {
 
 ## CreateInventoryIncomingInventoryV2
 
+[К строке в таблице](#index-createinventoryincominginventoryv2)
+
 `POST /api/inventory/v2/incoming_inventory/create`
 
 Создаёт данные ресурса `incoming_inventory` в группе «Inventory.IncomingInventory».
@@ -691,6 +741,8 @@ CreateInventoryIncomingInventoryV2(ctx context.Context, request InventoryV2Incom
 `Authorization: Bearer …` добавляет `Connection`.
 
 `Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+
+<a name="createinventoryincominginventoryv2-request"></a>
 
 ### Тело запроса
 
@@ -761,11 +813,11 @@ if err != nil {
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
 | [201 Created](#createinventoryincominginventoryv2-http-201) | Объект создан, поля `documentId`, `documentNumber`, `message` | [`IncomingInventorySaveResponse`](models-incoming.md#incominginventorysaveresponse) | [`*IncomingInventorySaveResponse`](../../api.gen.go#L6021) |
-| [400 Bad Request](../errors.md#http-400) | Данные не прошли проверку, тело отсутствует или JSON не разобран. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [405 Method Not Allowed](../errors.md#http-405) | HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [400 Bad Request](../errors.md#http-400) | <a name="createinventoryincominginventoryv2-http-400"></a> Данные не прошли проверку, тело отсутствует или JSON не разобран. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="createinventoryincominginventoryv2-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [405 Method Not Allowed](../errors.md#http-405) | <a name="createinventoryincominginventoryv2-http-405"></a> HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="createinventoryincominginventoryv2-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="createinventoryincominginventoryv2-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
@@ -790,6 +842,8 @@ if err != nil {
 
 ## DeleteInventoryIncomingInventoryV2
 
+[К строке в таблице](#index-deleteinventoryincominginventoryv2)
+
 `POST /api/inventory/v2/incoming_inventory/delete`
 
 Удаляет данные ресурса `incoming_inventory` в группе «Inventory.IncomingInventory».
@@ -801,6 +855,8 @@ DeleteInventoryIncomingInventoryV2(ctx context.Context, request InventoryV2Incom
 `Authorization: Bearer …` добавляет `Connection`.
 
 `Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+
+<a name="deleteinventoryincominginventoryv2-request"></a>
 
 ### Тело запроса
 
@@ -846,11 +902,11 @@ if err != nil {
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
 | [200 OK](#deleteinventoryincominginventoryv2-http-200) | Поля `documentId`, `documentNumber`, `message` | [`IncomingInventorySaveResponse`](models-incoming.md#incominginventorysaveresponse) | [`*IncomingInventorySaveResponse`](../../api.gen.go#L6021) |
-| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [405 Method Not Allowed](../errors.md#http-405) | HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [400 Bad Request](../errors.md#http-400) | <a name="deleteinventoryincominginventoryv2-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="deleteinventoryincominginventoryv2-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [405 Method Not Allowed](../errors.md#http-405) | <a name="deleteinventoryincominginventoryv2-http-405"></a> HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="deleteinventoryincominginventoryv2-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="deleteinventoryincominginventoryv2-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
@@ -875,6 +931,8 @@ if err != nil {
 
 ## GetInventoryIncomingInventoryV2
 
+[К строке в таблице](#index-getinventoryincominginventoryv2)
+
 `POST /api/inventory/v2/incoming_inventory/get`
 
 Читает данные ресурса `incoming_inventory` в группе «Inventory.IncomingInventory».
@@ -886,6 +944,8 @@ GetInventoryIncomingInventoryV2(ctx context.Context, request InventoryV2Incoming
 `Authorization: Bearer …` добавляет `Connection`.
 
 `Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+
+<a name="getinventoryincominginventoryv2-request"></a>
 
 ### Тело запроса
 
@@ -931,11 +991,11 @@ if err != nil {
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
 | [200 OK](#getinventoryincominginventoryv2-http-200) | Поля `accountShortage`, `accountSurplus`, `comment` и ещё 16 | [`IncomingInventoryGetResponse`](models-incoming.md#incominginventorygetresponse) | [`*IncomingInventoryGetResponse`](../../api.gen.go#L5826) |
-| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [405 Method Not Allowed](../errors.md#http-405) | HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [400 Bad Request](../errors.md#http-400) | <a name="getinventoryincominginventoryv2-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="getinventoryincominginventoryv2-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [405 Method Not Allowed](../errors.md#http-405) | <a name="getinventoryincominginventoryv2-http-405"></a> HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="getinventoryincominginventoryv2-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="getinventoryincominginventoryv2-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
@@ -979,6 +1039,8 @@ if err != nil {
 
 ## ListInventoryIncomingInventoriesV2
 
+[К строке в таблице](#index-listinventoryincominginventoriesv2)
+
 `POST /api/inventory/v2/incoming_inventory/list`
 
 Получает список данные ресурса `incoming_inventory` в группе «Inventory.IncomingInventory».
@@ -990,6 +1052,8 @@ ListInventoryIncomingInventoriesV2(ctx context.Context, request InventoryV2Incom
 `Authorization: Bearer …` добавляет `Connection`.
 
 `Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+
+<a name="listinventoryincominginventoriesv2-request"></a>
 
 ### Тело запроса
 
@@ -1040,10 +1104,10 @@ if err != nil {
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
 | [200 OK](#listinventoryincominginventoriesv2-http-200) | Массив элементов `IncomingInventoryListItemV2` | массив [`IncomingInventoryListItemV2`](models-incoming.md#incominginventorylistitemv2) | `*[]IncomingInventoryListItemV2` |
-| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [400 Bad Request](../errors.md#http-400) | <a name="listinventoryincominginventoriesv2-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="listinventoryincominginventoriesv2-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="listinventoryincominginventoriesv2-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="listinventoryincominginventoriesv2-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
@@ -1066,6 +1130,8 @@ if err != nil {
 
 ## PostInventoryIncomingInventoryV2
 
+[К строке в таблице](#index-postinventoryincominginventoryv2)
+
 `POST /api/inventory/v2/incoming_inventory/post`
 
 Проводит данные ресурса `incoming_inventory` в группе «Inventory.IncomingInventory».
@@ -1077,6 +1143,8 @@ PostInventoryIncomingInventoryV2(ctx context.Context, request InventoryV2Incomin
 `Authorization: Bearer …` добавляет `Connection`.
 
 `Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+
+<a name="postinventoryincominginventoryv2-request"></a>
 
 ### Тело запроса
 
@@ -1122,11 +1190,11 @@ if err != nil {
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
 | [200 OK](#postinventoryincominginventoryv2-http-200) | Поля `documentId`, `documentNumber`, `message` | [`IncomingInventorySaveResponse`](models-incoming.md#incominginventorysaveresponse) | [`*IncomingInventorySaveResponse`](../../api.gen.go#L6021) |
-| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [405 Method Not Allowed](../errors.md#http-405) | HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [400 Bad Request](../errors.md#http-400) | <a name="postinventoryincominginventoryv2-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="postinventoryincominginventoryv2-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [405 Method Not Allowed](../errors.md#http-405) | <a name="postinventoryincominginventoryv2-http-405"></a> HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="postinventoryincominginventoryv2-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="postinventoryincominginventoryv2-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
@@ -1151,6 +1219,8 @@ if err != nil {
 
 ## RestoreInventoryIncomingInventoryV2
 
+[К строке в таблице](#index-restoreinventoryincominginventoryv2)
+
 `POST /api/inventory/v2/incoming_inventory/restore`
 
 Восстанавливает данные ресурса `incoming_inventory` в группе «Inventory.IncomingInventory».
@@ -1162,6 +1232,8 @@ RestoreInventoryIncomingInventoryV2(ctx context.Context, request InventoryV2Inco
 `Authorization: Bearer …` добавляет `Connection`.
 
 `Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+
+<a name="restoreinventoryincominginventoryv2-request"></a>
 
 ### Тело запроса
 
@@ -1207,11 +1279,11 @@ if err != nil {
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
 | [200 OK](#restoreinventoryincominginventoryv2-http-200) | Поля `documentId`, `documentNumber`, `message` | [`IncomingInventorySaveResponse`](models-incoming.md#incominginventorysaveresponse) | [`*IncomingInventorySaveResponse`](../../api.gen.go#L6021) |
-| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [405 Method Not Allowed](../errors.md#http-405) | HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [400 Bad Request](../errors.md#http-400) | <a name="restoreinventoryincominginventoryv2-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="restoreinventoryincominginventoryv2-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [405 Method Not Allowed](../errors.md#http-405) | <a name="restoreinventoryincominginventoryv2-http-405"></a> HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="restoreinventoryincominginventoryv2-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="restoreinventoryincominginventoryv2-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
@@ -1236,6 +1308,8 @@ if err != nil {
 
 ## UnpostInventoryIncomingInventoryV2
 
+[К строке в таблице](#index-unpostinventoryincominginventoryv2)
+
 `POST /api/inventory/v2/incoming_inventory/unpost`
 
 Отменяет проведение данные ресурса `incoming_inventory` в группе «Inventory.IncomingInventory».
@@ -1247,6 +1321,8 @@ UnpostInventoryIncomingInventoryV2(ctx context.Context, request InventoryV2Incom
 `Authorization: Bearer …` добавляет `Connection`.
 
 `Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+
+<a name="unpostinventoryincominginventoryv2-request"></a>
 
 ### Тело запроса
 
@@ -1292,11 +1368,11 @@ if err != nil {
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
 | [200 OK](#unpostinventoryincominginventoryv2-http-200) | Поля `documentId`, `documentNumber`, `message` | [`IncomingInventorySaveResponse`](models-incoming.md#incominginventorysaveresponse) | [`*IncomingInventorySaveResponse`](../../api.gen.go#L6021) |
-| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [405 Method Not Allowed](../errors.md#http-405) | HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [400 Bad Request](../errors.md#http-400) | <a name="unpostinventoryincominginventoryv2-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="unpostinventoryincominginventoryv2-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [405 Method Not Allowed](../errors.md#http-405) | <a name="unpostinventoryincominginventoryv2-http-405"></a> HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="unpostinventoryincominginventoryv2-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="unpostinventoryincominginventoryv2-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
@@ -1321,6 +1397,8 @@ if err != nil {
 
 ## UpdateInventoryIncomingInventoryV2
 
+[К строке в таблице](#index-updateinventoryincominginventoryv2)
+
 `POST /api/inventory/v2/incoming_inventory/update`
 
 Обновляет данные ресурса `incoming_inventory` в группе «Inventory.IncomingInventory».
@@ -1332,6 +1410,8 @@ UpdateInventoryIncomingInventoryV2(ctx context.Context, request InventoryV2Incom
 `Authorization: Bearer …` добавляет `Connection`.
 
 `Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+
+<a name="updateinventoryincominginventoryv2-request"></a>
 
 ### Тело запроса
 
@@ -1404,12 +1484,12 @@ if err != nil {
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
 | [200 OK](#updateinventoryincominginventoryv2-http-200) | Поля `documentId`, `documentNumber`, `message` | [`IncomingInventorySaveResponse`](models-incoming.md#incominginventorysaveresponse) | [`*IncomingInventorySaveResponse`](../../api.gen.go#L6021) |
-| [400 Bad Request](../errors.md#http-400) | Ошибка валидации, отсутствие или неверный формат JSON либо документ не найден. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [405 Method Not Allowed](../errors.md#http-405) | HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [409 Conflict](../errors.md#http-409) | Документ вышел из состояния черновика NEW. Редактирование возможно в состоянии черновика. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [400 Bad Request](../errors.md#http-400) | <a name="updateinventoryincominginventoryv2-http-400"></a> Ошибка валидации, отсутствие или неверный формат JSON либо документ не найден. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="updateinventoryincominginventoryv2-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [405 Method Not Allowed](../errors.md#http-405) | <a name="updateinventoryincominginventoryv2-http-405"></a> HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [409 Conflict](../errors.md#http-409) | <a name="updateinventoryincominginventoryv2-http-409"></a> Документ вышел из состояния черновика NEW. Редактирование возможно в состоянии черновика. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="updateinventoryincominginventoryv2-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="updateinventoryincominginventoryv2-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).

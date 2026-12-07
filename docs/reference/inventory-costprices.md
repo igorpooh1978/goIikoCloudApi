@@ -2,9 +2,18 @@
 
 # Inventory.CostPrices
 
-[Все операции](../operations.md)
+[Все группы](../operations.md)
+
+## Таблица операций
+
+| HTTP | Метод Connection | Request | Response | Успех | Ошибки по OpenAPI |
+| --- | --- | --- | --- | --- | --- |
+| <a name="index-calculateinventorycostingsv1"></a> `POST /api/inventory/v1/costings/calculate` | [`CalculateInventoryCostingsV1`](#calculateinventorycostingsv1) · deprecated | [`InventoryV1CostingsCalculateJSONRequestBody`](models-get.md#getcostpricesrequest) | [`*GetCostPricesResponse`](models-get.md#getcostpricesresponse) | [200](#calculateinventorycostingsv1-http-200) — Поля `items`, `problemItems` | [400](#calculateinventorycostingsv1-http-400), [401](#calculateinventorycostingsv1-http-401), [405](#calculateinventorycostingsv1-http-405), [429](#calculateinventorycostingsv1-http-429), [500](#calculateinventorycostingsv1-http-500) |
+| <a name="index-calculateinventorycostingsv2"></a> `POST /api/inventory/v2/costings/calculate` | [`CalculateInventoryCostingsV2`](#calculateinventorycostingsv2) | [`InventoryV2CostingsCalculateJSONRequestBody`](models-get.md#getcostpricesrequestv2) | [`*GetCostPricesResponseV2`](models-get.md#getcostpricesresponsev2) | [200](#calculateinventorycostingsv2-http-200) — Поля `items`, `problemItems` | [400](#calculateinventorycostingsv2-http-400), [401](#calculateinventorycostingsv2-http-401), [405](#calculateinventorycostingsv2-http-405), [429](#calculateinventorycostingsv2-http-429), [500](#calculateinventorycostingsv2-http-500) |
 
 ## CalculateInventoryCostingsV1
+
+[К строке в таблице](#index-calculateinventorycostingsv1)
 
 `POST /api/inventory/v1/costings/calculate`
 
@@ -19,6 +28,8 @@ CalculateInventoryCostingsV1(ctx context.Context, request InventoryV1CostingsCal
 `Authorization: Bearer …` добавляет `Connection`.
 
 `Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+
+<a name="calculateinventorycostingsv1-request"></a>
 
 ### Тело запроса
 
@@ -71,11 +82,11 @@ if err != nil {
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
 | [200 OK](#calculateinventorycostingsv1-http-200) | Поля `items`, `problemItems` | [`GetCostPricesResponse`](models-get.md#getcostpricesresponse) | [`*GetCostPricesResponse`](../../api.gen.go#L5508) |
-| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [405 Method Not Allowed](../errors.md#http-405) | HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [400 Bad Request](../errors.md#http-400) | <a name="calculateinventorycostingsv1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="calculateinventorycostingsv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [405 Method Not Allowed](../errors.md#http-405) | <a name="calculateinventorycostingsv1-http-405"></a> HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="calculateinventorycostingsv1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="calculateinventorycostingsv1-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
@@ -103,6 +114,8 @@ if err != nil {
 
 ## CalculateInventoryCostingsV2
 
+[К строке в таблице](#index-calculateinventorycostingsv2)
+
 `POST /api/inventory/v2/costings/calculate`
 
 Рассчитывает данные ресурса `costings` в группе «Inventory.CostPrices».
@@ -114,6 +127,8 @@ CalculateInventoryCostingsV2(ctx context.Context, request InventoryV2CostingsCal
 `Authorization: Bearer …` добавляет `Connection`.
 
 `Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+
+<a name="calculateinventorycostingsv2-request"></a>
 
 ### Тело запроса
 
@@ -166,11 +181,11 @@ if err != nil {
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
 | [200 OK](#calculateinventorycostingsv2-http-200) | Поля `items`, `problemItems` | [`GetCostPricesResponseV2`](models-get.md#getcostpricesresponsev2) | [`*GetCostPricesResponseV2`](../../api.gen.go#L5517) |
-| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [405 Method Not Allowed](../errors.md#http-405) | HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [400 Bad Request](../errors.md#http-400) | <a name="calculateinventorycostingsv2-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="calculateinventorycostingsv2-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [405 Method Not Allowed](../errors.md#http-405) | <a name="calculateinventorycostingsv2-http-405"></a> HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="calculateinventorycostingsv2-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="calculateinventorycostingsv2-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).

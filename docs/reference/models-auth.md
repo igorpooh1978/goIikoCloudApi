@@ -31,6 +31,10 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Auth.GetAccessTokenV2Request`. Go [`I
 | `appId` | UUID приложения, зарегистрированного на портале разработчика iiko. | `string` (`uuid`) | обязательное | — |
 | `clientSecret` | Секрет зарегистрированного приложения. Передаётся при обмене учётных данных на токен. | `string` | обязательное | — |
 
+Используется в операциях
+
+- [`RefreshAccessToken` Request](authorization.md#refreshaccesstoken-request)
+
 ## iikotransport-publicapi-contracts-auth-getaccesstokenv2response
 
 OpenAPI `iikoTransport.PublicApi.Contracts.Auth.GetAccessTokenV2Response`. Go [`IikoTransportPublicApiContractsAuthGetAccessTokenV2Response`](../../api.gen.go#L16040).
@@ -39,3 +43,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Auth.GetAccessTokenV2Response`. Go [`
 | --- | --- | --- | --- | --- |
 | `correlationId` | Идентификатор вызова для диагностики и обращения в поддержку. | `string` (`uuid`) | обязательное | — |
 | `token` | Сессионный JWT. SDK передаёт его в заголовке Authorization как Bearer-токен. См. [RefreshAccessToken](authorization.md#refreshaccesstoken). | `string` | обязательное | — |
+
+Используется в операциях
+
+- [`RefreshAccessToken` HTTP 200](authorization.md#refreshaccesstoken-http-200)

@@ -50,6 +50,10 @@ OpenAPI `iikoTransport.PublicApi.Contracts.IikoWebAllowedDeliveryRestrictions.Ge
 | `orderServiceType` | Вид — заказ / `service`. | `allOf` ([`IikoTransportPublicApiContractsIikoWebAllowedDeliveryRestrictionsOrderServiceTypeV2`](models-iikoweballoweddeliveryrestrictions.md#iikotransport-publicapi-contracts-iikoweballoweddeliveryrestrictions-orderservicetypev2)) | обязательное | — |
 | `organizationIds` | Организации, по которым запрашиваются данные. См. [GetOrganizations](organizations.md#getorganizations). | массив `string` (`uuid`) | необязательное, допускает `null` | — |
 
+Используется в операциях
+
+- [`AllowedBusinessHoursAndMappingV2` Request](delivery-restrictions.md#allowedbusinesshoursandmappingv2-request)
+
 ## iikotransport-publicapi-contracts-iikoweballoweddeliveryrestrictions-getallowedrestrictionsv2response
 
 OpenAPI `iikoTransport.PublicApi.Contracts.IikoWebAllowedDeliveryRestrictions.GetAllowedRestrictionsV2Response`. Go [`IikoTransportPublicApiContractsIikoWebAllowedDeliveryRestrictionsGetAllowedRestrictionsV2Response`](../../api.gen.go#L19729).
@@ -60,6 +64,10 @@ OpenAPI `iikoTransport.PublicApi.Contracts.IikoWebAllowedDeliveryRestrictions.Ge
 | `correlationId` | Идентификатор вызова для диагностики и обращения в поддержку. | `string` (`uuid`) | обязательное | — |
 | `orderLocation` | Данные — заказ / `location`. | `allOf` ([`IikoTransportPublicApiContractsDeliveriesCommonCoordinates`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-common-coordinates)) | необязательное, допускает `null` | — |
 | `rejectCauses` | Подробности приведены в описании схемы OpenAPI. | массив [`IikoTransportPublicApiContractsIikoWebAllowedDeliveryRestrictionsRejectCauseV2`](models-iikoweballoweddeliveryrestrictions.md#iikotransport-publicapi-contracts-iikoweballoweddeliveryrestrictions-rejectcausev2) | обязательное | — |
+
+Используется в операциях
+
+- [`AllowedBusinessHoursAndMappingV2` HTTP 200](delivery-restrictions.md#allowedbusinesshoursandmappingv2-http-200)
 
 ## iikotransport-publicapi-contracts-iikoweballoweddeliveryrestrictions-orderservicetypev2
 

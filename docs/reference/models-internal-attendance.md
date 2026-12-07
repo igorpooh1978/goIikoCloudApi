@@ -21,6 +21,10 @@ OpenAPI `internal_attendance.AttendanceCreateRequest`. Go [`InternalAttendanceAt
 | `roleId` | Идентификатор — роль. | `string` (`uuid`) | обязательное | — |
 | `startAt` | Данные — начало / `at`. | `string` | обязательное | — |
 
+Используется в операциях
+
+- [`CreateEmployeesAttendanceV1` Request](employees-attendance.md#createemployeesattendancev1-request)
+
 ## internal-attendance-attendancecreateresponse
 
 OpenAPI `internal_attendance.AttendanceCreateResponse`. Go [`InternalAttendanceAttendanceCreateResponse`](../../api.gen.go#L23283).
@@ -28,6 +32,10 @@ OpenAPI `internal_attendance.AttendanceCreateResponse`. Go [`InternalAttendanceA
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
 | `attendance` | Подробности приведены в описании схемы OpenAPI. | `allOf` ([`InternalAttendanceAttendanceResponse`](models-internal-attendance.md#internal-attendance-attendanceresponse)) | необязательное | — |
+
+Используется в операциях
+
+- [`CreateEmployeesAttendanceV1` HTTP 201](employees-attendance.md#createemployeesattendancev1-http-201)
 
 ## internal-attendance-attendancedeleterequest
 
@@ -38,6 +46,10 @@ OpenAPI `internal_attendance.AttendanceDeleteRequest`. Go [`InternalAttendanceAt
 | `id` | Идентификатор этой записи в iikoCloud. | `string` (`uuid`) | обязательное | — |
 | `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | обязательное | — |
 
+Используется в операциях
+
+- [`DeleteEmployeesAttendanceV1` Request](employees-attendance.md#deleteemployeesattendancev1-request)
+
 ## internal-attendance-attendancedeleteresponse
 
 OpenAPI `internal_attendance.AttendanceDeleteResponse`. Go [`InternalAttendanceAttendanceDeleteResponse`](../../api.gen.go#L23298).
@@ -45,6 +57,10 @@ OpenAPI `internal_attendance.AttendanceDeleteResponse`. Go [`InternalAttendanceA
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
 | `id` | Идентификатор этой записи в iikoCloud. | `string` (`uuid`) | необязательное | — |
+
+Используется в операциях
+
+- [`DeleteEmployeesAttendanceV1` HTTP 200](employees-attendance.md#deleteemployeesattendancev1-http-200)
 
 ## internal-attendance-attendancelistrequest
 
@@ -62,6 +78,10 @@ OpenAPI `internal_attendance.AttendanceListRequest`. Go [`InternalAttendanceAtte
 | `shouldIncludePaymentDetails` | Определяет, применять ли — `include` / оплата / `details`. | `boolean` | необязательное | — |
 | `startAt` | Данные — начало / `at`. | `string` | обязательное | — |
 
+Используется в операциях
+
+- [`ListEmployeesAttendancesV1` Request](employees-attendance.md#listemployeesattendancesv1-request)
+
 ## internal-attendance-attendancelistresponse
 
 OpenAPI `internal_attendance.AttendanceListResponse`. Go [`InternalAttendanceAttendanceListResponse`](../../api.gen.go#L23334).
@@ -72,6 +92,10 @@ OpenAPI `internal_attendance.AttendanceListResponse`. Go [`InternalAttendanceAtt
 | `limit` | Верхняя граница числа элементов в одной странице выдачи. | `integer` | необязательное | — |
 | `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
 | `totalCount` | Общее число записей, удовлетворяющих запросу, до разбиения на страницы. | `integer` | необязательное | — |
+
+Используется в операциях
+
+- [`ListEmployeesAttendancesV1` HTTP 200](employees-attendance.md#listemployeesattendancesv1-http-200)
 
 ## internal-attendance-attendanceresponse
 
@@ -123,6 +147,10 @@ OpenAPI `internal_attendance.AttendanceTypeListResponse`. Go [`InternalAttendanc
 | `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
 | `totalCount` | Общее число записей, удовлетворяющих запросу, до разбиения на страницы. | `integer` | необязательное | — |
 
+Используется в операциях
+
+- [`ListEmployeesAttendanceTypesV1` HTTP 200](employees-attendance.md#listemployeesattendancetypesv1-http-200)
+
 ## internal-attendance-attendanceupdateresponse
 
 OpenAPI `internal_attendance.AttendanceUpdateResponse`. Go [`InternalAttendanceAttendanceUpdateResponse`](../../api.gen.go#L23445).
@@ -130,6 +158,10 @@ OpenAPI `internal_attendance.AttendanceUpdateResponse`. Go [`InternalAttendanceA
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
 | `attendance` | Подробности приведены в описании схемы OpenAPI. | `allOf` ([`InternalAttendanceAttendanceResponse`](models-internal-attendance.md#internal-attendance-attendanceresponse)) | необязательное | — |
+
+Используется в операциях
+
+- [`UpdateEmployeesAttendanceV1` HTTP 200](employees-attendance.md#updateemployeesattendancev1-http-200)
 
 ## internal-attendance-availabilityitem
 
@@ -156,6 +188,10 @@ OpenAPI `internal_attendance.AvailabilityListRequest`. Go [`InternalAttendanceAv
 | `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | обязательное | — |
 | `roleIds` | Список идентификаторов — роль. | массив `string` (`uuid`) | необязательное | — |
 
+Используется в операциях
+
+- [`ListEmployeesAttendanceAvailabilitiesV1` Request](employees-attendance.md#listemployeesattendanceavailabilitiesv1-request)
+
 ## internal-attendance-availabilitylistresponse
 
 OpenAPI `internal_attendance.AvailabilityListResponse`. Go [`InternalAttendanceAvailabilityListResponse`](../../api.gen.go#L23490).
@@ -164,6 +200,10 @@ OpenAPI `internal_attendance.AvailabilityListResponse`. Go [`InternalAttendanceA
 | --- | --- | --- | --- | --- |
 | `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`InternalAttendanceAvailabilityItem`](models-internal-attendance.md#internal-attendance-availabilityitem) | необязательное | — |
 | `totalCount` | Общее число записей, удовлетворяющих запросу, до разбиения на страницы. | `integer` | необязательное | — |
+
+Используется в операциях
+
+- [`ListEmployeesAttendanceAvailabilitiesV1` HTTP 200](employees-attendance.md#listemployeesattendanceavailabilitiesv1-http-200)
 
 ## internal-attendance-paymentdetails
 

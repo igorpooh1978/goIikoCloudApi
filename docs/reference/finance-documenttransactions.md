@@ -2,9 +2,17 @@
 
 # Finance.DocumentTransactions
 
-[Все операции](../operations.md)
+[Все группы](../operations.md)
+
+## Таблица операций
+
+| HTTP | Метод Connection | Request | Response | Успех | Ошибки по OpenAPI |
+| --- | --- | --- | --- | --- | --- |
+| <a name="index-listfinancedocumenttransactionsv1"></a> `POST /api/finance/v1/document_transactions/list` | [`ListFinanceDocumentTransactionsV1`](#listfinancedocumenttransactionsv1) | [`FinanceV1DocumentTransactionsListJSONRequestBody`](models-document.md#documenttransactionslistrequest) | [`*[]DocumentTransactionItem`](models-document.md#documenttransactionitem) | [200](#listfinancedocumenttransactionsv1-http-200) — Массив элементов `DocumentTransactionItem` | — |
 
 ## ListFinanceDocumentTransactionsV1
+
+[К строке в таблице](#index-listfinancedocumenttransactionsv1)
 
 `POST /api/finance/v1/document_transactions/list`
 
@@ -17,6 +25,8 @@ ListFinanceDocumentTransactionsV1(ctx context.Context, request FinanceV1Document
 `Authorization: Bearer …` добавляет `Connection`.
 
 `Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+
+<a name="listfinancedocumenttransactionsv1-request"></a>
 
 ### Тело запроса
 

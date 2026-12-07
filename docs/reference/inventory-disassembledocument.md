@@ -2,9 +2,29 @@
 
 # Inventory.DisassembleDocument
 
-[Все операции](../operations.md)
+[Все группы](../operations.md)
+
+## Таблица операций
+
+| HTTP | Метод Connection | Request | Response | Успех | Ошибки по OpenAPI |
+| --- | --- | --- | --- | --- | --- |
+| <a name="index-cancelinventorydisassembledocumentv1"></a> `POST /api/inventory/v1/disassemble_document/cancel` | [`CancelInventoryDisassembleDocumentV1`](#cancelinventorydisassembledocumentv1) · deprecated | [`InventoryV1DisassembleDocumentCancelJSONRequestBody`](models-get.md#getbyidrequest) | [`*DisassembleDocumentSaveResponse`](models-disassemble.md#disassembledocumentsaveresponse) | [200](#cancelinventorydisassembledocumentv1-http-200) — Поля `documentId`, `documentNumber`, `message` | [400](#cancelinventorydisassembledocumentv1-http-400), [401](#cancelinventorydisassembledocumentv1-http-401), [405](#cancelinventorydisassembledocumentv1-http-405), [429](#cancelinventorydisassembledocumentv1-http-429), [500](#cancelinventorydisassembledocumentv1-http-500) |
+| <a name="index-createinventorydisassembledocumentv1"></a> `POST /api/inventory/v1/disassemble_document/create` | [`CreateInventoryDisassembleDocumentV1`](#createinventorydisassembledocumentv1) · deprecated | [`InventoryV1DisassembleDocumentCreateJSONRequestBody`](models-disassemble.md#disassembledocumentcreaterequest) | [`*DisassembleDocumentSaveResponse`](models-disassemble.md#disassembledocumentsaveresponse) | [201](#createinventorydisassembledocumentv1-http-201) — Объект создан, поля `documentId`, `documentNumber`, `message` | [400](#createinventorydisassembledocumentv1-http-400), [401](#createinventorydisassembledocumentv1-http-401), [403](#createinventorydisassembledocumentv1-http-403), [429](#createinventorydisassembledocumentv1-http-429), [500](#createinventorydisassembledocumentv1-http-500), [502](#createinventorydisassembledocumentv1-http-502) |
+| <a name="index-getinventorydisassembledocumentv1"></a> `POST /api/inventory/v1/disassemble_document/get` | [`GetInventoryDisassembleDocumentV1`](#getinventorydisassembledocumentv1) · deprecated | [`InventoryV1DisassembleDocumentGetJSONRequestBody`](models-get.md#getbyidrequest) | [`*DisassembleDocumentGetResponse`](models-disassemble.md#disassembledocumentgetresponse) | [200](#getinventorydisassembledocumentv1-http-200) — Поля `amount`, `amountUnit`, `comment` и ещё 13 | [400](#getinventorydisassembledocumentv1-http-400), [401](#getinventorydisassembledocumentv1-http-401), [403](#getinventorydisassembledocumentv1-http-403), [404](#getinventorydisassembledocumentv1-http-404), [429](#getinventorydisassembledocumentv1-http-429), [500](#getinventorydisassembledocumentv1-http-500), [502](#getinventorydisassembledocumentv1-http-502) |
+| <a name="index-listinventorydisassembledocumentsv1"></a> `POST /api/inventory/v1/disassemble_document/list` | [`ListInventoryDisassembleDocumentsV1`](#listinventorydisassembledocumentsv1) · deprecated | [`InventoryV1DisassembleDocumentListJSONRequestBody`](models-list.md#listrequest) | [`*[]DisassembleDocumentListItem`](models-disassemble.md#disassembledocumentlistitem) | [200](#listinventorydisassembledocumentsv1-http-200) — Массив элементов `DisassembleDocumentListItem` | [400](#listinventorydisassembledocumentsv1-http-400) |
+| <a name="index-postinventorydisassembledocumentv1"></a> `POST /api/inventory/v1/disassemble_document/post` | [`PostInventoryDisassembleDocumentV1`](#postinventorydisassembledocumentv1) | [`InventoryV1DisassembleDocumentPostJSONRequestBody`](models-get.md#getbyidrequest) | [`*DisassembleDocumentSaveResponse`](models-disassemble.md#disassembledocumentsaveresponse) | [200](#postinventorydisassembledocumentv1-http-200) — Поля `documentId`, `documentNumber`, `message` | [400](#postinventorydisassembledocumentv1-http-400), [401](#postinventorydisassembledocumentv1-http-401), [405](#postinventorydisassembledocumentv1-http-405), [429](#postinventorydisassembledocumentv1-http-429), [500](#postinventorydisassembledocumentv1-http-500) |
+| <a name="index-unpostinventorydisassembledocumentv1"></a> `POST /api/inventory/v1/disassemble_document/unpost` | [`UnpostInventoryDisassembleDocumentV1`](#unpostinventorydisassembledocumentv1) | [`InventoryV1DisassembleDocumentUnpostJSONRequestBody`](models-get.md#getbyidrequest) | [`*DisassembleDocumentSaveResponse`](models-disassemble.md#disassembledocumentsaveresponse) | [200](#unpostinventorydisassembledocumentv1-http-200) — Поля `documentId`, `documentNumber`, `message` | [400](#unpostinventorydisassembledocumentv1-http-400), [401](#unpostinventorydisassembledocumentv1-http-401), [405](#unpostinventorydisassembledocumentv1-http-405), [429](#unpostinventorydisassembledocumentv1-http-429), [500](#unpostinventorydisassembledocumentv1-http-500) |
+| <a name="index-updateinventorydisassembledocumentv1"></a> `POST /api/inventory/v1/disassemble_document/update` | [`UpdateInventoryDisassembleDocumentV1`](#updateinventorydisassembledocumentv1) · deprecated | [`InventoryV1DisassembleDocumentUpdateJSONRequestBody`](models-disassemble.md#disassembledocumentupdaterequest) | [`*DisassembleDocumentSaveResponse`](models-disassemble.md#disassembledocumentsaveresponse) | [200](#updateinventorydisassembledocumentv1-http-200) — Поля `documentId`, `documentNumber`, `message` | [400](#updateinventorydisassembledocumentv1-http-400), [401](#updateinventorydisassembledocumentv1-http-401), [403](#updateinventorydisassembledocumentv1-http-403), [409](#updateinventorydisassembledocumentv1-http-409), [429](#updateinventorydisassembledocumentv1-http-429), [500](#updateinventorydisassembledocumentv1-http-500), [502](#updateinventorydisassembledocumentv1-http-502) |
+| <a name="index-createinventorydisassembledocumentv2"></a> `POST /api/inventory/v2/disassemble_document/create` | [`CreateInventoryDisassembleDocumentV2`](#createinventorydisassembledocumentv2) | [`InventoryV2DisassembleDocumentCreateJSONRequestBody`](models-disassemble.md#disassembledocumentcreaterequestv2) | [`*DisassembleDocumentSaveResponse`](models-disassemble.md#disassembledocumentsaveresponse) | [201](#createinventorydisassembledocumentv2-http-201) — Объект создан, поля `documentId`, `documentNumber`, `message` | [400](#createinventorydisassembledocumentv2-http-400), [401](#createinventorydisassembledocumentv2-http-401), [429](#createinventorydisassembledocumentv2-http-429), [500](#createinventorydisassembledocumentv2-http-500) |
+| <a name="index-deleteinventorydisassembledocumentv2"></a> `POST /api/inventory/v2/disassemble_document/delete` | [`DeleteInventoryDisassembleDocumentV2`](#deleteinventorydisassembledocumentv2) | [`InventoryV2DisassembleDocumentDeleteJSONRequestBody`](models-get.md#getbyidrequest) | [`*DisassembleDocumentSaveResponse`](models-disassemble.md#disassembledocumentsaveresponse) | [200](#deleteinventorydisassembledocumentv2-http-200) — Поля `documentId`, `documentNumber`, `message` | [400](#deleteinventorydisassembledocumentv2-http-400), [401](#deleteinventorydisassembledocumentv2-http-401), [405](#deleteinventorydisassembledocumentv2-http-405), [429](#deleteinventorydisassembledocumentv2-http-429), [500](#deleteinventorydisassembledocumentv2-http-500) |
+| <a name="index-getinventorydisassembledocumentv2"></a> `POST /api/inventory/v2/disassemble_document/get` | [`GetInventoryDisassembleDocumentV2`](#getinventorydisassembledocumentv2) | [`InventoryV2DisassembleDocumentGetJSONRequestBody`](models-get.md#getbyidrequest) | [`*DisassembleDocumentGetResponseV2`](models-disassemble.md#disassembledocumentgetresponsev2) | [200](#getinventorydisassembledocumentv2-http-200) — Поля `amount`, `amountUnit`, `comment` и ещё 13 | [400](#getinventorydisassembledocumentv2-http-400), [401](#getinventorydisassembledocumentv2-http-401), [404](#getinventorydisassembledocumentv2-http-404), [429](#getinventorydisassembledocumentv2-http-429), [500](#getinventorydisassembledocumentv2-http-500) |
+| <a name="index-listinventorydisassembledocumentsv2"></a> `POST /api/inventory/v2/disassemble_document/list` | [`ListInventoryDisassembleDocumentsV2`](#listinventorydisassembledocumentsv2) | [`InventoryV2DisassembleDocumentListJSONRequestBody`](models-list.md#listrequest) | [`*[]DisassembleDocumentListItemV2`](models-disassemble.md#disassembledocumentlistitemv2) | [200](#listinventorydisassembledocumentsv2-http-200) — Массив элементов `DisassembleDocumentListItemV2` | [400](#listinventorydisassembledocumentsv2-http-400), [429](#listinventorydisassembledocumentsv2-http-429), [500](#listinventorydisassembledocumentsv2-http-500) |
+| <a name="index-restoreinventorydisassembledocumentv2"></a> `POST /api/inventory/v2/disassemble_document/restore` | [`RestoreInventoryDisassembleDocumentV2`](#restoreinventorydisassembledocumentv2) | [`InventoryV2DisassembleDocumentRestoreJSONRequestBody`](models-get.md#getbyidrequest) | [`*DisassembleDocumentSaveResponse`](models-disassemble.md#disassembledocumentsaveresponse) | [200](#restoreinventorydisassembledocumentv2-http-200) — Поля `documentId`, `documentNumber`, `message` | [400](#restoreinventorydisassembledocumentv2-http-400), [401](#restoreinventorydisassembledocumentv2-http-401), [405](#restoreinventorydisassembledocumentv2-http-405), [429](#restoreinventorydisassembledocumentv2-http-429), [500](#restoreinventorydisassembledocumentv2-http-500) |
+| <a name="index-updateinventorydisassembledocumentv2"></a> `POST /api/inventory/v2/disassemble_document/update` | [`UpdateInventoryDisassembleDocumentV2`](#updateinventorydisassembledocumentv2) | [`InventoryV2DisassembleDocumentUpdateJSONRequestBody`](models-disassemble.md#disassembledocumentupdaterequestv2) | [`*DisassembleDocumentSaveResponse`](models-disassemble.md#disassembledocumentsaveresponse) | [200](#updateinventorydisassembledocumentv2-http-200) — Поля `documentId`, `documentNumber`, `message` | [400](#updateinventorydisassembledocumentv2-http-400), [401](#updateinventorydisassembledocumentv2-http-401), [409](#updateinventorydisassembledocumentv2-http-409), [429](#updateinventorydisassembledocumentv2-http-429), [500](#updateinventorydisassembledocumentv2-http-500) |
 
 ## CancelInventoryDisassembleDocumentV1
+
+[К строке в таблице](#index-cancelinventorydisassembledocumentv1)
 
 `POST /api/inventory/v1/disassemble_document/cancel`
 
@@ -19,6 +39,8 @@ CancelInventoryDisassembleDocumentV1(ctx context.Context, request InventoryV1Dis
 `Authorization: Bearer …` добавляет `Connection`.
 
 `Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+
+<a name="cancelinventorydisassembledocumentv1-request"></a>
 
 ### Тело запроса
 
@@ -64,11 +86,11 @@ if err != nil {
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
 | [200 OK](#cancelinventorydisassembledocumentv1-http-200) | Поля `documentId`, `documentNumber`, `message` | [`DisassembleDocumentSaveResponse`](models-disassemble.md#disassembledocumentsaveresponse) | [`*DisassembleDocumentSaveResponse`](../../api.gen.go#L4232) |
-| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [405 Method Not Allowed](../errors.md#http-405) | HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [400 Bad Request](../errors.md#http-400) | <a name="cancelinventorydisassembledocumentv1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="cancelinventorydisassembledocumentv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [405 Method Not Allowed](../errors.md#http-405) | <a name="cancelinventorydisassembledocumentv1-http-405"></a> HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="cancelinventorydisassembledocumentv1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="cancelinventorydisassembledocumentv1-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
@@ -93,6 +115,8 @@ if err != nil {
 
 ## CreateInventoryDisassembleDocumentV1
 
+[К строке в таблице](#index-createinventorydisassembledocumentv1)
+
 `POST /api/inventory/v1/disassemble_document/create`
 
 Создаёт данные ресурса `disassemble_document` в группе «Inventory.DisassembleDocument».
@@ -106,6 +130,8 @@ CreateInventoryDisassembleDocumentV1(ctx context.Context, request InventoryV1Dis
 `Authorization: Bearer …` добавляет `Connection`.
 
 `Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+
+<a name="createinventorydisassembledocumentv1-request"></a>
 
 ### Тело запроса
 
@@ -172,12 +198,12 @@ if err != nil {
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
 | [201 Created](#createinventorydisassembledocumentv1-http-201) | Объект создан, поля `documentId`, `documentNumber`, `message` | [`DisassembleDocumentSaveResponse`](models-disassemble.md#disassembledocumentsaveresponse) | [`*DisassembleDocumentSaveResponse`](../../api.gen.go#L4232) |
-| [400 Bad Request](../errors.md#http-400) | Данные не прошли проверку, тело отсутствует или JSON не разобран. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [502 Bad Gateway](../errors.md#http-502) | Ошибка шлюза или внутреннего сервиса iiko. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [400 Bad Request](../errors.md#http-400) | <a name="createinventorydisassembledocumentv1-http-400"></a> Данные не прошли проверку, тело отсутствует или JSON не разобран. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="createinventorydisassembledocumentv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [403 Forbidden](../errors.md#http-403) | <a name="createinventorydisassembledocumentv1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="createinventorydisassembledocumentv1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="createinventorydisassembledocumentv1-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [502 Bad Gateway](../errors.md#http-502) | <a name="createinventorydisassembledocumentv1-http-502"></a> Ошибка шлюза или внутреннего сервиса iiko. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
@@ -202,6 +228,8 @@ if err != nil {
 
 ## GetInventoryDisassembleDocumentV1
 
+[К строке в таблице](#index-getinventorydisassembledocumentv1)
+
 `POST /api/inventory/v1/disassemble_document/get`
 
 Читает данные ресурса `disassemble_document` в группе «Inventory.DisassembleDocument».
@@ -215,6 +243,8 @@ GetInventoryDisassembleDocumentV1(ctx context.Context, request InventoryV1Disass
 `Authorization: Bearer …` добавляет `Connection`.
 
 `Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+
+<a name="getinventorydisassembledocumentv1-request"></a>
 
 ### Тело запроса
 
@@ -260,13 +290,13 @@ if err != nil {
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
 | [200 OK](#getinventorydisassembledocumentv1-http-200) | Поля `amount`, `amountUnit`, `comment` и ещё 13 | [`DisassembleDocumentGetResponse`](models-disassemble.md#disassembledocumentgetresponse) | [`*DisassembleDocumentGetResponse`](../../api.gen.go#L4010) |
-| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [404 Not Found](../errors.md#http-404) | Не найдена сущность «документ». Проверьте идентификатор и организацию. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [502 Bad Gateway](../errors.md#http-502) | Ошибка шлюза или внутреннего сервиса iiko. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [400 Bad Request](../errors.md#http-400) | <a name="getinventorydisassembledocumentv1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="getinventorydisassembledocumentv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [403 Forbidden](../errors.md#http-403) | <a name="getinventorydisassembledocumentv1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [404 Not Found](../errors.md#http-404) | <a name="getinventorydisassembledocumentv1-http-404"></a> Не найдена сущность «документ». Проверьте идентификатор и организацию. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="getinventorydisassembledocumentv1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="getinventorydisassembledocumentv1-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [502 Bad Gateway](../errors.md#http-502) | <a name="getinventorydisassembledocumentv1-http-502"></a> Ошибка шлюза или внутреннего сервиса iiko. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
@@ -307,6 +337,8 @@ if err != nil {
 
 ## ListInventoryDisassembleDocumentsV1
 
+[К строке в таблице](#index-listinventorydisassembledocumentsv1)
+
 `POST /api/inventory/v1/disassemble_document/list`
 
 Получает список данные ресурса `disassemble_document` в группе «Inventory.DisassembleDocument».
@@ -320,6 +352,8 @@ ListInventoryDisassembleDocumentsV1(ctx context.Context, request InventoryV1Disa
 `Authorization: Bearer …` добавляет `Connection`.
 
 `Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+
+<a name="listinventorydisassembledocumentsv1-request"></a>
 
 ### Тело запроса
 
@@ -370,7 +404,7 @@ if err != nil {
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
 | [200 OK](#listinventorydisassembledocumentsv1-http-200) | Массив элементов `DisassembleDocumentListItem` | массив [`DisassembleDocumentListItem`](models-disassemble.md#disassembledocumentlistitem) | `*[]DisassembleDocumentListItem` |
-| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [400 Bad Request](../errors.md#http-400) | <a name="listinventorydisassembledocumentsv1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
@@ -393,6 +427,8 @@ if err != nil {
 
 ## PostInventoryDisassembleDocumentV1
 
+[К строке в таблице](#index-postinventorydisassembledocumentv1)
+
 `POST /api/inventory/v1/disassemble_document/post`
 
 Проводит данные ресурса `disassemble_document` в группе «Inventory.DisassembleDocument».
@@ -404,6 +440,8 @@ PostInventoryDisassembleDocumentV1(ctx context.Context, request InventoryV1Disas
 `Authorization: Bearer …` добавляет `Connection`.
 
 `Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+
+<a name="postinventorydisassembledocumentv1-request"></a>
 
 ### Тело запроса
 
@@ -449,11 +487,11 @@ if err != nil {
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
 | [200 OK](#postinventorydisassembledocumentv1-http-200) | Поля `documentId`, `documentNumber`, `message` | [`DisassembleDocumentSaveResponse`](models-disassemble.md#disassembledocumentsaveresponse) | [`*DisassembleDocumentSaveResponse`](../../api.gen.go#L4232) |
-| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [405 Method Not Allowed](../errors.md#http-405) | HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [400 Bad Request](../errors.md#http-400) | <a name="postinventorydisassembledocumentv1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="postinventorydisassembledocumentv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [405 Method Not Allowed](../errors.md#http-405) | <a name="postinventorydisassembledocumentv1-http-405"></a> HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="postinventorydisassembledocumentv1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="postinventorydisassembledocumentv1-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
@@ -478,6 +516,8 @@ if err != nil {
 
 ## UnpostInventoryDisassembleDocumentV1
 
+[К строке в таблице](#index-unpostinventorydisassembledocumentv1)
+
 `POST /api/inventory/v1/disassemble_document/unpost`
 
 Отменяет проведение данные ресурса `disassemble_document` в группе «Inventory.DisassembleDocument».
@@ -489,6 +529,8 @@ UnpostInventoryDisassembleDocumentV1(ctx context.Context, request InventoryV1Dis
 `Authorization: Bearer …` добавляет `Connection`.
 
 `Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+
+<a name="unpostinventorydisassembledocumentv1-request"></a>
 
 ### Тело запроса
 
@@ -534,11 +576,11 @@ if err != nil {
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
 | [200 OK](#unpostinventorydisassembledocumentv1-http-200) | Поля `documentId`, `documentNumber`, `message` | [`DisassembleDocumentSaveResponse`](models-disassemble.md#disassembledocumentsaveresponse) | [`*DisassembleDocumentSaveResponse`](../../api.gen.go#L4232) |
-| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [405 Method Not Allowed](../errors.md#http-405) | HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [400 Bad Request](../errors.md#http-400) | <a name="unpostinventorydisassembledocumentv1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="unpostinventorydisassembledocumentv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [405 Method Not Allowed](../errors.md#http-405) | <a name="unpostinventorydisassembledocumentv1-http-405"></a> HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="unpostinventorydisassembledocumentv1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="unpostinventorydisassembledocumentv1-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
@@ -563,6 +605,8 @@ if err != nil {
 
 ## UpdateInventoryDisassembleDocumentV1
 
+[К строке в таблице](#index-updateinventorydisassembledocumentv1)
+
 `POST /api/inventory/v1/disassemble_document/update`
 
 Обновляет данные ресурса `disassemble_document` в группе «Inventory.DisassembleDocument».
@@ -576,6 +620,8 @@ UpdateInventoryDisassembleDocumentV1(ctx context.Context, request InventoryV1Dis
 `Authorization: Bearer …` добавляет `Connection`.
 
 `Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+
+<a name="updateinventorydisassembledocumentv1-request"></a>
 
 ### Тело запроса
 
@@ -644,13 +690,13 @@ if err != nil {
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
 | [200 OK](#updateinventorydisassembledocumentv1-http-200) | Поля `documentId`, `documentNumber`, `message` | [`DisassembleDocumentSaveResponse`](models-disassemble.md#disassembledocumentsaveresponse) | [`*DisassembleDocumentSaveResponse`](../../api.gen.go#L4232) |
-| [400 Bad Request](../errors.md#http-400) | Ошибка валидации, отсутствие или неверный формат JSON либо документ не найден. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [409 Conflict](../errors.md#http-409) | Документ вышел из состояния черновика NEW. Редактирование возможно в состоянии черновика. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [502 Bad Gateway](../errors.md#http-502) | Ошибка шлюза или внутреннего сервиса iiko. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [400 Bad Request](../errors.md#http-400) | <a name="updateinventorydisassembledocumentv1-http-400"></a> Ошибка валидации, отсутствие или неверный формат JSON либо документ не найден. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="updateinventorydisassembledocumentv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [403 Forbidden](../errors.md#http-403) | <a name="updateinventorydisassembledocumentv1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [409 Conflict](../errors.md#http-409) | <a name="updateinventorydisassembledocumentv1-http-409"></a> Документ вышел из состояния черновика NEW. Редактирование возможно в состоянии черновика. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="updateinventorydisassembledocumentv1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="updateinventorydisassembledocumentv1-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [502 Bad Gateway](../errors.md#http-502) | <a name="updateinventorydisassembledocumentv1-http-502"></a> Ошибка шлюза или внутреннего сервиса iiko. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
@@ -675,6 +721,8 @@ if err != nil {
 
 ## CreateInventoryDisassembleDocumentV2
 
+[К строке в таблице](#index-createinventorydisassembledocumentv2)
+
 `POST /api/inventory/v2/disassemble_document/create`
 
 Создаёт данные ресурса `disassemble_document` в группе «Inventory.DisassembleDocument».
@@ -686,6 +734,8 @@ CreateInventoryDisassembleDocumentV2(ctx context.Context, request InventoryV2Dis
 `Authorization: Bearer …` добавляет `Connection`.
 
 `Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+
+<a name="createinventorydisassembledocumentv2-request"></a>
 
 ### Тело запроса
 
@@ -752,10 +802,10 @@ if err != nil {
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
 | [201 Created](#createinventorydisassembledocumentv2-http-201) | Объект создан, поля `documentId`, `documentNumber`, `message` | [`DisassembleDocumentSaveResponse`](models-disassemble.md#disassembledocumentsaveresponse) | [`*DisassembleDocumentSaveResponse`](../../api.gen.go#L4232) |
-| [400 Bad Request](../errors.md#http-400) | Данные не прошли проверку, тело отсутствует или JSON не разобран. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [400 Bad Request](../errors.md#http-400) | <a name="createinventorydisassembledocumentv2-http-400"></a> Данные не прошли проверку, тело отсутствует или JSON не разобран. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="createinventorydisassembledocumentv2-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="createinventorydisassembledocumentv2-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="createinventorydisassembledocumentv2-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
@@ -780,6 +830,8 @@ if err != nil {
 
 ## DeleteInventoryDisassembleDocumentV2
 
+[К строке в таблице](#index-deleteinventorydisassembledocumentv2)
+
 `POST /api/inventory/v2/disassemble_document/delete`
 
 Удаляет данные ресурса `disassemble_document` в группе «Inventory.DisassembleDocument».
@@ -791,6 +843,8 @@ DeleteInventoryDisassembleDocumentV2(ctx context.Context, request InventoryV2Dis
 `Authorization: Bearer …` добавляет `Connection`.
 
 `Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+
+<a name="deleteinventorydisassembledocumentv2-request"></a>
 
 ### Тело запроса
 
@@ -836,11 +890,11 @@ if err != nil {
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
 | [200 OK](#deleteinventorydisassembledocumentv2-http-200) | Поля `documentId`, `documentNumber`, `message` | [`DisassembleDocumentSaveResponse`](models-disassemble.md#disassembledocumentsaveresponse) | [`*DisassembleDocumentSaveResponse`](../../api.gen.go#L4232) |
-| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [405 Method Not Allowed](../errors.md#http-405) | HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [400 Bad Request](../errors.md#http-400) | <a name="deleteinventorydisassembledocumentv2-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="deleteinventorydisassembledocumentv2-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [405 Method Not Allowed](../errors.md#http-405) | <a name="deleteinventorydisassembledocumentv2-http-405"></a> HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="deleteinventorydisassembledocumentv2-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="deleteinventorydisassembledocumentv2-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
@@ -865,6 +919,8 @@ if err != nil {
 
 ## GetInventoryDisassembleDocumentV2
 
+[К строке в таблице](#index-getinventorydisassembledocumentv2)
+
 `POST /api/inventory/v2/disassemble_document/get`
 
 Читает данные ресурса `disassemble_document` в группе «Inventory.DisassembleDocument».
@@ -876,6 +932,8 @@ GetInventoryDisassembleDocumentV2(ctx context.Context, request InventoryV2Disass
 `Authorization: Bearer …` добавляет `Connection`.
 
 `Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+
+<a name="getinventorydisassembledocumentv2-request"></a>
 
 ### Тело запроса
 
@@ -921,11 +979,11 @@ if err != nil {
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
 | [200 OK](#getinventorydisassembledocumentv2-http-200) | Поля `amount`, `amountUnit`, `comment` и ещё 13 | [`DisassembleDocumentGetResponseV2`](models-disassemble.md#disassembledocumentgetresponsev2) | [`*DisassembleDocumentGetResponseV2`](../../api.gen.go#L4064) |
-| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [404 Not Found](../errors.md#http-404) | Не найдена сущность «документ». Проверьте идентификатор и организацию. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [400 Bad Request](../errors.md#http-400) | <a name="getinventorydisassembledocumentv2-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="getinventorydisassembledocumentv2-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [404 Not Found](../errors.md#http-404) | <a name="getinventorydisassembledocumentv2-http-404"></a> Не найдена сущность «документ». Проверьте идентификатор и организацию. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="getinventorydisassembledocumentv2-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="getinventorydisassembledocumentv2-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
@@ -966,6 +1024,8 @@ if err != nil {
 
 ## ListInventoryDisassembleDocumentsV2
 
+[К строке в таблице](#index-listinventorydisassembledocumentsv2)
+
 `POST /api/inventory/v2/disassemble_document/list`
 
 Получает список данные ресурса `disassemble_document` в группе «Inventory.DisassembleDocument».
@@ -977,6 +1037,8 @@ ListInventoryDisassembleDocumentsV2(ctx context.Context, request InventoryV2Disa
 `Authorization: Bearer …` добавляет `Connection`.
 
 `Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+
+<a name="listinventorydisassembledocumentsv2-request"></a>
 
 ### Тело запроса
 
@@ -1027,9 +1089,9 @@ if err != nil {
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
 | [200 OK](#listinventorydisassembledocumentsv2-http-200) | Массив элементов `DisassembleDocumentListItemV2` | массив [`DisassembleDocumentListItemV2`](models-disassemble.md#disassembledocumentlistitemv2) | `*[]DisassembleDocumentListItemV2` |
-| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [400 Bad Request](../errors.md#http-400) | <a name="listinventorydisassembledocumentsv2-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="listinventorydisassembledocumentsv2-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="listinventorydisassembledocumentsv2-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
@@ -1052,6 +1114,8 @@ if err != nil {
 
 ## RestoreInventoryDisassembleDocumentV2
 
+[К строке в таблице](#index-restoreinventorydisassembledocumentv2)
+
 `POST /api/inventory/v2/disassemble_document/restore`
 
 Восстанавливает данные ресурса `disassemble_document` в группе «Inventory.DisassembleDocument».
@@ -1063,6 +1127,8 @@ RestoreInventoryDisassembleDocumentV2(ctx context.Context, request InventoryV2Di
 `Authorization: Bearer …` добавляет `Connection`.
 
 `Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+
+<a name="restoreinventorydisassembledocumentv2-request"></a>
 
 ### Тело запроса
 
@@ -1108,11 +1174,11 @@ if err != nil {
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
 | [200 OK](#restoreinventorydisassembledocumentv2-http-200) | Поля `documentId`, `documentNumber`, `message` | [`DisassembleDocumentSaveResponse`](models-disassemble.md#disassembledocumentsaveresponse) | [`*DisassembleDocumentSaveResponse`](../../api.gen.go#L4232) |
-| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [405 Method Not Allowed](../errors.md#http-405) | HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [400 Bad Request](../errors.md#http-400) | <a name="restoreinventorydisassembledocumentv2-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="restoreinventorydisassembledocumentv2-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [405 Method Not Allowed](../errors.md#http-405) | <a name="restoreinventorydisassembledocumentv2-http-405"></a> HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="restoreinventorydisassembledocumentv2-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="restoreinventorydisassembledocumentv2-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
@@ -1137,6 +1203,8 @@ if err != nil {
 
 ## UpdateInventoryDisassembleDocumentV2
 
+[К строке в таблице](#index-updateinventorydisassembledocumentv2)
+
 `POST /api/inventory/v2/disassemble_document/update`
 
 Обновляет данные ресурса `disassemble_document` в группе «Inventory.DisassembleDocument».
@@ -1148,6 +1216,8 @@ UpdateInventoryDisassembleDocumentV2(ctx context.Context, request InventoryV2Dis
 `Authorization: Bearer …` добавляет `Connection`.
 
 `Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+
+<a name="updateinventorydisassembledocumentv2-request"></a>
 
 ### Тело запроса
 
@@ -1216,11 +1286,11 @@ if err != nil {
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
 | [200 OK](#updateinventorydisassembledocumentv2-http-200) | Поля `documentId`, `documentNumber`, `message` | [`DisassembleDocumentSaveResponse`](models-disassemble.md#disassembledocumentsaveresponse) | [`*DisassembleDocumentSaveResponse`](../../api.gen.go#L4232) |
-| [400 Bad Request](../errors.md#http-400) | Ошибка валидации, отсутствие или неверный формат JSON либо документ не найден. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [409 Conflict](../errors.md#http-409) | Документ вышел из состояния черновика NEW. Редактирование возможно в состоянии черновика. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [400 Bad Request](../errors.md#http-400) | <a name="updateinventorydisassembledocumentv2-http-400"></a> Ошибка валидации, отсутствие или неверный формат JSON либо документ не найден. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="updateinventorydisassembledocumentv2-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [409 Conflict](../errors.md#http-409) | <a name="updateinventorydisassembledocumentv2-http-409"></a> Документ вышел из состояния черновика NEW. Редактирование возможно в состоянии черновика. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="updateinventorydisassembledocumentv2-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="updateinventorydisassembledocumentv2-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).

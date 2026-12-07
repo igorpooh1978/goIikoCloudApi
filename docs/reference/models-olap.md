@@ -18,6 +18,10 @@ OpenAPI `OlapColumn`. Go [`OlapColumn`](../../api.gen.go#L9786).
 | `tags` | Теги, присвоенные записи. | массив `string` | необязательное | — |
 | `type` | Вид записи или операции. Его значение выбирает допустимую модель либо вариант обработки. | `string` | необязательное | — |
 
+Используется в операциях
+
+- [`GetReportingOLAPColumnsV1` HTTP 200](reporting-olap.md#getreportingolapcolumnsv1-http-200)
+
 ## olapfilterdoc
 
 OpenAPI `OlapFilterDoc`. Go [`OlapFilterDoc`](../../api.gen.go#L9810).
@@ -42,6 +46,10 @@ OpenAPI `OlapPreset`. Go [`OlapPreset`](../../api.gen.go#L9837).
 | `name` | Отображаемое наименование записи. | `string` | необязательное | — |
 | `presetId` | Идентификатор — настройка отчёта. | `string` | необязательное | — |
 
+Используется в операциях
+
+- [`ListReportingOLAPPresetsV1` HTTP 200](reporting-olap.md#listreportingolappresetsv1-http-200)
+
 ## olappresetreportrequest
 
 OpenAPI `OlapPresetReportRequest`. Go [`OlapPresetReportRequest`](../../api.gen.go#L9846).
@@ -52,8 +60,16 @@ OpenAPI `OlapPresetReportRequest`. Go [`OlapPresetReportRequest`](../../api.gen.
 | `dateTo` | Конечная граница периода. | `string` | обязательное | — |
 | `presetId` | Идентификатор — настройка отчёта. | `string` | обязательное | — |
 
+Используется в операциях
+
+- [`GetReportingOLAPPresetsV1` Request](reporting-olap.md#getreportingolappresetsv1-request)
+
 ## olappresetslistrequest
 
 OpenAPI `OlapPresetsListRequest`. Go [`OlapPresetsListRequest`](../../api.gen.go#L9858).
 
 Тип JSON — `object`.
+
+Используется в операциях
+
+- [`ListReportingOLAPPresetsV1` Request](reporting-olap.md#listreportingolappresetsv1-request)

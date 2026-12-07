@@ -36,6 +36,10 @@ OpenAPI `iikoTransport.PublicApi.Contracts.WebHooks.GetWebHookSettingsRequest`. 
 | --- | --- | --- | --- | --- |
 | `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | обязательное | — |
 
+Используется в операциях
+
+- [`GetWebhooksSettingsV1` Request](webhooks.md#getwebhookssettingsv1-request)
+
 ## iikotransport-publicapi-contracts-webhooks-getwebhooksettingsresponse
 
 OpenAPI `iikoTransport.PublicApi.Contracts.WebHooks.GetWebHookSettingsResponse`. Go [`IikoTransportPublicApiContractsWebHooksGetWebHookSettingsResponse`](../../api.gen.go#L23088).
@@ -47,6 +51,10 @@ OpenAPI `iikoTransport.PublicApi.Contracts.WebHooks.GetWebHookSettingsResponse`.
 | `correlationId` | Идентификатор вызова для диагностики и обращения в поддержку. | `string` (`uuid`) | обязательное | — |
 | `webHooksFilter` | Данные — `web` / `hooks` / фильтр. | `allOf` ([`IikoTransportPublicApiContractsIntegrationWebHooksFiltersWebHooksFilter`](models-integration.md#iikotransport-publicapi-contracts-integration-webhooksfilters-webhooksfilter)) | необязательное, допускает `null` | — |
 | `webHooksUri` | Подробности приведены в описании схемы OpenAPI. | `string` | обязательное, допускает `null` | — |
+
+Используется в операциях
+
+- [`GetWebhooksSettingsV1` HTTP 200](webhooks.md#getwebhookssettingsv1-http-200)
 
 ## iikotransport-publicapi-contracts-webhooks-personalshiftwebhookeventinfo
 
@@ -130,6 +138,10 @@ OpenAPI `iikoTransport.PublicApi.Contracts.WebHooks.UpdateWebHookSettingsRequest
 | `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | обязательное | — |
 | `webHooksFilter` | Данные — `web` / `hooks` / фильтр. | `allOf` ([`IikoTransportPublicApiContractsIntegrationWebHooksFiltersWebHooksFilter`](models-integration.md#iikotransport-publicapi-contracts-integration-webhooksfilters-webhooksfilter)) | необязательное, допускает `null` | — |
 | `webHooksUri` | Подробности приведены в описании схемы OpenAPI. | `string` | обязательное | — |
+
+Используется в операциях
+
+- [`UpdateWebhooksSettingsV1` Request](webhooks.md#updatewebhookssettingsv1-request)
 
 ## iikotransport-publicapi-contracts-webhooks-webhookeventtype
 

@@ -15,6 +15,10 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Reserves.AddOrderItemsToBanquetReques
 | `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | обязательное | — |
 | `reserveId` | Идентификатор — бронь. | `string` (`uuid`) | обязательное | — |
 
+Используется в операциях
+
+- [`AddReserveItemsV1` Request](banquets-reserves.md#addreserveitemsv1-request)
+
 ## iikotransport-publicapi-contracts-reserves-addorderpaymentstobanquetrequest
 
 OpenAPI `iikoTransport.PublicApi.Contracts.Reserves.AddOrderPaymentsToBanquetRequest`. Go [`IikoTransportPublicApiContractsReservesAddOrderPaymentsToBanquetRequest`](../../api.gen.go#L21823).
@@ -25,6 +29,10 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Reserves.AddOrderPaymentsToBanquetReq
 | `payments` | Оплаты, относящиеся к заказу или документу. | массив [`IikoTransportPublicApiContractsDeliveriesRequestCreateOrderPayment`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-request-createorder-payment) | обязательное | — |
 | `reserveId` | Идентификатор — бронь. | `string` (`uuid`) | обязательное | — |
 
+Используется в операциях
+
+- [`AddReservePaymentsV1` Request](banquets-reserves.md#addreservepaymentsv1-request)
+
 ## iikotransport-publicapi-contracts-reserves-cancelreserverequest
 
 OpenAPI `iikoTransport.PublicApi.Contracts.Reserves.CancelReserveRequest`. Go [`IikoTransportPublicApiContractsReservesCancelReserveRequest`](../../api.gen.go#L21835).
@@ -34,6 +42,10 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Reserves.CancelReserveRequest`. Go [`
 | `cancelReason` | Данные — отмена / причина. | `allOf` ([`IikoTransportPublicApiContractsReservesReserveCancelReason`](models-reserves.md#iikotransport-publicapi-contracts-reserves-reservecancelreason)) | обязательное | — |
 | `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | обязательное | — |
 | `reserveId` | Идентификатор — бронь. | `string` (`uuid`) | обязательное | — |
+
+Используется в операциях
+
+- [`CancelReserveV1` Request](banquets-reserves.md#cancelreservev1-request)
 
 ## iikotransport-publicapi-contracts-reserves-changebanquetorderitemsrequest
 
@@ -46,6 +58,10 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Reserves.ChangeBanquetOrderItemsReque
 | `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | обязательное | — |
 | `reserveId` | Идентификатор — бронь. | `string` (`uuid`) | обязательное | — |
 
+Используется в операциях
+
+- [`ChangeReserveItemsV1` Request](banquets-reserves.md#changereserveitemsv1-request)
+
 ## iikotransport-publicapi-contracts-reserves-changereserveestimatedstarttimerequest
 
 OpenAPI `iikoTransport.PublicApi.Contracts.Reserves.ChangeReserveEstimatedStartTimeRequest`. Go [`IikoTransportPublicApiContractsReservesChangeReserveEstimatedStartTimeRequest`](../../api.gen.go#L21862).
@@ -56,6 +72,10 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Reserves.ChangeReserveEstimatedStartT
 | `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | обязательное | — |
 | `reserveId` | Идентификатор — бронь. | `string` (`uuid`) | обязательное | — |
 
+Используется в операциях
+
+- [`ChangeReserveEstimatedStartTimeV1` Request](banquets-reserves.md#changereserveestimatedstarttimev1-request)
+
 ## iikotransport-publicapi-contracts-reserves-changereservetablesrequest
 
 OpenAPI `iikoTransport.PublicApi.Contracts.Reserves.ChangeReserveTablesRequest`. Go [`IikoTransportPublicApiContractsReservesChangeReserveTablesRequest`](../../api.gen.go#L21874).
@@ -65,6 +85,10 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Reserves.ChangeReserveTablesRequest`.
 | `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | обязательное | — |
 | `reserveId` | Идентификатор — бронь. | `string` (`uuid`) | обязательное | — |
 | `tableIds` | Список идентификаторов — стол. | массив `string` (`uuid`) | обязательное | — |
+
+Используется в операциях
+
+- [`ChangeReserveTablesV1` Request](banquets-reserves.md#changereservetablesv1-request)
 
 ## iikotransport-publicapi-contracts-reserves-color
 
@@ -101,6 +125,10 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Reserves.CreateReserveRequest`. Go [`
 | `terminalGroupId` | Идентификатор группы терминалов iikoFront. См. [GetTerminalGroupsV1](terminal-groups.md#getterminalgroupsv1). | `string` (`uuid`) | необязательное | — |
 | `transportToFrontTimeout` | Данные — `transport` / конечная граница или получатель / `front` / ожидание ответа. | `integer` (`int32`) | необязательное, допускает `null` | — |
 
+Используется в операциях
+
+- [`CreateReserveV1` Request](banquets-reserves.md#createreservev1-request)
+
 ## iikotransport-publicapi-contracts-reserves-font
 
 OpenAPI `iikoTransport.PublicApi.Contracts.Reserves.Font`. Go [`IikoTransportPublicApiContractsReservesFont`](../../api.gen.go#L21957).
@@ -129,6 +157,10 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Reserves.GetRestaurantSectionsRequest
 | `revision` | Версия записи для выгрузки изменений и синхронизации. | `integer` (`int64`) | необязательное, допускает `null` | — |
 | `terminalGroupIds` | Идентификаторы групп терминалов iikoFront. См. [GetTerminalGroupsV1](terminal-groups.md#getterminalgroupsv1). | массив `string` (`uuid`) | обязательное | — |
 
+Используется в операциях
+
+- [`GetReserveAvailableRestaurantSectionsV1` Request](banquets-reserves.md#getreserveavailablerestaurantsectionsv1-request)
+
 ## iikotransport-publicapi-contracts-reserves-getrestaurantsectionsresponse
 
 OpenAPI `iikoTransport.PublicApi.Contracts.Reserves.GetRestaurantSectionsResponse`. Go [`IikoTransportPublicApiContractsReservesGetRestaurantSectionsResponse`](../../api.gen.go#L21984).
@@ -138,6 +170,10 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Reserves.GetRestaurantSectionsRespons
 | `correlationId` | Идентификатор вызова для диагностики и обращения в поддержку. | `string` (`uuid`) | обязательное | — |
 | `restaurantSections` | Список — ресторан / `sections`. | массив [`IikoTransportPublicApiContractsReservesRestaurantSection`](models-reserves.md#iikotransport-publicapi-contracts-reserves-restaurantsection) | обязательное | — |
 | `revision` | Версия записи для выгрузки изменений и синхронизации. | `integer` (`int64`) | обязательное | — |
+
+Используется в операциях
+
+- [`GetReserveAvailableRestaurantSectionsV1` HTTP 200](banquets-reserves.md#getreserveavailablerestaurantsectionsv1-http-200)
 
 ## iikotransport-publicapi-contracts-reserves-getrestaurantsectionsworkloadrequest
 
@@ -149,6 +185,10 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Reserves.GetRestaurantSectionsWorkloa
 | `dateTo` | Конечная граница периода. | `string` (`yyyy-MM-dd HH:mm:ss.fff`) | необязательное, допускает `null` | — |
 | `restaurantSectionIds` | Список идентификаторов — ресторан / секция. См. [GetReserveAvailableRestaurantSectionsV1](banquets-reserves.md#getreserveavailablerestaurantsectionsv1). | массив `string` (`uuid`) | обязательное | — |
 
+Используется в операциях
+
+- [`GetReserveRestaurantSectionsWorkloadV1` Request](banquets-reserves.md#getreserverestaurantsectionsworkloadv1-request)
+
 ## iikotransport-publicapi-contracts-reserves-getrestaurantsectionsworkloadresponse
 
 OpenAPI `iikoTransport.PublicApi.Contracts.Reserves.GetRestaurantSectionsWorkloadResponse`. Go [`IikoTransportPublicApiContractsReservesGetRestaurantSectionsWorkloadResponse`](../../api.gen.go#L22008).
@@ -157,6 +197,10 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Reserves.GetRestaurantSectionsWorkloa
 | --- | --- | --- | --- | --- |
 | `correlationId` | Идентификатор вызова для диагностики и обращения в поддержку. | `string` (`uuid`) | обязательное | — |
 | `reserves` | Подробности приведены в описании схемы OpenAPI. | массив [`IikoTransportPublicApiContractsReservesReserveInWorkload`](models-reserves.md#iikotransport-publicapi-contracts-reserves-reserveinworkload) | обязательное | — |
+
+Используется в операциях
+
+- [`GetReserveRestaurantSectionsWorkloadV1` HTTP 200](banquets-reserves.md#getreserverestaurantsectionsworkloadv1-http-200)
 
 ## iikotransport-publicapi-contracts-reserves-guestsinfo
 
@@ -248,6 +292,10 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Reserves.ReserveResponse`. Go [`IikoT
 | `correlationId` | Идентификатор вызова для диагностики и обращения в поддержку. | `string` (`uuid`) | обязательное | — |
 | `reserveInfo` | Сведения — бронь. | `allOf` ([`IikoTransportPublicApiContractsReservesReserveInfo`](models-reserves.md#iikotransport-publicapi-contracts-reserves-reserveinfo)) | обязательное | — |
 
+Используется в операциях
+
+- [`CreateReserveV1` HTTP 200](banquets-reserves.md#createreservev1-http-200)
+
 ## iikotransport-publicapi-contracts-reserves-reservesbyidrequest
 
 OpenAPI `iikoTransport.PublicApi.Contracts.Reserves.ReservesByIdRequest`. Go [`IikoTransportPublicApiContractsReservesReservesByIdRequest`](../../api.gen.go#L22161).
@@ -258,6 +306,10 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Reserves.ReservesByIdRequest`. Go [`I
 | `reserveIds` | Список идентификаторов — бронь. | массив `string` (`uuid`) | обязательное | — |
 | `sourceKeys` | Список — источник / `keys`. | массив `string` | необязательное, допускает `null` | — |
 
+Используется в операциях
+
+- [`GetReserveStatusByIDV1` Request](banquets-reserves.md#getreservestatusbyidv1-request)
+
 ## iikotransport-publicapi-contracts-reserves-reservesresponse
 
 OpenAPI `iikoTransport.PublicApi.Contracts.Reserves.ReservesResponse`. Go [`IikoTransportPublicApiContractsReservesReservesResponse`](../../api.gen.go#L22173).
@@ -266,6 +318,10 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Reserves.ReservesResponse`. Go [`Iiko
 | --- | --- | --- | --- | --- |
 | `correlationId` | Идентификатор вызова для диагностики и обращения в поддержку. | `string` (`uuid`) | обязательное | — |
 | `reserves` | Подробности приведены в описании схемы OpenAPI. | массив [`IikoTransportPublicApiContractsReservesReserveInfo`](models-reserves.md#iikotransport-publicapi-contracts-reserves-reserveinfo) | обязательное | — |
+
+Используется в операциях
+
+- [`GetReserveStatusByIDV1` HTTP 200](banquets-reserves.md#getreservestatusbyidv1-http-200)
 
 ## iikotransport-publicapi-contracts-reserves-reservestatus
 

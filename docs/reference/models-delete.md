@@ -12,6 +12,11 @@ OpenAPI `DeleteRequest`. Go [`DeleteRequest`](../../api.gen.go#L3884).
 | --- | --- | --- | --- | --- |
 | `id` | Идентификатор этой записи в iikoCloud. | `string` (`uuid`) | необязательное | — |
 
+Используется в операциях
+
+- [`DeleteNomenclatureAssemblyChartV1` Request](nomenclature-assemblychart.md#deletenomenclatureassemblychartv1-request)
+- [`DeleteNomenclatureAssemblyChartV2` Request](nomenclature-assemblychart.md#deletenomenclatureassemblychartv2-request)
+
 ## deleterequestv3
 
 OpenAPI `DeleteRequestV3`. Go [`DeleteRequestV3`](../../api.gen.go#L3890).
@@ -19,3 +24,7 @@ OpenAPI `DeleteRequestV3`. Go [`DeleteRequestV3`](../../api.gen.go#L3890).
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
 | `id` | Идентификатор этой записи в iikoCloud. | `string` (`uuid`) | необязательное | — |
+
+Используется в операциях
+
+- [`DeleteNomenclatureAssemblyChartV3` Request](nomenclature-assemblychart.md#deletenomenclatureassemblychartv3-request)

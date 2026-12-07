@@ -12,6 +12,52 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Common.CorrelationIdResponse`. Go [`I
 | --- | --- | --- | --- | --- |
 | `correlationId` | Идентификатор вызова для диагностики и обращения в поддержку. | `string` (`uuid`) | обязательное | — |
 
+Используется в операциях
+
+- [`AddDeliveriesItemsV1` HTTP 200](deliveries-create-and-update.md#adddeliveriesitemsv1-http-200)
+- [`AddDeliveriesPaymentsV1` HTTP 200](deliveries-create-and-update.md#adddeliveriespaymentsv1-http-200)
+- [`CancelDeliveriesV1` HTTP 200](deliveries-create-and-update.md#canceldeliveriesv1-http-200)
+- [`CancelDeliveriesConfirmationV1` HTTP 200](deliveries-create-and-update.md#canceldeliveriesconfirmationv1-http-200)
+- [`ChangeDeliveriesCommentV1` HTTP 200](deliveries-create-and-update.md#changedeliveriescommentv1-http-200)
+- [`ChangeDeliveriesCompleteBeforeV1` HTTP 200](deliveries-create-and-update.md#changedeliveriescompletebeforev1-http-200)
+- [`ChangeDeliveriesDeliveryPointV1` HTTP 200](deliveries-create-and-update.md#changedeliveriesdeliverypointv1-http-200)
+- [`ChangeDeliveriesDriverInfoV1` HTTP 200](deliveries-create-and-update.md#changedeliveriesdriverinfov1-http-200)
+- [`ChangeDeliveriesExternalDataV1` HTTP 200](deliveries-create-and-update.md#changedeliveriesexternaldatav1-http-200)
+- [`ChangeDeliveriesOperatorV1` HTTP 200](deliveries-create-and-update.md#changedeliveriesoperatorv1-http-200)
+- [`ChangeDeliveriesPaymentsV1` HTTP 200](deliveries-create-and-update.md#changedeliveriespaymentsv1-http-200)
+- [`ChangeDeliveriesServiceTypeV1` HTTP 200](deliveries-create-and-update.md#changedeliveriesservicetypev1-http-200)
+- [`CloseDeliveriesV1` HTTP 200](deliveries-create-and-update.md#closedeliveriesv1-http-200)
+- [`ConfirmDeliveriesV1` HTTP 200](deliveries-create-and-update.md#confirmdeliveriesv1-http-200)
+- [`DeleteDeliveriesDraftsV1` HTTP 200](drafts.md#deletedeliveriesdraftsv1-http-200)
+- [`GetDeliveriesDraftsLockV1` HTTP 200](drafts.md#getdeliveriesdraftslockv1-http-200)
+- [`GetDeliveriesDraftsUnlockV1` HTTP 200](drafts.md#getdeliveriesdraftsunlockv1-http-200)
+- [`PrintDeliveriesDeliveryBillV1` HTTP 200](deliveries-create-and-update.md#printdeliveriesdeliverybillv1-http-200)
+- [`UpdateDeliveriesOrderCourierV1` HTTP 200](deliveries-create-and-update.md#updatedeliveriesordercourierv1-http-200)
+- [`UpdateDeliveriesOrderDeliveryStatusV1` HTTP 200](deliveries-create-and-update.md#updatedeliveriesorderdeliverystatusv1-http-200)
+- [`UpdateDeliveriesOrderPaymentsV1` HTTP 200](deliveries-create-and-update.md#updatedeliveriesorderpaymentsv1-http-200)
+- [`UpdateDeliveriesOrderProblemV1` HTTP 200](deliveries-create-and-update.md#updatedeliveriesorderproblemv1-http-200)
+- [`SendNotificationsV1` HTTP 200](notifications.md#sendnotificationsv1-http-200)
+- [`AddOrderCustomerV1` HTTP 200](orders.md#addordercustomerv1-http-200)
+- [`AddOrderItemsV1` HTTP 200](orders.md#addorderitemsv1-http-200)
+- [`AddOrderPaymentsV1` HTTP 200](orders.md#addorderpaymentsv1-http-200)
+- [`CancelOrderV1` HTTP 200](orders.md#cancelorderv1-http-200)
+- [`ChangeOrderExternalDataV1` HTTP 200](orders.md#changeorderexternaldatav1-http-200)
+- [`ChangeOrderPaymentsV1` HTTP 200](orders.md#changeorderpaymentsv1-http-200)
+- [`CloseOrderV1` HTTP 200](orders.md#closeorderv1-http-200)
+- [`InitOrderByPosorderV1` HTTP 200](orders.md#initorderbyposorderv1-http-200)
+- [`InitOrderByTableV1` HTTP 200](orders.md#initorderbytablev1-http-200)
+- [`PrintOrderBillV1` HTTP 200](deliveries-create-and-update.md#printorderbillv1-http-200)
+- [`AddReserveItemsV1` HTTP 200](banquets-reserves.md#addreserveitemsv1-http-200)
+- [`AddReservePaymentsV1` HTTP 200](banquets-reserves.md#addreservepaymentsv1-http-200)
+- [`CancelReserveV1` HTTP 200](banquets-reserves.md#cancelreservev1-http-200)
+- [`ChangeReserveEstimatedStartTimeV1` HTTP 200](banquets-reserves.md#changereserveestimatedstarttimev1-http-200)
+- [`ChangeReserveItemsV1` HTTP 200](banquets-reserves.md#changereserveitemsv1-http-200)
+- [`ChangeReserveTablesV1` HTTP 200](banquets-reserves.md#changereservetablesv1-http-200)
+- [`AddStopListsV1` HTTP 200](menu.md#addstoplistsv1-http-200)
+- [`GetStopListsClearV1` HTTP 200](menu.md#getstoplistsclearv1-http-200)
+- [`RemoveStopListsV1` HTTP 200](menu.md#removestoplistsv1-http-200)
+- [`UpdateWebhooksSettingsV1` HTTP 200](webhooks.md#updatewebhookssettingsv1-http-200)
+
 ## iikotransport-publicapi-contracts-common-externaldata
 
 OpenAPI `iikoTransport.PublicApi.Contracts.Common.ExternalData`. Go [`IikoTransportPublicApiContractsCommonExternalData`](../../api.gen.go#L16121).

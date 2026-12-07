@@ -209,6 +209,10 @@ OpenAPI `iikoTransport.PublicApi.Contracts.NomenclatureV3.MenuRequestV3`. Go [`I
 | `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | обязательное | — |
 | `priceCategoryId` | Идентификатор ценовой категории. См. [ListExternalMenusV2](menu.md#listexternalmenusv2). | `string` (`uuid`) | необязательное, допускает `null` | — |
 
+Используется в операциях
+
+- [`GetMenuByIDV3` Request](menu.md#getmenubyidv3-request)
+
 ## iikotransport-publicapi-contracts-nomenclaturev3-menuv3
 
 OpenAPI `iikoTransport.PublicApi.Contracts.NomenclatureV3.MenuV3`. Go [`IikoTransportPublicApiContractsNomenclatureV3MenuV3`](../../api.gen.go#L20827).
@@ -228,6 +232,10 @@ OpenAPI `iikoTransport.PublicApi.Contracts.NomenclatureV3.MenuV3`. Go [`IikoTran
 | `products` | Товары, связанные с сущностью или возвращённые в выборке. | массив [`IikoTransportPublicApiContractsNomenclatureV3Product`](models-nomenclaturev3.md#iikotransport-publicapi-contracts-nomenclaturev3-product) | необязательное, допускает `null` | `default=None` |
 | `schedules` | Настроенные периоды расписания. | массив [`IikoTransportPublicApiContractsNomenclatureV3Schedule`](models-nomenclaturev3.md#iikotransport-publicapi-contracts-nomenclaturev3-schedule) | необязательное, допускает `null` | `default=None` |
 | `taxCategories` | Список — налог / `categories`. | массив [`IikoTransportPublicApiContractsNomenclatureV3TaxCategory`](models-nomenclaturev3.md#iikotransport-publicapi-contracts-nomenclaturev3-taxcategory) | необязательное, допускает `null` | `default=None` |
+
+Используется в операциях
+
+- [`GetMenuByIDV3` HTTP 200](menu.md#getmenubyidv3-http-200)
 
 ## iikotransport-publicapi-contracts-nomenclaturev3-modifier
 

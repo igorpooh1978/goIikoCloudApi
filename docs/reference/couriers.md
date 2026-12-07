@@ -2,9 +2,26 @@
 
 # Couriers
 
-[Все операции](../operations.md)
+[Все группы](../operations.md)
+
+## Таблица операций
+
+| HTTP | Метод Connection | Request | Response | Успех | Ошибки по OpenAPI |
+| --- | --- | --- | --- | --- | --- |
+| <a name="index-getemployeescouriersv1"></a> `POST /api/1/employees/couriers` | [`GetEmployeesCouriersV1`](#getemployeescouriersv1) | [`*V1EmployeesCouriersJSONRequestBody`](models-employees.md#iikotransport-publicapi-contracts-employees-couriersrequest) | [`*IikoTransportPublicApiContractsEmployeesEmployeesResponse`](models-employees.md#iikotransport-publicapi-contracts-employees-employeesresponse) | [200](#getemployeescouriersv1-http-200) — Список в `employees` | [400](#getemployeescouriersv1-http-400), [401](#getemployeescouriersv1-http-401), [408](#getemployeescouriersv1-http-408), [500](#getemployeescouriersv1-http-500) |
+| <a name="index-getemployeescouriersactivelocationv1"></a> `POST /api/1/employees/couriers/active_location` | [`GetEmployeesCouriersActiveLocationV1`](#getemployeescouriersactivelocationv1) | [`*V1EmployeesCouriersActiveLocationJSONRequestBody`](models-employees.md#iikotransport-publicapi-contracts-employees-couriersrequest) | [`*IikoTransportPublicApiContractsEmployeesActiveCourierLocationsResponse`](models-employees.md#iikotransport-publicapi-contracts-employees-activecourierlocationsresponse) | [200](#getemployeescouriersactivelocationv1-http-200) — Список в `activeCourierLocations` | [400](#getemployeescouriersactivelocationv1-http-400), [401](#getemployeescouriersactivelocationv1-http-401), [408](#getemployeescouriersactivelocationv1-http-408), [500](#getemployeescouriersactivelocationv1-http-500) |
+| <a name="index-getemployeescouriersactivelocationbyterminalv1"></a> `POST /api/1/employees/couriers/active_location/by_terminal` | [`GetEmployeesCouriersActiveLocationByTerminalV1`](#getemployeescouriersactivelocationbyterminalv1) | [`*V1EmployeesCouriersActiveLocationByTerminalJSONRequestBody`](models-employees.md#iikotransport-publicapi-contracts-employees-activecourierlocationsbyterminalgrouprequest) | [`*IikoTransportPublicApiContractsEmployeesActiveCourierLocationsResponse`](models-employees.md#iikotransport-publicapi-contracts-employees-activecourierlocationsresponse) | [200](#getemployeescouriersactivelocationbyterminalv1-http-200) — Список в `activeCourierLocations` | [400](#getemployeescouriersactivelocationbyterminalv1-http-400), [401](#getemployeescouriersactivelocationbyterminalv1-http-401), [408](#getemployeescouriersactivelocationbyterminalv1-http-408), [500](#getemployeescouriersactivelocationbyterminalv1-http-500) |
+| <a name="index-getemployeescouriersbyrolev1"></a> `POST /api/1/employees/couriers/by_role` | [`GetEmployeesCouriersByRoleV1`](#getemployeescouriersbyrolev1) | [`*V1EmployeesCouriersByRoleJSONRequestBody`](models-employees.md#iikotransport-publicapi-contracts-employees-couriersandcheckrolerequest) | [`*IikoTransportPublicApiContractsEmployeesEmployeesWithRoleSignResponse`](models-employees.md#iikotransport-publicapi-contracts-employees-employeeswithrolesignresponse) | [200](#getemployeescouriersbyrolev1-http-200) — Список в `employeesWithCheckRoles` | [400](#getemployeescouriersbyrolev1-http-400), [401](#getemployeescouriersbyrolev1-http-401), [408](#getemployeescouriersbyrolev1-http-408), [500](#getemployeescouriersbyrolev1-http-500) |
+| <a name="index-getemployeescourierslocationsbytimeoffsetv1"></a> `POST /api/1/employees/couriers/locations/by_time_offset` | [`GetEmployeesCouriersLocationsByTimeOffsetV1`](#getemployeescourierslocationsbytimeoffsetv1) | [`*V1EmployeesCouriersLocationsByTimeOffsetJSONRequestBody`](models-employees.md#iikotransport-publicapi-contracts-employees-courierlocationsbytimeoffsetrequest) | [`*IikoTransportPublicApiContractsEmployeesCourierLocationsByTimeOffsetResponse`](models-employees.md#iikotransport-publicapi-contracts-employees-courierlocationsbytimeoffsetresponse) | [200](#getemployeescourierslocationsbytimeoffsetv1-http-200) — Список в `courierLocations` | [400](#getemployeescourierslocationsbytimeoffsetv1-http-400), [401](#getemployeescourierslocationsbytimeoffsetv1-http-401), [408](#getemployeescourierslocationsbytimeoffsetv1-http-408), [500](#getemployeescourierslocationsbytimeoffsetv1-http-500) |
+| <a name="index-getemployeesinfov1"></a> `POST /api/1/employees/info` | [`GetEmployeesInfoV1`](#getemployeesinfov1) | [`*V1EmployeesInfoJSONRequestBody`](models-employees.md#iikotransport-publicapi-contracts-employees-employeeinforequest) | [`*IikoTransportPublicApiContractsEmployeesEmployeeInfoResponse`](models-employees.md#iikotransport-publicapi-contracts-employees-employeeinforesponse) | [200](#getemployeesinfov1-http-200) — Поля `employeeInfo` | [400](#getemployeesinfov1-http-400), [401](#getemployeesinfov1-http-401), [408](#getemployeesinfov1-http-408), [500](#getemployeesinfov1-http-500) |
+| <a name="index-getemployeesshiftclockinv1"></a> `POST /api/1/employees/shift/clockin` | [`GetEmployeesShiftClockinV1`](#getemployeesshiftclockinv1) | [`*V1EmployeesShiftClockinJSONRequestBody`](models-employees.md#iikotransport-publicapi-contracts-employees-openpersonalsessionrequest) | [`*IikoTransportPublicApiContractsEmployeesChangePersonalSessionResponse`](models-employees.md#iikotransport-publicapi-contracts-employees-changepersonalsessionresponse) | [200](#getemployeesshiftclockinv1-http-200) — Поля `error` | [400](#getemployeesshiftclockinv1-http-400), [401](#getemployeesshiftclockinv1-http-401), [408](#getemployeesshiftclockinv1-http-408), [500](#getemployeesshiftclockinv1-http-500) |
+| <a name="index-getemployeesshiftclockoutv1"></a> `POST /api/1/employees/shift/clockout` | [`GetEmployeesShiftClockoutV1`](#getemployeesshiftclockoutv1) | [`*V1EmployeesShiftClockoutJSONRequestBody`](models-employees.md#iikotransport-publicapi-contracts-employees-closepersonalsessionrequest) | [`*IikoTransportPublicApiContractsEmployeesChangePersonalSessionResponse`](models-employees.md#iikotransport-publicapi-contracts-employees-changepersonalsessionresponse) | [200](#getemployeesshiftclockoutv1-http-200) — Поля `error` | [400](#getemployeesshiftclockoutv1-http-400), [401](#getemployeesshiftclockoutv1-http-401), [408](#getemployeesshiftclockoutv1-http-408), [500](#getemployeesshiftclockoutv1-http-500) |
+| <a name="index-getemployeesshiftisopenv1"></a> `POST /api/1/employees/shift/is_open` | [`GetEmployeesShiftIsOpenV1`](#getemployeesshiftisopenv1) | [`*V1EmployeesShiftIsOpenJSONRequestBody`](models-employees.md#iikotransport-publicapi-contracts-employees-getpersonalsessioninforequest) | [`*IikoTransportPublicApiContractsEmployeesGetPersonalSessionInfoResponse`](models-employees.md#iikotransport-publicapi-contracts-employees-getpersonalsessioninforesponse) | [200](#getemployeesshiftisopenv1-http-200) — Поля `error`, `isSessionOpened` | [400](#getemployeesshiftisopenv1-http-400), [401](#getemployeesshiftisopenv1-http-401), [408](#getemployeesshiftisopenv1-http-408), [500](#getemployeesshiftisopenv1-http-500) |
+| <a name="index-getemployeesshiftsbycourierv1"></a> `POST /api/1/employees/shifts/by_courier` | [`GetEmployeesShiftsByCourierV1`](#getemployeesshiftsbycourierv1) | [`*V1EmployeesShiftsByCourierJSONRequestBody`](models-employees.md#iikotransport-publicapi-contracts-employees-getterminalgroupsofemployeerequest) | [`*IikoTransportPublicApiContractsEmployeesGetTerminalGroupsOfEmployeeResponse`](models-employees.md#iikotransport-publicapi-contracts-employees-getterminalgroupsofemployeeresponse) | [200](#getemployeesshiftsbycourierv1-http-200) — Список в `terminalGroupIds` | [400](#getemployeesshiftsbycourierv1-http-400), [401](#getemployeesshiftsbycourierv1-http-401), [408](#getemployeesshiftsbycourierv1-http-408), [500](#getemployeesshiftsbycourierv1-http-500) |
 
 ## GetEmployeesCouriersV1
+
+[К строке в таблице](#index-getemployeescouriersv1)
 
 `POST /api/1/employees/couriers`
 
@@ -17,6 +34,8 @@ GetEmployeesCouriersV1(ctx context.Context, request *V1EmployeesCouriersJSONRequ
 `Authorization: Bearer …` добавляет `Connection`.
 
 `Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+
+<a name="getemployeescouriersv1-request"></a>
 
 ### Тело запроса
 
@@ -61,10 +80,10 @@ if err != nil {
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
 | [200 OK](#getemployeescouriersv1-http-200) | Список в `employees` | [`IikoTransportPublicApiContractsEmployeesEmployeesResponse`](models-employees.md#iikotransport-publicapi-contracts-employees-employeesresponse) | [`*IikoTransportPublicApiContractsEmployeesEmployeesResponse`](../../api.gen.go#L19536) |
-| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [408 Request Timeout](../errors.md#http-408) | Истекло время, отведённое на обработку запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [400 Bad Request](../errors.md#http-400) | <a name="getemployeescouriersv1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="getemployeescouriersv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [408 Request Timeout](../errors.md#http-408) | <a name="getemployeescouriersv1-http-408"></a> Истекло время, отведённое на обработку запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="getemployeescouriersv1-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
@@ -98,6 +117,8 @@ if err != nil {
 
 ## GetEmployeesCouriersActiveLocationV1
 
+[К строке в таблице](#index-getemployeescouriersactivelocationv1)
+
 `POST /api/1/employees/couriers/active_location`
 
 Получает данные для `couriers/active_location` в группе «Couriers».
@@ -109,6 +130,8 @@ GetEmployeesCouriersActiveLocationV1(ctx context.Context, request *V1EmployeesCo
 `Authorization: Bearer …` добавляет `Connection`.
 
 `Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+
+<a name="getemployeescouriersactivelocationv1-request"></a>
 
 ### Тело запроса
 
@@ -153,10 +176,10 @@ if err != nil {
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
 | [200 OK](#getemployeescouriersactivelocationv1-http-200) | Список в `activeCourierLocations` | [`IikoTransportPublicApiContractsEmployeesActiveCourierLocationsResponse`](models-employees.md#iikotransport-publicapi-contracts-employees-activecourierlocationsresponse) | [`*IikoTransportPublicApiContractsEmployeesActiveCourierLocationsResponse`](../../api.gen.go#L19356) |
-| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [408 Request Timeout](../errors.md#http-408) | Истекло время, отведённое на обработку запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [400 Bad Request](../errors.md#http-400) | <a name="getemployeescouriersactivelocationv1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="getemployeescouriersactivelocationv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [408 Request Timeout](../errors.md#http-408) | <a name="getemployeescouriersactivelocationv1-http-408"></a> Истекло время, отведённое на обработку запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="getemployeescouriersactivelocationv1-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
@@ -188,6 +211,8 @@ if err != nil {
 
 ## GetEmployeesCouriersActiveLocationByTerminalV1
 
+[К строке в таблице](#index-getemployeescouriersactivelocationbyterminalv1)
+
 `POST /api/1/employees/couriers/active_location/by_terminal`
 
 Получает данные для `active_location/by_terminal` в группе «Couriers».
@@ -199,6 +224,8 @@ GetEmployeesCouriersActiveLocationByTerminalV1(ctx context.Context, request *V1E
 `Authorization: Bearer …` добавляет `Connection`.
 
 `Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+
+<a name="getemployeescouriersactivelocationbyterminalv1-request"></a>
 
 ### Тело запроса
 
@@ -243,10 +270,10 @@ if err != nil {
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
 | [200 OK](#getemployeescouriersactivelocationbyterminalv1-http-200) | Список в `activeCourierLocations` | [`IikoTransportPublicApiContractsEmployeesActiveCourierLocationsResponse`](models-employees.md#iikotransport-publicapi-contracts-employees-activecourierlocationsresponse) | [`*IikoTransportPublicApiContractsEmployeesActiveCourierLocationsResponse`](../../api.gen.go#L19356) |
-| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [408 Request Timeout](../errors.md#http-408) | Истекло время, отведённое на обработку запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [400 Bad Request](../errors.md#http-400) | <a name="getemployeescouriersactivelocationbyterminalv1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="getemployeescouriersactivelocationbyterminalv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [408 Request Timeout](../errors.md#http-408) | <a name="getemployeescouriersactivelocationbyterminalv1-http-408"></a> Истекло время, отведённое на обработку запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="getemployeescouriersactivelocationbyterminalv1-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
@@ -278,6 +305,8 @@ if err != nil {
 
 ## GetEmployeesCouriersByRoleV1
 
+[К строке в таблице](#index-getemployeescouriersbyrolev1)
+
 `POST /api/1/employees/couriers/by_role`
 
 Получает данные для `couriers/by_role` в группе «Couriers».
@@ -289,6 +318,8 @@ GetEmployeesCouriersByRoleV1(ctx context.Context, request *V1EmployeesCouriersBy
 `Authorization: Bearer …` добавляет `Connection`.
 
 `Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+
+<a name="getemployeescouriersbyrolev1-request"></a>
 
 ### Тело запроса
 
@@ -337,10 +368,10 @@ if err != nil {
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
 | [200 OK](#getemployeescouriersbyrolev1-http-200) | Список в `employeesWithCheckRoles` | [`IikoTransportPublicApiContractsEmployeesEmployeesWithRoleSignResponse`](models-employees.md#iikotransport-publicapi-contracts-employees-employeeswithrolesignresponse) | [`*IikoTransportPublicApiContractsEmployeesEmployeesWithRoleSignResponse`](../../api.gen.go#L19545) |
-| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [408 Request Timeout](../errors.md#http-408) | Истекло время, отведённое на обработку запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [400 Bad Request](../errors.md#http-400) | <a name="getemployeescouriersbyrolev1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="getemployeescouriersbyrolev1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [408 Request Timeout](../errors.md#http-408) | <a name="getemployeescouriersbyrolev1-http-408"></a> Истекло время, отведённое на обработку запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="getemployeescouriersbyrolev1-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
@@ -374,6 +405,8 @@ if err != nil {
 
 ## GetEmployeesCouriersLocationsByTimeOffsetV1
 
+[К строке в таблице](#index-getemployeescourierslocationsbytimeoffsetv1)
+
 `POST /api/1/employees/couriers/locations/by_time_offset`
 
 Получает данные для `locations/by_time_offset` в группе «Couriers».
@@ -385,6 +418,8 @@ GetEmployeesCouriersLocationsByTimeOffsetV1(ctx context.Context, request *V1Empl
 `Authorization: Bearer …` добавляет `Connection`.
 
 `Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+
+<a name="getemployeescourierslocationsbytimeoffsetv1-request"></a>
 
 ### Тело запроса
 
@@ -430,10 +465,10 @@ if err != nil {
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
 | [200 OK](#getemployeescourierslocationsbytimeoffsetv1-http-200) | Список в `courierLocations` | [`IikoTransportPublicApiContractsEmployeesCourierLocationsByTimeOffsetResponse`](models-employees.md#iikotransport-publicapi-contracts-employees-courierlocationsbytimeoffsetresponse) | [`*IikoTransportPublicApiContractsEmployeesCourierLocationsByTimeOffsetResponse`](../../api.gen.go#L19416) |
-| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [408 Request Timeout](../errors.md#http-408) | Истекло время, отведённое на обработку запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [400 Bad Request](../errors.md#http-400) | <a name="getemployeescourierslocationsbytimeoffsetv1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="getemployeescourierslocationsbytimeoffsetv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [408 Request Timeout](../errors.md#http-408) | <a name="getemployeescourierslocationsbytimeoffsetv1-http-408"></a> Истекло время, отведённое на обработку запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="getemployeescourierslocationsbytimeoffsetv1-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
@@ -474,6 +509,8 @@ if err != nil {
 
 ## GetEmployeesInfoV1
 
+[К строке в таблице](#index-getemployeesinfov1)
+
 `POST /api/1/employees/info`
 
 Получает данные для `employees/info` в группе «Couriers».
@@ -485,6 +522,8 @@ GetEmployeesInfoV1(ctx context.Context, request *V1EmployeesInfoJSONRequestBody,
 `Authorization: Bearer …` добавляет `Connection`.
 
 `Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+
+<a name="getemployeesinfov1-request"></a>
 
 ### Тело запроса
 
@@ -529,10 +568,10 @@ if err != nil {
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
 | [200 OK](#getemployeesinfov1-http-200) | Поля `employeeInfo` | [`IikoTransportPublicApiContractsEmployeesEmployeeInfoResponse`](models-employees.md#iikotransport-publicapi-contracts-employees-employeeinforesponse) | [`*IikoTransportPublicApiContractsEmployeesEmployeeInfoResponse`](../../api.gen.go#L19500) |
-| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [408 Request Timeout](../errors.md#http-408) | Истекло время, отведённое на обработку запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [400 Bad Request](../errors.md#http-400) | <a name="getemployeesinfov1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="getemployeesinfov1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [408 Request Timeout](../errors.md#http-408) | <a name="getemployeesinfov1-http-408"></a> Истекло время, отведённое на обработку запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="getemployeesinfov1-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
@@ -559,6 +598,8 @@ if err != nil {
 
 ## GetEmployeesShiftClockinV1
 
+[К строке в таблице](#index-getemployeesshiftclockinv1)
+
 `POST /api/1/employees/shift/clockin`
 
 Получает данные для `shift/clockin` в группе «Couriers».
@@ -570,6 +611,8 @@ GetEmployeesShiftClockinV1(ctx context.Context, request *V1EmployeesShiftClockin
 `Authorization: Bearer …` добавляет `Connection`.
 
 `Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+
+<a name="getemployeesshiftclockinv1-request"></a>
 
 ### Тело запроса
 
@@ -617,10 +660,10 @@ if err != nil {
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
 | [200 OK](#getemployeesshiftclockinv1-http-200) | Поля `error` | [`IikoTransportPublicApiContractsEmployeesChangePersonalSessionResponse`](models-employees.md#iikotransport-publicapi-contracts-employees-changepersonalsessionresponse) | [`*IikoTransportPublicApiContractsEmployeesChangePersonalSessionResponse`](../../api.gen.go#L19365) |
-| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [408 Request Timeout](../errors.md#http-408) | Истекло время, отведённое на обработку запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [400 Bad Request](../errors.md#http-400) | <a name="getemployeesshiftclockinv1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="getemployeesshiftclockinv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [408 Request Timeout](../errors.md#http-408) | <a name="getemployeesshiftclockinv1-http-408"></a> Истекло время, отведённое на обработку запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="getemployeesshiftclockinv1-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
@@ -644,6 +687,8 @@ if err != nil {
 
 ## GetEmployeesShiftClockoutV1
 
+[К строке в таблице](#index-getemployeesshiftclockoutv1)
+
 `POST /api/1/employees/shift/clockout`
 
 Получает данные для `shift/clockout` в группе «Couriers».
@@ -655,6 +700,8 @@ GetEmployeesShiftClockoutV1(ctx context.Context, request *V1EmployeesShiftClocko
 `Authorization: Bearer …` добавляет `Connection`.
 
 `Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+
+<a name="getemployeesshiftclockoutv1-request"></a>
 
 ### Тело запроса
 
@@ -701,10 +748,10 @@ if err != nil {
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
 | [200 OK](#getemployeesshiftclockoutv1-http-200) | Поля `error` | [`IikoTransportPublicApiContractsEmployeesChangePersonalSessionResponse`](models-employees.md#iikotransport-publicapi-contracts-employees-changepersonalsessionresponse) | [`*IikoTransportPublicApiContractsEmployeesChangePersonalSessionResponse`](../../api.gen.go#L19365) |
-| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [408 Request Timeout](../errors.md#http-408) | Истекло время, отведённое на обработку запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [400 Bad Request](../errors.md#http-400) | <a name="getemployeesshiftclockoutv1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="getemployeesshiftclockoutv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [408 Request Timeout](../errors.md#http-408) | <a name="getemployeesshiftclockoutv1-http-408"></a> Истекло время, отведённое на обработку запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="getemployeesshiftclockoutv1-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
@@ -728,6 +775,8 @@ if err != nil {
 
 ## GetEmployeesShiftIsOpenV1
 
+[К строке в таблице](#index-getemployeesshiftisopenv1)
+
 `POST /api/1/employees/shift/is_open`
 
 Получает данные для `shift/is_open` в группе «Couriers».
@@ -739,6 +788,8 @@ GetEmployeesShiftIsOpenV1(ctx context.Context, request *V1EmployeesShiftIsOpenJS
 `Authorization: Bearer …` добавляет `Connection`.
 
 `Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+
+<a name="getemployeesshiftisopenv1-request"></a>
 
 ### Тело запроса
 
@@ -785,10 +836,10 @@ if err != nil {
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
 | [200 OK](#getemployeesshiftisopenv1-http-200) | Поля `error`, `isSessionOpened` | [`IikoTransportPublicApiContractsEmployeesGetPersonalSessionInfoResponse`](models-employees.md#iikotransport-publicapi-contracts-employees-getpersonalsessioninforesponse) | [`*IikoTransportPublicApiContractsEmployeesGetPersonalSessionInfoResponse`](../../api.gen.go#L19566) |
-| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [408 Request Timeout](../errors.md#http-408) | Истекло время, отведённое на обработку запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [400 Bad Request](../errors.md#http-400) | <a name="getemployeesshiftisopenv1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="getemployeesshiftisopenv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [408 Request Timeout](../errors.md#http-408) | <a name="getemployeesshiftisopenv1-http-408"></a> Истекло время, отведённое на обработку запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="getemployeesshiftisopenv1-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
@@ -813,6 +864,8 @@ if err != nil {
 
 ## GetEmployeesShiftsByCourierV1
 
+[К строке в таблице](#index-getemployeesshiftsbycourierv1)
+
 `POST /api/1/employees/shifts/by_courier`
 
 Получает данные для `shifts/by_courier` в группе «Couriers».
@@ -824,6 +877,8 @@ GetEmployeesShiftsByCourierV1(ctx context.Context, request *V1EmployeesShiftsByC
 `Authorization: Bearer …` добавляет `Connection`.
 
 `Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+
+<a name="getemployeesshiftsbycourierv1-request"></a>
 
 ### Тело запроса
 
@@ -866,10 +921,10 @@ if err != nil {
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
 | [200 OK](#getemployeesshiftsbycourierv1-http-200) | Список в `terminalGroupIds` | [`IikoTransportPublicApiContractsEmployeesGetTerminalGroupsOfEmployeeResponse`](models-employees.md#iikotransport-publicapi-contracts-employees-getterminalgroupsofemployeeresponse) | [`*IikoTransportPublicApiContractsEmployeesGetTerminalGroupsOfEmployeeResponse`](../../api.gen.go#L19584) |
-| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [408 Request Timeout](../errors.md#http-408) | Истекло время, отведённое на обработку запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [400 Bad Request](../errors.md#http-400) | <a name="getemployeesshiftsbycourierv1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="getemployeesshiftsbycourierv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [408 Request Timeout](../errors.md#http-408) | <a name="getemployeesshiftsbycourierv1-http-408"></a> Истекло время, отведённое на обработку запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="getemployeesshiftsbycourierv1-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).

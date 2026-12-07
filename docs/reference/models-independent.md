@@ -18,6 +18,10 @@ OpenAPI `IndependentPriceListCreateRequest`. Go [`IndependentPriceListCreateRequ
 | `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | необязательное | — |
 | `saveWithErrors` | Подробности приведены в описании схемы OpenAPI. | `boolean` | необязательное | — |
 
+Используется в операциях
+
+- [`CreateInventoryIndependentPriceListV1` Request](inventory-independentpricelist.md#createinventoryindependentpricelistv1-request)
+
 ## independentpricelistdeleterequest
 
 OpenAPI `IndependentPriceListDeleteRequest`. Go [`IndependentPriceListDeleteRequest`](../../api.gen.go#L7077).
@@ -27,6 +31,10 @@ OpenAPI `IndependentPriceListDeleteRequest`. Go [`IndependentPriceListDeleteRequ
 | `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | необязательное | — |
 | `priceListId` | Идентификатор — цена / `list`. | `string` (`uuid`) | необязательное | — |
 
+Используется в операциях
+
+- [`DeleteInventoryIndependentPriceListV1` Request](inventory-independentpricelist.md#deleteinventoryindependentpricelistv1-request)
+
 ## independentpricelistdeleteresponse
 
 OpenAPI `IndependentPriceListDeleteResponse`. Go [`IndependentPriceListDeleteResponse`](../../api.gen.go#L7086).
@@ -34,6 +42,10 @@ OpenAPI `IndependentPriceListDeleteResponse`. Go [`IndependentPriceListDeleteRes
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
 | `priceListId` | Идентификатор — цена / `list`. | `string` (`uuid`) | необязательное | — |
+
+Используется в операциях
+
+- [`DeleteInventoryIndependentPriceListV1` HTTP 200](inventory-independentpricelist.md#deleteinventoryindependentpricelistv1-http-200)
 
 ## independentpricelistitem
 
@@ -68,6 +80,10 @@ OpenAPI `IndependentPriceListListRequest`. Go [`IndependentPriceListListRequest`
 | `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
 | `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | необязательное | — |
 
+Используется в операциях
+
+- [`ListInventoryIndependentPriceListsV1` Request](inventory-independentpricelist.md#listinventoryindependentpricelistsv1-request)
+
 ## independentpricelistlistresponse
 
 OpenAPI `IndependentPriceListListResponse`. Go [`IndependentPriceListListResponse`](../../api.gen.go#L7137).
@@ -84,6 +100,10 @@ OpenAPI `IndependentPriceListListResponse`. Go [`IndependentPriceListListRespons
 | `revision` | Версия записи для выгрузки изменений и синхронизации. | `integer` | необязательное | — |
 | `totalCount` | Общее число записей, удовлетворяющих запросу, до разбиения на страницы. | `integer` | необязательное | — |
 
+Используется в операциях
+
+- [`ListInventoryIndependentPriceListsV1` HTTP 200](inventory-independentpricelist.md#listinventoryindependentpricelistsv1-http-200)
+
 ## independentpricelistsaveresponse
 
 OpenAPI `IndependentPriceListSaveResponse`. Go [`IndependentPriceListSaveResponse`](../../api.gen.go#L7167).
@@ -92,6 +112,11 @@ OpenAPI `IndependentPriceListSaveResponse`. Go [`IndependentPriceListSaveRespons
 | --- | --- | --- | --- | --- |
 | `messages` | Подробности приведены в описании схемы OpenAPI. | массив `string` | необязательное | — |
 | `priceListId` | Идентификатор — цена / `list`. | `string` (`uuid`) | необязательное | — |
+
+Используется в операциях
+
+- [`CreateInventoryIndependentPriceListV1` HTTP 200](inventory-independentpricelist.md#createinventoryindependentpricelistv1-http-200)
+- [`UpdateInventoryIndependentPriceListV1` HTTP 200](inventory-independentpricelist.md#updateinventoryindependentpricelistv1-http-200)
 
 ## independentpricelistupdaterequest
 
@@ -106,3 +131,7 @@ OpenAPI `IndependentPriceListUpdateRequest`. Go [`IndependentPriceListUpdateRequ
 | `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | необязательное | — |
 | `priceListId` | Идентификатор — цена / `list`. | `string` (`uuid`) | необязательное | — |
 | `saveWithErrors` | Подробности приведены в описании схемы OpenAPI. | `boolean` | необязательное | — |
+
+Используется в операциях
+
+- [`UpdateInventoryIndependentPriceListV1` Request](inventory-independentpricelist.md#updateinventoryindependentpricelistv1-request)

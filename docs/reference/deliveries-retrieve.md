@@ -2,9 +2,22 @@
 
 # Deliveries: Retrieve
 
-[Все операции](../operations.md)
+[Все группы](../operations.md)
+
+## Таблица операций
+
+| HTTP | Метод Connection | Request | Response | Успех | Ошибки по OpenAPI |
+| --- | --- | --- | --- | --- | --- |
+| <a name="index-getdeliveriesbydeliverydateandphonev1"></a> `POST /api/1/deliveries/by_delivery_date_and_phone` | [`GetDeliveriesByDeliveryDateAndPhoneV1`](#getdeliveriesbydeliverydateandphonev1) | [`*V1DeliveriesByDeliveryDateAndPhoneJSONRequestBody`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-request-ordersbydeliverydateandphonerequest) | [`*IikoTransportPublicApiContractsDeliveriesResponseOrdersWithRevisionResponse`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-response-orderswithrevisionresponse) | [200](#getdeliveriesbydeliverydateandphonev1-http-200) — Поля `maxRevision`, `ordersByOrganizations` | [400](#getdeliveriesbydeliverydateandphonev1-http-400), [401](#getdeliveriesbydeliverydateandphonev1-http-401), [408](#getdeliveriesbydeliverydateandphonev1-http-408), [500](#getdeliveriesbydeliverydateandphonev1-http-500) |
+| <a name="index-getdeliveriesbydeliverydateandsourcekeyandfilterv1"></a> `POST /api/1/deliveries/by_delivery_date_and_source_key_and_filter` | [`GetDeliveriesByDeliveryDateAndSourceKeyAndFilterV1`](#getdeliveriesbydeliverydateandsourcekeyandfilterv1) | [`*V1DeliveriesByDeliveryDateAndSourceKeyAndFilterJSONRequestBody`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-request-ordersbydeliverydateandfilterrequest) | [`*IikoTransportPublicApiContractsDeliveriesResponseOrdersWithRevisionResponse`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-response-orderswithrevisionresponse) | [200](#getdeliveriesbydeliverydateandsourcekeyandfilterv1-http-200) — Поля `maxRevision`, `ordersByOrganizations` | [400](#getdeliveriesbydeliverydateandsourcekeyandfilterv1-http-400), [401](#getdeliveriesbydeliverydateandsourcekeyandfilterv1-http-401), [408](#getdeliveriesbydeliverydateandsourcekeyandfilterv1-http-408), [500](#getdeliveriesbydeliverydateandsourcekeyandfilterv1-http-500) |
+| <a name="index-getdeliveriesbydeliverydateandstatusv1"></a> `POST /api/1/deliveries/by_delivery_date_and_status` | [`GetDeliveriesByDeliveryDateAndStatusV1`](#getdeliveriesbydeliverydateandstatusv1) | [`*V1DeliveriesByDeliveryDateAndStatusJSONRequestBody`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-request-ordersbydeliverydateandstatusrequest) | [`*IikoTransportPublicApiContractsDeliveriesResponseOrdersWithRevisionResponse`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-response-orderswithrevisionresponse) | [200](#getdeliveriesbydeliverydateandstatusv1-http-200) — Поля `maxRevision`, `ordersByOrganizations` | [400](#getdeliveriesbydeliverydateandstatusv1-http-400), [401](#getdeliveriesbydeliverydateandstatusv1-http-401), [408](#getdeliveriesbydeliverydateandstatusv1-http-408), [500](#getdeliveriesbydeliverydateandstatusv1-http-500) |
+| <a name="index-getdeliveriesbyidv1"></a> `POST /api/1/deliveries/by_id` | [`GetDeliveriesByIDV1`](#getdeliveriesbyidv1) | [`*V1DeliveriesByIdJSONRequestBody`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-request-ordersbyidrequest) | [`*IikoTransportPublicApiContractsDeliveriesResponseOrdersResponse`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-response-ordersresponse) | [200](#getdeliveriesbyidv1-http-200) — Список в `orders` | [400](#getdeliveriesbyidv1-http-400), [401](#getdeliveriesbyidv1-http-401), [408](#getdeliveriesbyidv1-http-408), [500](#getdeliveriesbyidv1-http-500) |
+| <a name="index-getdeliveriesbyrevisionv1"></a> `POST /api/1/deliveries/by_revision` | [`GetDeliveriesByRevisionV1`](#getdeliveriesbyrevisionv1) | [`*V1DeliveriesByRevisionJSONRequestBody`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-request-ordersbyrevisionrequest) | [`*IikoTransportPublicApiContractsDeliveriesResponseOrdersWithRevisionResponse`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-response-orderswithrevisionresponse) | [200](#getdeliveriesbyrevisionv1-http-200) — Поля `maxRevision`, `ordersByOrganizations` | [400](#getdeliveriesbyrevisionv1-http-400), [401](#getdeliveriesbyrevisionv1-http-401), [408](#getdeliveriesbyrevisionv1-http-408), [500](#getdeliveriesbyrevisionv1-http-500) |
+| <a name="index-getdeliverieshistorybydeliverydateandphonev1"></a> `POST /api/1/deliveries/history/by_delivery_date_and_phone` | [`GetDeliveriesHistoryByDeliveryDateAndPhoneV1`](#getdeliverieshistorybydeliverydateandphonev1) | [`*V1DeliveriesHistoryByDeliveryDateAndPhoneJSONRequestBody`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-request-ordershistorybydeliverydateandphonerequest) | [`*IikoTransportPublicApiContractsDeliveriesResponseOrdersWithRevisionResponse`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-response-orderswithrevisionresponse) | [200](#getdeliverieshistorybydeliverydateandphonev1-http-200) — Поля `maxRevision`, `ordersByOrganizations` | [400](#getdeliverieshistorybydeliverydateandphonev1-http-400), [401](#getdeliverieshistorybydeliverydateandphonev1-http-401), [408](#getdeliverieshistorybydeliverydateandphonev1-http-408), [500](#getdeliverieshistorybydeliverydateandphonev1-http-500) |
 
 ## GetDeliveriesByDeliveryDateAndPhoneV1
+
+[К строке в таблице](#index-getdeliveriesbydeliverydateandphonev1)
 
 `POST /api/1/deliveries/by_delivery_date_and_phone`
 
@@ -17,6 +30,8 @@ GetDeliveriesByDeliveryDateAndPhoneV1(ctx context.Context, request *V1Deliveries
 `Authorization: Bearer …` добавляет `Connection`.
 
 `Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+
+<a name="getdeliveriesbydeliverydateandphonev1-request"></a>
 
 ### Тело запроса
 
@@ -68,10 +83,10 @@ if err != nil {
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
 | [200 OK](#getdeliveriesbydeliverydateandphonev1-http-200) | Поля `maxRevision`, `ordersByOrganizations` | [`IikoTransportPublicApiContractsDeliveriesResponseOrdersWithRevisionResponse`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-response-orderswithrevisionresponse) | [`*IikoTransportPublicApiContractsDeliveriesResponseOrdersWithRevisionResponse`](../../api.gen.go#L18877) |
-| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [408 Request Timeout](../errors.md#http-408) | Истекло время, отведённое на обработку запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [400 Bad Request](../errors.md#http-400) | <a name="getdeliveriesbydeliverydateandphonev1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="getdeliveriesbydeliverydateandphonev1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [408 Request Timeout](../errors.md#http-408) | <a name="getdeliveriesbydeliverydateandphonev1-http-408"></a> Истекло время, отведённое на обработку запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="getdeliveriesbydeliverydateandphonev1-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
@@ -110,6 +125,8 @@ if err != nil {
 
 ## GetDeliveriesByDeliveryDateAndSourceKeyAndFilterV1
 
+[К строке в таблице](#index-getdeliveriesbydeliverydateandsourcekeyandfilterv1)
+
 `POST /api/1/deliveries/by_delivery_date_and_source_key_and_filter`
 
 Получает данные для `deliveries/by_delivery_date_and_source_key_and_filter` в группе «Deliveries: Retrieve».
@@ -121,6 +138,8 @@ GetDeliveriesByDeliveryDateAndSourceKeyAndFilterV1(ctx context.Context, request 
 `Authorization: Bearer …` добавляет `Connection`.
 
 `Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+
+<a name="getdeliveriesbydeliverydateandsourcekeyandfilterv1-request"></a>
 
 ### Тело запроса
 
@@ -180,10 +199,10 @@ if err != nil {
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
 | [200 OK](#getdeliveriesbydeliverydateandsourcekeyandfilterv1-http-200) | Поля `maxRevision`, `ordersByOrganizations` | [`IikoTransportPublicApiContractsDeliveriesResponseOrdersWithRevisionResponse`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-response-orderswithrevisionresponse) | [`*IikoTransportPublicApiContractsDeliveriesResponseOrdersWithRevisionResponse`](../../api.gen.go#L18877) |
-| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [408 Request Timeout](../errors.md#http-408) | Истекло время, отведённое на обработку запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [400 Bad Request](../errors.md#http-400) | <a name="getdeliveriesbydeliverydateandsourcekeyandfilterv1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="getdeliveriesbydeliverydateandsourcekeyandfilterv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [408 Request Timeout](../errors.md#http-408) | <a name="getdeliveriesbydeliverydateandsourcekeyandfilterv1-http-408"></a> Истекло время, отведённое на обработку запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="getdeliveriesbydeliverydateandsourcekeyandfilterv1-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
@@ -222,6 +241,8 @@ if err != nil {
 
 ## GetDeliveriesByDeliveryDateAndStatusV1
 
+[К строке в таблице](#index-getdeliveriesbydeliverydateandstatusv1)
+
 `POST /api/1/deliveries/by_delivery_date_and_status`
 
 Получает данные для `deliveries/by_delivery_date_and_status` в группе «Deliveries: Retrieve».
@@ -233,6 +254,8 @@ GetDeliveriesByDeliveryDateAndStatusV1(ctx context.Context, request *V1Deliverie
 `Authorization: Bearer …` добавляет `Connection`.
 
 `Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+
+<a name="getdeliveriesbydeliverydateandstatusv1-request"></a>
 
 ### Тело запроса
 
@@ -283,10 +306,10 @@ if err != nil {
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
 | [200 OK](#getdeliveriesbydeliverydateandstatusv1-http-200) | Поля `maxRevision`, `ordersByOrganizations` | [`IikoTransportPublicApiContractsDeliveriesResponseOrdersWithRevisionResponse`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-response-orderswithrevisionresponse) | [`*IikoTransportPublicApiContractsDeliveriesResponseOrdersWithRevisionResponse`](../../api.gen.go#L18877) |
-| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [408 Request Timeout](../errors.md#http-408) | Истекло время, отведённое на обработку запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [400 Bad Request](../errors.md#http-400) | <a name="getdeliveriesbydeliverydateandstatusv1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="getdeliveriesbydeliverydateandstatusv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [408 Request Timeout](../errors.md#http-408) | <a name="getdeliveriesbydeliverydateandstatusv1-http-408"></a> Истекло время, отведённое на обработку запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="getdeliveriesbydeliverydateandstatusv1-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
@@ -325,6 +348,8 @@ if err != nil {
 
 ## GetDeliveriesByIDV1
 
+[К строке в таблице](#index-getdeliveriesbyidv1)
+
 `POST /api/1/deliveries/by_id`
 
 Получает данные для `deliveries/by_id` в группе «Deliveries: Retrieve».
@@ -336,6 +361,8 @@ GetDeliveriesByIDV1(ctx context.Context, request *V1DeliveriesByIdJSONRequestBod
 `Authorization: Bearer …` добавляет `Connection`.
 
 `Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+
+<a name="getdeliveriesbyidv1-request"></a>
 
 ### Тело запроса
 
@@ -383,10 +410,10 @@ if err != nil {
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
 | [200 OK](#getdeliveriesbyidv1-http-200) | Список в `orders` | [`IikoTransportPublicApiContractsDeliveriesResponseOrdersResponse`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-response-ordersresponse) | [`*IikoTransportPublicApiContractsDeliveriesResponseOrdersResponse`](../../api.gen.go#L18868) |
-| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [408 Request Timeout](../errors.md#http-408) | Истекло время, отведённое на обработку запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [400 Bad Request](../errors.md#http-400) | <a name="getdeliveriesbyidv1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="getdeliveriesbyidv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [408 Request Timeout](../errors.md#http-408) | <a name="getdeliveriesbyidv1-http-408"></a> Истекло время, отведённое на обработку запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="getdeliveriesbyidv1-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
@@ -418,6 +445,8 @@ if err != nil {
 
 ## GetDeliveriesByRevisionV1
 
+[К строке в таблице](#index-getdeliveriesbyrevisionv1)
+
 `POST /api/1/deliveries/by_revision`
 
 Получает данные для `deliveries/by_revision` в группе «Deliveries: Retrieve».
@@ -429,6 +458,8 @@ GetDeliveriesByRevisionV1(ctx context.Context, request *V1DeliveriesByRevisionJS
 `Authorization: Bearer …` добавляет `Connection`.
 
 `Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+
+<a name="getdeliveriesbyrevisionv1-request"></a>
 
 ### Тело запроса
 
@@ -476,10 +507,10 @@ if err != nil {
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
 | [200 OK](#getdeliveriesbyrevisionv1-http-200) | Поля `maxRevision`, `ordersByOrganizations` | [`IikoTransportPublicApiContractsDeliveriesResponseOrdersWithRevisionResponse`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-response-orderswithrevisionresponse) | [`*IikoTransportPublicApiContractsDeliveriesResponseOrdersWithRevisionResponse`](../../api.gen.go#L18877) |
-| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [408 Request Timeout](../errors.md#http-408) | Истекло время, отведённое на обработку запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [400 Bad Request](../errors.md#http-400) | <a name="getdeliveriesbyrevisionv1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="getdeliveriesbyrevisionv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [408 Request Timeout](../errors.md#http-408) | <a name="getdeliveriesbyrevisionv1-http-408"></a> Истекло время, отведённое на обработку запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="getdeliveriesbyrevisionv1-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
@@ -518,6 +549,8 @@ if err != nil {
 
 ## GetDeliveriesHistoryByDeliveryDateAndPhoneV1
 
+[К строке в таблице](#index-getdeliverieshistorybydeliverydateandphonev1)
+
 `POST /api/1/deliveries/history/by_delivery_date_and_phone`
 
 Получает данные для `history/by_delivery_date_and_phone` в группе «Deliveries: Retrieve».
@@ -529,6 +562,8 @@ GetDeliveriesHistoryByDeliveryDateAndPhoneV1(ctx context.Context, request *V1Del
 `Authorization: Bearer …` добавляет `Connection`.
 
 `Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+
+<a name="getdeliverieshistorybydeliverydateandphonev1-request"></a>
 
 ### Тело запроса
 
@@ -581,10 +616,10 @@ if err != nil {
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
 | [200 OK](#getdeliverieshistorybydeliverydateandphonev1-http-200) | Поля `maxRevision`, `ordersByOrganizations` | [`IikoTransportPublicApiContractsDeliveriesResponseOrdersWithRevisionResponse`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-response-orderswithrevisionresponse) | [`*IikoTransportPublicApiContractsDeliveriesResponseOrdersWithRevisionResponse`](../../api.gen.go#L18877) |
-| [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [408 Request Timeout](../errors.md#http-408) | Истекло время, отведённое на обработку запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [400 Bad Request](../errors.md#http-400) | <a name="getdeliverieshistorybydeliverydateandphonev1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="getdeliverieshistorybydeliverydateandphonev1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [408 Request Timeout](../errors.md#http-408) | <a name="getdeliverieshistorybydeliverydateandphonev1-http-408"></a> Истекло время, отведённое на обработку запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="getdeliverieshistorybydeliverydateandphonev1-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).

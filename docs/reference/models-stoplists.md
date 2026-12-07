@@ -24,6 +24,10 @@ OpenAPI `iikoTransport.PublicApi.Contracts.StopLists.AddProductsToStopListReques
 | `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | обязательное | — |
 | `terminalGroupId` | Идентификатор группы терминалов iikoFront. См. [GetTerminalGroupsV1](terminal-groups.md#getterminalgroupsv1). | `string` (`uuid`) | обязательное | — |
 
+Используется в операциях
+
+- [`AddStopListsV1` Request](menu.md#addstoplistsv1-request)
+
 ## iikotransport-publicapi-contracts-stoplists-checkstoplistrequest
 
 OpenAPI `iikoTransport.PublicApi.Contracts.StopLists.CheckStopListRequest`. Go [`IikoTransportPublicApiContractsStopListsCheckStopListRequest`](../../api.gen.go#L22434).
@@ -34,6 +38,10 @@ OpenAPI `iikoTransport.PublicApi.Contracts.StopLists.CheckStopListRequest`. Go [
 | `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | обязательное | — |
 | `terminalGroupId` | Идентификатор группы терминалов iikoFront. См. [GetTerminalGroupsV1](terminal-groups.md#getterminalgroupsv1). | `string` (`uuid`) | обязательное | — |
 
+Используется в операциях
+
+- [`CheckStopListsV1` Request](menu.md#checkstoplistsv1-request)
+
 ## iikotransport-publicapi-contracts-stoplists-checkstoplistresponse
 
 OpenAPI `iikoTransport.PublicApi.Contracts.StopLists.CheckStopListResponse`. Go [`IikoTransportPublicApiContractsStopListsCheckStopListResponse`](../../api.gen.go#L22446).
@@ -43,6 +51,10 @@ OpenAPI `iikoTransport.PublicApi.Contracts.StopLists.CheckStopListResponse`. Go 
 | `correlationId` | Идентификатор вызова для диагностики и обращения в поддержку. | `string` (`uuid`) | обязательное | — |
 | `rejectedItems` | Подробности приведены в описании схемы OpenAPI. | массив [`IikoTransportPublicApiContractsStopListsStopListItem`](models-stoplists.md#iikotransport-publicapi-contracts-stoplists-stoplistitem) | необязательное, допускает `null` | — |
 
+Используется в операциях
+
+- [`CheckStopListsV1` HTTP 200](menu.md#checkstoplistsv1-http-200)
+
 ## iikotransport-publicapi-contracts-stoplists-clearstoplistrequest
 
 OpenAPI `iikoTransport.PublicApi.Contracts.StopLists.ClearStopListRequest`. Go [`IikoTransportPublicApiContractsStopListsClearStopListRequest`](../../api.gen.go#L22455).
@@ -51,6 +63,10 @@ OpenAPI `iikoTransport.PublicApi.Contracts.StopLists.ClearStopListRequest`. Go [
 | --- | --- | --- | --- | --- |
 | `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | обязательное | — |
 | `terminalGroupId` | Идентификатор группы терминалов iikoFront. См. [GetTerminalGroupsV1](terminal-groups.md#getterminalgroupsv1). | `string` (`uuid`) | обязательное | — |
+
+Используется в операциях
+
+- [`GetStopListsClearV1` Request](menu.md#getstoplistsclearv1-request)
 
 ## iikotransport-publicapi-contracts-stoplists-removeproductsfromstoplistitem
 
@@ -70,6 +86,10 @@ OpenAPI `iikoTransport.PublicApi.Contracts.StopLists.RemoveProductsFromStopListR
 | `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`IikoTransportPublicApiContractsStopListsRemoveProductsFromStopListItem`](models-stoplists.md#iikotransport-publicapi-contracts-stoplists-removeproductsfromstoplistitem) | обязательное | — |
 | `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | обязательное | — |
 | `terminalGroupId` | Идентификатор группы терминалов iikoFront. См. [GetTerminalGroupsV1](terminal-groups.md#getterminalgroupsv1). | `string` (`uuid`) | обязательное | — |
+
+Используется в операциях
+
+- [`RemoveStopListsV1` Request](menu.md#removestoplistsv1-request)
 
 ## iikotransport-publicapi-contracts-stoplists-stoplistitem
 
@@ -93,6 +113,10 @@ OpenAPI `iikoTransport.PublicApi.Contracts.StopLists.StopListsRequest`. Go [`Iik
 | `returnSize` | Включает в ответ — размер. | `boolean` | необязательное | — |
 | `terminalGroupsIds` | Список идентификаторов — терминал / `groups`. См. [GetTerminalGroupsV1](terminal-groups.md#getterminalgroupsv1). | массив `string` (`uuid`) | необязательное, допускает `null` | — |
 
+Используется в операциях
+
+- [`GetStopListsV1` Request](menu.md#getstoplistsv1-request)
+
 ## iikotransport-publicapi-contracts-stoplists-stoplistsresponse
 
 OpenAPI `iikoTransport.PublicApi.Contracts.StopLists.StopListsResponse`. Go [`IikoTransportPublicApiContractsStopListsStopListsResponse`](../../api.gen.go#L22515).
@@ -101,6 +125,10 @@ OpenAPI `iikoTransport.PublicApi.Contracts.StopLists.StopListsResponse`. Go [`Ii
 | --- | --- | --- | --- | --- |
 | `correlationId` | Идентификатор вызова для диагностики и обращения в поддержку. | `string` (`uuid`) | обязательное | — |
 | `terminalGroupStopLists` | Список — терминал / группа / `stop` / `lists`. | массив [`IikoTransportPublicApiContractsCommonRmsItemsResponseWrapper1IikoTransportPublicApiContractsStopListsTerminalGroupStopListIikoTransportPublicApiContractsVersion9952CultureNeutralPublicKeyTokenNull`](models-common.md#iikotransport-publicapi-contracts-common-rmsitemsresponsewrapper-1-iikotransport-publicapi-contracts-stoplists-terminalgroupstoplist-iikotransport-publicapi-contracts-version-9-9-5-2-culture-neutral-publickeytoken-null) | обязательное | — |
+
+Используется в операциях
+
+- [`GetStopListsV1` HTTP 200](menu.md#getstoplistsv1-http-200)
 
 ## iikotransport-publicapi-contracts-stoplists-terminalgroupstoplist
 

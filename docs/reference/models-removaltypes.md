@@ -28,6 +28,10 @@ OpenAPI `iikoTransport.PublicApi.Contracts.RemovalTypes.RemovalTypesRequest`. Go
 | --- | --- | --- | --- | --- |
 | `organizationIds` | Организации, по которым запрашиваются данные. См. [GetOrganizations](organizations.md#getorganizations). | массив `string` (`uuid`) | обязательное | — |
 
+Используется в операциях
+
+- [`GetRemovalTypesV1` Request](dictionaries.md#getremovaltypesv1-request)
+
 ## iikotransport-publicapi-contracts-removaltypes-removaltypesresponse
 
 OpenAPI `iikoTransport.PublicApi.Contracts.RemovalTypes.RemovalTypesResponse`. Go [`IikoTransportPublicApiContractsRemovalTypesRemovalTypesResponse`](../../api.gen.go#L21799).
@@ -36,3 +40,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.RemovalTypes.RemovalTypesResponse`. G
 | --- | --- | --- | --- | --- |
 | `correlationId` | Идентификатор вызова для диагностики и обращения в поддержку. | `string` (`uuid`) | обязательное | — |
 | `removalTypes` | Подробности приведены в описании схемы OpenAPI. | массив [`IikoTransportPublicApiContractsRemovalTypesRemovalType`](models-removaltypes.md#iikotransport-publicapi-contracts-removaltypes-removaltype) | обязательное | — |
+
+Используется в операциях
+
+- [`GetRemovalTypesV1` HTTP 200](dictionaries.md#getremovaltypesv1-http-200)

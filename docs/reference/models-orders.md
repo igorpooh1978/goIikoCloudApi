@@ -15,6 +15,11 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Orders.Common.AddOrderPaymentsRequest
 | `payments` | Оплаты, относящиеся к заказу или документу. | массив [`IikoTransportPublicApiContractsDeliveriesRequestCreateOrderPayment`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-request-createorder-payment) | обязательное | — |
 | `tips` | Чаевые, относящиеся к заказу или оплате. | массив [`IikoTransportPublicApiContractsDeliveriesRequestCreateOrderTipsPayment`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-request-createorder-tipspayment) | необязательное, допускает `null` | — |
 
+Используется в операциях
+
+- [`AddDeliveriesPaymentsV1` Request](deliveries-create-and-update.md#adddeliveriespaymentsv1-request)
+- [`AddOrderPaymentsV1` Request](orders.md#addorderpaymentsv1-request)
+
 ## iikotransport-publicapi-contracts-orders-common-createordersettings
 
 OpenAPI `iikoTransport.PublicApi.Contracts.Orders.Common.CreateOrderSettings`. Go [`IikoTransportPublicApiContractsOrdersCommonCreateOrderSettings`](../../api.gen.go#L21385).

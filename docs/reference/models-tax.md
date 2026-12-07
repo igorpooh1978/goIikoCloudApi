@@ -34,6 +34,10 @@ OpenAPI `TaxCategoryListRequest`. Go [`TaxCategoryListRequest`](../../api.gen.go
 | `limit` | Верхняя граница числа элементов в одной странице выдачи. | `integer` | необязательное | — |
 | `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
 
+Используется в операциях
+
+- [`ListFinanceTaxCategoriesV1` Request](finance-directories.md#listfinancetaxcategoriesv1-request)
+
 ## taxcategorylistresponse
 
 OpenAPI `TaxCategoryListResponse`. Go [`TaxCategoryListResponse`](../../api.gen.go#L13471).
@@ -44,3 +48,7 @@ OpenAPI `TaxCategoryListResponse`. Go [`TaxCategoryListResponse`](../../api.gen.
 | `limit` | Верхняя граница числа элементов в одной странице выдачи. | `integer` | необязательное | — |
 | `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
 | `totalCount` | Общее число записей, удовлетворяющих запросу, до разбиения на страницы. | `integer` | необязательное | — |
+
+Используется в операциях
+
+- [`ListFinanceTaxCategoriesV1` HTTP 200](finance-directories.md#listfinancetaxcategoriesv1-http-200)

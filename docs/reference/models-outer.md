@@ -15,6 +15,10 @@ OpenAPI `OuterEconomicActivityNomenclatureCode`. Go [`OuterEconomicActivityNomen
 | `name` | Отображаемое наименование записи. | `string` | необязательное | — |
 | `outerEanCode` | Код — `outerean`. | `string` | необязательное | — |
 
+Используется в операциях
+
+- [`GetNomenclatureOuterEconomicActivityNomenclatureCodesV1` HTTP 200](nomenclature-directories.md#getnomenclatureoutereconomicactivitynomenclaturecodesv1-http-200)
+
 ## outereconomicactivitynomenclaturecodegetrequest
 
 OpenAPI `OuterEconomicActivityNomenclatureCodeGetRequest`. Go [`OuterEconomicActivityNomenclatureCodeGetRequest`](../../api.gen.go#L10185).
@@ -22,6 +26,10 @@ OpenAPI `OuterEconomicActivityNomenclatureCodeGetRequest`. Go [`OuterEconomicAct
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
 | `id` | Идентификатор этой записи в iikoCloud. | `string` (`uuid`) | необязательное | — |
+
+Используется в операциях
+
+- [`GetNomenclatureOuterEconomicActivityNomenclatureCodesV1` Request](nomenclature-directories.md#getnomenclatureoutereconomicactivitynomenclaturecodesv1-request)
 
 ## outereconomicactivitynomenclaturecodelistrequest
 
@@ -31,6 +39,10 @@ OpenAPI `OuterEconomicActivityNomenclatureCodeListRequest`. Go [`OuterEconomicAc
 | --- | --- | --- | --- | --- |
 | `includeDeleted` | Добавляет в выборку удалённые записи. | `boolean` | необязательное | — |
 
+Используется в операциях
+
+- [`ListNomenclatureOuterEconomicActivityNomenclatureCodesV1` Request](nomenclature-directories.md#listnomenclatureoutereconomicactivitynomenclaturecodesv1-request)
+
 ## outereconomicactivitynomenclaturecodelistresponse
 
 OpenAPI `OuterEconomicActivityNomenclatureCodeListResponse`. Go [`OuterEconomicActivityNomenclatureCodeListResponse`](../../api.gen.go#L10197).
@@ -39,3 +51,7 @@ OpenAPI `OuterEconomicActivityNomenclatureCodeListResponse`. Go [`OuterEconomicA
 | --- | --- | --- | --- | --- |
 | `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`OuterEconomicActivityNomenclatureCode`](models-outer.md#outereconomicactivitynomenclaturecode) | необязательное | — |
 | `totalCount` | Общее число записей, удовлетворяющих запросу, до разбиения на страницы. | `integer` | необязательное | — |
+
+Используется в операциях
+
+- [`ListNomenclatureOuterEconomicActivityNomenclatureCodesV1` HTTP 200](nomenclature-directories.md#listnomenclatureoutereconomicactivitynomenclaturecodesv1-http-200)

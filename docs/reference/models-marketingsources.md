@@ -25,6 +25,10 @@ OpenAPI `iikoTransport.PublicApi.Contracts.MarketingSources.MarketingSourcesRequ
 | --- | --- | --- | --- | --- |
 | `organizationIds` | Организации, по которым запрашиваются данные. См. [GetOrganizations](organizations.md#getorganizations). | массив `string` (`uuid`) | обязательное | — |
 
+Используется в операциях
+
+- [`GetMarketingSourcesV1` Request](marketing-sources.md#getmarketingsourcesv1-request)
+
 ## iikotransport-publicapi-contracts-marketingsources-marketingsourcesresponse
 
 OpenAPI `iikoTransport.PublicApi.Contracts.MarketingSources.MarketingSourcesResponse`. Go [`IikoTransportPublicApiContractsMarketingSourcesMarketingSourcesResponse`](../../api.gen.go#L20105).
@@ -33,3 +37,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.MarketingSources.MarketingSourcesResp
 | --- | --- | --- | --- | --- |
 | `correlationId` | Идентификатор вызова для диагностики и обращения в поддержку. | `string` (`uuid`) | обязательное | — |
 | `marketingSources` | Подробности приведены в описании схемы OpenAPI. | массив [`IikoTransportPublicApiContractsMarketingSourcesMarketingSource`](models-marketingsources.md#iikotransport-publicapi-contracts-marketingsources-marketingsource) | обязательное | — |
+
+Используется в операциях
+
+- [`GetMarketingSourcesV1` HTTP 200](marketing-sources.md#getmarketingsourcesv1-http-200)
