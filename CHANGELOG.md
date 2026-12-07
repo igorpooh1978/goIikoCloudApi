@@ -4,6 +4,7 @@
 
 ### Добавлено
 
+- `IterNomenclatureProductsV2` и `ListAllNomenclatureProductsV2` читают каталог страницами и повторяют текущий запрос после HTTP 429 с учётом Retry-After.
 - Пример пагинации каталога и пояснение по HTTP 429.
 
 ### Изменено
