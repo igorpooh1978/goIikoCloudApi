@@ -75,6 +75,46 @@ if err != nil {
 // Здесь можно работать с result.
 ```
 
+<a name="getloyaltyiikocustomertransactionsbydatev1-pagination"></a>
+
+### Пагинация
+
+[Лимиты всех методов](../pagination-methods.md).
+
+`pageSize` · макс. не указан, укажите положительный размер страницы.
+
+Номер страницы с нуля. Итератор останавливается на пустой странице.
+Укажите положительный `pageSize`. Сервер может вернуть меньше записей, чем запрошено. Обход продолжается до пустой страницы.
+Группа лимита частоты — `Guests: info`.
+Для этого метода iiko указывает до пяти запросов в секунду на API-ключ. [iiko rate limits](https://api.iiko.help/docs/en/concepts/rate-limits/#loyalty-server-limits)
+
+~~~go
+IterLoyaltyIikoCustomerTransactionsByDateV1Pages(ctx context.Context, request *V1LoyaltyIikoCustomerTransactionsByDateRequest, timeoutSeconds *int) iter.Seq2[*IikoNetReportGetTransactionsReportByPeriodResponse, error]
+~~~
+
+Используйте запрос, описанный выше, с его фильтрами и обязательными полями.
+
+~~~go
+for page, err := range conn.IterLoyaltyIikoCustomerTransactionsByDateV1Pages(ctx, &request, nil) {
+    if err != nil {
+        return err
+    }
+    if page.Transactions != nil {
+        fmt.Println(len(*page.Transactions))
+    }
+}
+~~~
+
+Чтобы собрать записи в один срез, передайте тот же запрос.
+
+~~~go
+records, err := conn.ListAllLoyaltyIikoCustomerTransactionsByDateV1(ctx, &request, nil)
+if err != nil {
+    return err
+}
+fmt.Println(len(records))
+~~~
+
 ### Ответы
 
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
@@ -163,6 +203,37 @@ if err != nil {
 }
 // Здесь можно работать с result.
 ```
+
+<a name="getloyaltyiikocustomertransactionsbyrevisionv1-pagination"></a>
+
+### Пагинация
+
+[Лимиты всех методов](../pagination-methods.md).
+
+`pageSize` · макс. не указан, укажите положительный размер страницы.
+
+Курсор по `revision` и `lastTransactionId`. Итератор останавливается на пустой странице.
+SDK переносит `lastRevision` и `lastTransactionId` в следующий запрос. Если непустая страница не даёт нового курсора, обход завершается ошибкой.
+Укажите положительный `pageSize`. Сервер может вернуть меньше записей, чем запрошено. Обход продолжается до пустой страницы.
+Группа лимита частоты — `Guests: info`.
+Для этого метода iiko указывает до пяти запросов в секунду на API-ключ. [iiko rate limits](https://api.iiko.help/docs/en/concepts/rate-limits/#loyalty-server-limits)
+
+~~~go
+IterLoyaltyIikoCustomerTransactionsByRevisionV1Pages(ctx context.Context, request *V1LoyaltyIikoCustomerTransactionsByRevisionRequest, timeoutSeconds *int) iter.Seq2[*IikoNetReportGetTransactionsReportByRevisionResponse, error]
+~~~
+
+Используйте запрос, описанный выше, с его фильтрами и обязательными полями.
+
+~~~go
+for page, err := range conn.IterLoyaltyIikoCustomerTransactionsByRevisionV1Pages(ctx, &request, nil) {
+    if err != nil {
+        return err
+    }
+    if page.Transactions != nil {
+        fmt.Println(len(*page.Transactions))
+    }
+}
+~~~
 
 ### Ответы
 

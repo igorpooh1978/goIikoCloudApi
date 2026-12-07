@@ -175,6 +175,46 @@ if err != nil {
 // Здесь можно работать с result.
 ```
 
+<a name="getloyaltyiikocouponsbyseriesv1-pagination"></a>
+
+### Пагинация
+
+[Лимиты всех методов](../pagination-methods.md).
+
+`pageSize` · макс. не указан, укажите положительный размер страницы.
+
+Номер страницы с явно заданного `page`. Итератор останавливается на пустой странице.
+Укажите положительный `pageSize`. Сервер может вернуть меньше записей, чем запрошено. Обход продолжается до пустой страницы.
+Группа лимита частоты — `Loyalty: coupons`.
+Для этого метода iiko указывает два запроса за 60 секунд на API-ключ. Без `Retry-After` первый повтор ждёт 60 секунд. [iiko rate limits](https://api.iiko.help/docs/en/concepts/rate-limits/#loyalty-server-limits)
+
+~~~go
+IterLoyaltyIikoCouponsBySeriesV1Pages(ctx context.Context, request *V1LoyaltyIikoCouponsBySeriesRequest, timeoutSeconds *int) iter.Seq2[*IikoNetLoyaltyResultNotActivatedCouponResponse, error]
+~~~
+
+Используйте запрос, описанный выше, с его фильтрами и обязательными полями.
+
+~~~go
+for page, err := range conn.IterLoyaltyIikoCouponsBySeriesV1Pages(ctx, &request, nil) {
+    if err != nil {
+        return err
+    }
+    if page.NotActivatedCoupon != nil {
+        fmt.Println(len(*page.NotActivatedCoupon))
+    }
+}
+~~~
+
+Чтобы собрать записи в один срез, передайте тот же запрос.
+
+~~~go
+records, err := conn.ListAllLoyaltyIikoCouponsBySeriesV1(ctx, &request, nil)
+if err != nil {
+    return err
+}
+fmt.Println(len(records))
+~~~
+
 ### Ответы
 
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |

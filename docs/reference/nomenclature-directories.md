@@ -82,6 +82,43 @@ if err != nil {
 // Здесь можно работать с result.
 ```
 
+<a name="listnomenclaturealcoholclassesv1-pagination"></a>
+
+### Пагинация
+
+[Лимиты всех методов](../pagination-methods.md).
+
+`limit` · мин. 1, макс. 1000, SDK по умолчанию 100.
+
+`offset` увеличивается на число записей в `items`. Итератор останавливается на пустой странице или при достижении `totalCount`.
+
+~~~go
+IterNomenclatureAlcoholClassesV1Pages(ctx context.Context, request NomenclatureV1AlcoholClassListRequest, timeoutSeconds *int) iter.Seq2[*AlcoholClassListResponse, error]
+~~~
+
+Используйте запрос, описанный выше, с его фильтрами и обязательными полями.
+
+~~~go
+for page, err := range conn.IterNomenclatureAlcoholClassesV1Pages(ctx, request, nil) {
+    if err != nil {
+        return err
+    }
+    if page.Items != nil {
+        fmt.Println(len(*page.Items))
+    }
+}
+~~~
+
+Чтобы собрать записи в один срез, передайте тот же запрос.
+
+~~~go
+records, err := conn.ListAllNomenclatureAlcoholClassesV1(ctx, request, nil)
+if err != nil {
+    return err
+}
+fmt.Println(len(records))
+~~~
+
 ### Ответы
 
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
@@ -177,6 +214,43 @@ if err != nil {
 }
 // Здесь можно работать с result.
 ```
+
+<a name="listnomenclatureallergengroupsv1-pagination"></a>
+
+### Пагинация
+
+[Лимиты всех методов](../pagination-methods.md).
+
+`limit` · мин. 1, макс. 1000, SDK по умолчанию 100.
+
+`offset` увеличивается на число записей в `items`. Итератор останавливается на пустой странице или при достижении `totalCount`.
+
+~~~go
+IterNomenclatureAllergenGroupsV1Pages(ctx context.Context, request NomenclatureV1AllergenGroupListRequest, timeoutSeconds *int) iter.Seq2[*AllergenGroupListResponse, error]
+~~~
+
+Используйте запрос, описанный выше, с его фильтрами и обязательными полями.
+
+~~~go
+for page, err := range conn.IterNomenclatureAllergenGroupsV1Pages(ctx, request, nil) {
+    if err != nil {
+        return err
+    }
+    if page.Items != nil {
+        fmt.Println(len(*page.Items))
+    }
+}
+~~~
+
+Чтобы собрать записи в один срез, передайте тот же запрос.
+
+~~~go
+records, err := conn.ListAllNomenclatureAllergenGroupsV1(ctx, request, nil)
+if err != nil {
+    return err
+}
+fmt.Println(len(records))
+~~~
 
 ### Ответы
 
@@ -274,6 +348,43 @@ if err != nil {
 // Здесь можно работать с result.
 ```
 
+<a name="listnomenclatureamountunitsv1-pagination"></a>
+
+### Пагинация
+
+[Лимиты всех методов](../pagination-methods.md).
+
+`limit` · мин. 1, макс. 1000, SDK по умолчанию 100.
+
+`offset` увеличивается на число записей в `items`. Итератор останавливается на пустой странице или при достижении `totalCount`.
+
+~~~go
+IterNomenclatureAmountUnitsV1Pages(ctx context.Context, request NomenclatureV1AmountUnitListRequest, timeoutSeconds *int) iter.Seq2[*AmountUnitListResponse, error]
+~~~
+
+Используйте запрос, описанный выше, с его фильтрами и обязательными полями.
+
+~~~go
+for page, err := range conn.IterNomenclatureAmountUnitsV1Pages(ctx, request, nil) {
+    if err != nil {
+        return err
+    }
+    if page.Items != nil {
+        fmt.Println(len(*page.Items))
+    }
+}
+~~~
+
+Чтобы собрать записи в один срез, передайте тот же запрос.
+
+~~~go
+records, err := conn.ListAllNomenclatureAmountUnitsV1(ctx, request, nil)
+if err != nil {
+    return err
+}
+fmt.Println(len(records))
+~~~
+
 ### Ответы
 
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
@@ -369,6 +480,43 @@ if err != nil {
 }
 // Здесь можно работать с result.
 ```
+
+<a name="listnomenclaturecontainersv1-pagination"></a>
+
+### Пагинация
+
+[Лимиты всех методов](../pagination-methods.md).
+
+`limit` · мин. 1, макс. 1000, SDK по умолчанию 100.
+
+`offset` увеличивается на число записей в `items`. Итератор останавливается на пустой странице или при достижении `totalCount`.
+
+~~~go
+IterNomenclatureContainersV1Pages(ctx context.Context, request NomenclatureV1ContainerListRequest, timeoutSeconds *int) iter.Seq2[*ContainerListResponse, error]
+~~~
+
+Используйте запрос, описанный выше, с его фильтрами и обязательными полями.
+
+~~~go
+for page, err := range conn.IterNomenclatureContainersV1Pages(ctx, request, nil) {
+    if err != nil {
+        return err
+    }
+    if page.Items != nil {
+        fmt.Println(len(*page.Items))
+    }
+}
+~~~
+
+Чтобы собрать записи в один срез, передайте тот же запрос.
+
+~~~go
+records, err := conn.ListAllNomenclatureContainersV1(ctx, request, nil)
+if err != nil {
+    return err
+}
+fmt.Println(len(records))
+~~~
 
 ### Ответы
 
@@ -466,6 +614,43 @@ if err != nil {
 // Здесь можно работать с result.
 ```
 
+<a name="listnomenclaturecustomcategoriesv1-pagination"></a>
+
+### Пагинация
+
+[Лимиты всех методов](../pagination-methods.md).
+
+`limit` · мин. 1, макс. 1000, SDK по умолчанию 100.
+
+`offset` увеличивается на число записей в `items`. Итератор останавливается на пустой странице или при достижении `totalCount`.
+
+~~~go
+IterNomenclatureCustomCategoriesV1Pages(ctx context.Context, request NomenclatureV1CustomCategoryListRequest, timeoutSeconds *int) iter.Seq2[*CustomCategoryListResponse, error]
+~~~
+
+Используйте запрос, описанный выше, с его фильтрами и обязательными полями.
+
+~~~go
+for page, err := range conn.IterNomenclatureCustomCategoriesV1Pages(ctx, request, nil) {
+    if err != nil {
+        return err
+    }
+    if page.Items != nil {
+        fmt.Println(len(*page.Items))
+    }
+}
+~~~
+
+Чтобы собрать записи в один срез, передайте тот же запрос.
+
+~~~go
+records, err := conn.ListAllNomenclatureCustomCategoriesV1(ctx, request, nil)
+if err != nil {
+    return err
+}
+fmt.Println(len(records))
+~~~
+
 ### Ответы
 
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
@@ -561,6 +746,43 @@ if err != nil {
 }
 // Здесь можно работать с result.
 ```
+
+<a name="listnomenclaturediscounttypesv1-pagination"></a>
+
+### Пагинация
+
+[Лимиты всех методов](../pagination-methods.md).
+
+`limit` · мин. 1, макс. 1000, SDK по умолчанию 100.
+
+`offset` увеличивается на число записей в `items`. Итератор останавливается на пустой странице или при достижении `totalCount`.
+
+~~~go
+IterNomenclatureDiscountTypesV1Pages(ctx context.Context, request NomenclatureV1DiscountTypeListRequest, timeoutSeconds *int) iter.Seq2[*DiscountTypeListResponse, error]
+~~~
+
+Используйте запрос, описанный выше, с его фильтрами и обязательными полями.
+
+~~~go
+for page, err := range conn.IterNomenclatureDiscountTypesV1Pages(ctx, request, nil) {
+    if err != nil {
+        return err
+    }
+    if page.Items != nil {
+        fmt.Println(len(*page.Items))
+    }
+}
+~~~
+
+Чтобы собрать записи в один срез, передайте тот же запрос.
+
+~~~go
+records, err := conn.ListAllNomenclatureDiscountTypesV1(ctx, request, nil)
+if err != nil {
+    return err
+}
+fmt.Println(len(records))
+~~~
 
 ### Ответы
 
@@ -658,6 +880,43 @@ if err != nil {
 // Здесь можно работать с result.
 ```
 
+<a name="listnomenclaturemenusv1-pagination"></a>
+
+### Пагинация
+
+[Лимиты всех методов](../pagination-methods.md).
+
+`limit` · мин. 1, макс. 1000, SDK по умолчанию 100.
+
+`offset` увеличивается на число записей в `items`. Итератор останавливается на пустой странице или при достижении `totalCount`.
+
+~~~go
+IterNomenclatureMenusV1Pages(ctx context.Context, request NomenclatureV1MenuListRequest, timeoutSeconds *int) iter.Seq2[*MenuSectionListResponse, error]
+~~~
+
+Используйте запрос, описанный выше, с его фильтрами и обязательными полями.
+
+~~~go
+for page, err := range conn.IterNomenclatureMenusV1Pages(ctx, request, nil) {
+    if err != nil {
+        return err
+    }
+    if page.Items != nil {
+        fmt.Println(len(*page.Items))
+    }
+}
+~~~
+
+Чтобы собрать записи в один срез, передайте тот же запрос.
+
+~~~go
+records, err := conn.ListAllNomenclatureMenusV1(ctx, request, nil)
+if err != nil {
+    return err
+}
+fmt.Println(len(records))
+~~~
+
 ### Ответы
 
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
@@ -754,6 +1013,43 @@ if err != nil {
 // Здесь можно работать с result.
 ```
 
+<a name="listnomenclaturemodifierschemasv1-pagination"></a>
+
+### Пагинация
+
+[Лимиты всех методов](../pagination-methods.md).
+
+`limit` · мин. 1, макс. 1000, SDK по умолчанию 100.
+
+`offset` увеличивается на число записей в `items`. Итератор останавливается на пустой странице или при достижении `totalCount`.
+
+~~~go
+IterNomenclatureModifierSchemasV1Pages(ctx context.Context, request NomenclatureV1ModifierSchemaListRequest, timeoutSeconds *int) iter.Seq2[*ModifierSchemaListResponse, error]
+~~~
+
+Используйте запрос, описанный выше, с его фильтрами и обязательными полями.
+
+~~~go
+for page, err := range conn.IterNomenclatureModifierSchemasV1Pages(ctx, request, nil) {
+    if err != nil {
+        return err
+    }
+    if page.Items != nil {
+        fmt.Println(len(*page.Items))
+    }
+}
+~~~
+
+Чтобы собрать записи в один срез, передайте тот же запрос.
+
+~~~go
+records, err := conn.ListAllNomenclatureModifierSchemasV1(ctx, request, nil)
+if err != nil {
+    return err
+}
+fmt.Println(len(records))
+~~~
+
 ### Ответы
 
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
@@ -849,6 +1145,43 @@ if err != nil {
 }
 // Здесь можно работать с result.
 ```
+
+<a name="listnomenclaturenutritioncomponentsv1-pagination"></a>
+
+### Пагинация
+
+[Лимиты всех методов](../pagination-methods.md).
+
+`limit` · мин. 1, макс. 1000, SDK по умолчанию 100.
+
+`offset` увеличивается на число записей в `items`. Итератор останавливается на пустой странице или при достижении `totalCount`.
+
+~~~go
+IterNomenclatureNutritionComponentsV1Pages(ctx context.Context, request NomenclatureV1NutritionComponentListRequest, timeoutSeconds *int) iter.Seq2[*NutritionComponentListResponse, error]
+~~~
+
+Используйте запрос, описанный выше, с его фильтрами и обязательными полями.
+
+~~~go
+for page, err := range conn.IterNomenclatureNutritionComponentsV1Pages(ctx, request, nil) {
+    if err != nil {
+        return err
+    }
+    if page.Items != nil {
+        fmt.Println(len(*page.Items))
+    }
+}
+~~~
+
+Чтобы собрать записи в один срез, передайте тот же запрос.
+
+~~~go
+records, err := conn.ListAllNomenclatureNutritionComponentsV1(ctx, request, nil)
+if err != nil {
+    return err
+}
+fmt.Println(len(records))
+~~~
 
 ### Ответы
 
@@ -1124,6 +1457,43 @@ if err != nil {
 // Здесь можно работать с result.
 ```
 
+<a name="listnomenclaturepayinouttypesv1-pagination"></a>
+
+### Пагинация
+
+[Лимиты всех методов](../pagination-methods.md).
+
+`limit` · мин. 1, макс. 1000, SDK по умолчанию 100.
+
+`offset` увеличивается на число записей в `items`. Итератор останавливается на пустой странице или при достижении `totalCount`.
+
+~~~go
+IterNomenclaturePayInOutTypesV1Pages(ctx context.Context, request NomenclatureV1PayInOutTypeListRequest, timeoutSeconds *int) iter.Seq2[*PayInOutTypeListResponse, error]
+~~~
+
+Используйте запрос, описанный выше, с его фильтрами и обязательными полями.
+
+~~~go
+for page, err := range conn.IterNomenclaturePayInOutTypesV1Pages(ctx, request, nil) {
+    if err != nil {
+        return err
+    }
+    if page.Items != nil {
+        fmt.Println(len(*page.Items))
+    }
+}
+~~~
+
+Чтобы собрать записи в один срез, передайте тот же запрос.
+
+~~~go
+records, err := conn.ListAllNomenclaturePayInOutTypesV1(ctx, request, nil)
+if err != nil {
+    return err
+}
+fmt.Println(len(records))
+~~~
+
 ### Ответы
 
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
@@ -1219,6 +1589,43 @@ if err != nil {
 }
 // Здесь можно работать с result.
 ```
+
+<a name="listnomenclatureplacetypesv1-pagination"></a>
+
+### Пагинация
+
+[Лимиты всех методов](../pagination-methods.md).
+
+`limit` · мин. 1, макс. 1000, SDK по умолчанию 100.
+
+`offset` увеличивается на число записей в `items`. Итератор останавливается на пустой странице или при достижении `totalCount`.
+
+~~~go
+IterNomenclaturePlaceTypesV1Pages(ctx context.Context, request NomenclatureV1PlaceTypeListRequest, timeoutSeconds *int) iter.Seq2[*PlaceTypeListResponse, error]
+~~~
+
+Используйте запрос, описанный выше, с его фильтрами и обязательными полями.
+
+~~~go
+for page, err := range conn.IterNomenclaturePlaceTypesV1Pages(ctx, request, nil) {
+    if err != nil {
+        return err
+    }
+    if page.Items != nil {
+        fmt.Println(len(*page.Items))
+    }
+}
+~~~
+
+Чтобы собрать записи в один срез, передайте тот же запрос.
+
+~~~go
+records, err := conn.ListAllNomenclaturePlaceTypesV1(ctx, request, nil)
+if err != nil {
+    return err
+}
+fmt.Println(len(records))
+~~~
 
 ### Ответы
 
@@ -1316,6 +1723,43 @@ if err != nil {
 // Здесь можно работать с result.
 ```
 
+<a name="listnomenclatureproducersv1-pagination"></a>
+
+### Пагинация
+
+[Лимиты всех методов](../pagination-methods.md).
+
+`limit` · мин. 1, макс. 1000, SDK по умолчанию 100.
+
+`offset` увеличивается на число записей в `items`. Итератор останавливается на пустой странице или при достижении `totalCount`.
+
+~~~go
+IterNomenclatureProducersV1Pages(ctx context.Context, request NomenclatureV1ProducerListRequest, timeoutSeconds *int) iter.Seq2[*ProducerListResponse, error]
+~~~
+
+Используйте запрос, описанный выше, с его фильтрами и обязательными полями.
+
+~~~go
+for page, err := range conn.IterNomenclatureProducersV1Pages(ctx, request, nil) {
+    if err != nil {
+        return err
+    }
+    if page.Items != nil {
+        fmt.Println(len(*page.Items))
+    }
+}
+~~~
+
+Чтобы собрать записи в один срез, передайте тот же запрос.
+
+~~~go
+records, err := conn.ListAllNomenclatureProducersV1(ctx, request, nil)
+if err != nil {
+    return err
+}
+fmt.Println(len(records))
+~~~
+
 ### Ответы
 
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
@@ -1411,6 +1855,43 @@ if err != nil {
 }
 // Здесь можно работать с result.
 ```
+
+<a name="listnomenclatureproductsizesv1-pagination"></a>
+
+### Пагинация
+
+[Лимиты всех методов](../pagination-methods.md).
+
+`limit` · мин. 1, макс. 1000, SDK по умолчанию 100.
+
+`offset` увеличивается на число записей в `items`. Итератор останавливается на пустой странице или при достижении `totalCount`.
+
+~~~go
+IterNomenclatureProductSizesV1Pages(ctx context.Context, request NomenclatureV1ProductSizeListRequest, timeoutSeconds *int) iter.Seq2[*ProductSizeListResponse, error]
+~~~
+
+Используйте запрос, описанный выше, с его фильтрами и обязательными полями.
+
+~~~go
+for page, err := range conn.IterNomenclatureProductSizesV1Pages(ctx, request, nil) {
+    if err != nil {
+        return err
+    }
+    if page.Items != nil {
+        fmt.Println(len(*page.Items))
+    }
+}
+~~~
+
+Чтобы собрать записи в один срез, передайте тот же запрос.
+
+~~~go
+records, err := conn.ListAllNomenclatureProductSizesV1(ctx, request, nil)
+if err != nil {
+    return err
+}
+fmt.Println(len(records))
+~~~
 
 ### Ответы
 
@@ -1508,6 +1989,43 @@ if err != nil {
 // Здесь можно работать с result.
 ```
 
+<a name="listnomenclatureproducttagsv1-pagination"></a>
+
+### Пагинация
+
+[Лимиты всех методов](../pagination-methods.md).
+
+`limit` · мин. 1, макс. 1000, SDK по умолчанию 100.
+
+`offset` увеличивается на число записей в `items`. Итератор останавливается на пустой странице или при достижении `totalCount`.
+
+~~~go
+IterNomenclatureProductTagsV1Pages(ctx context.Context, request NomenclatureV1ProductTagListRequest, timeoutSeconds *int) iter.Seq2[*ProductTagListResponse, error]
+~~~
+
+Используйте запрос, описанный выше, с его фильтрами и обязательными полями.
+
+~~~go
+for page, err := range conn.IterNomenclatureProductTagsV1Pages(ctx, request, nil) {
+    if err != nil {
+        return err
+    }
+    if page.Items != nil {
+        fmt.Println(len(*page.Items))
+    }
+}
+~~~
+
+Чтобы собрать записи в один срез, передайте тот же запрос.
+
+~~~go
+records, err := conn.ListAllNomenclatureProductTagsV1(ctx, request, nil)
+if err != nil {
+    return err
+}
+fmt.Println(len(records))
+~~~
+
 ### Ответы
 
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
@@ -1603,6 +2121,43 @@ if err != nil {
 }
 // Здесь можно работать с result.
 ```
+
+<a name="listnomenclaturescheduletypesv1-pagination"></a>
+
+### Пагинация
+
+[Лимиты всех методов](../pagination-methods.md).
+
+`limit` · мин. 1, макс. 1000, SDK по умолчанию 100.
+
+`offset` увеличивается на число записей в `items`. Итератор останавливается на пустой странице или при достижении `totalCount`.
+
+~~~go
+IterNomenclatureScheduleTypesV1Pages(ctx context.Context, request NomenclatureV1ScheduleTypeListRequest, timeoutSeconds *int) iter.Seq2[*ScheduleTypeListResponse, error]
+~~~
+
+Используйте запрос, описанный выше, с его фильтрами и обязательными полями.
+
+~~~go
+for page, err := range conn.IterNomenclatureScheduleTypesV1Pages(ctx, request, nil) {
+    if err != nil {
+        return err
+    }
+    if page.Items != nil {
+        fmt.Println(len(*page.Items))
+    }
+}
+~~~
+
+Чтобы собрать записи в один срез, передайте тот же запрос.
+
+~~~go
+records, err := conn.ListAllNomenclatureScheduleTypesV1(ctx, request, nil)
+if err != nil {
+    return err
+}
+fmt.Println(len(records))
+~~~
 
 ### Ответы
 

@@ -379,6 +379,44 @@ if err != nil {
 // Здесь можно работать с result.
 ```
 
+<a name="listfinanceaccountsv1-pagination"></a>
+
+### Пагинация
+
+[Лимиты всех методов](../pagination-methods.md).
+
+`limit` · макс. не указан, SDK по умолчанию 100.
+
+`offset` увеличивается на число записей в `accounts`. Итератор останавливается на пустой странице.
+`count` показывает количество записей на текущей странице.
+
+~~~go
+IterFinanceAccountsV1Pages(ctx context.Context, request FinanceV1AccountListRequest, timeoutSeconds *int) iter.Seq2[*FinanceAccountsAccountListResponse, error]
+~~~
+
+Используйте запрос, описанный выше, с его фильтрами и обязательными полями.
+
+~~~go
+for page, err := range conn.IterFinanceAccountsV1Pages(ctx, request, nil) {
+    if err != nil {
+        return err
+    }
+    if page.Accounts != nil {
+        fmt.Println(len(*page.Accounts))
+    }
+}
+~~~
+
+Чтобы собрать записи в один срез, передайте тот же запрос.
+
+~~~go
+records, err := conn.ListAllFinanceAccountsV1(ctx, request, nil)
+if err != nil {
+    return err
+}
+fmt.Println(len(records))
+~~~
+
 ### Ответы
 
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |

@@ -66,6 +66,44 @@ if err != nil {
 // Здесь можно работать с result.
 ```
 
+<a name="listinventorystoragesv2-pagination"></a>
+
+### Пагинация
+
+[Лимиты всех методов](../pagination-methods.md).
+
+`limit` · макс. не указан, `0` означает без лимита, SDK по умолчанию 100.
+
+`offset` увеличивается на число записей в `stores`. Итератор останавливается на пустой странице.
+Явное значение «без лимита» или «только подсчёт» выполняет один запрос. При пропуске лимита итератор использует свой размер страницы по умолчанию.
+
+~~~go
+IterInventoryStoragesV2Pages(ctx context.Context, request InventoryV2StoragesListRequest, timeoutSeconds *int) iter.Seq2[*StorageListResponse, error]
+~~~
+
+Используйте запрос, описанный выше, с его фильтрами и обязательными полями.
+
+~~~go
+for page, err := range conn.IterInventoryStoragesV2Pages(ctx, request, nil) {
+    if err != nil {
+        return err
+    }
+    if page.Stores != nil {
+        fmt.Println(len(*page.Stores))
+    }
+}
+~~~
+
+Чтобы собрать записи в один срез, передайте тот же запрос.
+
+~~~go
+records, err := conn.ListAllInventoryStoragesV2(ctx, request, nil)
+if err != nil {
+    return err
+}
+fmt.Println(len(records))
+~~~
+
 ### Ответы
 
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
