@@ -63,7 +63,7 @@ if err != nil {
 
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| 200 OK | Запрос обработан. Формат результата указан ниже. | [`ProductionDocumentSaveResponse`](models-production.md#productiondocumentsaveresponse) | [`*ProductionDocumentSaveResponse`](../../api.gen.go#L11805) |
+| [200 OK](#cancelinventoryproductiondocumentv1-http-200) | Поля `documentId`, `documentNumber`, `message` | [`ProductionDocumentSaveResponse`](models-production.md#productiondocumentsaveresponse) | [`*ProductionDocumentSaveResponse`](../../api.gen.go#L11805) |
 | [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [405 Method Not Allowed](../errors.md#http-405) | HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
@@ -73,7 +73,9 @@ if err != nil {
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
 
-#### Тело успешного ответа HTTP 200
+#### CancelInventoryProductionDocumentV1 HTTP 200
+
+Поля `documentId`, `documentNumber`, `message`.
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -165,7 +167,7 @@ if err != nil {
 
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| 201 Created | iiko сообщает о создании объекта. | [`ProductionDocumentSaveResponse`](models-production.md#productiondocumentsaveresponse) | [`*ProductionDocumentSaveResponse`](../../api.gen.go#L11805) |
+| [201 Created](#createinventoryproductiondocumentv1-http-201) | Объект создан, поля `documentId`, `documentNumber`, `message` | [`ProductionDocumentSaveResponse`](models-production.md#productiondocumentsaveresponse) | [`*ProductionDocumentSaveResponse`](../../api.gen.go#L11805) |
 | [400 Bad Request](../errors.md#http-400) | Данные не прошли проверку, тело отсутствует или JSON не разобран. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [405 Method Not Allowed](../errors.md#http-405) | HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
@@ -175,7 +177,9 @@ if err != nil {
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
 
-#### Тело успешного ответа HTTP 201
+#### CreateInventoryProductionDocumentV1 HTTP 201
+
+Объект создан, поля `documentId`, `documentNumber`, `message`.
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -250,7 +254,7 @@ if err != nil {
 
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| 200 OK | Запрос обработан. Формат результата указан ниже. | [`ProductionDocumentGetResponse`](models-production.md#productiondocumentgetresponse) | [`*ProductionDocumentGetResponse`](../../api.gen.go#L11589) |
+| [200 OK](#getinventoryproductiondocumentv1-http-200) | Поля `comment`, `conception`, `date` и ещё 12 | [`ProductionDocumentGetResponse`](models-production.md#productiondocumentgetresponse) | [`*ProductionDocumentGetResponse`](../../api.gen.go#L11589) |
 | [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [405 Method Not Allowed](../errors.md#http-405) | HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
@@ -260,7 +264,9 @@ if err != nil {
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
 
-#### Тело успешного ответа HTTP 200
+#### GetInventoryProductionDocumentV1 HTTP 200
+
+Поля `comment`, `conception`, `date` и ещё 12.
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -355,7 +361,7 @@ if err != nil {
 
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| 200 OK | Запрос обработан. Формат результата указан ниже. | массив [`ProductionDocumentListItem`](models-production.md#productiondocumentlistitem) | `*[]ProductionDocumentListItem` |
+| [200 OK](#listinventoryproductiondocumentsv1-http-200) | Массив элементов `ProductionDocumentListItem` | массив [`ProductionDocumentListItem`](models-production.md#productiondocumentlistitem) | `*[]ProductionDocumentListItem` |
 | [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [405 Method Not Allowed](../errors.md#http-405) | HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
@@ -365,7 +371,9 @@ if err != nil {
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
 
-#### Тело успешного ответа HTTP 200
+#### ListInventoryProductionDocumentsV1 HTTP 200
+
+Массив элементов `ProductionDocumentListItem`.
 
 Пример структуры JSON. Значения демонстрационные.
 
@@ -436,7 +444,7 @@ if err != nil {
 
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| 200 OK | Запрос обработан. Формат результата указан ниже. | [`ProductionDocumentSaveResponse`](models-production.md#productiondocumentsaveresponse) | [`*ProductionDocumentSaveResponse`](../../api.gen.go#L11805) |
+| [200 OK](#postinventoryproductiondocumentv1-http-200) | Поля `documentId`, `documentNumber`, `message` | [`ProductionDocumentSaveResponse`](models-production.md#productiondocumentsaveresponse) | [`*ProductionDocumentSaveResponse`](../../api.gen.go#L11805) |
 | [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [405 Method Not Allowed](../errors.md#http-405) | HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
@@ -446,7 +454,9 @@ if err != nil {
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
 
-#### Тело успешного ответа HTTP 200
+#### PostInventoryProductionDocumentV1 HTTP 200
+
+Поля `documentId`, `documentNumber`, `message`.
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -519,7 +529,7 @@ if err != nil {
 
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| 200 OK | Запрос обработан. Формат результата указан ниже. | [`ProductionDocumentSaveResponse`](models-production.md#productiondocumentsaveresponse) | [`*ProductionDocumentSaveResponse`](../../api.gen.go#L11805) |
+| [200 OK](#unpostinventoryproductiondocumentv1-http-200) | Поля `documentId`, `documentNumber`, `message` | [`ProductionDocumentSaveResponse`](models-production.md#productiondocumentsaveresponse) | [`*ProductionDocumentSaveResponse`](../../api.gen.go#L11805) |
 | [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [405 Method Not Allowed](../errors.md#http-405) | HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
@@ -529,7 +539,9 @@ if err != nil {
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
 
-#### Тело успешного ответа HTTP 200
+#### UnpostInventoryProductionDocumentV1 HTTP 200
+
+Поля `documentId`, `documentNumber`, `message`.
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -623,7 +635,7 @@ if err != nil {
 
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| 200 OK | Запрос обработан. Формат результата указан ниже. | [`ProductionDocumentSaveResponse`](models-production.md#productiondocumentsaveresponse) | [`*ProductionDocumentSaveResponse`](../../api.gen.go#L11805) |
+| [200 OK](#updateinventoryproductiondocumentv1-http-200) | Поля `documentId`, `documentNumber`, `message` | [`ProductionDocumentSaveResponse`](models-production.md#productiondocumentsaveresponse) | [`*ProductionDocumentSaveResponse`](../../api.gen.go#L11805) |
 | [400 Bad Request](../errors.md#http-400) | Ошибка валидации, отсутствие или неверный формат JSON либо документ не найден. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [405 Method Not Allowed](../errors.md#http-405) | HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
@@ -634,7 +646,9 @@ if err != nil {
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
 
-#### Тело успешного ответа HTTP 200
+#### UpdateInventoryProductionDocumentV1 HTTP 200
+
+Поля `documentId`, `documentNumber`, `message`.
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -724,7 +738,7 @@ if err != nil {
 
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| 201 Created | iiko сообщает о создании объекта. | [`ProductionDocumentSaveResponse`](models-production.md#productiondocumentsaveresponse) | [`*ProductionDocumentSaveResponse`](../../api.gen.go#L11805) |
+| [201 Created](#createinventoryproductiondocumentv2-http-201) | Объект создан, поля `documentId`, `documentNumber`, `message` | [`ProductionDocumentSaveResponse`](models-production.md#productiondocumentsaveresponse) | [`*ProductionDocumentSaveResponse`](../../api.gen.go#L11805) |
 | [400 Bad Request](../errors.md#http-400) | Данные не прошли проверку, тело отсутствует или JSON не разобран. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
@@ -733,7 +747,9 @@ if err != nil {
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
 
-#### Тело успешного ответа HTTP 201
+#### CreateInventoryProductionDocumentV2 HTTP 201
+
+Объект создан, поля `documentId`, `documentNumber`, `message`.
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -806,7 +822,7 @@ if err != nil {
 
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| 200 OK | Запрос обработан. Формат результата указан ниже. | [`ProductionDocumentSaveResponse`](models-production.md#productiondocumentsaveresponse) | [`*ProductionDocumentSaveResponse`](../../api.gen.go#L11805) |
+| [200 OK](#deleteinventoryproductiondocumentv2-http-200) | Поля `documentId`, `documentNumber`, `message` | [`ProductionDocumentSaveResponse`](models-production.md#productiondocumentsaveresponse) | [`*ProductionDocumentSaveResponse`](../../api.gen.go#L11805) |
 | [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [405 Method Not Allowed](../errors.md#http-405) | HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
@@ -816,7 +832,9 @@ if err != nil {
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
 
-#### Тело успешного ответа HTTP 200
+#### DeleteInventoryProductionDocumentV2 HTTP 200
+
+Поля `documentId`, `documentNumber`, `message`.
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -889,7 +907,7 @@ if err != nil {
 
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| 200 OK | Запрос обработан. Формат результата указан ниже. | [`ProductionDocumentGetResponseV2`](models-production.md#productiondocumentgetresponsev2) | [`*ProductionDocumentGetResponseV2`](../../api.gen.go#L11640) |
+| [200 OK](#getinventoryproductiondocumentv2-http-200) | Поля `comment`, `conception`, `date` и ещё 12 | [`ProductionDocumentGetResponseV2`](models-production.md#productiondocumentgetresponsev2) | [`*ProductionDocumentGetResponseV2`](../../api.gen.go#L11640) |
 | [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [404 Not Found](../errors.md#http-404) | Не найдена сущность «документ». Проверьте идентификатор и организацию. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
@@ -899,7 +917,9 @@ if err != nil {
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
 
-#### Тело успешного ответа HTTP 200
+#### GetInventoryProductionDocumentV2 HTTP 200
+
+Поля `comment`, `conception`, `date` и ещё 12.
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -992,7 +1012,7 @@ if err != nil {
 
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| 200 OK | Запрос обработан. Формат результата указан ниже. | массив [`ProductionDocumentListItemV2`](models-production.md#productiondocumentlistitemv2) | `*[]ProductionDocumentListItemV2` |
+| [200 OK](#listinventoryproductiondocumentsv2-http-200) | Массив элементов `ProductionDocumentListItemV2` | массив [`ProductionDocumentListItemV2`](models-production.md#productiondocumentlistitemv2) | `*[]ProductionDocumentListItemV2` |
 | [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [429 Too Many Requests](../errors.md#http-429) | Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [500 Internal Server Error](../errors.md#http-500) | Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
@@ -1000,7 +1020,9 @@ if err != nil {
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
 
-#### Тело успешного ответа HTTP 200
+#### ListInventoryProductionDocumentsV2 HTTP 200
+
+Массив элементов `ProductionDocumentListItemV2`.
 
 Пример структуры JSON. Значения демонстрационные.
 
@@ -1071,7 +1093,7 @@ if err != nil {
 
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| 200 OK | Запрос обработан. Формат результата указан ниже. | [`ProductionDocumentSaveResponse`](models-production.md#productiondocumentsaveresponse) | [`*ProductionDocumentSaveResponse`](../../api.gen.go#L11805) |
+| [200 OK](#restoreinventoryproductiondocumentv2-http-200) | Поля `documentId`, `documentNumber`, `message` | [`ProductionDocumentSaveResponse`](models-production.md#productiondocumentsaveresponse) | [`*ProductionDocumentSaveResponse`](../../api.gen.go#L11805) |
 | [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [405 Method Not Allowed](../errors.md#http-405) | HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
@@ -1081,7 +1103,9 @@ if err != nil {
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
 
-#### Тело успешного ответа HTTP 200
+#### RestoreInventoryProductionDocumentV2 HTTP 200
+
+Поля `documentId`, `documentNumber`, `message`.
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -1173,7 +1197,7 @@ if err != nil {
 
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| 200 OK | Запрос обработан. Формат результата указан ниже. | [`ProductionDocumentSaveResponse`](models-production.md#productiondocumentsaveresponse) | [`*ProductionDocumentSaveResponse`](../../api.gen.go#L11805) |
+| [200 OK](#updateinventoryproductiondocumentv2-http-200) | Поля `documentId`, `documentNumber`, `message` | [`ProductionDocumentSaveResponse`](models-production.md#productiondocumentsaveresponse) | [`*ProductionDocumentSaveResponse`](../../api.gen.go#L11805) |
 | [400 Bad Request](../errors.md#http-400) | Ошибка валидации, отсутствие или неверный формат JSON либо документ не найден. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [409 Conflict](../errors.md#http-409) | Документ вышел из состояния черновика NEW. Редактирование возможно в состоянии черновика. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
@@ -1183,7 +1207,9 @@ if err != nil {
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
 
-#### Тело успешного ответа HTTP 200
+#### UpdateInventoryProductionDocumentV2 HTTP 200
+
+Поля `documentId`, `documentNumber`, `message`.
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |

@@ -61,7 +61,7 @@ if err != nil {
 
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| 200 OK | Запрос обработан. Формат результата указан ниже. | [`IncomingServiceSaveResponse`](models-incoming.md#incomingservicesaveresponse) | [`*IncomingServiceSaveResponse`](../../api.gen.go#L6981) |
+| [200 OK](#cancelfinanceincomingservicev1-http-200) | Поля `documentId`, `documentNumber`, `message` | [`IncomingServiceSaveResponse`](models-incoming.md#incomingservicesaveresponse) | [`*IncomingServiceSaveResponse`](../../api.gen.go#L6981) |
 | [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [405 Method Not Allowed](../errors.md#http-405) | HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
@@ -71,7 +71,9 @@ if err != nil {
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
 
-#### Тело успешного ответа HTTP 200
+#### CancelFinanceIncomingServiceV1 HTTP 200
+
+Поля `documentId`, `documentNumber`, `message`.
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -169,7 +171,7 @@ if err != nil {
 
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| 201 Created | iiko сообщает о создании объекта. | [`IncomingServiceSaveResponse`](models-incoming.md#incomingservicesaveresponse) | [`*IncomingServiceSaveResponse`](../../api.gen.go#L6981) |
+| [201 Created](#createfinanceincomingservicev1-http-201) | Объект создан, поля `documentId`, `documentNumber`, `message` | [`IncomingServiceSaveResponse`](models-incoming.md#incomingservicesaveresponse) | [`*IncomingServiceSaveResponse`](../../api.gen.go#L6981) |
 | [400 Bad Request](../errors.md#http-400) | Данные не прошли проверку, тело отсутствует или JSON не разобран. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [405 Method Not Allowed](../errors.md#http-405) | HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
@@ -179,7 +181,9 @@ if err != nil {
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
 
-#### Тело успешного ответа HTTP 201
+#### CreateFinanceIncomingServiceV1 HTTP 201
+
+Объект создан, поля `documentId`, `documentNumber`, `message`.
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -252,7 +256,7 @@ if err != nil {
 
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| 200 OK | Запрос обработан. Формат результата указан ниже. | [`IncomingServiceGetResponse`](models-incoming.md#incomingservicegetresponse) | [`*IncomingServiceGetResponse`](../../api.gen.go#L6852) |
+| [200 OK](#getfinanceincomingservicev1-http-200) | Поля `comment`, `conception`, `contractDate` и ещё 21 | [`IncomingServiceGetResponse`](models-incoming.md#incomingservicegetresponse) | [`*IncomingServiceGetResponse`](../../api.gen.go#L6852) |
 | [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [405 Method Not Allowed](../errors.md#http-405) | HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
@@ -262,7 +266,9 @@ if err != nil {
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
 
-#### Тело успешного ответа HTTP 200
+#### GetFinanceIncomingServiceV1 HTTP 200
+
+Поля `comment`, `conception`, `contractDate` и ещё 21.
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -363,7 +369,7 @@ if err != nil {
 
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| 200 OK | Запрос обработан. Формат результата указан ниже. | массив [`IncomingServiceListItem`](models-incoming.md#incomingservicelistitem) | `*[]IncomingServiceListItem` |
+| [200 OK](#listfinanceincomingservicesv1-http-200) | Массив элементов `IncomingServiceListItem` | массив [`IncomingServiceListItem`](models-incoming.md#incomingservicelistitem) | `*[]IncomingServiceListItem` |
 | [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [405 Method Not Allowed](../errors.md#http-405) | HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
@@ -373,7 +379,9 @@ if err != nil {
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
 
-#### Тело успешного ответа HTTP 200
+#### ListFinanceIncomingServicesV1 HTTP 200
+
+Массив элементов `IncomingServiceListItem`.
 
 Пример структуры JSON. Значения демонстрационные.
 
@@ -440,7 +448,7 @@ if err != nil {
 
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| 200 OK | Запрос обработан. Формат результата указан ниже. | [`IncomingServiceSaveResponse`](models-incoming.md#incomingservicesaveresponse) | [`*IncomingServiceSaveResponse`](../../api.gen.go#L6981) |
+| [200 OK](#postfinanceincomingservicev1-http-200) | Поля `documentId`, `documentNumber`, `message` | [`IncomingServiceSaveResponse`](models-incoming.md#incomingservicesaveresponse) | [`*IncomingServiceSaveResponse`](../../api.gen.go#L6981) |
 | [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [405 Method Not Allowed](../errors.md#http-405) | HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
@@ -450,7 +458,9 @@ if err != nil {
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
 
-#### Тело успешного ответа HTTP 200
+#### PostFinanceIncomingServiceV1 HTTP 200
+
+Поля `documentId`, `documentNumber`, `message`.
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -523,7 +533,7 @@ if err != nil {
 
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| 200 OK | Запрос обработан. Формат результата указан ниже. | [`IncomingServiceSaveResponse`](models-incoming.md#incomingservicesaveresponse) | [`*IncomingServiceSaveResponse`](../../api.gen.go#L6981) |
+| [200 OK](#unpostfinanceincomingservicev1-http-200) | Поля `documentId`, `documentNumber`, `message` | [`IncomingServiceSaveResponse`](models-incoming.md#incomingservicesaveresponse) | [`*IncomingServiceSaveResponse`](../../api.gen.go#L6981) |
 | [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [405 Method Not Allowed](../errors.md#http-405) | HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
@@ -533,7 +543,9 @@ if err != nil {
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
 
-#### Тело успешного ответа HTTP 200
+#### UnpostFinanceIncomingServiceV1 HTTP 200
+
+Поля `documentId`, `documentNumber`, `message`.
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -633,7 +645,7 @@ if err != nil {
 
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| 200 OK | Запрос обработан. Формат результата указан ниже. | [`IncomingServiceSaveResponse`](models-incoming.md#incomingservicesaveresponse) | [`*IncomingServiceSaveResponse`](../../api.gen.go#L6981) |
+| [200 OK](#updatefinanceincomingservicev1-http-200) | Поля `documentId`, `documentNumber`, `message` | [`IncomingServiceSaveResponse`](models-incoming.md#incomingservicesaveresponse) | [`*IncomingServiceSaveResponse`](../../api.gen.go#L6981) |
 | [400 Bad Request](../errors.md#http-400) | Ошибка валидации, отсутствие или неверный формат JSON либо документ не найден. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [405 Method Not Allowed](../errors.md#http-405) | HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
@@ -643,7 +655,9 @@ if err != nil {
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
 
-#### Тело успешного ответа HTTP 200
+#### UpdateFinanceIncomingServiceV1 HTTP 200
+
+Поля `documentId`, `documentNumber`, `message`.
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |

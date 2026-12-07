@@ -69,7 +69,7 @@ if err != nil {
 
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| 201 Created | iiko сообщает о создании объекта. | [`InternalFinanceAccountsAccountResponse`](models-internal-finance-accounts.md#internal-finance-accounts-accountresponse) | [`*InternalFinanceAccountsAccountResponse`](../../api.gen.go#L24459) |
+| [201 Created](#createfinanceaccountv1-http-201) | Объект создан, поля `code`, `createdAt`, `deletedAt` и ещё 11 | [`InternalFinanceAccountsAccountResponse`](models-internal-finance-accounts.md#internal-finance-accounts-accountresponse) | [`*InternalFinanceAccountsAccountResponse`](../../api.gen.go#L24459) |
 | [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [403 Forbidden](../errors.md#http-403) | Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
@@ -83,7 +83,9 @@ if err != nil {
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
 
-#### Тело успешного ответа HTTP 201
+#### CreateFinanceAccountV1 HTTP 201
+
+Объект создан, поля `code`, `createdAt`, `deletedAt` и ещё 11.
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -166,7 +168,7 @@ if err != nil {
 
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| 200 OK | Запрос обработан. Формат результата указан ниже. | [`InternalFinanceAccountsAccountDeleteResponse`](models-internal-finance-accounts.md#internal-finance-accounts-accountdeleteresponse) | [`*InternalFinanceAccountsAccountDeleteResponse`](../../api.gen.go#L24417) |
+| [200 OK](#deletefinanceaccountv1-http-200) | Поля `id`, `isDeleted` | [`InternalFinanceAccountsAccountDeleteResponse`](models-internal-finance-accounts.md#internal-finance-accounts-accountdeleteresponse) | [`*InternalFinanceAccountsAccountDeleteResponse`](../../api.gen.go#L24417) |
 | [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [403 Forbidden](../errors.md#http-403) | Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
@@ -180,7 +182,9 @@ if err != nil {
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
 
-#### Тело успешного ответа HTTP 200
+#### DeleteFinanceAccountV1 HTTP 200
+
+Поля `id`, `isDeleted`.
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -249,7 +253,7 @@ if err != nil {
 
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| 200 OK | Запрос обработан. Формат результата указан ниже. | [`InternalFinanceAccountsAccountResponse`](models-internal-finance-accounts.md#internal-finance-accounts-accountresponse) | [`*InternalFinanceAccountsAccountResponse`](../../api.gen.go#L24459) |
+| [200 OK](#getfinanceaccountv1-http-200) | Поля `code`, `createdAt`, `deletedAt` и ещё 11 | [`InternalFinanceAccountsAccountResponse`](models-internal-finance-accounts.md#internal-finance-accounts-accountresponse) | [`*InternalFinanceAccountsAccountResponse`](../../api.gen.go#L24459) |
 | [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [403 Forbidden](../errors.md#http-403) | Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
@@ -261,7 +265,9 @@ if err != nil {
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
 
-#### Тело успешного ответа HTTP 200
+#### GetFinanceAccountV1 HTTP 200
+
+Поля `code`, `createdAt`, `deletedAt` и ещё 11.
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -350,7 +356,7 @@ if err != nil {
 
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| 200 OK | Запрос обработан. Формат результата указан ниже. | [`InternalFinanceAccountsAccountListResponse`](models-internal-finance-accounts.md#internal-finance-accounts-accountlistresponse) | [`*InternalFinanceAccountsAccountListResponse`](../../api.gen.go#L24444) |
+| [200 OK](#listfinanceaccountsv1-http-200) | Поля `accounts`, `count` | [`InternalFinanceAccountsAccountListResponse`](models-internal-finance-accounts.md#internal-finance-accounts-accountlistresponse) | [`*InternalFinanceAccountsAccountListResponse`](../../api.gen.go#L24444) |
 | [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [403 Forbidden](../errors.md#http-403) | Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
@@ -361,7 +367,9 @@ if err != nil {
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
 
-#### Тело успешного ответа HTTP 200
+#### ListFinanceAccountsV1 HTTP 200
+
+Поля `accounts`, `count`.
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -435,7 +443,7 @@ if err != nil {
 
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| 200 OK | Запрос обработан. Формат результата указан ниже. | [`InternalFinanceAccountsAccountRestoreResponse`](models-internal-finance-accounts.md#internal-finance-accounts-accountrestoreresponse) | [`*InternalFinanceAccountsAccountRestoreResponse`](../../api.gen.go#L24516) |
+| [200 OK](#restorefinanceaccountv1-http-200) | Поля `id`, `isDeleted`, `restoreDescendants` | [`InternalFinanceAccountsAccountRestoreResponse`](models-internal-finance-accounts.md#internal-finance-accounts-accountrestoreresponse) | [`*InternalFinanceAccountsAccountRestoreResponse`](../../api.gen.go#L24516) |
 | [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [403 Forbidden](../errors.md#http-403) | Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
@@ -449,7 +457,9 @@ if err != nil {
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
 
-#### Тело успешного ответа HTTP 200
+#### RestoreFinanceAccountV1 HTTP 200
+
+Поля `id`, `isDeleted`, `restoreDescendants`.
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -531,7 +541,7 @@ if err != nil {
 
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| 200 OK | Запрос обработан. Формат результата указан ниже. | [`InternalFinanceAccountsAccountResponse`](models-internal-finance-accounts.md#internal-finance-accounts-accountresponse) | [`*InternalFinanceAccountsAccountResponse`](../../api.gen.go#L24459) |
+| [200 OK](#updatefinanceaccountv1-http-200) | Поля `code`, `createdAt`, `deletedAt` и ещё 11 | [`InternalFinanceAccountsAccountResponse`](models-internal-finance-accounts.md#internal-finance-accounts-accountresponse) | [`*InternalFinanceAccountsAccountResponse`](../../api.gen.go#L24459) |
 | [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [403 Forbidden](../errors.md#http-403) | Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
@@ -545,7 +555,9 @@ if err != nil {
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
 
-#### Тело успешного ответа HTTP 200
+#### UpdateFinanceAccountV1 HTTP 200
+
+Поля `code`, `createdAt`, `deletedAt` и ещё 11.
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |

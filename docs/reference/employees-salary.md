@@ -61,7 +61,7 @@ if err != nil {
 
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| 200 OK | Запрос обработан. Формат результата указан ниже. | [`InternalSalarySalaryResponse`](models-internal-salary.md#internal-salary-salaryresponse) | [`*InternalSalarySalaryResponse`](../../api.gen.go#L25206) |
+| [200 OK](#getemployeessalaryv1-http-200) | Поля `created`, `dateFrom`, `dateTo` и ещё 9 | [`InternalSalarySalaryResponse`](models-internal-salary.md#internal-salary-salaryresponse) | [`*InternalSalarySalaryResponse`](../../api.gen.go#L25206) |
 | [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [403 Forbidden](../errors.md#http-403) | Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
@@ -73,7 +73,9 @@ if err != nil {
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
 
-#### Тело успешного ответа HTTP 200
+#### GetEmployeesSalaryV1 HTTP 200
+
+Поля `created`, `dateFrom`, `dateTo` и ещё 9.
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -160,7 +162,7 @@ if err != nil {
 
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| 200 OK | Запрос обработан. Формат результата указан ниже. | [`InternalSalarySalaryListResponse`](models-internal-salary.md#internal-salary-salarylistresponse) | [`*InternalSalarySalaryListResponse`](../../api.gen.go#L25191) |
+| [200 OK](#listemployeessalariesv1-http-200) | Список в `items` | [`InternalSalarySalaryListResponse`](models-internal-salary.md#internal-salary-salarylistresponse) | [`*InternalSalarySalaryListResponse`](../../api.gen.go#L25191) |
 | [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [403 Forbidden](../errors.md#http-403) | Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
@@ -172,7 +174,9 @@ if err != nil {
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
 
-#### Тело успешного ответа HTTP 200
+#### ListEmployeesSalariesV1 HTTP 200
+
+Список в `items`.
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -256,7 +260,7 @@ if err != nil {
 
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| 200 OK | Запрос обработан. Формат результата указан ниже. | [`InternalSalarySalaryResponse`](models-internal-salary.md#internal-salary-salaryresponse) | [`*InternalSalarySalaryResponse`](../../api.gen.go#L25206) |
+| [200 OK](#setemployeessalaryv1-http-200) | Поля `created`, `dateFrom`, `dateTo` и ещё 9 | [`InternalSalarySalaryResponse`](models-internal-salary.md#internal-salary-salaryresponse) | [`*InternalSalarySalaryResponse`](../../api.gen.go#L25206) |
 | [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [403 Forbidden](../errors.md#http-403) | Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
@@ -270,7 +274,9 @@ if err != nil {
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
 
-#### Тело успешного ответа HTTP 200
+#### SetEmployeesSalaryV1 HTTP 200
+
+Поля `created`, `dateFrom`, `dateTo` и ещё 9.
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |

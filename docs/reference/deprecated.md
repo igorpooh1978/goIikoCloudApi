@@ -36,7 +36,7 @@ if err != nil {
 
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| 200 OK | Запрос обработан. Формат результата указан ниже. | [`IikoTransportPublicApiContractsOrganizationsGetSimpleOrganizationsResponse`](models-organizations.md#iikotransport-publicapi-contracts-organizations-getsimpleorganizationsresponse) | [`*IikoTransportPublicApiContractsOrganizationsGetSimpleOrganizationsResponse`](../../api.gen.go#L21526) |
+| [200 OK](#getorganizationslegacyv1-http-200) | Список в `organizations` | [`IikoTransportPublicApiContractsOrganizationsGetSimpleOrganizationsResponse`](models-organizations.md#iikotransport-publicapi-contracts-organizations-getsimpleorganizationsresponse) | [`*IikoTransportPublicApiContractsOrganizationsGetSimpleOrganizationsResponse`](../../api.gen.go#L21526) |
 | [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [408 Request Timeout](../errors.md#http-408) | Истекло время, отведённое на обработку запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
@@ -45,7 +45,9 @@ if err != nil {
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
 
-#### Тело успешного ответа HTTP 200
+#### GetOrganizationsLegacyV1 HTTP 200
+
+Список в `organizations`.
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |

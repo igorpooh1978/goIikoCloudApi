@@ -58,7 +58,7 @@ if err != nil {
 
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| 200 OK | Запрос обработан. Формат результата указан ниже. | [`IikoNetServiceContractsApiIikoTransportCustomerGetCategoriesResponse`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-customer-getcategoriesresponse) | [`*IikoNetServiceContractsApiIikoTransportCustomerGetCategoriesResponse`](../../api.gen.go#L14674) |
+| [200 OK](#getloyaltyiikocustomercategoryv1-http-200) | Список в `guestCategories` | [`IikoNetServiceContractsApiIikoTransportCustomerGetCategoriesResponse`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-customer-getcategoriesresponse) | [`*IikoNetServiceContractsApiIikoTransportCustomerGetCategoriesResponse`](../../api.gen.go#L14674) |
 | [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [408 Request Timeout](../errors.md#http-408) | Истекло время, отведённое на обработку запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
@@ -67,7 +67,9 @@ if err != nil {
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
 
-#### Тело успешного ответа HTTP 200
+#### GetLoyaltyIikoCustomerCategoryV1 HTTP 200
+
+Список в `guestCategories`.
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -137,7 +139,7 @@ if err != nil {
 
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| 200 OK | Запрос обработан. Формат результата указан ниже. | [`IikoNetServiceContractsApiIikoTransportCustomerChangeCategoryForCustomerResponse`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-customer-changecategoryforcustomerresponse) | [`*IikoNetServiceContractsApiIikoTransportCustomerChangeCategoryForCustomerResponse`](../../api.gen.go#L14542) |
+| [200 OK](#addloyaltyiikocustomercategoryv1-http-200) | JSON-объект без объявленных полей | [`IikoNetServiceContractsApiIikoTransportCustomerChangeCategoryForCustomerResponse`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-customer-changecategoryforcustomerresponse) | [`*IikoNetServiceContractsApiIikoTransportCustomerChangeCategoryForCustomerResponse`](../../api.gen.go#L14542) |
 | [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [408 Request Timeout](../errors.md#http-408) | Истекло время, отведённое на обработку запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
@@ -146,7 +148,9 @@ if err != nil {
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
 
-#### Тело успешного ответа HTTP 200
+#### AddLoyaltyIikoCustomerCategoryV1 HTTP 200
+
+JSON-объект без объявленных полей.
 
 Пример структуры JSON. Значения демонстрационные.
 
@@ -212,7 +216,7 @@ if err != nil {
 
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| 200 OK | Запрос обработан. Формат результата указан ниже. | [`IikoNetServiceContractsApiIikoTransportCustomerChangeCategoryForCustomerResponse`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-customer-changecategoryforcustomerresponse) | [`*IikoNetServiceContractsApiIikoTransportCustomerChangeCategoryForCustomerResponse`](../../api.gen.go#L14542) |
+| [200 OK](#removeloyaltyiikocustomercategoryv1-http-200) | JSON-объект без объявленных полей | [`IikoNetServiceContractsApiIikoTransportCustomerChangeCategoryForCustomerResponse`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-customer-changecategoryforcustomerresponse) | [`*IikoNetServiceContractsApiIikoTransportCustomerChangeCategoryForCustomerResponse`](../../api.gen.go#L14542) |
 | [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [408 Request Timeout](../errors.md#http-408) | Истекло время, отведённое на обработку запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
@@ -221,7 +225,9 @@ if err != nil {
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
 
-#### Тело успешного ответа HTTP 200
+#### RemoveLoyaltyIikoCustomerCategoryV1 HTTP 200
+
+JSON-объект без объявленных полей.
 
 Пример структуры JSON. Значения демонстрационные.
 

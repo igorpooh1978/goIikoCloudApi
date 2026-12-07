@@ -60,7 +60,7 @@ if err != nil {
 
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| 200 OK | Запрос обработан. Формат результата указан ниже. | [`IikoTransportPublicApiContractsDeliveryRestrictionsGetDeliveryRestrictionsResponse`](models-deliveryrestrictions.md#iikotransport-publicapi-contracts-deliveryrestrictions-getdeliveryrestrictionsresponse) | [`*IikoTransportPublicApiContractsDeliveryRestrictionsGetDeliveryRestrictionsResponse`](../../api.gen.go#L19224) |
+| [200 OK](#getdeliveryrestrictionsv1-http-200) | Список в `deliveryRestrictions` | [`IikoTransportPublicApiContractsDeliveryRestrictionsGetDeliveryRestrictionsResponse`](models-deliveryrestrictions.md#iikotransport-publicapi-contracts-deliveryrestrictions-getdeliveryrestrictionsresponse) | [`*IikoTransportPublicApiContractsDeliveryRestrictionsGetDeliveryRestrictionsResponse`](../../api.gen.go#L19224) |
 | [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [408 Request Timeout](../errors.md#http-408) | Истекло время, отведённое на обработку запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
@@ -69,7 +69,9 @@ if err != nil {
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
 
-#### Тело успешного ответа HTTP 200
+#### GetDeliveryRestrictionsV1 HTTP 200
+
+Список в `deliveryRestrictions`.
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -216,7 +218,7 @@ if err != nil {
 
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| 200 OK | Запрос обработан. Формат результата указан ниже. | [`IikoTransportPublicApiContractsDeliveryRestrictionsAllowedRestrictionsGetAllowedRestrictionsResponse`](models-deliveryrestrictions.md#iikotransport-publicapi-contracts-deliveryrestrictions-allowedrestrictions-getallowedrestrictionsresponse) | [`*IikoTransportPublicApiContractsDeliveryRestrictionsAllowedRestrictionsGetAllowedRestrictionsResponse`](../../api.gen.go#L18944) |
+| [200 OK](#alloweddeliveryrestrictionsv1-http-200) | Поля `addressExternalId`, `allowedItems`, `isAllowed` и ещё 3 | [`IikoTransportPublicApiContractsDeliveryRestrictionsAllowedRestrictionsGetAllowedRestrictionsResponse`](models-deliveryrestrictions.md#iikotransport-publicapi-contracts-deliveryrestrictions-allowedrestrictions-getallowedrestrictionsresponse) | [`*IikoTransportPublicApiContractsDeliveryRestrictionsAllowedRestrictionsGetAllowedRestrictionsResponse`](../../api.gen.go#L18944) |
 | [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [408 Request Timeout](../errors.md#http-408) | Истекло время, отведённое на обработку запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
@@ -225,7 +227,9 @@ if err != nil {
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
 
-#### Тело успешного ответа HTTP 200
+#### AllowedDeliveryRestrictionsV1 HTTP 200
+
+Поля `addressExternalId`, `allowedItems`, `isAllowed` и ещё 3.
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -328,7 +332,7 @@ if err != nil {
 
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| 200 OK | Запрос обработан. Формат результата указан ниже. | [`IikoTransportPublicApiContractsIikoWebAllowedDeliveryRestrictionsGetAllowedRestrictionsV2Response`](models-iikoweballoweddeliveryrestrictions.md#iikotransport-publicapi-contracts-iikoweballoweddeliveryrestrictions-getallowedrestrictionsv2response) | [`*IikoTransportPublicApiContractsIikoWebAllowedDeliveryRestrictionsGetAllowedRestrictionsV2Response`](../../api.gen.go#L19729) |
+| [200 OK](#allowedbusinesshoursandmappingv2-http-200) | Поля `allowedItems`, `orderLocation`, `rejectCauses` | [`IikoTransportPublicApiContractsIikoWebAllowedDeliveryRestrictionsGetAllowedRestrictionsV2Response`](models-iikoweballoweddeliveryrestrictions.md#iikotransport-publicapi-contracts-iikoweballoweddeliveryrestrictions-getallowedrestrictionsv2response) | [`*IikoTransportPublicApiContractsIikoWebAllowedDeliveryRestrictionsGetAllowedRestrictionsV2Response`](../../api.gen.go#L19729) |
 | [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [408 Request Timeout](../errors.md#http-408) | Истекло время, отведённое на обработку запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
@@ -337,7 +341,9 @@ if err != nil {
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
 
-#### Тело успешного ответа HTTP 200
+#### AllowedBusinessHoursAndMappingV2 HTTP 200
+
+Поля `allowedItems`, `orderLocation`, `rejectCauses`.
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -425,7 +431,7 @@ if err != nil {
 
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| 200 OK | Запрос обработан. Формат результата указан ниже. | [`IikoTransportPublicApiContractsIikoWebDeliveryRestrictionsGetDeliveryRestrictionsV2Response`](models-iikowebdeliveryrestrictions.md#iikotransport-publicapi-contracts-iikowebdeliveryrestrictions-getdeliveryrestrictionsv2response) | [`*IikoTransportPublicApiContractsIikoWebDeliveryRestrictionsGetDeliveryRestrictionsV2Response`](../../api.gen.go#L19847) |
+| [200 OK](#listbusinesshoursandmappingsv2-http-200) | Поля `deliveryZoneType`, `enabled`, `organizationSettings` | [`IikoTransportPublicApiContractsIikoWebDeliveryRestrictionsGetDeliveryRestrictionsV2Response`](models-iikowebdeliveryrestrictions.md#iikotransport-publicapi-contracts-iikowebdeliveryrestrictions-getdeliveryrestrictionsv2response) | [`*IikoTransportPublicApiContractsIikoWebDeliveryRestrictionsGetDeliveryRestrictionsV2Response`](../../api.gen.go#L19847) |
 | [400 Bad Request](../errors.md#http-400) | iiko отклонила формат, параметры или данные запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [401 Unauthorized](../errors.md#http-401) | Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [408 Request Timeout](../errors.md#http-408) | Истекло время, отведённое на обработку запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
@@ -434,7 +440,9 @@ if err != nil {
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
 
-#### Тело успешного ответа HTTP 200
+#### ListBusinessHoursAndMappingsV2 HTTP 200
+
+Поля `deliveryZoneType`, `enabled`, `organizationSettings`.
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |

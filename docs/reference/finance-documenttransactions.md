@@ -60,12 +60,14 @@ if err != nil {
 
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| 200 OK | Запрос обработан. Формат результата указан ниже. | массив [`DocumentTransactionItem`](models-document.md#documenttransactionitem) | `*[]DocumentTransactionItem` |
+| [200 OK](#listfinancedocumenttransactionsv1-http-200) | Массив элементов `DocumentTransactionItem` | массив [`DocumentTransactionItem`](models-document.md#documenttransactionitem) | `*[]DocumentTransactionItem` |
 
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
 
-#### Тело успешного ответа HTTP 200
+#### ListFinanceDocumentTransactionsV1 HTTP 200
+
+Массив элементов `DocumentTransactionItem`.
 
 Пример структуры JSON. Значения демонстрационные.
 
