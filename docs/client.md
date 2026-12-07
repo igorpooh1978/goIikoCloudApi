@@ -56,23 +56,28 @@ for customerID, apiKey := range apiKeysByCustomer {
 
 В памяти хранится текущий токен. Для хранения между перезапусками передайте собственный `TokenStore`. Он получает `TokenScope` с HTTPS-адресом, `AppID` и SHA-256 от `APIKey`. Используйте весь scope как ключ, сохраняйте `Token.Value` в защищённом хранилище с TTL до `Token.ExpiresAt` и возвращайте нулевой `Token` при промахе. SDK вызывает `Load` при подключении и `Save` после обмена учётных данных. Ошибки хранилища возвращаются вызывающему коду. Несколько экземпляров приложения могут использовать общий store, но координация обновления выполняется внутри каждого подключения.
 
-Если внешнему потребителю нужен сам токен, вызовите `conn.AccessToken(ctx)`. Метод возвращает копию с датой истечения. Для запросов через SDK эту копию передавать не требуется. После `401` сохранённая копия может устареть раньше `ExpiresAt`. [Срок действия токена iiko](https://api.iiko.help/docs/concepts/authorization/)
+Если внешнему потребителю нужен сам токен, вызовите `conn.AccessToken(ctx)`. Метод возвращает копию с датой истечения. Для запросов через SDK эту копию передавать не требуется. После `401` сохранённая копия может устареть раньше `ExpiresAt`. Для явного запроса нового токена через тот же API-ключ используйте [`RefreshAccessToken(ctx, nil)`](reference/authorization.md#refreshaccesstoken). [Срок действия токена iiko](https://api.iiko.help/docs/concepts/authorization/)
 
-## Остальные методы
+## Методы Connection
 
-Откройте [справочник операций](operations.md) и найдите HTTP-путь, нужную группу или имя метода. Методы `…WithResponse` вызываются на том же `Connection` и возвращают типизированный HTTP-ответ. Поля `JSON200`, `JSON201` и другие соответствуют документированным статусам. Для метода с необязательным телом передайте нулевое значение его Go-типа, если сервер принимает пустой объект. `nil` в параметрах заголовков пропускает необязательный `Timeout`. Когда OpenAPI описывает тело, есть вариант `…WithBodyWithResponse` для готового JSON.
+В [индексе операций](operations.md) можно найти метод по HTTP-пути, Go-имени или группе. У каждой операции есть раздел с сигнатурой, ссылками на Go-типы, таблицей полей и статусов, примером вызова. Версия в конце имени, например `V2`, соответствует версии маршрута iikoCloud.
 
 ```go
-result, err := conn.NomenclatureV2ProductListWithResponse(ctx, nil,
-    iikocloud.NomenclatureV2ProductListJSONRequestBody{Limit: new(100)},
+products, err := conn.ListNomenclatureProductsV2(ctx,
+    iikocloud.NomenclatureV2ProductListJSONRequestBody{Limit: new(100)}, nil,
 )
 if err != nil {
     return err
 }
-if result.JSON200 == nil {
-    return fmt.Errorf("unexpected product list response: HTTP %d", result.StatusCode())
-}
 ```
+
+`ListNomenclatureProductsV2` возвращает `*NomenclatureProductListResponse`. Для [создания товара](reference/nomenclature-nomenclatureproduct.md#createnomenclatureproductv2) метод возвращает модель ответа HTTP 201. Вызов с документированным пустым ответом, например [обновление ссылки отслеживания](reference/deliveries-create-and-update.md#updatedeliverytrackinglinkv1), возвращает `error`.
+
+Для методов с заголовком `Timeout` передайте указатель на число секунд. При `nil` SDK подставляет 15. Для методов с указателем на необязательный запрос документация уточняет, что уходит при `nil`. У `GetOrganizations` и `GetOrganizationsSettings` это `{}`, у остальных методов с необязательным телом тело отсутствует. Обязательные поля переданного JSON указаны в таблице параметров.
+
+В примерах справочника для чтения образца JSON используется пакет `encoding/json`. Определения вложенных типов открываются по ссылкам прямо из таблиц полей.
+
+Для доступа к HTTP-статусу, заголовкам и байтам ответа используйте сгенерированные методы `…WithResponse`. Они доступны на том же `Connection`. Их `JSON200`, `JSON201` и другие поля соответствуют документированным статусам.
 
 ## Ошибки и повторы
 

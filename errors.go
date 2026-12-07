@@ -91,3 +91,7 @@ func firstString(values ...string) string {
 func responseError(operation string, status int) error {
 	return fmt.Errorf("iikocloud: %s: expected JSON response, got HTTP %d", operation, status)
 }
+
+func unexpectedStatus(operation string, status int) error {
+	return fmt.Errorf("iikocloud: %s: unexpected HTTP %d response", operation, status)
+}
