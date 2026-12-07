@@ -6,12 +6,12 @@
 
 ## iikotransport-publicapi-contracts-reserves-addorderitemstobanquetrequest
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Reserves.AddOrderItemsToBanquetRequest`. Go [`IikoTransportPublicApiContractsReservesAddOrderItemsToBanquetRequest`](../../api.gen.go#L21808).
+OpenAPI `iikoTransport.PublicApi.Contracts.Reserves.AddOrderItemsToBanquetRequest`. Go [`ContractsReservesAddOrderItemsToBanquetRequest`](../../models.gen.go#L1179).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
-| `combos` | Список комбо, связанных с текущей записью. | массив [`IikoTransportPublicApiContractsDeliveriesRequestCreateOrderCombo`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-request-createorder-combo) | необязательное, допускает `null` | — |
-| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`IikoTransportPublicApiContractsDeliveriesRequestCreateOrderOrderItem`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-request-createorder-orderitem) | обязательное | — |
+| `combos` | Список комбо, связанных с текущей записью. | массив [`ContractsDeliveriesRequestCreateOrderCombo`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-request-createorder-combo) | необязательное, допускает `null` | — |
+| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`ContractsDeliveriesRequestCreateOrderOrderItem`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-request-createorder-orderitem) | обязательное | — |
 | `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | обязательное | — |
 | `reserveId` | Идентификатор — бронь. | `string` (`uuid`) | обязательное | — |
 
@@ -21,12 +21,12 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Reserves.AddOrderItemsToBanquetReques
 
 ## iikotransport-publicapi-contracts-reserves-addorderpaymentstobanquetrequest
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Reserves.AddOrderPaymentsToBanquetRequest`. Go [`IikoTransportPublicApiContractsReservesAddOrderPaymentsToBanquetRequest`](../../api.gen.go#L21823).
+OpenAPI `iikoTransport.PublicApi.Contracts.Reserves.AddOrderPaymentsToBanquetRequest`. Go [`ContractsReservesAddOrderPaymentsToBanquetRequest`](../../models.gen.go#L1182).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
 | `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | обязательное | — |
-| `payments` | Оплаты, относящиеся к заказу или документу. | массив [`IikoTransportPublicApiContractsDeliveriesRequestCreateOrderPayment`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-request-createorder-payment) | обязательное | — |
+| `payments` | Оплаты, относящиеся к заказу или документу. | массив [`ContractsDeliveriesRequestCreateOrderPayment`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-request-createorder-payment) | обязательное | — |
 | `reserveId` | Идентификатор — бронь. | `string` (`uuid`) | обязательное | — |
 
 Используется в операциях
@@ -35,11 +35,11 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Reserves.AddOrderPaymentsToBanquetReq
 
 ## iikotransport-publicapi-contracts-reserves-cancelreserverequest
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Reserves.CancelReserveRequest`. Go [`IikoTransportPublicApiContractsReservesCancelReserveRequest`](../../api.gen.go#L21835).
+OpenAPI `iikoTransport.PublicApi.Contracts.Reserves.CancelReserveRequest`. Go [`ContractsReservesCancelReserveRequest`](../../models.gen.go#L1185).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
-| `cancelReason` | Данные — отмена / причина. | `allOf` ([`IikoTransportPublicApiContractsReservesReserveCancelReason`](models-reserves.md#iikotransport-publicapi-contracts-reserves-reservecancelreason)) | обязательное | — |
+| `cancelReason` | Данные — отмена / причина. | `allOf` ([`ContractsReservesReserveCancelReason`](models-reserves.md#iikotransport-publicapi-contracts-reserves-reservecancelreason)) | обязательное | — |
 | `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | обязательное | — |
 | `reserveId` | Идентификатор — бронь. | `string` (`uuid`) | обязательное | — |
 
@@ -49,12 +49,12 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Reserves.CancelReserveRequest`. Go [`
 
 ## iikotransport-publicapi-contracts-reserves-changebanquetorderitemsrequest
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Reserves.ChangeBanquetOrderItemsRequest`. Go [`IikoTransportPublicApiContractsReservesChangeBanquetOrderItemsRequest`](../../api.gen.go#L21847).
+OpenAPI `iikoTransport.PublicApi.Contracts.Reserves.ChangeBanquetOrderItemsRequest`. Go [`ContractsReservesChangeBanquetOrderItemsRequest`](../../models.gen.go#L1188).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
-| `combos` | Список комбо, связанных с текущей записью. | массив [`IikoTransportPublicApiContractsDeliveriesRequestCreateOrderCombo`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-request-createorder-combo) | необязательное, допускает `null` | — |
-| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`IikoTransportPublicApiContractsDeliveriesRequestCreateOrderOrderItem`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-request-createorder-orderitem) | необязательное, допускает `null` | — |
+| `combos` | Список комбо, связанных с текущей записью. | массив [`ContractsDeliveriesRequestCreateOrderCombo`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-request-createorder-combo) | необязательное, допускает `null` | — |
+| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`ContractsDeliveriesRequestCreateOrderOrderItem`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-request-createorder-orderitem) | необязательное, допускает `null` | — |
 | `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | обязательное | — |
 | `reserveId` | Идентификатор — бронь. | `string` (`uuid`) | обязательное | — |
 
@@ -64,7 +64,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Reserves.ChangeBanquetOrderItemsReque
 
 ## iikotransport-publicapi-contracts-reserves-changereserveestimatedstarttimerequest
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Reserves.ChangeReserveEstimatedStartTimeRequest`. Go [`IikoTransportPublicApiContractsReservesChangeReserveEstimatedStartTimeRequest`](../../api.gen.go#L21862).
+OpenAPI `iikoTransport.PublicApi.Contracts.Reserves.ChangeReserveEstimatedStartTimeRequest`. Go [`ContractsReservesChangeReserveEstimatedStartTimeRequest`](../../models.gen.go#L1191).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -78,7 +78,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Reserves.ChangeReserveEstimatedStartT
 
 ## iikotransport-publicapi-contracts-reserves-changereservetablesrequest
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Reserves.ChangeReserveTablesRequest`. Go [`IikoTransportPublicApiContractsReservesChangeReserveTablesRequest`](../../api.gen.go#L21874).
+OpenAPI `iikoTransport.PublicApi.Contracts.Reserves.ChangeReserveTablesRequest`. Go [`ContractsReservesChangeReserveTablesRequest`](../../models.gen.go#L1194).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -92,7 +92,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Reserves.ChangeReserveTablesRequest`.
 
 ## iikotransport-publicapi-contracts-reserves-color
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Reserves.Color`. Go [`IikoTransportPublicApiContractsReservesColor`](../../api.gen.go#L21886).
+OpenAPI `iikoTransport.PublicApi.Contracts.Reserves.Color`. Go [`ContractsReservesColor`](../../models.gen.go#L1197).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -103,21 +103,21 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Reserves.Color`. Go [`IikoTransportPu
 
 ## iikotransport-publicapi-contracts-reserves-createreserverequest
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Reserves.CreateReserveRequest`. Go [`IikoTransportPublicApiContractsReservesCreateReserveRequest`](../../api.gen.go#L21901).
+OpenAPI `iikoTransport.PublicApi.Contracts.Reserves.CreateReserveRequest`. Go [`ContractsReservesCreateReserveRequest`](../../models.gen.go#L1200).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
 | `comment` | Свободный комментарий к записи или операции. | `string` | необязательное, допускает `null` | — |
-| `createReserveSettings` | Данные — `create` / бронь / настройки. | `allOf` ([`IikoTransportPublicApiContractsOrdersCommonCreateOrderSettingsBase`](models-orders.md#iikotransport-publicapi-contracts-orders-common-createordersettingsbase)) | необязательное, допускает `null` | — |
-| `customer` | Данные — гость. | `allOf` ([`IikoTransportPublicApiContractsDeliveriesRequestCreateOrderRegularCustomer`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-request-createorder-regularcustomer)) | обязательное | — |
+| `createReserveSettings` | Данные — `create` / бронь / настройки. | `allOf` ([`ContractsOrdersCommonCreateOrderSettingsBase`](models-orders.md#iikotransport-publicapi-contracts-orders-common-createordersettingsbase)) | необязательное, допускает `null` | — |
+| `customer` | Данные — гость. | `allOf` ([`ContractsDeliveriesRequestCreateOrderRegularCustomer`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-request-createorder-regularcustomer)) | обязательное | — |
 | `durationInMinutes` | Данные — длительность / `in` / `minutes`. | `integer` (`int64`) | обязательное | — |
 | `estimatedStartTime` | Время — `estimated` / начало. | `string` (`yyyy-MM-dd HH:mm:ss.fff`) | обязательное | — |
 | `eventType` | Тип события. По нему выбирают модель данных вебхука. | `string` | необязательное, допускает `null` | `minLength=0`, `maxLength=160` |
 | `externalNumber` | Номер — внешняя система. | `string` | необязательное, допускает `null` | `minLength=0`, `maxLength=50` |
-| `guests` | Данные гостей заказа. Гости и покупатель, оформивший заказ, могут отличаться. | `allOf` ([`IikoTransportPublicApiContractsReservesGuestsInfo`](models-reserves.md#iikotransport-publicapi-contracts-reserves-guestsinfo)) | необязательное, допускает `null` | — |
+| `guests` | Данные гостей заказа. Гости и покупатель, оформивший заказ, могут отличаться. | `allOf` ([`ContractsReservesGuestsInfo`](models-reserves.md#iikotransport-publicapi-contracts-reserves-guestsinfo)) | необязательное, допускает `null` | — |
 | `guestsCount` | Количество — `guests`. | `integer` (`int32`) | необязательное, допускает `null` | — |
 | `id` | Идентификатор этой записи в iikoCloud. | `string` (`uuid`) | необязательное, допускает `null` | — |
-| `order` | Данные заказа. Состав позиций, оплат и других блоков задаёт вложенная модель. | `allOf` ([`IikoTransportPublicApiContractsReservesRequestReserveOrder`](models-reserves.md#iikotransport-publicapi-contracts-reserves-request-reserveorder)) | необязательное, допускает `null` | — |
+| `order` | Данные заказа. Состав позиций, оплат и других блоков задаёт вложенная модель. | `allOf` ([`ContractsReservesRequestReserveOrder`](models-reserves.md#iikotransport-publicapi-contracts-reserves-request-reserveorder)) | необязательное, допускает `null` | — |
 | `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | обязательное | — |
 | `phone` | Телефон, связанный с записью. | `string` | обязательное | — |
 | `shouldRemind` | Подробности приведены в описании схемы OpenAPI. | `boolean` | обязательное | — |
@@ -131,17 +131,17 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Reserves.CreateReserveRequest`. Go [`
 
 ## iikotransport-publicapi-contracts-reserves-font
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Reserves.Font`. Go [`IikoTransportPublicApiContractsReservesFont`](../../api.gen.go#L21957).
+OpenAPI `iikoTransport.PublicApi.Contracts.Reserves.Font`. Go [`ContractsReservesFont`](../../models.gen.go#L1203).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
 | `fontFamily` | Подробности приведены в описании схемы OpenAPI. | `string` | обязательное | — |
-| `fontStyle` | Подробности приведены в описании схемы OpenAPI. | `allOf` ([`IikoTransportPublicApiContractsReservesFontStyle`](models-reserves.md#iikotransport-publicapi-contracts-reserves-fontstyle)) | обязательное | — |
+| `fontStyle` | Подробности приведены в описании схемы OpenAPI. | `allOf` ([`ContractsReservesFontStyle`](models-reserves.md#iikotransport-publicapi-contracts-reserves-fontstyle)) | обязательное | — |
 | `size` | Данные — размер. | `number` (`float`) | обязательное | — |
 
 ## iikotransport-publicapi-contracts-reserves-fontstyle
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Reserves.FontStyle`. Go [`IikoTransportPublicApiContractsReservesFontStyle`](../../api.gen.go#L21969).
+OpenAPI `iikoTransport.PublicApi.Contracts.Reserves.FontStyle`. Go [`ContractsReservesFontStyle`](../../models.gen.go#L1206).
 
 Тип JSON — `string`.
 
@@ -149,7 +149,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Reserves.FontStyle`. Go [`IikoTranspo
 
 ## iikotransport-publicapi-contracts-reserves-getrestaurantsectionsrequest
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Reserves.GetRestaurantSectionsRequest`. Go [`IikoTransportPublicApiContractsReservesGetRestaurantSectionsRequest`](../../api.gen.go#L21972).
+OpenAPI `iikoTransport.PublicApi.Contracts.Reserves.GetRestaurantSectionsRequest`. Go [`ContractsReservesGetRestaurantSectionsRequest`](../../models.gen.go#L1209).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -163,12 +163,12 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Reserves.GetRestaurantSectionsRequest
 
 ## iikotransport-publicapi-contracts-reserves-getrestaurantsectionsresponse
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Reserves.GetRestaurantSectionsResponse`. Go [`IikoTransportPublicApiContractsReservesGetRestaurantSectionsResponse`](../../api.gen.go#L21984).
+OpenAPI `iikoTransport.PublicApi.Contracts.Reserves.GetRestaurantSectionsResponse`. Go [`ContractsReservesGetRestaurantSectionsResponse`](../../models.gen.go#L1212).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
 | `correlationId` | Идентификатор вызова для диагностики и обращения в поддержку. | `string` (`uuid`) | обязательное | — |
-| `restaurantSections` | Список — ресторан / `sections`. | массив [`IikoTransportPublicApiContractsReservesRestaurantSection`](models-reserves.md#iikotransport-publicapi-contracts-reserves-restaurantsection) | обязательное | — |
+| `restaurantSections` | Список — ресторан / `sections`. | массив [`ContractsReservesRestaurantSection`](models-reserves.md#iikotransport-publicapi-contracts-reserves-restaurantsection) | обязательное | — |
 | `revision` | Версия записи для выгрузки изменений и синхронизации. | `integer` (`int64`) | обязательное | — |
 
 Используется в операциях
@@ -177,7 +177,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Reserves.GetRestaurantSectionsRespons
 
 ## iikotransport-publicapi-contracts-reserves-getrestaurantsectionsworkloadrequest
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Reserves.GetRestaurantSectionsWorkloadRequest`. Go [`IikoTransportPublicApiContractsReservesGetRestaurantSectionsWorkloadRequest`](../../api.gen.go#L21996).
+OpenAPI `iikoTransport.PublicApi.Contracts.Reserves.GetRestaurantSectionsWorkloadRequest`. Go [`ContractsReservesGetRestaurantSectionsWorkloadRequest`](../../models.gen.go#L1215).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -191,12 +191,12 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Reserves.GetRestaurantSectionsWorkloa
 
 ## iikotransport-publicapi-contracts-reserves-getrestaurantsectionsworkloadresponse
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Reserves.GetRestaurantSectionsWorkloadResponse`. Go [`IikoTransportPublicApiContractsReservesGetRestaurantSectionsWorkloadResponse`](../../api.gen.go#L22008).
+OpenAPI `iikoTransport.PublicApi.Contracts.Reserves.GetRestaurantSectionsWorkloadResponse`. Go [`ContractsReservesGetRestaurantSectionsWorkloadResponse`](../../models.gen.go#L1218).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
 | `correlationId` | Идентификатор вызова для диагностики и обращения в поддержку. | `string` (`uuid`) | обязательное | — |
-| `reserves` | Подробности приведены в описании схемы OpenAPI. | массив [`IikoTransportPublicApiContractsReservesReserveInWorkload`](models-reserves.md#iikotransport-publicapi-contracts-reserves-reserveinworkload) | обязательное | — |
+| `reserves` | Подробности приведены в описании схемы OpenAPI. | массив [`ContractsReservesReserveInWorkload`](models-reserves.md#iikotransport-publicapi-contracts-reserves-reserveinworkload) | обязательное | — |
 
 Используется в операциях
 
@@ -204,7 +204,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Reserves.GetRestaurantSectionsWorkloa
 
 ## iikotransport-publicapi-contracts-reserves-guestsinfo
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Reserves.GuestsInfo`. Go [`IikoTransportPublicApiContractsReservesGuestsInfo`](../../api.gen.go#L22017).
+OpenAPI `iikoTransport.PublicApi.Contracts.Reserves.GuestsInfo`. Go [`ContractsReservesGuestsInfo`](../../models.gen.go#L1221).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -212,45 +212,45 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Reserves.GuestsInfo`. Go [`IikoTransp
 
 ## iikotransport-publicapi-contracts-reserves-request-reserveorder
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Reserves.Request.ReserveOrder`. Go [`IikoTransportPublicApiContractsReservesRequestReserveOrder`](../../api.gen.go#L22023).
+OpenAPI `iikoTransport.PublicApi.Contracts.Reserves.Request.ReserveOrder`. Go [`ContractsReservesRequestReserveOrder`](../../models.gen.go#L1224).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
-| `chequeAdditionalInfo` | Сведения — `cheque` / дополнительные данные. | `allOf` ([`IikoTransportPublicApiContractsDeliveriesCommonChequeAdditionalInfo`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-common-chequeadditionalinfo)) | необязательное, допускает `null` | — |
-| `combos` | Список комбо, связанных с текущей записью. | массив [`IikoTransportPublicApiContractsDeliveriesRequestCreateOrderCombo`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-request-createorder-combo) | необязательное, допускает `null` | — |
-| `discountsInfo` | Сведения — `discounts`. | `allOf` ([`IikoTransportPublicApiContractsDeliveriesRequestCreateOrderDiscountsInfo`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-request-createorder-discountsinfo)) | необязательное, допускает `null` | — |
-| `externalData` | Внешние данные, привязанные к записи интеграцией. | массив [`IikoTransportPublicApiContractsDeliveriesRequestCreateOrderExternalData`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-request-createorder-externaldata) | необязательное, допускает `null` | — |
-| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`IikoTransportPublicApiContractsDeliveriesRequestCreateOrderOrderItem`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-request-createorder-orderitem) | обязательное | — |
-| `loyaltyInfo` | Сведения — лояльность. | `allOf` ([`IikoTransportPublicApiContractsDeliveriesRequestCreateOrderLoyaltyInfo`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-request-createorder-loyaltyinfo)) | необязательное, допускает `null` | — |
+| `chequeAdditionalInfo` | Сведения — `cheque` / дополнительные данные. | `allOf` ([`ContractsDeliveriesCommonChequeAdditionalInfo`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-common-chequeadditionalinfo)) | необязательное, допускает `null` | — |
+| `combos` | Список комбо, связанных с текущей записью. | массив [`ContractsDeliveriesRequestCreateOrderCombo`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-request-createorder-combo) | необязательное, допускает `null` | — |
+| `discountsInfo` | Сведения — `discounts`. | `allOf` ([`ContractsDeliveriesRequestCreateOrderDiscountsInfo`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-request-createorder-discountsinfo)) | необязательное, допускает `null` | — |
+| `externalData` | Внешние данные, привязанные к записи интеграцией. | массив [`ContractsDeliveriesRequestCreateOrderExternalData`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-request-createorder-externaldata) | необязательное, допускает `null` | — |
+| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`ContractsDeliveriesRequestCreateOrderOrderItem`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-request-createorder-orderitem) | обязательное | — |
+| `loyaltyInfo` | Сведения — лояльность. | `allOf` ([`ContractsDeliveriesRequestCreateOrderLoyaltyInfo`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-request-createorder-loyaltyinfo)) | необязательное, допускает `null` | — |
 | `menuId` | Идентификатор — меню. | `string` | необязательное, допускает `null` | — |
 | `orderTypeId` | Идентификатор — заказ / вид. См. [GetDeliveriesOrderTypesV1](dictionaries.md#getdeliveriesordertypesv1). | `string` (`uuid`) | необязательное, допускает `null` | — |
-| `payments` | Оплаты, относящиеся к заказу или документу. | массив [`IikoTransportPublicApiContractsDeliveriesRequestCreateOrderPayment`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-request-createorder-payment) | необязательное, допускает `null` | — |
+| `payments` | Оплаты, относящиеся к заказу или документу. | массив [`ContractsDeliveriesRequestCreateOrderPayment`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-request-createorder-payment) | необязательное, допускает `null` | — |
 | `sourceKey` | Данные — источник / ключ. | `string` | необязательное, допускает `null` | — |
-| `tips` | Чаевые, относящиеся к заказу или оплате. | массив [`IikoTransportPublicApiContractsDeliveriesRequestCreateOrderTipsPayment`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-request-createorder-tipspayment) | необязательное, допускает `null` | — |
+| `tips` | Чаевые, относящиеся к заказу или оплате. | массив [`ContractsDeliveriesRequestCreateOrderTipsPayment`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-request-createorder-tipspayment) | необязательное, допускает `null` | — |
 
 ## iikotransport-publicapi-contracts-reserves-reserve
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Reserves.Reserve`. Go [`IikoTransportPublicApiContractsReservesReserve`](../../api.gen.go#L22059).
+OpenAPI `iikoTransport.PublicApi.Contracts.Reserves.Reserve`. Go [`ContractsReservesReserve`](../../models.gen.go#L1227).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
-| `cancelReason` | Данные — отмена / причина. | `allOf` ([`IikoTransportPublicApiContractsReservesReserveCancelReason`](models-reserves.md#iikotransport-publicapi-contracts-reserves-reservecancelreason)) | необязательное, допускает `null` | — |
+| `cancelReason` | Данные — отмена / причина. | `allOf` ([`ContractsReservesReserveCancelReason`](models-reserves.md#iikotransport-publicapi-contracts-reserves-reservecancelreason)) | необязательное, допускает `null` | — |
 | `comment` | Свободный комментарий к записи или операции. | `string` | необязательное, допускает `null` | — |
-| `customer` | Данные — гость. | `allOf` ([`IikoTransportPublicApiContractsDeliveriesResponseOrderCustomer`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-response-order-customer)) | обязательное | — |
+| `customer` | Данные — гость. | `allOf` ([`ContractsDeliveriesResponseOrderCustomer`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-response-order-customer)) | обязательное | — |
 | `durationInMinutes` | Данные — длительность / `in` / `minutes`. | `integer` (`int64`) | обязательное | — |
 | `estimatedStartTime` | Время — `estimated` / начало. | `string` (`yyyy-MM-dd HH:mm:ss.fff`) | обязательное | — |
 | `eventType` | Тип события. По нему выбирают модель данных вебхука. | `string` | необязательное, допускает `null` | — |
 | `guestsComingTime` | Время — `guestscoming`. | `string` (`yyyy-MM-dd HH:mm:ss.fff`) | необязательное, допускает `null` | — |
 | `guestsCount` | Количество — `guests`. | `integer` (`int32`) | обязательное | — |
-| `order` | Данные заказа. Состав позиций, оплат и других блоков задаёт вложенная модель. | `allOf` ([`IikoTransportPublicApiContractsReservesResponseReserveOrder`](models-reserves.md#iikotransport-publicapi-contracts-reserves-response-reserveorder)) | необязательное, допускает `null` | — |
+| `order` | Данные заказа. Состав позиций, оплат и других блоков задаёт вложенная модель. | `allOf` ([`ContractsReservesResponseReserveOrder`](models-reserves.md#iikotransport-publicapi-contracts-reserves-response-reserveorder)) | необязательное, допускает `null` | — |
 | `phone` | Телефон, связанный с записью. | `string` | необязательное, допускает `null` | — |
 | `shouldRemind` | Подробности приведены в описании схемы OpenAPI. | `boolean` | обязательное | — |
-| `status` | Состояние записи в её жизненном цикле. Допустимые значения задаёт модель статуса. | `allOf` ([`IikoTransportPublicApiContractsReservesReserveStatus`](models-reserves.md#iikotransport-publicapi-contracts-reserves-reservestatus)) | обязательное | — |
+| `status` | Состояние записи в её жизненном цикле. Допустимые значения задаёт модель статуса. | `allOf` ([`ContractsReservesReserveStatus`](models-reserves.md#iikotransport-publicapi-contracts-reserves-reservestatus)) | обязательное | — |
 | `tableIds` | Список идентификаторов — стол. | массив `string` (`uuid`) | обязательное | — |
 
 ## iikotransport-publicapi-contracts-reserves-reservecancelreason
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Reserves.ReserveCancelReason`. Go [`IikoTransportPublicApiContractsReservesReserveCancelReason`](../../api.gen.go#L22101).
+OpenAPI `iikoTransport.PublicApi.Contracts.Reserves.ReserveCancelReason`. Go [`ContractsReservesReserveCancelReason`](../../models.gen.go#L1230).
 
 Тип JSON — `string`.
 
@@ -258,22 +258,22 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Reserves.ReserveCancelReason`. Go [`I
 
 ## iikotransport-publicapi-contracts-reserves-reserveinfo
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Reserves.ReserveInfo`. Go [`IikoTransportPublicApiContractsReservesReserveInfo`](../../api.gen.go#L22122).
+OpenAPI `iikoTransport.PublicApi.Contracts.Reserves.ReserveInfo`. Go [`ContractsReservesReserveInfo`](../../models.gen.go#L1236).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
-| `creationStatus` | Состояние — создание. | `allOf` ([`IikoTransportPublicApiContractsDeliveriesResponseOrderCreationStatus`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-response-order-creationstatus)) | обязательное | — |
-| `errorInfo` | Данные об ошибке обработки операции. | `allOf` ([`IikoTransportPublicApiContractsErrorsErrorInfo`](models-errors.md#iikotransport-publicapi-contracts-errors-errorinfo)) | необязательное, допускает `null` | — |
+| `creationStatus` | Состояние — создание. | `allOf` ([`ContractsDeliveriesResponseOrderCreationStatus`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-response-order-creationstatus)) | обязательное | — |
+| `errorInfo` | Данные об ошибке обработки операции. | `allOf` ([`ContractsErrorsErrorInfo`](models-errors.md#iikotransport-publicapi-contracts-errors-errorinfo)) | необязательное, допускает `null` | — |
 | `externalNumber` | Номер — внешняя система. | `string` | необязательное, допускает `null` | — |
 | `id` | Идентификатор этой записи в iikoCloud. | `string` (`uuid`) | обязательное | — |
 | `isDeleted` | Указывает, помечена ли запись как удалённая. | `boolean` | обязательное | — |
 | `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | обязательное | — |
-| `reserve` | Данные — бронь. | `allOf` ([`IikoTransportPublicApiContractsReservesReserve`](models-reserves.md#iikotransport-publicapi-contracts-reserves-reserve)) | необязательное, допускает `null` | — |
+| `reserve` | Данные — бронь. | `allOf` ([`ContractsReservesReserve`](models-reserves.md#iikotransport-publicapi-contracts-reserves-reserve)) | необязательное, допускает `null` | — |
 | `timestamp` | Подробности приведены в описании схемы OpenAPI. | `integer` (`int64`) | обязательное | — |
 
 ## iikotransport-publicapi-contracts-reserves-reserveinworkload
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Reserves.ReserveInWorkload`. Go [`IikoTransportPublicApiContractsReservesReserveInWorkload`](../../api.gen.go#L22104).
+OpenAPI `iikoTransport.PublicApi.Contracts.Reserves.ReserveInWorkload`. Go [`ContractsReservesReserveInWorkload`](../../models.gen.go#L1233).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -285,12 +285,12 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Reserves.ReserveInWorkload`. Go [`Iik
 
 ## iikotransport-publicapi-contracts-reserves-reserveresponse
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Reserves.ReserveResponse`. Go [`IikoTransportPublicApiContractsReservesReserveResponse`](../../api.gen.go#L22149).
+OpenAPI `iikoTransport.PublicApi.Contracts.Reserves.ReserveResponse`. Go [`ContractsReservesReserveResponse`](../../models.gen.go#L1239).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
 | `correlationId` | Идентификатор вызова для диагностики и обращения в поддержку. | `string` (`uuid`) | обязательное | — |
-| `reserveInfo` | Сведения — бронь. | `allOf` ([`IikoTransportPublicApiContractsReservesReserveInfo`](models-reserves.md#iikotransport-publicapi-contracts-reserves-reserveinfo)) | обязательное | — |
+| `reserveInfo` | Сведения — бронь. | `allOf` ([`ContractsReservesReserveInfo`](models-reserves.md#iikotransport-publicapi-contracts-reserves-reserveinfo)) | обязательное | — |
 
 Используется в операциях
 
@@ -298,7 +298,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Reserves.ReserveResponse`. Go [`IikoT
 
 ## iikotransport-publicapi-contracts-reserves-reservesbyidrequest
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Reserves.ReservesByIdRequest`. Go [`IikoTransportPublicApiContractsReservesReservesByIdRequest`](../../api.gen.go#L22161).
+OpenAPI `iikoTransport.PublicApi.Contracts.Reserves.ReservesByIdRequest`. Go [`ContractsReservesReservesByIdRequest`](../../models.gen.go#L1245).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -312,12 +312,12 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Reserves.ReservesByIdRequest`. Go [`I
 
 ## iikotransport-publicapi-contracts-reserves-reservesresponse
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Reserves.ReservesResponse`. Go [`IikoTransportPublicApiContractsReservesReservesResponse`](../../api.gen.go#L22173).
+OpenAPI `iikoTransport.PublicApi.Contracts.Reserves.ReservesResponse`. Go [`ContractsReservesReservesResponse`](../../models.gen.go#L1248).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
 | `correlationId` | Идентификатор вызова для диагностики и обращения в поддержку. | `string` (`uuid`) | обязательное | — |
-| `reserves` | Подробности приведены в описании схемы OpenAPI. | массив [`IikoTransportPublicApiContractsReservesReserveInfo`](models-reserves.md#iikotransport-publicapi-contracts-reserves-reserveinfo) | обязательное | — |
+| `reserves` | Подробности приведены в описании схемы OpenAPI. | массив [`ContractsReservesReserveInfo`](models-reserves.md#iikotransport-publicapi-contracts-reserves-reserveinfo) | обязательное | — |
 
 Используется в операциях
 
@@ -325,7 +325,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Reserves.ReservesResponse`. Go [`Iiko
 
 ## iikotransport-publicapi-contracts-reserves-reservestatus
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Reserves.ReserveStatus`. Go [`IikoTransportPublicApiContractsReservesReserveStatus`](../../api.gen.go#L22158).
+OpenAPI `iikoTransport.PublicApi.Contracts.Reserves.ReserveStatus`. Go [`ContractsReservesReserveStatus`](../../models.gen.go#L1242).
 
 Тип JSON — `string`.
 
@@ -333,49 +333,49 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Reserves.ReserveStatus`. Go [`IikoTra
 
 ## iikotransport-publicapi-contracts-reserves-response-reserveorder
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Reserves.Response.ReserveOrder`. Go [`IikoTransportPublicApiContractsReservesResponseReserveOrder`](../../api.gen.go#L22182).
+OpenAPI `iikoTransport.PublicApi.Contracts.Reserves.Response.ReserveOrder`. Go [`ContractsReservesResponseReserveOrder`](../../models.gen.go#L1251).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
-| `combos` | Список комбо, связанных с текущей записью. | массив [`IikoTransportPublicApiContractsDeliveriesResponseOrderOrderCombo`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-response-order-ordercombo) | необязательное, допускает `null` | — |
-| `conception` | Концепция, к которой отнесена запись. | `allOf` ([`IikoTransportPublicApiContractsDeliveriesResponseOrderConception`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-response-order-conception)) | необязательное, допускает `null` | — |
-| `discounts` | Скидки, связанные с позициями или итогами заказа. | массив [`IikoTransportPublicApiContractsDeliveriesResponseOrderDiscountItem`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-response-order-discountitem) | необязательное, допускает `null` | — |
-| `externalData` | Внешние данные, привязанные к записи интеграцией. | массив [`IikoTransportPublicApiContractsDeliveriesResponseOrderExternalData`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-response-order-externaldata) | необязательное, допускает `null` | — |
-| `guestsInfo` | Сведения — `guests`. | `allOf` ([`IikoTransportPublicApiContractsDeliveriesResponseOrderGuestsInfo`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-response-order-guestsinfo)) | обязательное, допускает `null` | — |
-| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`IikoTransportPublicApiContractsDeliveriesResponseOrderOrderItem`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-response-order-orderitem) | обязательное | — |
-| `loyaltyInfo` | Сведения — лояльность. | `allOf` ([`IikoTransportPublicApiContractsDeliveriesResponseOrderLoyaltyInfo`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-response-order-loyaltyinfo)) | необязательное, допускает `null` | — |
+| `combos` | Список комбо, связанных с текущей записью. | массив [`ContractsDeliveriesResponseOrderOrderCombo`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-response-order-ordercombo) | необязательное, допускает `null` | — |
+| `conception` | Концепция, к которой отнесена запись. | `allOf` ([`ContractsDeliveriesResponseOrderConception`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-response-order-conception)) | необязательное, допускает `null` | — |
+| `discounts` | Скидки, связанные с позициями или итогами заказа. | массив [`ContractsDeliveriesResponseOrderDiscountItem`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-response-order-discountitem) | необязательное, допускает `null` | — |
+| `externalData` | Внешние данные, привязанные к записи интеграцией. | массив [`ContractsDeliveriesResponseOrderExternalData`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-response-order-externaldata) | необязательное, допускает `null` | — |
+| `guestsInfo` | Сведения — `guests`. | `allOf` ([`ContractsDeliveriesResponseOrderGuestsInfo`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-response-order-guestsinfo)) | обязательное, допускает `null` | — |
+| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`ContractsDeliveriesResponseOrderOrderItem`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-response-order-orderitem) | обязательное | — |
+| `loyaltyInfo` | Сведения — лояльность. | `allOf` ([`ContractsDeliveriesResponseOrderLoyaltyInfo`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-response-order-loyaltyinfo)) | необязательное, допускает `null` | — |
 | `menuId` | Идентификатор — меню. | `string` | необязательное, допускает `null` | — |
 | `number` | Номер записи или документа. | `integer` (`int32`) | обязательное | — |
-| `orderType` | Вид — заказ. | `allOf` ([`IikoTransportPublicApiContractsDeliveriesResponseOrderOrderType`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-response-order-ordertype)) | обязательное, допускает `null` | — |
-| `payments` | Оплаты, относящиеся к заказу или документу. | массив [`IikoTransportPublicApiContractsDeliveriesResponseOrderPaymentItem`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-response-order-paymentitem) | необязательное, допускает `null` | — |
+| `orderType` | Вид — заказ. | `allOf` ([`ContractsDeliveriesResponseOrderOrderType`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-response-order-ordertype)) | обязательное, допускает `null` | — |
+| `payments` | Оплаты, относящиеся к заказу или документу. | массив [`ContractsDeliveriesResponseOrderPaymentItem`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-response-order-paymentitem) | необязательное, допускает `null` | — |
 | `processedPaymentsSum` | Денежная сумма — `processedpayments`. | `number` (`double`) | обязательное, допускает `null` | — |
 | `sourceKey` | Данные — источник / ключ. | `string` | необязательное, допускает `null` | — |
 | `sum` | Денежная сумма по позиции или документу. | `number` (`double`) | обязательное | — |
 | `terminalGroupId` | Идентификатор группы терминалов iikoFront. См. [GetTerminalGroupsV1](terminal-groups.md#getterminalgroupsv1). | `string` (`uuid`) | обязательное | — |
-| `tips` | Чаевые, относящиеся к заказу или оплате. | массив [`IikoTransportPublicApiContractsDeliveriesResponseOrderTipsPaymentItem`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-response-order-tipspaymentitem) | необязательное, допускает `null` | — |
+| `tips` | Чаевые, относящиеся к заказу или оплате. | массив [`ContractsDeliveriesResponseOrderTipsPaymentItem`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-response-order-tipspaymentitem) | необязательное, допускает `null` | — |
 | `whenBillPrinted` | Данные — `when` / `bill` / печать. | `string` (`yyyy-MM-dd HH:mm:ss.fff`) | необязательное, допускает `null` | — |
 | `whenClosed` | Подробности приведены в описании схемы OpenAPI. | `string` (`yyyy-MM-dd HH:mm:ss.fff`) | необязательное, допускает `null` | — |
 
 ## iikotransport-publicapi-contracts-reserves-restaurantsection
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Reserves.RestaurantSection`. Go [`IikoTransportPublicApiContractsReservesRestaurantSection`](../../api.gen.go#L22239).
+OpenAPI `iikoTransport.PublicApi.Contracts.Reserves.RestaurantSection`. Go [`ContractsReservesRestaurantSection`](../../models.gen.go#L1254).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
 | `id` | Идентификатор этой записи в iikoCloud. | `string` (`uuid`) | обязательное | — |
 | `name` | Отображаемое наименование записи. | `string` | обязательное | — |
-| `schema` | Подробности приведены в описании схемы OpenAPI. | `allOf` ([`IikoTransportPublicApiContractsReservesSectionSchema`](models-reserves.md#iikotransport-publicapi-contracts-reserves-sectionschema)) | необязательное, допускает `null` | — |
-| `tables` | Подробности приведены в описании схемы OpenAPI. | массив [`IikoTransportPublicApiContractsReservesTable`](models-reserves.md#iikotransport-publicapi-contracts-reserves-table) | обязательное | — |
+| `schema` | Подробности приведены в описании схемы OpenAPI. | `allOf` ([`ContractsReservesSectionSchema`](models-reserves.md#iikotransport-publicapi-contracts-reserves-sectionschema)) | необязательное, допускает `null` | — |
+| `tables` | Подробности приведены в описании схемы OpenAPI. | массив [`ContractsReservesTable`](models-reserves.md#iikotransport-publicapi-contracts-reserves-table) | обязательное | — |
 | `terminalGroupId` | Идентификатор группы терминалов iikoFront. См. [GetTerminalGroupsV1](terminal-groups.md#getterminalgroupsv1). | `string` (`uuid`) | обязательное | — |
 
 ## iikotransport-publicapi-contracts-reserves-restaurantsectionellipse
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Reserves.RestaurantSectionEllipse`. Go [`IikoTransportPublicApiContractsReservesRestaurantSectionEllipse`](../../api.gen.go#L22257).
+OpenAPI `iikoTransport.PublicApi.Contracts.Reserves.RestaurantSectionEllipse`. Go [`ContractsReservesRestaurantSectionEllipse`](../../models.gen.go#L1257).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
 | `angle` | Подробности приведены в описании схемы OpenAPI. | `number` (`double`) | обязательное | — |
-| `color` | Цвет записи или элемента интерфейса в формате соответствующей модели. | `allOf` ([`IikoTransportPublicApiContractsReservesColor`](models-reserves.md#iikotransport-publicapi-contracts-reserves-color)) | обязательное | — |
+| `color` | Цвет записи или элемента интерфейса в формате соответствующей модели. | `allOf` ([`ContractsReservesColor`](models-reserves.md#iikotransport-publicapi-contracts-reserves-color)) | обязательное | — |
 | `height` | Высота элемента. Единица измерения указана в определении модели, если iiko её приводит. Значение задаётся в пикселях. | `integer` (`int32`) | обязательное | — |
 | `width` | Ширина элемента. Единица измерения указана в определении модели, если iiko её приводит. Значение задаётся в пикселях. | `integer` (`int32`) | обязательное | — |
 | `x` | Подробности приведены в описании схемы OpenAPI. | `integer` (`int32`) | обязательное | — |
@@ -384,13 +384,13 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Reserves.RestaurantSectionEllipse`. G
 
 ## iikotransport-publicapi-contracts-reserves-restaurantsectionmark
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Reserves.RestaurantSectionMark`. Go [`IikoTransportPublicApiContractsReservesRestaurantSectionMark`](../../api.gen.go#L22281).
+OpenAPI `iikoTransport.PublicApi.Contracts.Reserves.RestaurantSectionMark`. Go [`ContractsReservesRestaurantSectionMark`](../../models.gen.go#L1260).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
 | `angle` | Подробности приведены в описании схемы OpenAPI. | `number` (`double`) | обязательное | — |
-| `color` | Цвет записи или элемента интерфейса в формате соответствующей модели. | `allOf` ([`IikoTransportPublicApiContractsReservesColor`](models-reserves.md#iikotransport-publicapi-contracts-reserves-color)) | обязательное | — |
-| `font` | Подробности приведены в описании схемы OpenAPI. | `allOf` ([`IikoTransportPublicApiContractsReservesFont`](models-reserves.md#iikotransport-publicapi-contracts-reserves-font)) | обязательное | — |
+| `color` | Цвет записи или элемента интерфейса в формате соответствующей модели. | `allOf` ([`ContractsReservesColor`](models-reserves.md#iikotransport-publicapi-contracts-reserves-color)) | обязательное | — |
+| `font` | Подробности приведены в описании схемы OpenAPI. | `allOf` ([`ContractsReservesFont`](models-reserves.md#iikotransport-publicapi-contracts-reserves-font)) | обязательное | — |
 | `height` | Высота элемента. Единица измерения указана в определении модели, если iiko её приводит. Значение задаётся в пикселях. | `integer` (`int32`) | обязательное | — |
 | `text` | Данные — текст. | `string` | обязательное | — |
 | `width` | Ширина элемента. Единица измерения указана в определении модели, если iiko её приводит. Значение задаётся в пикселях. | `integer` (`int32`) | обязательное | — |
@@ -400,12 +400,12 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Reserves.RestaurantSectionMark`. Go [
 
 ## iikotransport-publicapi-contracts-reserves-restaurantsectionrectangle
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Reserves.RestaurantSectionRectangle`. Go [`IikoTransportPublicApiContractsReservesRestaurantSectionRectangle`](../../api.gen.go#L22311).
+OpenAPI `iikoTransport.PublicApi.Contracts.Reserves.RestaurantSectionRectangle`. Go [`ContractsReservesRestaurantSectionRectangle`](../../models.gen.go#L1263).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
 | `angle` | Подробности приведены в описании схемы OpenAPI. | `number` (`double`) | обязательное | — |
-| `color` | Цвет записи или элемента интерфейса в формате соответствующей модели. | `allOf` ([`IikoTransportPublicApiContractsReservesColor`](models-reserves.md#iikotransport-publicapi-contracts-reserves-color)) | обязательное | — |
+| `color` | Цвет записи или элемента интерфейса в формате соответствующей модели. | `allOf` ([`ContractsReservesColor`](models-reserves.md#iikotransport-publicapi-contracts-reserves-color)) | обязательное | — |
 | `height` | Высота элемента. Единица измерения указана в определении модели, если iiko её приводит. Значение задаётся в пикселях. | `integer` (`int32`) | обязательное | — |
 | `width` | Ширина элемента. Единица измерения указана в определении модели, если iiko её приводит. Значение задаётся в пикселях. | `integer` (`int32`) | обязательное | — |
 | `x` | Подробности приведены в описании схемы OpenAPI. | `integer` (`int32`) | обязательное | — |
@@ -414,7 +414,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Reserves.RestaurantSectionRectangle`.
 
 ## iikotransport-publicapi-contracts-reserves-restaurantsectiontable
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Reserves.RestaurantSectionTable`. Go [`IikoTransportPublicApiContractsReservesRestaurantSectionTable`](../../api.gen.go#L22335).
+OpenAPI `iikoTransport.PublicApi.Contracts.Reserves.RestaurantSectionTable`. Go [`ContractsReservesRestaurantSectionTable`](../../models.gen.go#L1266).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -428,22 +428,22 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Reserves.RestaurantSectionTable`. Go 
 
 ## iikotransport-publicapi-contracts-reserves-sectionschema
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Reserves.SectionSchema`. Go [`IikoTransportPublicApiContractsReservesSectionSchema`](../../api.gen.go#L22359).
+OpenAPI `iikoTransport.PublicApi.Contracts.Reserves.SectionSchema`. Go [`ContractsReservesSectionSchema`](../../models.gen.go#L1269).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
-| `ellipseElements` | Подробности приведены в описании схемы OpenAPI. | массив [`IikoTransportPublicApiContractsReservesRestaurantSectionEllipse`](models-reserves.md#iikotransport-publicapi-contracts-reserves-restaurantsectionellipse) | обязательное | — |
+| `ellipseElements` | Подробности приведены в описании схемы OpenAPI. | массив [`ContractsReservesRestaurantSectionEllipse`](models-reserves.md#iikotransport-publicapi-contracts-reserves-restaurantsectionellipse) | обязательное | — |
 | `height` | Высота элемента. Единица измерения указана в определении модели, если iiko её приводит. Значение задаётся в пикселях. | `integer` (`int32`) | обязательное | — |
 | `isDeleted` | Указывает, помечена ли запись как удалённая. | `boolean` | обязательное | — |
-| `markElements` | Подробности приведены в описании схемы OpenAPI. | массив [`IikoTransportPublicApiContractsReservesRestaurantSectionMark`](models-reserves.md#iikotransport-publicapi-contracts-reserves-restaurantsectionmark) | обязательное | — |
-| `rectangleElements` | Подробности приведены в описании схемы OpenAPI. | массив [`IikoTransportPublicApiContractsReservesRestaurantSectionRectangle`](models-reserves.md#iikotransport-publicapi-contracts-reserves-restaurantsectionrectangle) | обязательное | — |
+| `markElements` | Подробности приведены в описании схемы OpenAPI. | массив [`ContractsReservesRestaurantSectionMark`](models-reserves.md#iikotransport-publicapi-contracts-reserves-restaurantsectionmark) | обязательное | — |
+| `rectangleElements` | Подробности приведены в описании схемы OpenAPI. | массив [`ContractsReservesRestaurantSectionRectangle`](models-reserves.md#iikotransport-publicapi-contracts-reserves-restaurantsectionrectangle) | обязательное | — |
 | `revision` | Версия записи для выгрузки изменений и синхронизации. | `integer` (`int64`) | обязательное | — |
-| `tableElements` | Список — стол / `elements`. | массив [`IikoTransportPublicApiContractsReservesRestaurantSectionTable`](models-reserves.md#iikotransport-publicapi-contracts-reserves-restaurantsectiontable) | обязательное | — |
+| `tableElements` | Список — стол / `elements`. | массив [`ContractsReservesRestaurantSectionTable`](models-reserves.md#iikotransport-publicapi-contracts-reserves-restaurantsectiontable) | обязательное | — |
 | `width` | Ширина элемента. Единица измерения указана в определении модели, если iiko её приводит. Значение задаётся в пикселях. | `integer` (`int32`) | обязательное | — |
 
 ## iikotransport-publicapi-contracts-reserves-table
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Reserves.Table`. Go [`IikoTransportPublicApiContractsReservesTable`](../../api.gen.go#L22386).
+OpenAPI `iikoTransport.PublicApi.Contracts.Reserves.Table`. Go [`ContractsReservesTable`](../../models.gen.go#L1272).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |

@@ -8,7 +8,7 @@
 
 | HTTP | Метод Connection | Request | Response | Успех | Ошибки по OpenAPI |
 | --- | --- | --- | --- | --- | --- |
-| <a name="index-calculateinventorystockoperationsv1"></a> `POST /api/inventory/v1/stock-operations/calculate` | [`CalculateInventoryStockOperationsV1`](#calculateinventorystockoperationsv1) | [`InventoryV1StockOperationsCalculateJSONRequestBody`](models-stock.md#stockoperationscalculaterequest) | [`*StockOperationsCalculateResponse`](models-stock.md#stockoperationscalculateresponse) | [200](#calculateinventorystockoperationsv1-http-200) — Поля `dateFrom`, `dateTo`, `items` | [400](#calculateinventorystockoperationsv1-http-400), [401](#calculateinventorystockoperationsv1-http-401), [403](#calculateinventorystockoperationsv1-http-403), [429](#calculateinventorystockoperationsv1-http-429), [500](#calculateinventorystockoperationsv1-http-500), [502](#calculateinventorystockoperationsv1-http-502), [504](#calculateinventorystockoperationsv1-http-504) |
+| <a name="index-calculateinventorystockoperationsv1"></a> `POST /api/inventory/v1/stock-operations/calculate` | [`CalculateInventoryStockOperationsV1`](#calculateinventorystockoperationsv1) | [`InventoryV1StockOperationsCalculateRequest`](models-stock.md#stockoperationscalculaterequest) | [`*StockOperationsCalculateResponse`](models-stock.md#stockoperationscalculateresponse) | [200](#calculateinventorystockoperationsv1-http-200) — Поля `dateFrom`, `dateTo`, `items` | [400](#calculateinventorystockoperationsv1-http-400), [401](#calculateinventorystockoperationsv1-http-401), [403](#calculateinventorystockoperationsv1-http-403), [429](#calculateinventorystockoperationsv1-http-429), [500](#calculateinventorystockoperationsv1-http-500), [502](#calculateinventorystockoperationsv1-http-502), [504](#calculateinventorystockoperationsv1-http-504) |
 
 ## CalculateInventoryStockOperationsV1
 
@@ -19,7 +19,7 @@
 Рассчитывает данные ресурса `stock-operations` в группе «Inventory.StockOperations».
 
 ```go
-CalculateInventoryStockOperationsV1(ctx context.Context, request InventoryV1StockOperationsCalculateJSONRequestBody, timeoutSeconds *int) (*StockOperationsCalculateResponse, error)
+CalculateInventoryStockOperationsV1(ctx context.Context, request InventoryV1StockOperationsCalculateRequest, timeoutSeconds *int) (*StockOperationsCalculateResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -30,7 +30,7 @@ CalculateInventoryStockOperationsV1(ctx context.Context, request InventoryV1Stoc
 
 ### Тело запроса
 
-Тип аргумента `request` — [`InventoryV1StockOperationsCalculateJSONRequestBody`](../../api.gen.go#L29213).
+Тип аргумента `request` — [`InventoryV1StockOperationsCalculateRequest`](../../models.gen.go#L2370).
 
 OpenAPI требует JSON-тело.
 
@@ -67,7 +67,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.InventoryV1StockOperationsCalculateJSONRequestBody
+var request iikocloud.InventoryV1StockOperationsCalculateRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }

@@ -6,7 +6,7 @@
 
 ## iikotransport-publicapi-contracts-metrics-actiontype
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Metrics.ActionType`. Go [`IikoTransportPublicApiContractsMetricsActionType`](../../api.gen.go#L20114).
+OpenAPI `iikoTransport.PublicApi.Contracts.Metrics.ActionType`. Go [`ContractsMetricsActionType`](../../models.gen.go#L897).
 
 Тип JSON — `integer` (`int32`).
 
@@ -14,19 +14,19 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Metrics.ActionType`. Go [`IikoTranspo
 
 ## iikotransport-publicapi-contracts-metrics-callcenteraction
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Metrics.CallCenterAction`. Go [`IikoTransportPublicApiContractsMetricsCallCenterAction`](../../api.gen.go#L20117).
+OpenAPI `iikoTransport.PublicApi.Contracts.Metrics.CallCenterAction`. Go [`ContractsMetricsCallCenterAction`](../../models.gen.go#L900).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
 | `duration` | Данные — длительность. | `integer` (`int64`) | необязательное, допускает `null` | — |
 | `time` | Данные — время. | `string` (`yyyy-MM-dd HH:mm:ss.fff`) | обязательное | — |
-| `type` | Вид записи или операции. Его значение выбирает допустимую модель либо вариант обработки. | `allOf` ([`IikoTransportPublicApiContractsMetricsActionType`](models-metrics.md#iikotransport-publicapi-contracts-metrics-actiontype)) | обязательное | — |
+| `type` | Вид записи или операции. Его значение выбирает допустимую модель либо вариант обработки. | `allOf` ([`ContractsMetricsActionType`](models-metrics.md#iikotransport-publicapi-contracts-metrics-actiontype)) | обязательное | — |
 
 ## iikotransport-publicapi-contracts-metrics-callcentertelemetry
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Metrics.CallCenterTelemetry`. Go [`IikoTransportPublicApiContractsMetricsCallCenterTelemetry`](../../api.gen.go#L20129).
+OpenAPI `iikoTransport.PublicApi.Contracts.Metrics.CallCenterTelemetry`. Go [`ContractsMetricsCallCenterTelemetry`](../../models.gen.go#L903).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
-| `actions` | iiko не уточняет назначение поля в OpenAPI. | массив [`IikoTransportPublicApiContractsMetricsCallCenterAction`](models-metrics.md#iikotransport-publicapi-contracts-metrics-callcenteraction) | обязательное | — |
+| `actions` | iiko не уточняет назначение поля в OpenAPI. | массив [`ContractsMetricsCallCenterAction`](models-metrics.md#iikotransport-publicapi-contracts-metrics-callcenteraction) | обязательное | — |
 | `employeeId` | Идентификатор — сотрудник. | `string` (`uuid`) | обязательное | — |

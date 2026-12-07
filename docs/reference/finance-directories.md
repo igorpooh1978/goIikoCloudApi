@@ -8,8 +8,8 @@
 
 | HTTP | Метод Connection | Request | Response | Успех | Ошибки по OpenAPI |
 | --- | --- | --- | --- | --- | --- |
-| <a name="index-listfinanceitemcategoriesv1"></a> `POST /api/finance/v1/item-category/list` | [`ListFinanceItemCategoriesV1`](#listfinanceitemcategoriesv1) | [`FinanceV1ItemCategoryListJSONRequestBody`](models-item.md#itemcategorylistrequest) | [`*ItemCategoryListResponse`](models-item.md#itemcategorylistresponse) | [200](#listfinanceitemcategoriesv1-http-200) — Список в `items` | [400](#listfinanceitemcategoriesv1-http-400), [401](#listfinanceitemcategoriesv1-http-401), [403](#listfinanceitemcategoriesv1-http-403), [429](#listfinanceitemcategoriesv1-http-429), [500](#listfinanceitemcategoriesv1-http-500) |
-| <a name="index-listfinancetaxcategoriesv1"></a> `POST /api/finance/v1/tax-category/list` | [`ListFinanceTaxCategoriesV1`](#listfinancetaxcategoriesv1) | [`FinanceV1TaxCategoryListJSONRequestBody`](models-tax.md#taxcategorylistrequest) | [`*TaxCategoryListResponse`](models-tax.md#taxcategorylistresponse) | [200](#listfinancetaxcategoriesv1-http-200) — Список в `items` | [400](#listfinancetaxcategoriesv1-http-400), [401](#listfinancetaxcategoriesv1-http-401), [403](#listfinancetaxcategoriesv1-http-403), [429](#listfinancetaxcategoriesv1-http-429), [500](#listfinancetaxcategoriesv1-http-500) |
+| <a name="index-listfinanceitemcategoriesv1"></a> `POST /api/finance/v1/item-category/list` | [`ListFinanceItemCategoriesV1`](#listfinanceitemcategoriesv1) | [`FinanceV1ItemCategoryListRequest`](models-item.md#itemcategorylistrequest) | [`*ItemCategoryListResponse`](models-item.md#itemcategorylistresponse) | [200](#listfinanceitemcategoriesv1-http-200) — Список в `items` | [400](#listfinanceitemcategoriesv1-http-400), [401](#listfinanceitemcategoriesv1-http-401), [403](#listfinanceitemcategoriesv1-http-403), [429](#listfinanceitemcategoriesv1-http-429), [500](#listfinanceitemcategoriesv1-http-500) |
+| <a name="index-listfinancetaxcategoriesv1"></a> `POST /api/finance/v1/tax-category/list` | [`ListFinanceTaxCategoriesV1`](#listfinancetaxcategoriesv1) | [`FinanceV1TaxCategoryListRequest`](models-tax.md#taxcategorylistrequest) | [`*TaxCategoryListResponse`](models-tax.md#taxcategorylistresponse) | [200](#listfinancetaxcategoriesv1-http-200) — Список в `items` | [400](#listfinancetaxcategoriesv1-http-400), [401](#listfinancetaxcategoriesv1-http-401), [403](#listfinancetaxcategoriesv1-http-403), [429](#listfinancetaxcategoriesv1-http-429), [500](#listfinancetaxcategoriesv1-http-500) |
 
 ## ListFinanceItemCategoriesV1
 
@@ -20,7 +20,7 @@
 Получает список данные ресурса `item-category` в группе «Finance.Directories».
 
 ```go
-ListFinanceItemCategoriesV1(ctx context.Context, request FinanceV1ItemCategoryListJSONRequestBody, timeoutSeconds *int) (*ItemCategoryListResponse, error)
+ListFinanceItemCategoriesV1(ctx context.Context, request FinanceV1ItemCategoryListRequest, timeoutSeconds *int) (*ItemCategoryListResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -31,7 +31,7 @@ ListFinanceItemCategoriesV1(ctx context.Context, request FinanceV1ItemCategoryLi
 
 ### Тело запроса
 
-Тип аргумента `request` — [`FinanceV1ItemCategoryListJSONRequestBody`](../../api.gen.go#L28865).
+Тип аргумента `request` — [`FinanceV1ItemCategoryListRequest`](../../models.gen.go#L1761).
 
 OpenAPI требует JSON-тело.
 
@@ -56,7 +56,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.FinanceV1ItemCategoryListJSONRequestBody
+var request iikocloud.FinanceV1ItemCategoryListRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -116,7 +116,7 @@ if err != nil {
 Получает список данные ресурса `tax-category` в группе «Finance.Directories».
 
 ```go
-ListFinanceTaxCategoriesV1(ctx context.Context, request FinanceV1TaxCategoryListJSONRequestBody, timeoutSeconds *int) (*TaxCategoryListResponse, error)
+ListFinanceTaxCategoriesV1(ctx context.Context, request FinanceV1TaxCategoryListRequest, timeoutSeconds *int) (*TaxCategoryListResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -127,7 +127,7 @@ ListFinanceTaxCategoriesV1(ctx context.Context, request FinanceV1TaxCategoryList
 
 ### Тело запроса
 
-Тип аргумента `request` — [`FinanceV1TaxCategoryListJSONRequestBody`](../../api.gen.go#L28889).
+Тип аргумента `request` — [`FinanceV1TaxCategoryListRequest`](../../models.gen.go#L1785).
 
 OpenAPI требует JSON-тело.
 
@@ -152,7 +152,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.FinanceV1TaxCategoryListJSONRequestBody
+var request iikocloud.FinanceV1TaxCategoryListRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }

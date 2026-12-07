@@ -6,11 +6,11 @@
 
 ## iikotransport-publicapi-contracts-tableorders-request-addcustomertotableorderrequest
 
-OpenAPI `iikoTransport.PublicApi.Contracts.TableOrders.Request.AddCustomerToTableOrderRequest`. Go [`IikoTransportPublicApiContractsTableOrdersRequestAddCustomerToTableOrderRequest`](../../api.gen.go#L22548).
+OpenAPI `iikoTransport.PublicApi.Contracts.TableOrders.Request.AddCustomerToTableOrderRequest`. Go [`ContractsTableOrdersRequestAddCustomerToTableOrderRequest`](../../models.gen.go#L1317).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
-| `customer` | Данные — гость. | `allOf` ([`IikoTransportPublicApiContractsTableOrdersRequestTableOrderCustomer`](models-tableorders.md#iikotransport-publicapi-contracts-tableorders-request-tableordercustomer)) | обязательное | — |
+| `customer` | Данные — гость. | `allOf` ([`ContractsTableOrdersRequestTableOrderCustomer`](models-tableorders.md#iikotransport-publicapi-contracts-tableorders-request-tableordercustomer)) | обязательное | — |
 | `orderId` | Идентификатор заказа в iikoCloud. | `string` (`uuid`) | обязательное | — |
 | `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | обязательное | — |
 
@@ -20,13 +20,13 @@ OpenAPI `iikoTransport.PublicApi.Contracts.TableOrders.Request.AddCustomerToTabl
 
 ## iikotransport-publicapi-contracts-tableorders-request-additemstotableorderrequest
 
-OpenAPI `iikoTransport.PublicApi.Contracts.TableOrders.Request.AddItemsToTableOrderRequest`. Go [`IikoTransportPublicApiContractsTableOrdersRequestAddItemsToTableOrderRequest`](../../api.gen.go#L22560).
+OpenAPI `iikoTransport.PublicApi.Contracts.TableOrders.Request.AddItemsToTableOrderRequest`. Go [`ContractsTableOrdersRequestAddItemsToTableOrderRequest`](../../models.gen.go#L1320).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
-| `addOrderItemsSettings` | Данные — `add` / заказ / `items` / настройки. | `allOf` ([`IikoTransportPublicApiContractsTableOrdersRequestAddTableOrderItemsSettings`](models-tableorders.md#iikotransport-publicapi-contracts-tableorders-request-addtableorderitemssettings)) | необязательное, допускает `null` | — |
-| `combos` | Список комбо, связанных с текущей записью. | массив [`IikoTransportPublicApiContractsDeliveriesRequestCreateOrderCombo`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-request-createorder-combo) | необязательное, допускает `null` | — |
-| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`IikoTransportPublicApiContractsDeliveriesRequestCreateOrderOrderItem`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-request-createorder-orderitem) | обязательное | — |
+| `addOrderItemsSettings` | Данные — `add` / заказ / `items` / настройки. | `allOf` ([`ContractsTableOrdersRequestAddTableOrderItemsSettings`](models-tableorders.md#iikotransport-publicapi-contracts-tableorders-request-addtableorderitemssettings)) | необязательное, допускает `null` | — |
+| `combos` | Список комбо, связанных с текущей записью. | массив [`ContractsDeliveriesRequestCreateOrderCombo`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-request-createorder-combo) | необязательное, допускает `null` | — |
+| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`ContractsDeliveriesRequestCreateOrderOrderItem`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-request-createorder-orderitem) | обязательное | — |
 | `orderId` | Идентификатор заказа в iikoCloud. | `string` (`uuid`) | обязательное | — |
 | `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | обязательное | — |
 
@@ -36,7 +36,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.TableOrders.Request.AddItemsToTableOr
 
 ## iikotransport-publicapi-contracts-tableorders-request-addtableorderitemssettings
 
-OpenAPI `iikoTransport.PublicApi.Contracts.TableOrders.Request.AddTableOrderItemsSettings`. Go [`IikoTransportPublicApiContractsTableOrdersRequestAddTableOrderItemsSettings`](../../api.gen.go#L22578).
+OpenAPI `iikoTransport.PublicApi.Contracts.TableOrders.Request.AddTableOrderItemsSettings`. Go [`ContractsTableOrdersRequestAddTableOrderItemsSettings`](../../models.gen.go#L1323).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -44,12 +44,12 @@ OpenAPI `iikoTransport.PublicApi.Contracts.TableOrders.Request.AddTableOrderItem
 
 ## iikotransport-publicapi-contracts-tableorders-request-createtableorderrequest
 
-OpenAPI `iikoTransport.PublicApi.Contracts.TableOrders.Request.CreateTableOrderRequest`. Go [`IikoTransportPublicApiContractsTableOrdersRequestCreateTableOrderRequest`](../../api.gen.go#L22584).
+OpenAPI `iikoTransport.PublicApi.Contracts.TableOrders.Request.CreateTableOrderRequest`. Go [`ContractsTableOrdersRequestCreateTableOrderRequest`](../../models.gen.go#L1326).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
-| `createOrderSettings` | Управляет параметрами создания заказа. Допустимые настройки перечислены во вложенной модели. | `allOf` ([`IikoTransportPublicApiContractsTableOrdersRequestCreateTableOrderSettings`](models-tableorders.md#iikotransport-publicapi-contracts-tableorders-request-createtableordersettings)) | необязательное, допускает `null` | — |
-| `order` | Данные заказа. Состав позиций, оплат и других блоков задаёт вложенная модель. | `allOf` ([`IikoTransportPublicApiContractsTableOrdersRequestTableOrder`](models-tableorders.md#iikotransport-publicapi-contracts-tableorders-request-tableorder)) | необязательное | — |
+| `createOrderSettings` | Управляет параметрами создания заказа. Допустимые настройки перечислены во вложенной модели. | `allOf` ([`ContractsTableOrdersRequestCreateTableOrderSettings`](models-tableorders.md#iikotransport-publicapi-contracts-tableorders-request-createtableordersettings)) | необязательное, допускает `null` | — |
+| `order` | Данные заказа. Состав позиций, оплат и других блоков задаёт вложенная модель. | `allOf` ([`ContractsTableOrdersRequestTableOrder`](models-tableorders.md#iikotransport-publicapi-contracts-tableorders-request-tableorder)) | необязательное | — |
 | `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | обязательное | — |
 | `terminalGroupId` | Группа касс iikoFront, в которую направляется заказ. См. [GetTerminalGroupsV1](terminal-groups.md#getterminalgroupsv1). | `string` (`uuid`) | обязательное | — |
 
@@ -59,7 +59,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.TableOrders.Request.CreateTableOrderR
 
 ## iikotransport-publicapi-contracts-tableorders-request-createtableordersettings
 
-OpenAPI `iikoTransport.PublicApi.Contracts.TableOrders.Request.CreateTableOrderSettings`. Go [`IikoTransportPublicApiContractsTableOrdersRequestCreateTableOrderSettings`](../../api.gen.go#L22599).
+OpenAPI `iikoTransport.PublicApi.Contracts.TableOrders.Request.CreateTableOrderSettings`. Go [`ContractsTableOrdersRequestCreateTableOrderSettings`](../../models.gen.go#L1329).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -69,7 +69,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.TableOrders.Request.CreateTableOrderS
 
 ## iikotransport-publicapi-contracts-tableorders-request-gettableordersbyidrequest
 
-OpenAPI `iikoTransport.PublicApi.Contracts.TableOrders.Request.GetTableOrdersByIdRequest`. Go [`IikoTransportPublicApiContractsTableOrdersRequestGetTableOrdersByIdRequest`](../../api.gen.go#L22611).
+OpenAPI `iikoTransport.PublicApi.Contracts.TableOrders.Request.GetTableOrdersByIdRequest`. Go [`ContractsTableOrdersRequestGetTableOrdersByIdRequest`](../../models.gen.go#L1332).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -85,7 +85,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.TableOrders.Request.GetTableOrdersByI
 
 ## iikotransport-publicapi-contracts-tableorders-request-gettableordersbytablerequest
 
-OpenAPI `iikoTransport.PublicApi.Contracts.TableOrders.Request.GetTableOrdersByTableRequest`. Go [`IikoTransportPublicApiContractsTableOrdersRequestGetTableOrdersByTableRequest`](../../api.gen.go#L22629).
+OpenAPI `iikoTransport.PublicApi.Contracts.TableOrders.Request.GetTableOrdersByTableRequest`. Go [`ContractsTableOrdersRequestGetTableOrdersByTableRequest`](../../models.gen.go#L1335).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -93,7 +93,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.TableOrders.Request.GetTableOrdersByT
 | `dateTo` | Конечная граница периода. | `string` (`yyyy-MM-dd HH:mm:ss.fff`) | необязательное, допускает `null` | — |
 | `organizationIds` | Организации, по которым запрашиваются данные. См. [GetOrganizations](organizations.md#getorganizations). | массив `string` (`uuid`) | обязательное | — |
 | `sourceKeys` | Список — источник / `keys`. | массив `string` | необязательное, допускает `null` | — |
-| `statuses` | Состояния объектов или операций, перечисленные в ответе. | массив [`IikoTransportPublicApiContractsOrdersCommonOrderStatus`](models-orders.md#iikotransport-publicapi-contracts-orders-common-orderstatus) | необязательное, допускает `null` | — |
+| `statuses` | Состояния объектов или операций, перечисленные в ответе. | массив [`ContractsOrdersCommonOrderStatus`](models-orders.md#iikotransport-publicapi-contracts-orders-common-orderstatus) | необязательное, допускает `null` | — |
 | `tableIds` | Список идентификаторов — стол. См. [GetReserveAvailableRestaurantSectionsV1](banquets-reserves.md#getreserveavailablerestaurantsectionsv1). | массив `string` (`uuid`) | обязательное | — |
 
 Используется в операциях
@@ -102,7 +102,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.TableOrders.Request.GetTableOrdersByT
 
 ## iikotransport-publicapi-contracts-tableorders-request-guestsinfo
 
-OpenAPI `iikoTransport.PublicApi.Contracts.TableOrders.Request.GuestsInfo`. Go [`IikoTransportPublicApiContractsTableOrdersRequestGuestsInfo`](../../api.gen.go#L22650).
+OpenAPI `iikoTransport.PublicApi.Contracts.TableOrders.Request.GuestsInfo`. Go [`ContractsTableOrdersRequestGuestsInfo`](../../models.gen.go#L1338).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -110,7 +110,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.TableOrders.Request.GuestsInfo`. Go [
 
 ## iikotransport-publicapi-contracts-tableorders-request-inittableorderbyposorderrequest
 
-OpenAPI `iikoTransport.PublicApi.Contracts.TableOrders.Request.InitTableOrderByPosOrderRequest`. Go [`IikoTransportPublicApiContractsTableOrdersRequestInitTableOrderByPosOrderRequest`](../../api.gen.go#L22656).
+OpenAPI `iikoTransport.PublicApi.Contracts.TableOrders.Request.InitTableOrderByPosOrderRequest`. Go [`ContractsTableOrdersRequestInitTableOrderByPosOrderRequest`](../../models.gen.go#L1341).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -124,7 +124,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.TableOrders.Request.InitTableOrderByP
 
 ## iikotransport-publicapi-contracts-tableorders-request-inittableorderrequest
 
-OpenAPI `iikoTransport.PublicApi.Contracts.TableOrders.Request.InitTableOrderRequest`. Go [`IikoTransportPublicApiContractsTableOrdersRequestInitTableOrderRequest`](../../api.gen.go#L22668).
+OpenAPI `iikoTransport.PublicApi.Contracts.TableOrders.Request.InitTableOrderRequest`. Go [`ContractsTableOrdersRequestInitTableOrderRequest`](../../models.gen.go#L1344).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -138,41 +138,41 @@ OpenAPI `iikoTransport.PublicApi.Contracts.TableOrders.Request.InitTableOrderReq
 
 ## iikotransport-publicapi-contracts-tableorders-request-tableorder
 
-OpenAPI `iikoTransport.PublicApi.Contracts.TableOrders.Request.TableOrder`. Go [`IikoTransportPublicApiContractsTableOrdersRequestTableOrder`](../../api.gen.go#L22680).
+OpenAPI `iikoTransport.PublicApi.Contracts.TableOrders.Request.TableOrder`. Go [`ContractsTableOrdersRequestTableOrder`](../../models.gen.go#L1347).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
-| `chequeAdditionalInfo` | Сведения — `cheque` / дополнительные данные. | `allOf` ([`IikoTransportPublicApiContractsDeliveriesCommonChequeAdditionalInfo`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-common-chequeadditionalinfo)) | необязательное, допускает `null` | — |
-| `combos` | Список комбо, связанных с текущей записью. | массив [`IikoTransportPublicApiContractsDeliveriesRequestCreateOrderCombo`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-request-createorder-combo) | необязательное, допускает `null` | — |
-| `customer` | Данные — гость. | `allOf` ([`IikoTransportPublicApiContractsDeliveriesRequestCreateOrderRegularCustomer`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-request-createorder-regularcustomer)) | необязательное, допускает `null` | — |
-| `discountsInfo` | Сведения — `discounts`. | `allOf` ([`IikoTransportPublicApiContractsDeliveriesRequestCreateOrderDiscountsInfo`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-request-createorder-discountsinfo)) | необязательное, допускает `null` | — |
-| `externalData` | Внешние данные, привязанные к записи интеграцией. | массив [`IikoTransportPublicApiContractsDeliveriesRequestCreateOrderExternalData`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-request-createorder-externaldata) | необязательное, допускает `null` | — |
+| `chequeAdditionalInfo` | Сведения — `cheque` / дополнительные данные. | `allOf` ([`ContractsDeliveriesCommonChequeAdditionalInfo`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-common-chequeadditionalinfo)) | необязательное, допускает `null` | — |
+| `combos` | Список комбо, связанных с текущей записью. | массив [`ContractsDeliveriesRequestCreateOrderCombo`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-request-createorder-combo) | необязательное, допускает `null` | — |
+| `customer` | Данные — гость. | `allOf` ([`ContractsDeliveriesRequestCreateOrderRegularCustomer`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-request-createorder-regularcustomer)) | необязательное, допускает `null` | — |
+| `discountsInfo` | Сведения — `discounts`. | `allOf` ([`ContractsDeliveriesRequestCreateOrderDiscountsInfo`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-request-createorder-discountsinfo)) | необязательное, допускает `null` | — |
+| `externalData` | Внешние данные, привязанные к записи интеграцией. | массив [`ContractsDeliveriesRequestCreateOrderExternalData`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-request-createorder-externaldata) | необязательное, допускает `null` | — |
 | `externalNumber` | Номер — внешняя система. | `string` | необязательное, допускает `null` | `minLength=0`, `maxLength=50` |
 | `guestCount` | Количество — гость. | `integer` (`int32`) | необязательное, допускает `null` | — |
-| `guests` | Данные гостей заказа. Гости и покупатель, оформивший заказ, могут отличаться. | `allOf` ([`IikoTransportPublicApiContractsTableOrdersRequestGuestsInfo`](models-tableorders.md#iikotransport-publicapi-contracts-tableorders-request-guestsinfo)) | необязательное, допускает `null` | — |
+| `guests` | Данные гостей заказа. Гости и покупатель, оформивший заказ, могут отличаться. | `allOf` ([`ContractsTableOrdersRequestGuestsInfo`](models-tableorders.md#iikotransport-publicapi-contracts-tableorders-request-guestsinfo)) | необязательное, допускает `null` | — |
 | `id` | Идентификатор этой записи в iikoCloud. | `string` (`uuid`) | необязательное, допускает `null` | — |
-| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`IikoTransportPublicApiContractsDeliveriesRequestCreateOrderOrderItem`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-request-createorder-orderitem) | обязательное | — |
-| `loyaltyInfo` | Сведения — лояльность. | `allOf` ([`IikoTransportPublicApiContractsDeliveriesRequestCreateOrderLoyaltyInfo`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-request-createorder-loyaltyinfo)) | необязательное, допускает `null` | — |
+| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`ContractsDeliveriesRequestCreateOrderOrderItem`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-request-createorder-orderitem) | обязательное | — |
+| `loyaltyInfo` | Сведения — лояльность. | `allOf` ([`ContractsDeliveriesRequestCreateOrderLoyaltyInfo`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-request-createorder-loyaltyinfo)) | необязательное, допускает `null` | — |
 | `menuId` | Идентификатор — меню. | `string` | необязательное, допускает `null` | — |
 | `orderTypeId` | Идентификатор — заказ / вид. См. [GetDeliveriesOrderTypesV1](dictionaries.md#getdeliveriesordertypesv1). | `string` (`uuid`) | необязательное, допускает `null` | — |
-| `payments` | Оплаты, относящиеся к заказу или документу. | массив [`IikoTransportPublicApiContractsDeliveriesRequestCreateOrderPayment`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-request-createorder-payment) | необязательное, допускает `null` | — |
+| `payments` | Оплаты, относящиеся к заказу или документу. | массив [`ContractsDeliveriesRequestCreateOrderPayment`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-request-createorder-payment) | необязательное, допускает `null` | — |
 | `phone` | Телефон, связанный с записью. | `string` | необязательное, допускает `null` | — |
 | `priceCategoryId` | Идентификатор ценовой категории. См. [ListExternalMenusV2](menu.md#listexternalmenusv2). | `string` (`uuid`) | необязательное, допускает `null` | — |
 | `sourceKey` | Данные — источник / ключ. | `string` | необязательное, допускает `null` | — |
 | `tabName` | Название — `tab`. | `string` | необязательное, допускает `null` | — |
 | `tableIds` | Список идентификаторов — стол. См. [GetReserveAvailableRestaurantSectionsV1](banquets-reserves.md#getreserveavailablerestaurantsectionsv1). | массив `string` (`uuid`) | необязательное, допускает `null` | — |
-| `tips` | Чаевые, относящиеся к заказу или оплате. | массив [`IikoTransportPublicApiContractsDeliveriesRequestCreateOrderTipsPayment`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-request-createorder-tipspayment) | необязательное, допускает `null` | — |
+| `tips` | Чаевые, относящиеся к заказу или оплате. | массив [`ContractsDeliveriesRequestCreateOrderTipsPayment`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-request-createorder-tipspayment) | необязательное, допускает `null` | — |
 
 ## iikotransport-publicapi-contracts-tableorders-request-tableordercustomer
 
-OpenAPI `iikoTransport.PublicApi.Contracts.TableOrders.Request.TableOrderCustomer`. Go [`IikoTransportPublicApiContractsTableOrdersRequestTableOrderCustomer`](../../api.gen.go#L22744).
+OpenAPI `iikoTransport.PublicApi.Contracts.TableOrders.Request.TableOrderCustomer`. Go [`ContractsTableOrdersRequestTableOrderCustomer`](../../models.gen.go#L1350).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
 | `birthdate` | Подробности приведены в описании схемы OpenAPI. | `string` (`yyyy-MM-dd HH:mm:ss.fff`) | необязательное, допускает `null` | — |
 | `comment` | Свободный комментарий к записи или операции. | `string` | необязательное, допускает `null` | `minLength=0`, `maxLength=60` |
 | `email` | Адрес электронной почты. | `string` | необязательное, допускает `null` | — |
-| `gender` | Подробности приведены в описании схемы OpenAPI. | `allOf` ([`IikoTransportPublicApiContractsDeliveriesCommonGender`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-common-gender)) | необязательное | — |
+| `gender` | Подробности приведены в описании схемы OpenAPI. | `allOf` ([`ContractsDeliveriesCommonGender`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-common-gender)) | необязательное | — |
 | `id` | Идентификатор этой записи в iikoCloud. | `string` (`uuid`) | необязательное, допускает `null` | — |
 | `name` | Отображаемое наименование записи. | `string` | необязательное, допускает `null` | `minLength=0`, `maxLength=60` |
 | `phone` | Телефон, связанный с записью. | `string` | необязательное, допускает `null` | — |
@@ -181,7 +181,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.TableOrders.Request.TableOrderCustome
 
 ## iikotransport-publicapi-contracts-tableorders-response-splitorderbetweencashregisters
 
-OpenAPI `iikoTransport.PublicApi.Contracts.TableOrders.Response.SplitOrderBetweenCashRegisters`. Go [`IikoTransportPublicApiContractsTableOrdersResponseSplitOrderBetweenCashRegisters`](../../api.gen.go#L22774).
+OpenAPI `iikoTransport.PublicApi.Contracts.TableOrders.Response.SplitOrderBetweenCashRegisters`. Go [`ContractsTableOrdersResponseSplitOrderBetweenCashRegisters`](../../models.gen.go#L1353).
 
 Тип JSON — `string`.
 
@@ -189,61 +189,61 @@ OpenAPI `iikoTransport.PublicApi.Contracts.TableOrders.Response.SplitOrderBetwee
 
 ## iikotransport-publicapi-contracts-tableorders-response-tableorder
 
-OpenAPI `iikoTransport.PublicApi.Contracts.TableOrders.Response.TableOrder`. Go [`IikoTransportPublicApiContractsTableOrdersResponseTableOrder`](../../api.gen.go#L22777).
+OpenAPI `iikoTransport.PublicApi.Contracts.TableOrders.Response.TableOrder`. Go [`ContractsTableOrdersResponseTableOrder`](../../models.gen.go#L1356).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
-| `combos` | Список комбо, связанных с текущей записью. | массив [`IikoTransportPublicApiContractsDeliveriesResponseOrderOrderCombo`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-response-order-ordercombo) | необязательное, допускает `null` | — |
-| `conception` | Концепция, к которой отнесена запись. | `allOf` ([`IikoTransportPublicApiContractsDeliveriesResponseOrderConception`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-response-order-conception)) | необязательное, допускает `null` | — |
-| `customer` | Данные — гость. | `allOf` ([`IikoTransportPublicApiContractsDeliveriesResponseOrderRegularCustomer`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-response-order-regularcustomer)) | необязательное, допускает `null` | — |
-| `discounts` | Скидки, связанные с позициями или итогами заказа. | массив [`IikoTransportPublicApiContractsDeliveriesResponseOrderDiscountItem`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-response-order-discountitem) | необязательное, допускает `null` | — |
-| `externalData` | Внешние данные, привязанные к записи интеграцией. | массив [`IikoTransportPublicApiContractsDeliveriesResponseOrderExternalData`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-response-order-externaldata) | необязательное, допускает `null` | — |
-| `guestsInfo` | Сведения — `guests`. | `allOf` ([`IikoTransportPublicApiContractsDeliveriesResponseOrderGuestsInfo`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-response-order-guestsinfo)) | обязательное, допускает `null` | — |
-| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`IikoTransportPublicApiContractsDeliveriesResponseOrderOrderItem`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-response-order-orderitem) | обязательное | — |
-| `loyaltyInfo` | Сведения — лояльность. | `allOf` ([`IikoTransportPublicApiContractsDeliveriesResponseOrderLoyaltyInfo`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-response-order-loyaltyinfo)) | необязательное, допускает `null` | — |
+| `combos` | Список комбо, связанных с текущей записью. | массив [`ContractsDeliveriesResponseOrderOrderCombo`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-response-order-ordercombo) | необязательное, допускает `null` | — |
+| `conception` | Концепция, к которой отнесена запись. | `allOf` ([`ContractsDeliveriesResponseOrderConception`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-response-order-conception)) | необязательное, допускает `null` | — |
+| `customer` | Данные — гость. | `allOf` ([`ContractsDeliveriesResponseOrderRegularCustomer`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-response-order-regularcustomer)) | необязательное, допускает `null` | — |
+| `discounts` | Скидки, связанные с позициями или итогами заказа. | массив [`ContractsDeliveriesResponseOrderDiscountItem`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-response-order-discountitem) | необязательное, допускает `null` | — |
+| `externalData` | Внешние данные, привязанные к записи интеграцией. | массив [`ContractsDeliveriesResponseOrderExternalData`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-response-order-externaldata) | необязательное, допускает `null` | — |
+| `guestsInfo` | Сведения — `guests`. | `allOf` ([`ContractsDeliveriesResponseOrderGuestsInfo`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-response-order-guestsinfo)) | обязательное, допускает `null` | — |
+| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`ContractsDeliveriesResponseOrderOrderItem`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-response-order-orderitem) | обязательное | — |
+| `loyaltyInfo` | Сведения — лояльность. | `allOf` ([`ContractsDeliveriesResponseOrderLoyaltyInfo`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-response-order-loyaltyinfo)) | необязательное, допускает `null` | — |
 | `menuId` | Идентификатор — меню. | `string` | необязательное, допускает `null` | — |
 | `number` | Номер записи или документа. | `integer` (`int32`) | обязательное | — |
-| `orderType` | Вид — заказ. | `allOf` ([`IikoTransportPublicApiContractsDeliveriesResponseOrderOrderType`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-response-order-ordertype)) | обязательное, допускает `null` | — |
-| `payments` | Оплаты, относящиеся к заказу или документу. | массив [`IikoTransportPublicApiContractsDeliveriesResponseOrderPaymentItem`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-response-order-paymentitem) | необязательное, допускает `null` | — |
+| `orderType` | Вид — заказ. | `allOf` ([`ContractsDeliveriesResponseOrderOrderType`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-response-order-ordertype)) | обязательное, допускает `null` | — |
+| `payments` | Оплаты, относящиеся к заказу или документу. | массив [`ContractsDeliveriesResponseOrderPaymentItem`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-response-order-paymentitem) | необязательное, допускает `null` | — |
 | `phone` | Телефон, связанный с записью. | `string` | необязательное, допускает `null` | — |
-| `priceCategory` | Данные — цена / категория. | `allOf` ([`IikoTransportPublicApiContractsCommonPriceCategory`](models-common.md#iikotransport-publicapi-contracts-common-pricecategory)) | необязательное, допускает `null` | — |
+| `priceCategory` | Данные — цена / категория. | `allOf` ([`ContractsCommonPriceCategory`](models-common.md#iikotransport-publicapi-contracts-common-pricecategory)) | необязательное, допускает `null` | — |
 | `processedPaymentsSum` | Денежная сумма — `processedpayments`. | `number` (`double`) | обязательное, допускает `null` | — |
 | `sourceKey` | Данные — источник / ключ. | `string` | необязательное, допускает `null` | — |
-| `splitOrderBetweenCashRegisters` | Данные — `split` / заказ / `between` / наличные / `registers`. | `allOf` ([`IikoTransportPublicApiContractsTableOrdersResponseSplitOrderBetweenCashRegisters`](models-tableorders.md#iikotransport-publicapi-contracts-tableorders-response-splitorderbetweencashregisters)) | необязательное, допускает `null` | — |
-| `status` | Состояние записи в её жизненном цикле. Допустимые значения задаёт модель статуса. | `allOf` ([`IikoTransportPublicApiContractsDeliveriesResponseOrderOrderStatus`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-response-order-orderstatus)) | обязательное | — |
+| `splitOrderBetweenCashRegisters` | Данные — `split` / заказ / `between` / наличные / `registers`. | `allOf` ([`ContractsTableOrdersResponseSplitOrderBetweenCashRegisters`](models-tableorders.md#iikotransport-publicapi-contracts-tableorders-response-splitorderbetweencashregisters)) | необязательное, допускает `null` | — |
+| `status` | Состояние записи в её жизненном цикле. Допустимые значения задаёт модель статуса. | `allOf` ([`ContractsDeliveriesResponseOrderOrderStatus`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-response-order-orderstatus)) | обязательное | — |
 | `sum` | Денежная сумма по позиции или документу. | `number` (`double`) | обязательное | — |
 | `tabName` | Название — `tab`. | `string` | необязательное, допускает `null` | — |
 | `tableIds` | Список идентификаторов — стол. См. [GetReserveAvailableRestaurantSectionsV1](banquets-reserves.md#getreserveavailablerestaurantsectionsv1). | массив `string` (`uuid`) | обязательное | — |
 | `terminalGroupId` | Идентификатор группы терминалов iikoFront. См. [GetTerminalGroupsV1](terminal-groups.md#getterminalgroupsv1). | `string` (`uuid`) | обязательное | — |
-| `tips` | Чаевые, относящиеся к заказу или оплате. | массив [`IikoTransportPublicApiContractsDeliveriesResponseOrderTipsPaymentItem`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-response-order-tipspaymentitem) | необязательное, допускает `null` | — |
-| `waiter` | Подробности приведены в описании схемы OpenAPI. | `allOf` ([`IikoTransportPublicApiContractsDeliveriesResponseOrderEmployee`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-response-order-employee)) | необязательное, допускает `null` | — |
+| `tips` | Чаевые, относящиеся к заказу или оплате. | массив [`ContractsDeliveriesResponseOrderTipsPaymentItem`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-response-order-tipspaymentitem) | необязательное, допускает `null` | — |
+| `waiter` | Подробности приведены в описании схемы OpenAPI. | `allOf` ([`ContractsDeliveriesResponseOrderEmployee`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-response-order-employee)) | необязательное, допускает `null` | — |
 | `whenBillPrinted` | Данные — `when` / `bill` / печать. | `string` (`yyyy-MM-dd HH:mm:ss.fff`) | необязательное, допускает `null` | — |
 | `whenClosed` | Подробности приведены в описании схемы OpenAPI. | `string` (`yyyy-MM-dd HH:mm:ss.fff`) | необязательное, допускает `null` | — |
 | `whenCreated` | Данные — `when` / создание. | `string` (`yyyy-MM-dd HH:mm:ss.fff`) | необязательное, допускает `null` | — |
 
 ## iikotransport-publicapi-contracts-tableorders-response-tableorderinfo
 
-OpenAPI `iikoTransport.PublicApi.Contracts.TableOrders.Response.TableOrderInfo`. Go [`IikoTransportPublicApiContractsTableOrdersResponseTableOrderInfo`](../../api.gen.go#L22861).
+OpenAPI `iikoTransport.PublicApi.Contracts.TableOrders.Response.TableOrderInfo`. Go [`ContractsTableOrdersResponseTableOrderInfo`](../../models.gen.go#L1359).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
-| `creationStatus` | Состояние — создание. | `allOf` ([`IikoTransportPublicApiContractsDeliveriesResponseOrderCreationStatus`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-response-order-creationstatus)) | обязательное | — |
-| `errorInfo` | Данные об ошибке обработки операции. | `allOf` ([`IikoTransportPublicApiContractsErrorsErrorInfo`](models-errors.md#iikotransport-publicapi-contracts-errors-errorinfo)) | необязательное, допускает `null` | — |
+| `creationStatus` | Состояние — создание. | `allOf` ([`ContractsDeliveriesResponseOrderCreationStatus`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-response-order-creationstatus)) | обязательное | — |
+| `errorInfo` | Данные об ошибке обработки операции. | `allOf` ([`ContractsErrorsErrorInfo`](models-errors.md#iikotransport-publicapi-contracts-errors-errorinfo)) | необязательное, допускает `null` | — |
 | `externalNumber` | Номер — внешняя система. | `string` | необязательное, допускает `null` | — |
 | `id` | Идентификатор этой записи в iikoCloud. | `string` (`uuid`) | обязательное | — |
-| `order` | Данные заказа. Состав позиций, оплат и других блоков задаёт вложенная модель. | `allOf` ([`IikoTransportPublicApiContractsTableOrdersResponseTableOrder`](models-tableorders.md#iikotransport-publicapi-contracts-tableorders-response-tableorder)) | необязательное, допускает `null` | — |
+| `order` | Данные заказа. Состав позиций, оплат и других блоков задаёт вложенная модель. | `allOf` ([`ContractsTableOrdersResponseTableOrder`](models-tableorders.md#iikotransport-publicapi-contracts-tableorders-response-tableorder)) | необязательное, допускает `null` | — |
 | `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | обязательное | — |
 | `posId` | Идентификатор — `pos`. | `string` (`uuid`) | необязательное, допускает `null` | — |
 | `timestamp` | Подробности приведены в описании схемы OpenAPI. | `integer` (`int64`) | обязательное | — |
 
 ## iikotransport-publicapi-contracts-tableorders-response-tableorderresponse
 
-OpenAPI `iikoTransport.PublicApi.Contracts.TableOrders.Response.TableOrderResponse`. Go [`IikoTransportPublicApiContractsTableOrdersResponseTableOrderResponse`](../../api.gen.go#L22888).
+OpenAPI `iikoTransport.PublicApi.Contracts.TableOrders.Response.TableOrderResponse`. Go [`ContractsTableOrdersResponseTableOrderResponse`](../../models.gen.go#L1362).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
 | `correlationId` | Идентификатор вызова для диагностики и обращения в поддержку. | `string` (`uuid`) | обязательное | — |
-| `orderInfo` | Сведения о заказе, включая текущее состояние обработки, если оно входит в модель. | `allOf` ([`IikoTransportPublicApiContractsTableOrdersResponseTableOrderInfo`](models-tableorders.md#iikotransport-publicapi-contracts-tableorders-response-tableorderinfo)) | обязательное | — |
+| `orderInfo` | Сведения о заказе, включая текущее состояние обработки, если оно входит в модель. | `allOf` ([`ContractsTableOrdersResponseTableOrderInfo`](models-tableorders.md#iikotransport-publicapi-contracts-tableorders-response-tableorderinfo)) | обязательное | — |
 
 Используется в операциях
 
@@ -251,12 +251,12 @@ OpenAPI `iikoTransport.PublicApi.Contracts.TableOrders.Response.TableOrderRespon
 
 ## iikotransport-publicapi-contracts-tableorders-response-tableordersresponse
 
-OpenAPI `iikoTransport.PublicApi.Contracts.TableOrders.Response.TableOrdersResponse`. Go [`IikoTransportPublicApiContractsTableOrdersResponseTableOrdersResponse`](../../api.gen.go#L22897).
+OpenAPI `iikoTransport.PublicApi.Contracts.TableOrders.Response.TableOrdersResponse`. Go [`ContractsTableOrdersResponseTableOrdersResponse`](../../models.gen.go#L1365).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
 | `correlationId` | Идентификатор вызова для диагностики и обращения в поддержку. | `string` (`uuid`) | обязательное | — |
-| `orders` | Подробности приведены в описании схемы OpenAPI. | массив [`IikoTransportPublicApiContractsTableOrdersResponseTableOrderInfo`](models-tableorders.md#iikotransport-publicapi-contracts-tableorders-response-tableorderinfo) | обязательное | — |
+| `orders` | Подробности приведены в описании схемы OpenAPI. | массив [`ContractsTableOrdersResponseTableOrderInfo`](models-tableorders.md#iikotransport-publicapi-contracts-tableorders-response-tableorderinfo) | обязательное | — |
 
 Используется в операциях
 

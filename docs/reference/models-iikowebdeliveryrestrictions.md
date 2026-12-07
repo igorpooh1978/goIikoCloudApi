@@ -6,7 +6,7 @@
 
 ## iikotransport-publicapi-contracts-iikowebdeliveryrestrictions-costrule
 
-OpenAPI `iikoTransport.PublicApi.Contracts.IikoWebDeliveryRestrictions.CostRule`. Go [`IikoTransportPublicApiContractsIikoWebDeliveryRestrictionsCostRule`](../../api.gen.go#L19759).
+OpenAPI `iikoTransport.PublicApi.Contracts.IikoWebDeliveryRestrictions.CostRule`. Go [`ContractsIikoWebDeliveryRestrictionsCostRule`](../../models.gen.go#L816).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -16,7 +16,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.IikoWebDeliveryRestrictions.CostRule`
 
 ## iikotransport-publicapi-contracts-iikowebdeliveryrestrictions-deliveryservice
 
-OpenAPI `iikoTransport.PublicApi.Contracts.IikoWebDeliveryRestrictions.DeliveryService`. Go [`IikoTransportPublicApiContractsIikoWebDeliveryRestrictionsDeliveryService`](../../api.gen.go#L19771).
+OpenAPI `iikoTransport.PublicApi.Contracts.IikoWebDeliveryRestrictions.DeliveryService`. Go [`ContractsIikoWebDeliveryRestrictionsDeliveryService`](../../models.gen.go#L819).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -24,23 +24,23 @@ OpenAPI `iikoTransport.PublicApi.Contracts.IikoWebDeliveryRestrictions.DeliveryS
 | `id` | Идентификатор этой записи в iikoCloud. | `string` (`uuid`) | обязательное | — |
 | `name` | Отображаемое наименование записи. | `string` | необязательное, допускает `null` | — |
 | `productId` | Идентификатор карточки товара в номенклатуре. См. [ListNomenclatureProductsV2](nomenclature-nomenclatureproduct.md#listnomenclatureproductsv2). | `string` (`uuid`) | обязательное | — |
-| `taxCategory` | Данные — налог / категория. | `allOf` ([`IikoTransportPublicApiContractsIikoWebDeliveryRestrictionsTaxCategory`](models-iikowebdeliveryrestrictions.md#iikotransport-publicapi-contracts-iikowebdeliveryrestrictions-taxcategory)) | необязательное, допускает `null` | — |
+| `taxCategory` | Данные — налог / категория. | `allOf` ([`ContractsIikoWebDeliveryRestrictionsTaxCategory`](models-iikowebdeliveryrestrictions.md#iikotransport-publicapi-contracts-iikowebdeliveryrestrictions-taxcategory)) | необязательное, допускает `null` | — |
 | `type` | Вид записи или операции. Его значение выбирает допустимую модель либо вариант обработки. | `string` | обязательное | — |
 
 ## iikotransport-publicapi-contracts-iikowebdeliveryrestrictions-deliveryzone
 
-OpenAPI `iikoTransport.PublicApi.Contracts.IikoWebDeliveryRestrictions.DeliveryZone`. Go [`IikoTransportPublicApiContractsIikoWebDeliveryRestrictionsDeliveryZone`](../../api.gen.go#L19793).
+OpenAPI `iikoTransport.PublicApi.Contracts.IikoWebDeliveryRestrictions.DeliveryZone`. Go [`ContractsIikoWebDeliveryRestrictionsDeliveryZone`](../../models.gen.go#L822).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
 | `layout` | Подробности приведены в описании схемы OpenAPI. | `string` | необязательное, допускает `null` | — |
 | `name` | Отображаемое наименование записи. | `string` | необязательное | — |
-| `properties` | Подробности приведены в описании схемы OpenAPI. | `allOf` ([`IikoTransportPublicApiContractsIikoWebDeliveryRestrictionsZoneProperties`](models-iikowebdeliveryrestrictions.md#iikotransport-publicapi-contracts-iikowebdeliveryrestrictions-zoneproperties)) | обязательное | — |
+| `properties` | Подробности приведены в описании схемы OpenAPI. | `allOf` ([`ContractsIikoWebDeliveryRestrictionsZoneProperties`](models-iikowebdeliveryrestrictions.md#iikotransport-publicapi-contracts-iikowebdeliveryrestrictions-zoneproperties)) | обязательное | — |
 | `type` | Вид записи или операции. Его значение выбирает допустимую модель либо вариант обработки. | `string` | обязательное | — |
 
 ## iikotransport-publicapi-contracts-iikowebdeliveryrestrictions-deliveryzonepoint
 
-OpenAPI `iikoTransport.PublicApi.Contracts.IikoWebDeliveryRestrictions.DeliveryZonePoint`. Go [`IikoTransportPublicApiContractsIikoWebDeliveryRestrictionsDeliveryZonePoint`](../../api.gen.go#L19808).
+OpenAPI `iikoTransport.PublicApi.Contracts.IikoWebDeliveryRestrictions.DeliveryZonePoint`. Go [`ContractsIikoWebDeliveryRestrictionsDeliveryZonePoint`](../../models.gen.go#L825).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -49,21 +49,21 @@ OpenAPI `iikoTransport.PublicApi.Contracts.IikoWebDeliveryRestrictions.DeliveryZ
 
 ## iikotransport-publicapi-contracts-iikowebdeliveryrestrictions-deliveryzonesettings
 
-OpenAPI `iikoTransport.PublicApi.Contracts.IikoWebDeliveryRestrictions.DeliveryZoneSettings`. Go [`IikoTransportPublicApiContractsIikoWebDeliveryRestrictionsDeliveryZoneSettings`](../../api.gen.go#L19817).
+OpenAPI `iikoTransport.PublicApi.Contracts.IikoWebDeliveryRestrictions.DeliveryZoneSettings`. Go [`ContractsIikoWebDeliveryRestrictionsDeliveryZoneSettings`](../../models.gen.go#L828).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
 | `active` | Признак — активность. | `boolean` | обязательное | — |
-| `deliveryZone` | Данные — доставка / зона. | `allOf` ([`IikoTransportPublicApiContractsIikoWebDeliveryRestrictionsDeliveryZone`](models-iikowebdeliveryrestrictions.md#iikotransport-publicapi-contracts-iikowebdeliveryrestrictions-deliveryzone)) | необязательное, допускает `null` | — |
+| `deliveryZone` | Данные — доставка / зона. | `allOf` ([`ContractsIikoWebDeliveryRestrictionsDeliveryZone`](models-iikowebdeliveryrestrictions.md#iikotransport-publicapi-contracts-iikowebdeliveryrestrictions-deliveryzone)) | необязательное, допускает `null` | — |
 | `id` | Идентификатор этой записи в iikoCloud. | `integer` (`int32`) | обязательное | — |
 | `name` | Отображаемое наименование записи. | `string` | необязательное, допускает `null` | — |
 | `priority` | Приоритет записи среди доступных вариантов. | `integer` (`int32`) | необязательное, допускает `null` | — |
 | `type` | Вид записи или операции. Его значение выбирает допустимую модель либо вариант обработки. | `string` | обязательное | — |
-| `workIntervals` | Подробности приведены в описании схемы OpenAPI. | массив [`IikoTransportPublicApiContractsIikoWebDeliveryRestrictionsWorkInterval`](models-iikowebdeliveryrestrictions.md#iikotransport-publicapi-contracts-iikowebdeliveryrestrictions-workinterval) | необязательное, допускает `null` | — |
+| `workIntervals` | Подробности приведены в описании схемы OpenAPI. | массив [`ContractsIikoWebDeliveryRestrictionsWorkInterval`](models-iikowebdeliveryrestrictions.md#iikotransport-publicapi-contracts-iikowebdeliveryrestrictions-workinterval) | необязательное, допускает `null` | — |
 
 ## iikotransport-publicapi-contracts-iikowebdeliveryrestrictions-getdeliveryrestrictionsv2request
 
-OpenAPI `iikoTransport.PublicApi.Contracts.IikoWebDeliveryRestrictions.GetDeliveryRestrictionsV2Request`. Go [`IikoTransportPublicApiContractsIikoWebDeliveryRestrictionsGetDeliveryRestrictionsV2Request`](../../api.gen.go#L19841).
+OpenAPI `iikoTransport.PublicApi.Contracts.IikoWebDeliveryRestrictions.GetDeliveryRestrictionsV2Request`. Go [`ContractsIikoWebDeliveryRestrictionsGetDeliveryRestrictionsV2Request`](../../models.gen.go#L831).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -75,14 +75,14 @@ OpenAPI `iikoTransport.PublicApi.Contracts.IikoWebDeliveryRestrictions.GetDelive
 
 ## iikotransport-publicapi-contracts-iikowebdeliveryrestrictions-getdeliveryrestrictionsv2response
 
-OpenAPI `iikoTransport.PublicApi.Contracts.IikoWebDeliveryRestrictions.GetDeliveryRestrictionsV2Response`. Go [`IikoTransportPublicApiContractsIikoWebDeliveryRestrictionsGetDeliveryRestrictionsV2Response`](../../api.gen.go#L19847).
+OpenAPI `iikoTransport.PublicApi.Contracts.IikoWebDeliveryRestrictions.GetDeliveryRestrictionsV2Response`. Go [`ContractsIikoWebDeliveryRestrictionsGetDeliveryRestrictionsV2Response`](../../models.gen.go#L834).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
 | `correlationId` | Идентификатор вызова для диагностики и обращения в поддержку. | `string` (`uuid`) | обязательное | — |
 | `deliveryZoneType` | Вид — доставка / зона. | `string` | необязательное, допускает `null` | — |
 | `enabled` | Признак — включение. | `boolean` | обязательное | — |
-| `organizationSettings` | Список — организация / настройки. | массив [`IikoTransportPublicApiContractsIikoWebDeliveryRestrictionsSettingsV2`](models-iikowebdeliveryrestrictions.md#iikotransport-publicapi-contracts-iikowebdeliveryrestrictions-settingsv2) | обязательное | — |
+| `organizationSettings` | Список — организация / настройки. | массив [`ContractsIikoWebDeliveryRestrictionsSettingsV2`](models-iikowebdeliveryrestrictions.md#iikotransport-publicapi-contracts-iikowebdeliveryrestrictions-settingsv2) | обязательное | — |
 
 Используется в операциях
 
@@ -90,40 +90,40 @@ OpenAPI `iikoTransport.PublicApi.Contracts.IikoWebDeliveryRestrictions.GetDelive
 
 ## iikotransport-publicapi-contracts-iikowebdeliveryrestrictions-organizationtgdeliverysettings
 
-OpenAPI `iikoTransport.PublicApi.Contracts.IikoWebDeliveryRestrictions.OrganizationTgDeliverySettings`. Go [`IikoTransportPublicApiContractsIikoWebDeliveryRestrictionsOrganizationTgDeliverySettings`](../../api.gen.go#L19862).
+OpenAPI `iikoTransport.PublicApi.Contracts.IikoWebDeliveryRestrictions.OrganizationTgDeliverySettings`. Go [`ContractsIikoWebDeliveryRestrictionsOrganizationTgDeliverySettings`](../../models.gen.go#L837).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
 | `defaultDeliveryDuration` | Данные — значение по умолчанию / доставка / длительность. | `integer` (`int32`) | необязательное, допускает `null` | — |
 | `enabled` | Признак — включение. | `boolean` | обязательное | — |
 | `terminalGroupId` | Идентификатор группы терминалов iikoFront. См. [GetTerminalGroupsV1](terminal-groups.md#getterminalgroupsv1). | `string` (`uuid`) | необязательное, допускает `null` | — |
-| `zoneSettings` | Список — зона / настройки. | массив [`IikoTransportPublicApiContractsIikoWebDeliveryRestrictionsDeliveryZoneSettings`](models-iikowebdeliveryrestrictions.md#iikotransport-publicapi-contracts-iikowebdeliveryrestrictions-deliveryzonesettings) | необязательное | — |
+| `zoneSettings` | Список — зона / настройки. | массив [`ContractsIikoWebDeliveryRestrictionsDeliveryZoneSettings`](models-iikowebdeliveryrestrictions.md#iikotransport-publicapi-contracts-iikowebdeliveryrestrictions-deliveryzonesettings) | необязательное | — |
 
 ## iikotransport-publicapi-contracts-iikowebdeliveryrestrictions-organizationtgsettings
 
-OpenAPI `iikoTransport.PublicApi.Contracts.IikoWebDeliveryRestrictions.OrganizationTgSettings`. Go [`IikoTransportPublicApiContractsIikoWebDeliveryRestrictionsOrganizationTgSettings`](../../api.gen.go#L19877).
+OpenAPI `iikoTransport.PublicApi.Contracts.IikoWebDeliveryRestrictions.OrganizationTgSettings`. Go [`ContractsIikoWebDeliveryRestrictionsOrganizationTgSettings`](../../models.gen.go#L840).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
 | `enabled` | Признак — включение. | `boolean` | обязательное | — |
 | `terminalGroupId` | Идентификатор группы терминалов iikoFront. См. [GetTerminalGroupsV1](terminal-groups.md#getterminalgroupsv1). | `string` (`uuid`) | необязательное, допускает `null` | — |
-| `zoneSettings` | Данные — зона / настройки. | `allOf` ([`IikoTransportPublicApiContractsIikoWebDeliveryRestrictionsZoneSettings`](models-iikowebdeliveryrestrictions.md#iikotransport-publicapi-contracts-iikowebdeliveryrestrictions-zonesettings)) | необязательное, допускает `null` | — |
+| `zoneSettings` | Данные — зона / настройки. | `allOf` ([`ContractsIikoWebDeliveryRestrictionsZoneSettings`](models-iikowebdeliveryrestrictions.md#iikotransport-publicapi-contracts-iikowebdeliveryrestrictions-zonesettings)) | необязательное, допускает `null` | — |
 
 ## iikotransport-publicapi-contracts-iikowebdeliveryrestrictions-settingsv2
 
-OpenAPI `iikoTransport.PublicApi.Contracts.IikoWebDeliveryRestrictions.SettingsV2`. Go [`IikoTransportPublicApiContractsIikoWebDeliveryRestrictionsSettingsV2`](../../api.gen.go#L19889).
+OpenAPI `iikoTransport.PublicApi.Contracts.IikoWebDeliveryRestrictions.SettingsV2`. Go [`ContractsIikoWebDeliveryRestrictionsSettingsV2`](../../models.gen.go#L843).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
-| `delivery` | Данные — доставка. | `allOf` ([`IikoTransportPublicApiContractsIikoWebDeliveryRestrictionsOrganizationTgDeliverySettings`](models-iikowebdeliveryrestrictions.md#iikotransport-publicapi-contracts-iikowebdeliveryrestrictions-organizationtgdeliverysettings)) | обязательное | — |
-| `deliveryService` | Данные — доставка / `service`. | `allOf` ([`IikoTransportPublicApiContractsIikoWebDeliveryRestrictionsDeliveryService`](models-iikowebdeliveryrestrictions.md#iikotransport-publicapi-contracts-iikowebdeliveryrestrictions-deliveryservice)) | необязательное, допускает `null` | — |
-| `eatin` | Подробности приведены в описании схемы OpenAPI. | `allOf` ([`IikoTransportPublicApiContractsIikoWebDeliveryRestrictionsOrganizationTgSettings`](models-iikowebdeliveryrestrictions.md#iikotransport-publicapi-contracts-iikowebdeliveryrestrictions-organizationtgsettings)) | обязательное | — |
+| `delivery` | Данные — доставка. | `allOf` ([`ContractsIikoWebDeliveryRestrictionsOrganizationTgDeliverySettings`](models-iikowebdeliveryrestrictions.md#iikotransport-publicapi-contracts-iikowebdeliveryrestrictions-organizationtgdeliverysettings)) | обязательное | — |
+| `deliveryService` | Данные — доставка / `service`. | `allOf` ([`ContractsIikoWebDeliveryRestrictionsDeliveryService`](models-iikowebdeliveryrestrictions.md#iikotransport-publicapi-contracts-iikowebdeliveryrestrictions-deliveryservice)) | необязательное, допускает `null` | — |
+| `eatin` | Подробности приведены в описании схемы OpenAPI. | `allOf` ([`ContractsIikoWebDeliveryRestrictionsOrganizationTgSettings`](models-iikowebdeliveryrestrictions.md#iikotransport-publicapi-contracts-iikowebdeliveryrestrictions-organizationtgsettings)) | обязательное | — |
 | `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | обязательное | — |
-| `pickup` | Подробности приведены в описании схемы OpenAPI. | `allOf` ([`IikoTransportPublicApiContractsIikoWebDeliveryRestrictionsOrganizationTgSettings`](models-iikowebdeliveryrestrictions.md#iikotransport-publicapi-contracts-iikowebdeliveryrestrictions-organizationtgsettings)) | обязательное | — |
+| `pickup` | Подробности приведены в описании схемы OpenAPI. | `allOf` ([`ContractsIikoWebDeliveryRestrictionsOrganizationTgSettings`](models-iikowebdeliveryrestrictions.md#iikotransport-publicapi-contracts-iikowebdeliveryrestrictions-organizationtgsettings)) | обязательное | — |
 
 ## iikotransport-publicapi-contracts-iikowebdeliveryrestrictions-taxcategory
 
-OpenAPI `iikoTransport.PublicApi.Contracts.IikoWebDeliveryRestrictions.TaxCategory`. Go [`IikoTransportPublicApiContractsIikoWebDeliveryRestrictionsTaxCategory`](../../api.gen.go#L19907).
+OpenAPI `iikoTransport.PublicApi.Contracts.IikoWebDeliveryRestrictions.TaxCategory`. Go [`ContractsIikoWebDeliveryRestrictionsTaxCategory`](../../models.gen.go#L846).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -133,7 +133,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.IikoWebDeliveryRestrictions.TaxCatego
 
 ## iikotransport-publicapi-contracts-iikowebdeliveryrestrictions-weekday
 
-OpenAPI `iikoTransport.PublicApi.Contracts.IikoWebDeliveryRestrictions.WeekDay`. Go [`IikoTransportPublicApiContractsIikoWebDeliveryRestrictionsWeekDay`](../../api.gen.go#L19919).
+OpenAPI `iikoTransport.PublicApi.Contracts.IikoWebDeliveryRestrictions.WeekDay`. Go [`ContractsIikoWebDeliveryRestrictionsWeekDay`](../../models.gen.go#L849).
 
 Тип JSON — `string`.
 
@@ -141,28 +141,28 @@ OpenAPI `iikoTransport.PublicApi.Contracts.IikoWebDeliveryRestrictions.WeekDay`.
 
 ## iikotransport-publicapi-contracts-iikowebdeliveryrestrictions-workinterval
 
-OpenAPI `iikoTransport.PublicApi.Contracts.IikoWebDeliveryRestrictions.WorkInterval`. Go [`IikoTransportPublicApiContractsIikoWebDeliveryRestrictionsWorkInterval`](../../api.gen.go#L19922).
+OpenAPI `iikoTransport.PublicApi.Contracts.IikoWebDeliveryRestrictions.WorkInterval`. Go [`ContractsIikoWebDeliveryRestrictionsWorkInterval`](../../models.gen.go#L852).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
 | `close` | Данные — закрытие. | `string` (`date-span`) | обязательное | — |
-| `costRules` | Список — стоимость / `rules`. | массив [`IikoTransportPublicApiContractsIikoWebDeliveryRestrictionsCostRule`](models-iikowebdeliveryrestrictions.md#iikotransport-publicapi-contracts-iikowebdeliveryrestrictions-costrule) | необязательное, допускает `null` | — |
+| `costRules` | Список — стоимость / `rules`. | массив [`ContractsIikoWebDeliveryRestrictionsCostRule`](models-iikowebdeliveryrestrictions.md#iikotransport-publicapi-contracts-iikowebdeliveryrestrictions-costrule) | необязательное, допускает `null` | — |
 | `deliveryDuration` | Данные — доставка / длительность. | `integer` (`int32`) | необязательное, допускает `null` | — |
 | `open` | Данные — открытие. | `string` (`date-span`) | обязательное | — |
-| `weekDays` | Подробности приведены в описании схемы OpenAPI. | массив [`IikoTransportPublicApiContractsIikoWebDeliveryRestrictionsWeekDay`](models-iikowebdeliveryrestrictions.md#iikotransport-publicapi-contracts-iikowebdeliveryrestrictions-weekday) | обязательное | — |
+| `weekDays` | Подробности приведены в описании схемы OpenAPI. | массив [`ContractsIikoWebDeliveryRestrictionsWeekDay`](models-iikowebdeliveryrestrictions.md#iikotransport-publicapi-contracts-iikowebdeliveryrestrictions-weekday) | обязательное | — |
 
 ## iikotransport-publicapi-contracts-iikowebdeliveryrestrictions-zoneproperties
 
-OpenAPI `iikoTransport.PublicApi.Contracts.IikoWebDeliveryRestrictions.ZoneProperties`. Go [`IikoTransportPublicApiContractsIikoWebDeliveryRestrictionsZoneProperties`](../../api.gen.go#L19940).
+OpenAPI `iikoTransport.PublicApi.Contracts.IikoWebDeliveryRestrictions.ZoneProperties`. Go [`ContractsIikoWebDeliveryRestrictionsZoneProperties`](../../models.gen.go#L855).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
-| `coordinates` | Координаты точки доставки. Передавайте долготу и широту вместе. | массив [`IikoTransportPublicApiContractsIikoWebDeliveryRestrictionsDeliveryZonePoint`](models-iikowebdeliveryrestrictions.md#iikotransport-publicapi-contracts-iikowebdeliveryrestrictions-deliveryzonepoint) | обязательное | — |
+| `coordinates` | Координаты точки доставки. Передавайте долготу и широту вместе. | массив [`ContractsIikoWebDeliveryRestrictionsDeliveryZonePoint`](models-iikowebdeliveryrestrictions.md#iikotransport-publicapi-contracts-iikowebdeliveryrestrictions-deliveryzonepoint) | обязательное | — |
 | `radius` | Подробности приведены в описании схемы OpenAPI. | `integer` (`int32`) | необязательное, допускает `null` | — |
 
 ## iikotransport-publicapi-contracts-iikowebdeliveryrestrictions-zonesettings
 
-OpenAPI `iikoTransport.PublicApi.Contracts.IikoWebDeliveryRestrictions.ZoneSettings`. Go [`IikoTransportPublicApiContractsIikoWebDeliveryRestrictionsZoneSettings`](../../api.gen.go#L19949).
+OpenAPI `iikoTransport.PublicApi.Contracts.IikoWebDeliveryRestrictions.ZoneSettings`. Go [`ContractsIikoWebDeliveryRestrictionsZoneSettings`](../../models.gen.go#L858).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -170,4 +170,4 @@ OpenAPI `iikoTransport.PublicApi.Contracts.IikoWebDeliveryRestrictions.ZoneSetti
 | `name` | Отображаемое наименование записи. | `string` | необязательное, допускает `null` | — |
 | `priority` | Приоритет записи среди доступных вариантов. | `integer` (`int32`) | необязательное, допускает `null` | — |
 | `type` | Вид записи или операции. Его значение выбирает допустимую модель либо вариант обработки. | `string` | обязательное | — |
-| `workIntervals` | Подробности приведены в описании схемы OpenAPI. | массив [`IikoTransportPublicApiContractsIikoWebDeliveryRestrictionsWorkInterval`](models-iikowebdeliveryrestrictions.md#iikotransport-publicapi-contracts-iikowebdeliveryrestrictions-workinterval) | необязательное, допускает `null` | — |
+| `workIntervals` | Подробности приведены в описании схемы OpenAPI. | массив [`ContractsIikoWebDeliveryRestrictionsWorkInterval`](models-iikowebdeliveryrestrictions.md#iikotransport-publicapi-contracts-iikowebdeliveryrestrictions-workinterval) | необязательное, допускает `null` | — |

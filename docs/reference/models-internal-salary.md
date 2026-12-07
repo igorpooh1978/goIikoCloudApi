@@ -6,7 +6,7 @@
 
 ## internal-salary-salarygetrequest
 
-OpenAPI `internal_salary.SalaryGetRequest`. Go [`InternalSalarySalaryGetRequest`](../../api.gen.go#L25158).
+OpenAPI `internal_salary.SalaryGetRequest`. Go [`SalarySalaryGetRequest`](../../models.gen.go#L3015).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -20,7 +20,7 @@ OpenAPI `internal_salary.SalaryGetRequest`. Go [`InternalSalarySalaryGetRequest`
 
 ## internal-salary-salarylistrequest
 
-OpenAPI `internal_salary.SalaryListRequest`. Go [`InternalSalarySalaryListRequest`](../../api.gen.go#L25170).
+OpenAPI `internal_salary.SalaryListRequest`. Go [`SalarySalaryListRequest`](../../models.gen.go#L3018).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -37,11 +37,11 @@ OpenAPI `internal_salary.SalaryListRequest`. Go [`InternalSalarySalaryListReques
 
 ## internal-salary-salarylistresponse
 
-OpenAPI `internal_salary.SalaryListResponse`. Go [`InternalSalarySalaryListResponse`](../../api.gen.go#L25191).
+OpenAPI `internal_salary.SalaryListResponse`. Go [`SalarySalaryListResponse`](../../models.gen.go#L3021).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
-| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`InternalSalarySalaryResponse`](models-internal-salary.md#internal-salary-salaryresponse) | необязательное | — |
+| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`SalarySalaryResponse`](models-internal-salary.md#internal-salary-salaryresponse) | необязательное | — |
 | `limit` | Верхняя граница числа элементов в одной странице выдачи. | `integer` | необязательное | — |
 | `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
 | `totalCount` | Общее число записей, удовлетворяющих запросу, до разбиения на страницы. | `integer` | необязательное | — |
@@ -52,7 +52,7 @@ OpenAPI `internal_salary.SalaryListResponse`. Go [`InternalSalarySalaryListRespo
 
 ## internal-salary-salaryresponse
 
-OpenAPI `internal_salary.SalaryResponse`. Go [`InternalSalarySalaryResponse`](../../api.gen.go#L25206).
+OpenAPI `internal_salary.SalaryResponse`. Go [`SalarySalaryResponse`](../../models.gen.go#L3024).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -76,7 +76,7 @@ OpenAPI `internal_salary.SalaryResponse`. Go [`InternalSalarySalaryResponse`](..
 
 ## internal-salary-salarysetrequest
 
-OpenAPI `internal_salary.SalarySetRequest`. Go [`InternalSalarySalarySetRequest`](../../api.gen.go#L25245).
+OpenAPI `internal_salary.SalarySetRequest`. Go [`SalarySalarySetRequest`](../../models.gen.go#L3027).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |

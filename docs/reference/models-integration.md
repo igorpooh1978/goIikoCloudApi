@@ -6,18 +6,18 @@
 
 ## iikotransport-publicapi-contracts-integration-webhooksfilters-deliveryorderwebhooksfilter
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Integration.WebHooksFilters.DeliveryOrderWebHooksFilter`. Go [`IikoTransportPublicApiContractsIntegrationWebHooksFiltersDeliveryOrderWebHooksFilter`](../../api.gen.go#L19967).
+OpenAPI `iikoTransport.PublicApi.Contracts.Integration.WebHooksFilters.DeliveryOrderWebHooksFilter`. Go [`ContractsIntegrationWebHooksFiltersDeliveryOrderWebHooksFilter`](../../models.gen.go#L861).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
 | `errors` | Подробности приведены в описании схемы OpenAPI. | `boolean` | необязательное | — |
-| `itemStatuses` | Список — позиция / `statuses`. | массив [`IikoTransportPublicApiContractsDeliveriesResponseOrderOrderItemStatus`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-response-order-orderitemstatus) | необязательное, допускает `null` | — |
-| `orderStatuses` | Список — заказ / `statuses`. | массив [`IikoTransportPublicApiContractsDeliveriesCommonDeliveryStatus`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-common-deliverystatus) | необязательное, допускает `null` | — |
+| `itemStatuses` | Список — позиция / `statuses`. | массив [`ContractsDeliveriesResponseOrderOrderItemStatus`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-response-order-orderitemstatus) | необязательное, допускает `null` | — |
+| `orderStatuses` | Список — заказ / `statuses`. | массив [`ContractsDeliveriesCommonDeliveryStatus`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-common-deliverystatus) | необязательное, допускает `null` | — |
 | `returnedExternalDataKeys` | Список — `returned` / внешняя система / данные / `keys`. | массив `string` | необязательное, допускает `null` | — |
 
 ## iikotransport-publicapi-contracts-integration-webhooksfilters-reservewebhookfilter
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Integration.WebHooksFilters.ReserveWebHookFilter`. Go [`IikoTransportPublicApiContractsIntegrationWebHooksFiltersReserveWebHookFilter`](../../api.gen.go#L19982).
+OpenAPI `iikoTransport.PublicApi.Contracts.Integration.WebHooksFilters.ReserveWebHookFilter`. Go [`ContractsIntegrationWebHooksFiltersReserveWebHookFilter`](../../models.gen.go#L864).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -26,31 +26,31 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Integration.WebHooksFilters.ReserveWe
 
 ## iikotransport-publicapi-contracts-integration-webhooksfilters-tableorderwebhookfilter
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Integration.WebHooksFilters.TableOrderWebHookFilter`. Go [`IikoTransportPublicApiContractsIntegrationWebHooksFiltersTableOrderWebHookFilter`](../../api.gen.go#L19991).
+OpenAPI `iikoTransport.PublicApi.Contracts.Integration.WebHooksFilters.TableOrderWebHookFilter`. Go [`ContractsIntegrationWebHooksFiltersTableOrderWebHookFilter`](../../models.gen.go#L867).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
 | `errors` | Подробности приведены в описании схемы OpenAPI. | `boolean` | необязательное | — |
-| `itemStatuses` | Список — позиция / `statuses`. | массив [`IikoTransportPublicApiContractsDeliveriesResponseOrderOrderItemStatus`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-response-order-orderitemstatus) | необязательное, допускает `null` | — |
-| `orderStatuses` | Список — заказ / `statuses`. | массив [`IikoTransportPublicApiContractsOrdersCommonOrderStatus`](models-orders.md#iikotransport-publicapi-contracts-orders-common-orderstatus) | необязательное, допускает `null` | — |
+| `itemStatuses` | Список — позиция / `statuses`. | массив [`ContractsDeliveriesResponseOrderOrderItemStatus`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-response-order-orderitemstatus) | необязательное, допускает `null` | — |
+| `orderStatuses` | Список — заказ / `statuses`. | массив [`ContractsOrdersCommonOrderStatus`](models-orders.md#iikotransport-publicapi-contracts-orders-common-orderstatus) | необязательное, допускает `null` | — |
 
 ## iikotransport-publicapi-contracts-integration-webhooksfilters-webhooksfilter
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Integration.WebHooksFilters.WebHooksFilter`. Go [`IikoTransportPublicApiContractsIntegrationWebHooksFiltersWebHooksFilter`](../../api.gen.go#L20009).
+OpenAPI `iikoTransport.PublicApi.Contracts.Integration.WebHooksFilters.WebHooksFilter`. Go [`ContractsIntegrationWebHooksFiltersWebHooksFilter`](../../models.gen.go#L873).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
-| `businessHoursAndMappingUpdateFilter` | Данные — `business` / `hours` / `and` / `mapping` / `update` / фильтр. | `allOf` ([`IikoTransportPublicApiContractsIntegrationWebHooksFiltersWebHookShortFilter`](models-integration.md#iikotransport-publicapi-contracts-integration-webhooksfilters-webhookshortfilter)) | необязательное, допускает `null` | — |
-| `deliveryOrderFilter` | Данные — доставка / заказ / фильтр. | `allOf` ([`IikoTransportPublicApiContractsIntegrationWebHooksFiltersDeliveryOrderWebHooksFilter`](models-integration.md#iikotransport-publicapi-contracts-integration-webhooksfilters-deliveryorderwebhooksfilter)) | необязательное, допускает `null` | — |
-| `nomenclatureUpdateFilter` | Данные — `nomenclature` / `update` / фильтр. | `allOf` ([`IikoTransportPublicApiContractsIntegrationWebHooksFiltersWebHookShortFilter`](models-integration.md#iikotransport-publicapi-contracts-integration-webhooksfilters-webhookshortfilter)) | необязательное, допускает `null` | — |
-| `personalShiftFilter` | Данные — `personal` / смена / фильтр. | `allOf` ([`IikoTransportPublicApiContractsIntegrationWebHooksFiltersWebHookShortFilter`](models-integration.md#iikotransport-publicapi-contracts-integration-webhooksfilters-webhookshortfilter)) | необязательное, допускает `null` | — |
-| `reserveFilter` | Данные — бронь / фильтр. | `allOf` ([`IikoTransportPublicApiContractsIntegrationWebHooksFiltersReserveWebHookFilter`](models-integration.md#iikotransport-publicapi-contracts-integration-webhooksfilters-reservewebhookfilter)) | необязательное, допускает `null` | — |
-| `stopListUpdateFilter` | Данные — `stop` / `list` / `update` / фильтр. | `allOf` ([`IikoTransportPublicApiContractsIntegrationWebHooksFiltersWebHookShortFilter`](models-integration.md#iikotransport-publicapi-contracts-integration-webhooksfilters-webhookshortfilter)) | необязательное, допускает `null` | — |
-| `tableOrderFilter` | Данные — стол / заказ / фильтр. | `allOf` ([`IikoTransportPublicApiContractsIntegrationWebHooksFiltersTableOrderWebHookFilter`](models-integration.md#iikotransport-publicapi-contracts-integration-webhooksfilters-tableorderwebhookfilter)) | необязательное, допускает `null` | — |
+| `businessHoursAndMappingUpdateFilter` | Данные — `business` / `hours` / `and` / `mapping` / `update` / фильтр. | `allOf` ([`ContractsIntegrationWebHooksFiltersWebHookShortFilter`](models-integration.md#iikotransport-publicapi-contracts-integration-webhooksfilters-webhookshortfilter)) | необязательное, допускает `null` | — |
+| `deliveryOrderFilter` | Данные — доставка / заказ / фильтр. | `allOf` ([`ContractsIntegrationWebHooksFiltersDeliveryOrderWebHooksFilter`](models-integration.md#iikotransport-publicapi-contracts-integration-webhooksfilters-deliveryorderwebhooksfilter)) | необязательное, допускает `null` | — |
+| `nomenclatureUpdateFilter` | Данные — `nomenclature` / `update` / фильтр. | `allOf` ([`ContractsIntegrationWebHooksFiltersWebHookShortFilter`](models-integration.md#iikotransport-publicapi-contracts-integration-webhooksfilters-webhookshortfilter)) | необязательное, допускает `null` | — |
+| `personalShiftFilter` | Данные — `personal` / смена / фильтр. | `allOf` ([`ContractsIntegrationWebHooksFiltersWebHookShortFilter`](models-integration.md#iikotransport-publicapi-contracts-integration-webhooksfilters-webhookshortfilter)) | необязательное, допускает `null` | — |
+| `reserveFilter` | Данные — бронь / фильтр. | `allOf` ([`ContractsIntegrationWebHooksFiltersReserveWebHookFilter`](models-integration.md#iikotransport-publicapi-contracts-integration-webhooksfilters-reservewebhookfilter)) | необязательное, допускает `null` | — |
+| `stopListUpdateFilter` | Данные — `stop` / `list` / `update` / фильтр. | `allOf` ([`ContractsIntegrationWebHooksFiltersWebHookShortFilter`](models-integration.md#iikotransport-publicapi-contracts-integration-webhooksfilters-webhookshortfilter)) | необязательное, допускает `null` | — |
+| `tableOrderFilter` | Данные — стол / заказ / фильтр. | `allOf` ([`ContractsIntegrationWebHooksFiltersTableOrderWebHookFilter`](models-integration.md#iikotransport-publicapi-contracts-integration-webhooksfilters-tableorderwebhookfilter)) | необязательное, допускает `null` | — |
 
 ## iikotransport-publicapi-contracts-integration-webhooksfilters-webhookshortfilter
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Integration.WebHooksFilters.WebHookShortFilter`. Go [`IikoTransportPublicApiContractsIntegrationWebHooksFiltersWebHookShortFilter`](../../api.gen.go#L20003).
+OpenAPI `iikoTransport.PublicApi.Contracts.Integration.WebHooksFilters.WebHookShortFilter`. Go [`ContractsIntegrationWebHooksFiltersWebHookShortFilter`](../../models.gen.go#L870).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |

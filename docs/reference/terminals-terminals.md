@@ -8,7 +8,7 @@
 
 | HTTP | Метод Connection | Request | Response | Успех | Ошибки по OpenAPI |
 | --- | --- | --- | --- | --- | --- |
-| <a name="index-listterminalsterminalsv1"></a> `POST /api/terminals/v1/terminals/list` | [`ListTerminalsTerminalsV1`](#listterminalsterminalsv1) | [`TerminalsV1TerminalsListJSONRequestBody`](models-terminal.md#terminallistrequest) | [`*TerminalListResponse`](models-terminal.md#terminallistresponse) | [200](#listterminalsterminalsv1-http-200) — Список в `items` | [400](#listterminalsterminalsv1-http-400), [401](#listterminalsterminalsv1-http-401), [403](#listterminalsterminalsv1-http-403), [429](#listterminalsterminalsv1-http-429), [500](#listterminalsterminalsv1-http-500), [502](#listterminalsterminalsv1-http-502) |
+| <a name="index-listterminalsterminalsv1"></a> `POST /api/terminals/v1/terminals/list` | [`ListTerminalsTerminalsV1`](#listterminalsterminalsv1) | [`TerminalsV1TerminalsListRequest`](models-terminal.md#terminallistrequest) | [`*TerminalListResponse`](models-terminal.md#terminallistresponse) | [200](#listterminalsterminalsv1-http-200) — Список в `items` | [400](#listterminalsterminalsv1-http-400), [401](#listterminalsterminalsv1-http-401), [403](#listterminalsterminalsv1-http-403), [429](#listterminalsterminalsv1-http-429), [500](#listterminalsterminalsv1-http-500), [502](#listterminalsterminalsv1-http-502) |
 
 ## ListTerminalsTerminalsV1
 
@@ -19,7 +19,7 @@
 Получает список данные ресурса `terminals` в группе «Terminals.Terminals».
 
 ```go
-ListTerminalsTerminalsV1(ctx context.Context, request TerminalsV1TerminalsListJSONRequestBody, timeoutSeconds *int) (*TerminalListResponse, error)
+ListTerminalsTerminalsV1(ctx context.Context, request TerminalsV1TerminalsListRequest, timeoutSeconds *int) (*TerminalListResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -30,7 +30,7 @@ ListTerminalsTerminalsV1(ctx context.Context, request TerminalsV1TerminalsListJS
 
 ### Тело запроса
 
-Тип аргумента `request` — [`TerminalsV1TerminalsListJSONRequestBody`](../../api.gen.go#L29850).
+Тип аргумента `request` — [`TerminalsV1TerminalsListRequest`](../../models.gen.go#L3066).
 
 OpenAPI требует JSON-тело.
 
@@ -55,7 +55,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.TerminalsV1TerminalsListJSONRequestBody
+var request iikocloud.TerminalsV1TerminalsListRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }

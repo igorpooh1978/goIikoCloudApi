@@ -6,7 +6,7 @@
 
 ## iikotransport-publicapi-contracts-employees-activecourierlocation
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Employees.ActiveCourierLocation`. Go [`IikoTransportPublicApiContractsEmployeesActiveCourierLocation`](../../api.gen.go#L19332).
+OpenAPI `iikoTransport.PublicApi.Contracts.Employees.ActiveCourierLocation`. Go [`ContractsEmployeesActiveCourierLocation`](../../models.gen.go#L696).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -17,7 +17,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Employees.ActiveCourierLocation`. Go 
 
 ## iikotransport-publicapi-contracts-employees-activecourierlocationsbyterminalgrouprequest
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Employees.ActiveCourierLocationsByTerminalGroupRequest`. Go [`IikoTransportPublicApiContractsEmployeesActiveCourierLocationsByTerminalGroupRequest`](../../api.gen.go#L19347).
+OpenAPI `iikoTransport.PublicApi.Contracts.Employees.ActiveCourierLocationsByTerminalGroupRequest`. Go [`ContractsEmployeesActiveCourierLocationsByTerminalGroupRequest`](../../models.gen.go#L702).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -30,11 +30,11 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Employees.ActiveCourierLocationsByTer
 
 ## iikotransport-publicapi-contracts-employees-activecourierlocationsresponse
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Employees.ActiveCourierLocationsResponse`. Go [`IikoTransportPublicApiContractsEmployeesActiveCourierLocationsResponse`](../../api.gen.go#L19356).
+OpenAPI `iikoTransport.PublicApi.Contracts.Employees.ActiveCourierLocationsResponse`. Go [`ContractsEmployeesActiveCourierLocationsResponse`](../../models.gen.go#L705).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
-| `activeCourierLocations` | Список — активность / курьер / `locations`. | массив [`IikoTransportPublicApiContractsCommonRmsItemsResponseWrapper1IikoTransportPublicApiContractsEmployeesActiveCourierLocationIikoTransportPublicApiContractsVersion9952CultureNeutralPublicKeyTokenNull`](models-common.md#iikotransport-publicapi-contracts-common-rmsitemsresponsewrapper-1-iikotransport-publicapi-contracts-employees-activecourierlocation-iikotransport-publicapi-contracts-version-9-9-5-2-culture-neutral-publickeytoken-null) | обязательное | — |
+| `activeCourierLocations` | Список — активность / курьер / `locations`. | массив [`ContractsEmployeesActiveCourierLocationItems`](models-common.md#iikotransport-publicapi-contracts-common-rmsitemsresponsewrapper-1-iikotransport-publicapi-contracts-employees-activecourierlocation-iikotransport-publicapi-contracts-version-9-9-5-2-culture-neutral-publickeytoken-null) | обязательное | — |
 | `correlationId` | Идентификатор вызова для диагностики и обращения в поддержку. | `string` (`uuid`) | обязательное | — |
 
 Используется в операциях
@@ -44,7 +44,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Employees.ActiveCourierLocationsRespo
 
 ## iikotransport-publicapi-contracts-employees-changepersonalsessionresponse
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Employees.ChangePersonalSessionResponse`. Go [`IikoTransportPublicApiContractsEmployeesChangePersonalSessionResponse`](../../api.gen.go#L19365).
+OpenAPI `iikoTransport.PublicApi.Contracts.Employees.ChangePersonalSessionResponse`. Go [`ContractsEmployeesChangePersonalSessionResponse`](../../models.gen.go#L708).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -58,7 +58,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Employees.ChangePersonalSessionRespon
 
 ## iikotransport-publicapi-contracts-employees-closepersonalsessionrequest
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Employees.ClosePersonalSessionRequest`. Go [`IikoTransportPublicApiContractsEmployeesClosePersonalSessionRequest`](../../api.gen.go#L19374).
+OpenAPI `iikoTransport.PublicApi.Contracts.Employees.ClosePersonalSessionRequest`. Go [`ContractsEmployeesClosePersonalSessionRequest`](../../models.gen.go#L711).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -72,7 +72,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Employees.ClosePersonalSessionRequest
 
 ## iikotransport-publicapi-contracts-employees-coordinateinfo
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Employees.CoordinateInfo`. Go [`IikoTransportPublicApiContractsEmployeesCoordinateInfo`](../../api.gen.go#L19386).
+OpenAPI `iikoTransport.PublicApi.Contracts.Employees.CoordinateInfo`. Go [`ContractsEmployeesCoordinateInfo`](../../models.gen.go#L714).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -82,16 +82,16 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Employees.CoordinateInfo`. Go [`IikoT
 
 ## iikotransport-publicapi-contracts-employees-courierlocations
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Employees.CourierLocations`. Go [`IikoTransportPublicApiContractsEmployeesCourierLocations`](../../api.gen.go#L19398).
+OpenAPI `iikoTransport.PublicApi.Contracts.Employees.CourierLocations`. Go [`ContractsEmployeesCourierLocations`](../../models.gen.go#L717).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
 | `courierId` | Идентификатор — курьер. | `string` (`uuid`) | обязательное | — |
-| `locations` | Подробности приведены в описании схемы OpenAPI. | массив [`IikoTransportPublicApiContractsEmployeesCoordinateInfo`](models-employees.md#iikotransport-publicapi-contracts-employees-coordinateinfo) | обязательное | — |
+| `locations` | Подробности приведены в описании схемы OpenAPI. | массив [`ContractsEmployeesCoordinateInfo`](models-employees.md#iikotransport-publicapi-contracts-employees-coordinateinfo) | обязательное | — |
 
 ## iikotransport-publicapi-contracts-employees-courierlocationsbytimeoffsetrequest
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Employees.CourierLocationsByTimeOffsetRequest`. Go [`IikoTransportPublicApiContractsEmployeesCourierLocationsByTimeOffsetRequest`](../../api.gen.go#L19407).
+OpenAPI `iikoTransport.PublicApi.Contracts.Employees.CourierLocationsByTimeOffsetRequest`. Go [`ContractsEmployeesCourierLocationsByTimeOffsetRequest`](../../models.gen.go#L720).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -104,12 +104,12 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Employees.CourierLocationsByTimeOffse
 
 ## iikotransport-publicapi-contracts-employees-courierlocationsbytimeoffsetresponse
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Employees.CourierLocationsByTimeOffsetResponse`. Go [`IikoTransportPublicApiContractsEmployeesCourierLocationsByTimeOffsetResponse`](../../api.gen.go#L19416).
+OpenAPI `iikoTransport.PublicApi.Contracts.Employees.CourierLocationsByTimeOffsetResponse`. Go [`ContractsEmployeesCourierLocationsByTimeOffsetResponse`](../../models.gen.go#L723).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
 | `correlationId` | Идентификатор вызова для диагностики и обращения в поддержку. | `string` (`uuid`) | обязательное | — |
-| `courierLocations` | Список — курьер / `locations`. | массив [`IikoTransportPublicApiContractsCommonRmsItemsResponseWrapper1IikoTransportPublicApiContractsEmployeesCourierLocationsIikoTransportPublicApiContractsVersion9952CultureNeutralPublicKeyTokenNull`](models-common.md#iikotransport-publicapi-contracts-common-rmsitemsresponsewrapper-1-iikotransport-publicapi-contracts-employees-courierlocations-iikotransport-publicapi-contracts-version-9-9-5-2-culture-neutral-publickeytoken-null) | обязательное | — |
+| `courierLocations` | Список — курьер / `locations`. | массив [`ContractsEmployeesCourierLocationsItems`](models-common.md#iikotransport-publicapi-contracts-common-rmsitemsresponsewrapper-1-iikotransport-publicapi-contracts-employees-courierlocations-iikotransport-publicapi-contracts-version-9-9-5-2-culture-neutral-publickeytoken-null) | обязательное | — |
 
 Используется в операциях
 
@@ -117,7 +117,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Employees.CourierLocationsByTimeOffse
 
 ## iikotransport-publicapi-contracts-employees-couriersandcheckrolerequest
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Employees.CouriersAndCheckRoleRequest`. Go [`IikoTransportPublicApiContractsEmployeesCouriersAndCheckRoleRequest`](../../api.gen.go#L19425).
+OpenAPI `iikoTransport.PublicApi.Contracts.Employees.CouriersAndCheckRoleRequest`. Go [`ContractsEmployeesCouriersAndCheckRoleRequest`](../../models.gen.go#L729).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -130,7 +130,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Employees.CouriersAndCheckRoleRequest
 
 ## iikotransport-publicapi-contracts-employees-couriersrequest
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Employees.CouriersRequest`. Go [`IikoTransportPublicApiContractsEmployeesCouriersRequest`](../../api.gen.go#L19434).
+OpenAPI `iikoTransport.PublicApi.Contracts.Employees.CouriersRequest`. Go [`ContractsEmployeesCouriersRequest`](../../models.gen.go#L732).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -143,7 +143,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Employees.CouriersRequest`. Go [`Iiko
 
 ## iikotransport-publicapi-contracts-employees-employee
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Employees.Employee`. Go [`IikoTransportPublicApiContractsEmployeesEmployee`](../../api.gen.go#L19440).
+OpenAPI `iikoTransport.PublicApi.Contracts.Employees.Employee`. Go [`ContractsEmployeesEmployee`](../../models.gen.go#L735).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -157,7 +157,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Employees.Employee`. Go [`IikoTranspo
 
 ## iikotransport-publicapi-contracts-employees-employeeinfo
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Employees.EmployeeInfo`. Go [`IikoTransportPublicApiContractsEmployeesEmployeeInfo`](../../api.gen.go#L19464).
+OpenAPI `iikoTransport.PublicApi.Contracts.Employees.EmployeeInfo`. Go [`ContractsEmployeesEmployeeInfo`](../../models.gen.go#L738).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -172,7 +172,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Employees.EmployeeInfo`. Go [`IikoTra
 
 ## iikotransport-publicapi-contracts-employees-employeeinforequest
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Employees.EmployeeInfoRequest`. Go [`IikoTransportPublicApiContractsEmployeesEmployeeInfoRequest`](../../api.gen.go#L19491).
+OpenAPI `iikoTransport.PublicApi.Contracts.Employees.EmployeeInfoRequest`. Go [`ContractsEmployeesEmployeeInfoRequest`](../../models.gen.go#L741).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -185,12 +185,12 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Employees.EmployeeInfoRequest`. Go [`
 
 ## iikotransport-publicapi-contracts-employees-employeeinforesponse
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Employees.EmployeeInfoResponse`. Go [`IikoTransportPublicApiContractsEmployeesEmployeeInfoResponse`](../../api.gen.go#L19500).
+OpenAPI `iikoTransport.PublicApi.Contracts.Employees.EmployeeInfoResponse`. Go [`ContractsEmployeesEmployeeInfoResponse`](../../models.gen.go#L744).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
 | `correlationId` | Идентификатор вызова для диагностики и обращения в поддержку. | `string` (`uuid`) | обязательное | — |
-| `employeeInfo` | Сведения — сотрудник. | `allOf` ([`IikoTransportPublicApiContractsEmployeesEmployeeInfo`](models-employees.md#iikotransport-publicapi-contracts-employees-employeeinfo)) | обязательное | — |
+| `employeeInfo` | Сведения — сотрудник. | `allOf` ([`ContractsEmployeesEmployeeInfo`](models-employees.md#iikotransport-publicapi-contracts-employees-employeeinfo)) | обязательное | — |
 
 Используется в операциях
 
@@ -198,12 +198,12 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Employees.EmployeeInfoResponse`. Go [
 
 ## iikotransport-publicapi-contracts-employees-employeesresponse
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Employees.EmployeesResponse`. Go [`IikoTransportPublicApiContractsEmployeesEmployeesResponse`](../../api.gen.go#L19536).
+OpenAPI `iikoTransport.PublicApi.Contracts.Employees.EmployeesResponse`. Go [`ContractsEmployeesEmployeesResponse`](../../models.gen.go#L756).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
 | `correlationId` | Идентификатор вызова для диагностики и обращения в поддержку. | `string` (`uuid`) | обязательное | — |
-| `employees` | Подробности приведены в описании схемы OpenAPI. | массив [`IikoTransportPublicApiContractsCommonRmsItemsResponseWrapper1IikoTransportPublicApiContractsEmployeesEmployeeIikoTransportPublicApiContractsVersion9952CultureNeutralPublicKeyTokenNull`](models-common.md#iikotransport-publicapi-contracts-common-rmsitemsresponsewrapper-1-iikotransport-publicapi-contracts-employees-employee-iikotransport-publicapi-contracts-version-9-9-5-2-culture-neutral-publickeytoken-null) | обязательное | — |
+| `employees` | Подробности приведены в описании схемы OpenAPI. | массив [`ContractsEmployeesEmployeeItems`](models-common.md#iikotransport-publicapi-contracts-common-rmsitemsresponsewrapper-1-iikotransport-publicapi-contracts-employees-employee-iikotransport-publicapi-contracts-version-9-9-5-2-culture-neutral-publickeytoken-null) | обязательное | — |
 
 Используется в операциях
 
@@ -211,12 +211,12 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Employees.EmployeesResponse`. Go [`Ii
 
 ## iikotransport-publicapi-contracts-employees-employeeswithrolesignresponse
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Employees.EmployeesWithRoleSignResponse`. Go [`IikoTransportPublicApiContractsEmployeesEmployeesWithRoleSignResponse`](../../api.gen.go#L19545).
+OpenAPI `iikoTransport.PublicApi.Contracts.Employees.EmployeesWithRoleSignResponse`. Go [`ContractsEmployeesEmployeesWithRoleSignResponse`](../../models.gen.go#L759).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
 | `correlationId` | Идентификатор вызова для диагностики и обращения в поддержку. | `string` (`uuid`) | обязательное | — |
-| `employeesWithCheckRoles` | Список — `employees` / `with` / чек / `roles`. | массив [`IikoTransportPublicApiContractsCommonRmsItemsResponseWrapper1IikoTransportPublicApiContractsEmployeesEmployeeWithCheckedRoleIikoTransportPublicApiContractsVersion9952CultureNeutralPublicKeyTokenNull`](models-common.md#iikotransport-publicapi-contracts-common-rmsitemsresponsewrapper-1-iikotransport-publicapi-contracts-employees-employeewithcheckedrole-iikotransport-publicapi-contracts-version-9-9-5-2-culture-neutral-publickeytoken-null) | обязательное | — |
+| `employeesWithCheckRoles` | Список — `employees` / `with` / чек / `roles`. | массив [`ContractsEmployeesEmployeeWithCheckedRoleItems`](models-common.md#iikotransport-publicapi-contracts-common-rmsitemsresponsewrapper-1-iikotransport-publicapi-contracts-employees-employeewithcheckedrole-iikotransport-publicapi-contracts-version-9-9-5-2-culture-neutral-publickeytoken-null) | обязательное | — |
 
 Используется в операциях
 
@@ -224,11 +224,11 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Employees.EmployeesWithRoleSignRespon
 
 ## iikotransport-publicapi-contracts-employees-employeewithcheckedrole
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Employees.EmployeeWithCheckedRole`. Go [`IikoTransportPublicApiContractsEmployeesEmployeeWithCheckedRole`](../../api.gen.go#L19509).
+OpenAPI `iikoTransport.PublicApi.Contracts.Employees.EmployeeWithCheckedRole`. Go [`ContractsEmployeesEmployeeWithCheckedRole`](../../models.gen.go#L750).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
-| `checkRolesResult` | Список — чек / `roles` / результат. | массив [`IikoTransportPublicApiContractsEmployeesRoleCheckResult`](models-employees.md#iikotransport-publicapi-contracts-employees-rolecheckresult) | необязательное | — |
+| `checkRolesResult` | Список — чек / `roles` / результат. | массив [`ContractsEmployeesRoleCheckResult`](models-employees.md#iikotransport-publicapi-contracts-employees-rolecheckresult) | необязательное | — |
 | `code` | Код записи в соответствующем справочнике. Для ошибок назначение указано в модели ошибки. | `string` | необязательное, допускает `null` | — |
 | `displayName` | Название — `display`. | `string` | необязательное, допускает `null` | — |
 | `firstName` | Название — `first`. | `string` | необязательное, допускает `null` | — |
@@ -239,7 +239,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Employees.EmployeeWithCheckedRole`. G
 
 ## iikotransport-publicapi-contracts-employees-getpersonalsessioninforequest
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Employees.GetPersonalSessionInfoRequest`. Go [`IikoTransportPublicApiContractsEmployeesGetPersonalSessionInfoRequest`](../../api.gen.go#L19554).
+OpenAPI `iikoTransport.PublicApi.Contracts.Employees.GetPersonalSessionInfoRequest`. Go [`ContractsEmployeesGetPersonalSessionInfoRequest`](../../models.gen.go#L762).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -253,7 +253,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Employees.GetPersonalSessionInfoReque
 
 ## iikotransport-publicapi-contracts-employees-getpersonalsessioninforesponse
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Employees.GetPersonalSessionInfoResponse`. Go [`IikoTransportPublicApiContractsEmployeesGetPersonalSessionInfoResponse`](../../api.gen.go#L19566).
+OpenAPI `iikoTransport.PublicApi.Contracts.Employees.GetPersonalSessionInfoResponse`. Go [`ContractsEmployeesGetPersonalSessionInfoResponse`](../../models.gen.go#L765).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -267,7 +267,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Employees.GetPersonalSessionInfoRespo
 
 ## iikotransport-publicapi-contracts-employees-getterminalgroupsofemployeerequest
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Employees.GetTerminalGroupsOfEmployeeRequest`. Go [`IikoTransportPublicApiContractsEmployeesGetTerminalGroupsOfEmployeeRequest`](../../api.gen.go#L19578).
+OpenAPI `iikoTransport.PublicApi.Contracts.Employees.GetTerminalGroupsOfEmployeeRequest`. Go [`ContractsEmployeesGetTerminalGroupsOfEmployeeRequest`](../../models.gen.go#L768).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -279,7 +279,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Employees.GetTerminalGroupsOfEmployee
 
 ## iikotransport-publicapi-contracts-employees-getterminalgroupsofemployeeresponse
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Employees.GetTerminalGroupsOfEmployeeResponse`. Go [`IikoTransportPublicApiContractsEmployeesGetTerminalGroupsOfEmployeeResponse`](../../api.gen.go#L19584).
+OpenAPI `iikoTransport.PublicApi.Contracts.Employees.GetTerminalGroupsOfEmployeeResponse`. Go [`ContractsEmployeesGetTerminalGroupsOfEmployeeResponse`](../../models.gen.go#L771).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -291,7 +291,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Employees.GetTerminalGroupsOfEmployee
 
 ## iikotransport-publicapi-contracts-employees-openpersonalsessionrequest
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Employees.OpenPersonalSessionRequest`. Go [`IikoTransportPublicApiContractsEmployeesOpenPersonalSessionRequest`](../../api.gen.go#L19590).
+OpenAPI `iikoTransport.PublicApi.Contracts.Employees.OpenPersonalSessionRequest`. Go [`ContractsEmployeesOpenPersonalSessionRequest`](../../models.gen.go#L774).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -306,7 +306,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Employees.OpenPersonalSessionRequest`
 
 ## iikotransport-publicapi-contracts-employees-personalshift
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Employees.PersonalShift`. Go [`IikoTransportPublicApiContractsEmployeesPersonalShift`](../../api.gen.go#L19605).
+OpenAPI `iikoTransport.PublicApi.Contracts.Employees.PersonalShift`. Go [`ContractsEmployeesPersonalShift`](../../models.gen.go#L777).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -317,7 +317,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Employees.PersonalShift`. Go [`IikoTr
 
 ## iikotransport-publicapi-contracts-employees-rolecheckresult
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Employees.RoleCheckResult`. Go [`IikoTransportPublicApiContractsEmployeesRoleCheckResult`](../../api.gen.go#L19620).
+OpenAPI `iikoTransport.PublicApi.Contracts.Employees.RoleCheckResult`. Go [`ContractsEmployeesRoleCheckResult`](../../models.gen.go#L780).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |

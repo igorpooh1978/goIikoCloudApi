@@ -8,14 +8,14 @@
 
 | HTTP | Метод Connection | Request | Response | Успех | Ошибки по OpenAPI |
 | --- | --- | --- | --- | --- | --- |
-| <a name="index-createinventorycounteragentsv1"></a> `POST /api/inventory/v1/counteragents/create` | [`CreateInventoryCounteragentsV1`](#createinventorycounteragentsv1) | [`InventoryV1CounteragentsCreateJSONRequestBody`](models-create.md#createcounteragentrequest) | [`*SaveCounteragentResponse`](models-save.md#savecounteragentresponse) | [201](#createinventorycounteragentsv1-http-201) — Объект создан, поля `counteragentId` | [400](#createinventorycounteragentsv1-http-400), [401](#createinventorycounteragentsv1-http-401), [403](#createinventorycounteragentsv1-http-403), [405](#createinventorycounteragentsv1-http-405), [409](#createinventorycounteragentsv1-http-409), [429](#createinventorycounteragentsv1-http-429), [500](#createinventorycounteragentsv1-http-500), [502](#createinventorycounteragentsv1-http-502) |
-| <a name="index-getinventorycounteragentsv1"></a> `POST /api/inventory/v1/counteragents/get` | [`GetInventoryCounteragentsV1`](#getinventorycounteragentsv1) | [`InventoryV1CounteragentsGetJSONRequestBody`](models-get.md#getcounteragentrequest) | [`*Counteragent`](models-counteragent.md#counteragent) | [200](#getinventorycounteragentsv1-http-200) — Поля `cardNumber`, `cellPhone`, `client` и ещё 14 | [400](#getinventorycounteragentsv1-http-400), [401](#getinventorycounteragentsv1-http-401), [403](#getinventorycounteragentsv1-http-403), [404](#getinventorycounteragentsv1-http-404), [405](#getinventorycounteragentsv1-http-405), [429](#getinventorycounteragentsv1-http-429), [500](#getinventorycounteragentsv1-http-500) |
-| <a name="index-listinventorycounteragentsv1"></a> `POST /api/inventory/v1/counteragents/list` | [`ListInventoryCounteragentsV1`](#listinventorycounteragentsv1) | [`InventoryV1CounteragentsListJSONRequestBody`](models-get.md#getcounteragentsrequest) | [`*GetCounteragentsResponse`](models-get.md#getcounteragentsresponse) | [200](#listinventorycounteragentsv1-http-200) — Список в `counteragents` | [400](#listinventorycounteragentsv1-http-400), [401](#listinventorycounteragentsv1-http-401), [403](#listinventorycounteragentsv1-http-403), [405](#listinventorycounteragentsv1-http-405), [429](#listinventorycounteragentsv1-http-429), [500](#listinventorycounteragentsv1-http-500) |
-| <a name="index-createinventorycounteragentspricelistv1"></a> `POST /api/inventory/v1/counteragents/pricelist/create` | [`CreateInventoryCounteragentsPricelistV1`](#createinventorycounteragentspricelistv1) | [`InventoryV1CounteragentsPricelistCreateJSONRequestBody`](models-supplier.md#supplierpricelistcreaterequest) | [`*SupplierPriceListSaveResponse`](models-supplier.md#supplierpricelistsaveresponse) | [200](#createinventorycounteragentspricelistv1-http-200) — Поля `messages`, `priceListId` | [400](#createinventorycounteragentspricelistv1-http-400), [401](#createinventorycounteragentspricelistv1-http-401), [403](#createinventorycounteragentspricelistv1-http-403), [404](#createinventorycounteragentspricelistv1-http-404), [405](#createinventorycounteragentspricelistv1-http-405), [429](#createinventorycounteragentspricelistv1-http-429), [500](#createinventorycounteragentspricelistv1-http-500), [502](#createinventorycounteragentspricelistv1-http-502), [504](#createinventorycounteragentspricelistv1-http-504) |
-| <a name="index-deleteinventorycounteragentspricelistv1"></a> `POST /api/inventory/v1/counteragents/pricelist/delete` | [`DeleteInventoryCounteragentsPricelistV1`](#deleteinventorycounteragentspricelistv1) | [`InventoryV1CounteragentsPricelistDeleteJSONRequestBody`](models-supplier.md#supplierpricelistdeleterequest) | [`*SupplierPriceListDeleteResponse`](models-supplier.md#supplierpricelistdeleteresponse) | [200](#deleteinventorycounteragentspricelistv1-http-200) — Поля `priceListId` | [400](#deleteinventorycounteragentspricelistv1-http-400), [401](#deleteinventorycounteragentspricelistv1-http-401), [403](#deleteinventorycounteragentspricelistv1-http-403), [404](#deleteinventorycounteragentspricelistv1-http-404), [405](#deleteinventorycounteragentspricelistv1-http-405), [429](#deleteinventorycounteragentspricelistv1-http-429), [500](#deleteinventorycounteragentspricelistv1-http-500), [502](#deleteinventorycounteragentspricelistv1-http-502), [504](#deleteinventorycounteragentspricelistv1-http-504) |
-| <a name="index-listinventorycounteragentspricelistsv1"></a> `POST /api/inventory/v1/counteragents/pricelist/list` | [`ListInventoryCounteragentsPricelistsV1`](#listinventorycounteragentspricelistsv1) | [`InventoryV1CounteragentsPricelistListJSONRequestBody`](models-get.md#getpricelistrequest) | [`*GetPriceListResponse`](models-get.md#getpricelistresponse) | [200](#listinventorycounteragentspricelistsv1-http-200) — Список в `items` | [400](#listinventorycounteragentspricelistsv1-http-400), [401](#listinventorycounteragentspricelistsv1-http-401), [403](#listinventorycounteragentspricelistsv1-http-403), [404](#listinventorycounteragentspricelistsv1-http-404), [405](#listinventorycounteragentspricelistsv1-http-405), [429](#listinventorycounteragentspricelistsv1-http-429), [500](#listinventorycounteragentspricelistsv1-http-500) |
-| <a name="index-updateinventorycounteragentspricelistv1"></a> `POST /api/inventory/v1/counteragents/pricelist/update` | [`UpdateInventoryCounteragentsPricelistV1`](#updateinventorycounteragentspricelistv1) | [`InventoryV1CounteragentsPricelistUpdateJSONRequestBody`](models-supplier.md#supplierpricelistupdaterequest) | [`*SupplierPriceListSaveResponse`](models-supplier.md#supplierpricelistsaveresponse) | [200](#updateinventorycounteragentspricelistv1-http-200) — Поля `messages`, `priceListId` | [400](#updateinventorycounteragentspricelistv1-http-400), [401](#updateinventorycounteragentspricelistv1-http-401), [403](#updateinventorycounteragentspricelistv1-http-403), [404](#updateinventorycounteragentspricelistv1-http-404), [405](#updateinventorycounteragentspricelistv1-http-405), [429](#updateinventorycounteragentspricelistv1-http-429), [500](#updateinventorycounteragentspricelistv1-http-500), [502](#updateinventorycounteragentspricelistv1-http-502), [504](#updateinventorycounteragentspricelistv1-http-504) |
-| <a name="index-updateinventorycounteragentsv1"></a> `POST /api/inventory/v1/counteragents/update` | [`UpdateInventoryCounteragentsV1`](#updateinventorycounteragentsv1) | [`InventoryV1CounteragentsUpdateJSONRequestBody`](models-update.md#updatecounteragentrequest) | [`*SaveCounteragentResponse`](models-save.md#savecounteragentresponse) | [200](#updateinventorycounteragentsv1-http-200) — Поля `counteragentId` | [400](#updateinventorycounteragentsv1-http-400), [401](#updateinventorycounteragentsv1-http-401), [403](#updateinventorycounteragentsv1-http-403), [404](#updateinventorycounteragentsv1-http-404), [405](#updateinventorycounteragentsv1-http-405), [409](#updateinventorycounteragentsv1-http-409), [429](#updateinventorycounteragentsv1-http-429), [500](#updateinventorycounteragentsv1-http-500), [502](#updateinventorycounteragentsv1-http-502) |
+| <a name="index-createinventorycounteragentsv1"></a> `POST /api/inventory/v1/counteragents/create` | [`CreateInventoryCounteragentsV1`](#createinventorycounteragentsv1) | [`InventoryV1CounteragentsCreateRequest`](models-create.md#createcounteragentrequest) | [`*SaveCounteragentResponse`](models-save.md#savecounteragentresponse) | [201](#createinventorycounteragentsv1-http-201) — Объект создан, поля `counteragentId` | [400](#createinventorycounteragentsv1-http-400), [401](#createinventorycounteragentsv1-http-401), [403](#createinventorycounteragentsv1-http-403), [405](#createinventorycounteragentsv1-http-405), [409](#createinventorycounteragentsv1-http-409), [429](#createinventorycounteragentsv1-http-429), [500](#createinventorycounteragentsv1-http-500), [502](#createinventorycounteragentsv1-http-502) |
+| <a name="index-getinventorycounteragentsv1"></a> `POST /api/inventory/v1/counteragents/get` | [`GetInventoryCounteragentsV1`](#getinventorycounteragentsv1) | [`InventoryV1CounteragentsGetRequest`](models-get.md#getcounteragentrequest) | [`*Counteragent`](models-counteragent.md#counteragent) | [200](#getinventorycounteragentsv1-http-200) — Поля `cardNumber`, `cellPhone`, `client` и ещё 14 | [400](#getinventorycounteragentsv1-http-400), [401](#getinventorycounteragentsv1-http-401), [403](#getinventorycounteragentsv1-http-403), [404](#getinventorycounteragentsv1-http-404), [405](#getinventorycounteragentsv1-http-405), [429](#getinventorycounteragentsv1-http-429), [500](#getinventorycounteragentsv1-http-500) |
+| <a name="index-listinventorycounteragentsv1"></a> `POST /api/inventory/v1/counteragents/list` | [`ListInventoryCounteragentsV1`](#listinventorycounteragentsv1) | [`InventoryV1CounteragentsListRequest`](models-get.md#getcounteragentsrequest) | [`*GetCounteragentsResponse`](models-get.md#getcounteragentsresponse) | [200](#listinventorycounteragentsv1-http-200) — Список в `counteragents` | [400](#listinventorycounteragentsv1-http-400), [401](#listinventorycounteragentsv1-http-401), [403](#listinventorycounteragentsv1-http-403), [405](#listinventorycounteragentsv1-http-405), [429](#listinventorycounteragentsv1-http-429), [500](#listinventorycounteragentsv1-http-500) |
+| <a name="index-createinventorycounteragentspricelistv1"></a> `POST /api/inventory/v1/counteragents/pricelist/create` | [`CreateInventoryCounteragentsPricelistV1`](#createinventorycounteragentspricelistv1) | [`InventoryV1CounteragentsPricelistCreateRequest`](models-supplier.md#supplierpricelistcreaterequest) | [`*SupplierPriceListSaveResponse`](models-supplier.md#supplierpricelistsaveresponse) | [200](#createinventorycounteragentspricelistv1-http-200) — Поля `messages`, `priceListId` | [400](#createinventorycounteragentspricelistv1-http-400), [401](#createinventorycounteragentspricelistv1-http-401), [403](#createinventorycounteragentspricelistv1-http-403), [404](#createinventorycounteragentspricelistv1-http-404), [405](#createinventorycounteragentspricelistv1-http-405), [429](#createinventorycounteragentspricelistv1-http-429), [500](#createinventorycounteragentspricelistv1-http-500), [502](#createinventorycounteragentspricelistv1-http-502), [504](#createinventorycounteragentspricelistv1-http-504) |
+| <a name="index-deleteinventorycounteragentspricelistv1"></a> `POST /api/inventory/v1/counteragents/pricelist/delete` | [`DeleteInventoryCounteragentsPricelistV1`](#deleteinventorycounteragentspricelistv1) | [`InventoryV1CounteragentsPricelistDeleteRequest`](models-supplier.md#supplierpricelistdeleterequest) | [`*SupplierPriceListDeleteResponse`](models-supplier.md#supplierpricelistdeleteresponse) | [200](#deleteinventorycounteragentspricelistv1-http-200) — Поля `priceListId` | [400](#deleteinventorycounteragentspricelistv1-http-400), [401](#deleteinventorycounteragentspricelistv1-http-401), [403](#deleteinventorycounteragentspricelistv1-http-403), [404](#deleteinventorycounteragentspricelistv1-http-404), [405](#deleteinventorycounteragentspricelistv1-http-405), [429](#deleteinventorycounteragentspricelistv1-http-429), [500](#deleteinventorycounteragentspricelistv1-http-500), [502](#deleteinventorycounteragentspricelistv1-http-502), [504](#deleteinventorycounteragentspricelistv1-http-504) |
+| <a name="index-listinventorycounteragentspricelistsv1"></a> `POST /api/inventory/v1/counteragents/pricelist/list` | [`ListInventoryCounteragentsPricelistsV1`](#listinventorycounteragentspricelistsv1) | [`InventoryV1CounteragentsPricelistListRequest`](models-get.md#getpricelistrequest) | [`*GetPriceListResponse`](models-get.md#getpricelistresponse) | [200](#listinventorycounteragentspricelistsv1-http-200) — Список в `items` | [400](#listinventorycounteragentspricelistsv1-http-400), [401](#listinventorycounteragentspricelistsv1-http-401), [403](#listinventorycounteragentspricelistsv1-http-403), [404](#listinventorycounteragentspricelistsv1-http-404), [405](#listinventorycounteragentspricelistsv1-http-405), [429](#listinventorycounteragentspricelistsv1-http-429), [500](#listinventorycounteragentspricelistsv1-http-500) |
+| <a name="index-updateinventorycounteragentspricelistv1"></a> `POST /api/inventory/v1/counteragents/pricelist/update` | [`UpdateInventoryCounteragentsPricelistV1`](#updateinventorycounteragentspricelistv1) | [`InventoryV1CounteragentsPricelistUpdateRequest`](models-supplier.md#supplierpricelistupdaterequest) | [`*SupplierPriceListSaveResponse`](models-supplier.md#supplierpricelistsaveresponse) | [200](#updateinventorycounteragentspricelistv1-http-200) — Поля `messages`, `priceListId` | [400](#updateinventorycounteragentspricelistv1-http-400), [401](#updateinventorycounteragentspricelistv1-http-401), [403](#updateinventorycounteragentspricelistv1-http-403), [404](#updateinventorycounteragentspricelistv1-http-404), [405](#updateinventorycounteragentspricelistv1-http-405), [429](#updateinventorycounteragentspricelistv1-http-429), [500](#updateinventorycounteragentspricelistv1-http-500), [502](#updateinventorycounteragentspricelistv1-http-502), [504](#updateinventorycounteragentspricelistv1-http-504) |
+| <a name="index-updateinventorycounteragentsv1"></a> `POST /api/inventory/v1/counteragents/update` | [`UpdateInventoryCounteragentsV1`](#updateinventorycounteragentsv1) | [`InventoryV1CounteragentsUpdateRequest`](models-update.md#updatecounteragentrequest) | [`*SaveCounteragentResponse`](models-save.md#savecounteragentresponse) | [200](#updateinventorycounteragentsv1-http-200) — Поля `counteragentId` | [400](#updateinventorycounteragentsv1-http-400), [401](#updateinventorycounteragentsv1-http-401), [403](#updateinventorycounteragentsv1-http-403), [404](#updateinventorycounteragentsv1-http-404), [405](#updateinventorycounteragentsv1-http-405), [409](#updateinventorycounteragentsv1-http-409), [429](#updateinventorycounteragentsv1-http-429), [500](#updateinventorycounteragentsv1-http-500), [502](#updateinventorycounteragentsv1-http-502) |
 
 ## CreateInventoryCounteragentsV1
 
@@ -26,7 +26,7 @@
 Создаёт данные ресурса `counteragents` в группе «Inventory.Counteragents».
 
 ```go
-CreateInventoryCounteragentsV1(ctx context.Context, request InventoryV1CounteragentsCreateJSONRequestBody, timeoutSeconds *int) (*SaveCounteragentResponse, error)
+CreateInventoryCounteragentsV1(ctx context.Context, request InventoryV1CounteragentsCreateRequest, timeoutSeconds *int) (*SaveCounteragentResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -37,7 +37,7 @@ CreateInventoryCounteragentsV1(ctx context.Context, request InventoryV1Counterag
 
 ### Тело запроса
 
-Тип аргумента `request` — [`InventoryV1CounteragentsCreateJSONRequestBody`](../../api.gen.go#L28909).
+Тип аргумента `request` — [`InventoryV1CounteragentsCreateRequest`](../../models.gen.go#L2109).
 
 OpenAPI требует JSON-тело.
 
@@ -97,7 +97,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.InventoryV1CounteragentsCreateJSONRequestBody
+var request iikocloud.InventoryV1CounteragentsCreateRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -148,7 +148,7 @@ if err != nil {
 Читает данные ресурса `counteragents` в группе «Inventory.Counteragents».
 
 ```go
-GetInventoryCounteragentsV1(ctx context.Context, request InventoryV1CounteragentsGetJSONRequestBody, timeoutSeconds *int) (*Counteragent, error)
+GetInventoryCounteragentsV1(ctx context.Context, request InventoryV1CounteragentsGetRequest, timeoutSeconds *int) (*Counteragent, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -159,7 +159,7 @@ GetInventoryCounteragentsV1(ctx context.Context, request InventoryV1Counteragent
 
 ### Тело запроса
 
-Тип аргумента `request` — [`InventoryV1CounteragentsGetJSONRequestBody`](../../api.gen.go#L28912).
+Тип аргумента `request` — [`InventoryV1CounteragentsGetRequest`](../../models.gen.go#L2112).
 
 OpenAPI требует JSON-тело.
 
@@ -184,7 +184,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.InventoryV1CounteragentsGetJSONRequestBody
+var request iikocloud.InventoryV1CounteragentsGetRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -254,7 +254,7 @@ if err != nil {
 Получает список данные ресурса `counteragents` в группе «Inventory.Counteragents».
 
 ```go
-ListInventoryCounteragentsV1(ctx context.Context, request InventoryV1CounteragentsListJSONRequestBody, timeoutSeconds *int) (*GetCounteragentsResponse, error)
+ListInventoryCounteragentsV1(ctx context.Context, request InventoryV1CounteragentsListRequest, timeoutSeconds *int) (*GetCounteragentsResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -265,7 +265,7 @@ ListInventoryCounteragentsV1(ctx context.Context, request InventoryV1Counteragen
 
 ### Тело запроса
 
-Тип аргумента `request` — [`InventoryV1CounteragentsListJSONRequestBody`](../../api.gen.go#L28915).
+Тип аргумента `request` — [`InventoryV1CounteragentsListRequest`](../../models.gen.go#L2115).
 
 OpenAPI требует JSON-тело.
 
@@ -292,7 +292,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.InventoryV1CounteragentsListJSONRequestBody
+var request iikocloud.InventoryV1CounteragentsListRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -344,7 +344,7 @@ if err != nil {
 Создаёт данные ресурса `pricelist` в группе «Inventory.Counteragents».
 
 ```go
-CreateInventoryCounteragentsPricelistV1(ctx context.Context, request InventoryV1CounteragentsPricelistCreateJSONRequestBody, timeoutSeconds *int) (*SupplierPriceListSaveResponse, error)
+CreateInventoryCounteragentsPricelistV1(ctx context.Context, request InventoryV1CounteragentsPricelistCreateRequest, timeoutSeconds *int) (*SupplierPriceListSaveResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -355,7 +355,7 @@ CreateInventoryCounteragentsPricelistV1(ctx context.Context, request InventoryV1
 
 ### Тело запроса
 
-Тип аргумента `request` — [`InventoryV1CounteragentsPricelistCreateJSONRequestBody`](../../api.gen.go#L28918).
+Тип аргумента `request` — [`InventoryV1CounteragentsPricelistCreateRequest`](../../models.gen.go#L2118).
 
 OpenAPI требует JSON-тело.
 
@@ -384,7 +384,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.InventoryV1CounteragentsPricelistCreateJSONRequestBody
+var request iikocloud.InventoryV1CounteragentsPricelistCreateRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -437,7 +437,7 @@ if err != nil {
 Удаляет данные ресурса `pricelist` в группе «Inventory.Counteragents».
 
 ```go
-DeleteInventoryCounteragentsPricelistV1(ctx context.Context, request InventoryV1CounteragentsPricelistDeleteJSONRequestBody, timeoutSeconds *int) (*SupplierPriceListDeleteResponse, error)
+DeleteInventoryCounteragentsPricelistV1(ctx context.Context, request InventoryV1CounteragentsPricelistDeleteRequest, timeoutSeconds *int) (*SupplierPriceListDeleteResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -448,7 +448,7 @@ DeleteInventoryCounteragentsPricelistV1(ctx context.Context, request InventoryV1
 
 ### Тело запроса
 
-Тип аргумента `request` — [`InventoryV1CounteragentsPricelistDeleteJSONRequestBody`](../../api.gen.go#L28921).
+Тип аргумента `request` — [`InventoryV1CounteragentsPricelistDeleteRequest`](../../models.gen.go#L2121).
 
 OpenAPI требует JSON-тело.
 
@@ -472,7 +472,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.InventoryV1CounteragentsPricelistDeleteJSONRequestBody
+var request iikocloud.InventoryV1CounteragentsPricelistDeleteRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -524,7 +524,7 @@ if err != nil {
 Получает список данные ресурса `pricelist` в группе «Inventory.Counteragents».
 
 ```go
-ListInventoryCounteragentsPricelistsV1(ctx context.Context, request InventoryV1CounteragentsPricelistListJSONRequestBody, timeoutSeconds *int) (*GetPriceListResponse, error)
+ListInventoryCounteragentsPricelistsV1(ctx context.Context, request InventoryV1CounteragentsPricelistListRequest, timeoutSeconds *int) (*GetPriceListResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -535,7 +535,7 @@ ListInventoryCounteragentsPricelistsV1(ctx context.Context, request InventoryV1C
 
 ### Тело запроса
 
-Тип аргумента `request` — [`InventoryV1CounteragentsPricelistListJSONRequestBody`](../../api.gen.go#L28924).
+Тип аргумента `request` — [`InventoryV1CounteragentsPricelistListRequest`](../../models.gen.go#L2124).
 
 OpenAPI требует JSON-тело.
 
@@ -558,7 +558,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.InventoryV1CounteragentsPricelistListJSONRequestBody
+var request iikocloud.InventoryV1CounteragentsPricelistListRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -612,7 +612,7 @@ if err != nil {
 Обновляет данные ресурса `pricelist` в группе «Inventory.Counteragents».
 
 ```go
-UpdateInventoryCounteragentsPricelistV1(ctx context.Context, request InventoryV1CounteragentsPricelistUpdateJSONRequestBody, timeoutSeconds *int) (*SupplierPriceListSaveResponse, error)
+UpdateInventoryCounteragentsPricelistV1(ctx context.Context, request InventoryV1CounteragentsPricelistUpdateRequest, timeoutSeconds *int) (*SupplierPriceListSaveResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -623,7 +623,7 @@ UpdateInventoryCounteragentsPricelistV1(ctx context.Context, request InventoryV1
 
 ### Тело запроса
 
-Тип аргумента `request` — [`InventoryV1CounteragentsPricelistUpdateJSONRequestBody`](../../api.gen.go#L28927).
+Тип аргумента `request` — [`InventoryV1CounteragentsPricelistUpdateRequest`](../../models.gen.go#L2127).
 
 OpenAPI требует JSON-тело.
 
@@ -652,7 +652,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.InventoryV1CounteragentsPricelistUpdateJSONRequestBody
+var request iikocloud.InventoryV1CounteragentsPricelistUpdateRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -705,7 +705,7 @@ if err != nil {
 Обновляет данные ресурса `counteragents` в группе «Inventory.Counteragents».
 
 ```go
-UpdateInventoryCounteragentsV1(ctx context.Context, request InventoryV1CounteragentsUpdateJSONRequestBody, timeoutSeconds *int) (*SaveCounteragentResponse, error)
+UpdateInventoryCounteragentsV1(ctx context.Context, request InventoryV1CounteragentsUpdateRequest, timeoutSeconds *int) (*SaveCounteragentResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -716,7 +716,7 @@ UpdateInventoryCounteragentsV1(ctx context.Context, request InventoryV1Counterag
 
 ### Тело запроса
 
-Тип аргумента `request` — [`InventoryV1CounteragentsUpdateJSONRequestBody`](../../api.gen.go#L28930).
+Тип аргумента `request` — [`InventoryV1CounteragentsUpdateRequest`](../../models.gen.go#L2130).
 
 OpenAPI требует JSON-тело.
 
@@ -778,7 +778,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.InventoryV1CounteragentsUpdateJSONRequestBody
+var request iikocloud.InventoryV1CounteragentsUpdateRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }

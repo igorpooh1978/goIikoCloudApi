@@ -8,10 +8,10 @@
 
 | HTTP | Метод Connection | Request | Response | Успех | Ошибки по OpenAPI |
 | --- | --- | --- | --- | --- | --- |
-| <a name="index-listinventoryorganizationssettingsv1"></a> `POST /api/inventory/v1/organizations/settings/list` | [`ListInventoryOrganizationsSettingsV1`](#listinventoryorganizationssettingsv1) | [`InventoryV1OrganizationsSettingsListJSONRequestBody`](models-organization.md#organizationrequest) | [`*CorporationSettings`](models-corporation.md#corporationsettings) | [200](#listinventoryorganizationssettingsv1-http-200) — Поля `crmId`, `currency`, `defaultDeviationAction` и ещё 15 | [400](#listinventoryorganizationssettingsv1-http-400), [401](#listinventoryorganizationssettingsv1-http-401), [429](#listinventoryorganizationssettingsv1-http-429), [500](#listinventoryorganizationssettingsv1-http-500) |
-| <a name="index-getinventoryorganizationstreev1"></a> `POST /api/inventory/v1/organizations/tree` | [`GetInventoryOrganizationsTreeV1`](#getinventoryorganizationstreev1) · deprecated | [`InventoryV1OrganizationsTreeJSONRequestBody`](models-organization.md#organizationrequest) | [`*[]JurPerson`](models-jur.md#jurperson) | [200](#getinventoryorganizationstreev1-http-200) — Массив элементов `JurPerson` | [400](#getinventoryorganizationstreev1-http-400), [401](#getinventoryorganizationstreev1-http-401), [429](#getinventoryorganizationstreev1-http-429), [500](#getinventoryorganizationstreev1-http-500) |
-| <a name="index-listinventorystoresv1"></a> `POST /api/inventory/v1/stores/list` | [`ListInventoryStoresV1`](#listinventorystoresv1) · deprecated | [`InventoryV1StoresListJSONRequestBody`](models-stores.md#storeslistrequest) | [`*StoreListResponse`](models-store.md#storelistresponse) | [200](#listinventorystoresv1-http-200) — Список в `stores` | [400](#listinventorystoresv1-http-400), [401](#listinventorystoresv1-http-401), [429](#listinventorystoresv1-http-429), [500](#listinventorystoresv1-http-500) |
-| <a name="index-getinventoryorganizationstreev2"></a> `POST /api/inventory/v2/organizations/tree` | [`GetInventoryOrganizationsTreeV2`](#getinventoryorganizationstreev2) | [`InventoryV2OrganizationsTreeJSONRequestBody`](models-organization.md#organizationrequest) | [`*[]JurPersonV2`](models-jur.md#jurpersonv2) | [200](#getinventoryorganizationstreev2-http-200) — Массив элементов `JurPersonV2` | [400](#getinventoryorganizationstreev2-http-400), [401](#getinventoryorganizationstreev2-http-401), [429](#getinventoryorganizationstreev2-http-429), [500](#getinventoryorganizationstreev2-http-500) |
+| <a name="index-listinventoryorganizationssettingsv1"></a> `POST /api/inventory/v1/organizations/settings/list` | [`ListInventoryOrganizationsSettingsV1`](#listinventoryorganizationssettingsv1) | [`InventoryV1OrganizationsSettingsListRequest`](models-organization.md#organizationrequest) | [`*CorporationSettings`](models-corporation.md#corporationsettings) | [200](#listinventoryorganizationssettingsv1-http-200) — Поля `crmId`, `currency`, `defaultDeviationAction` и ещё 15 | [400](#listinventoryorganizationssettingsv1-http-400), [401](#listinventoryorganizationssettingsv1-http-401), [429](#listinventoryorganizationssettingsv1-http-429), [500](#listinventoryorganizationssettingsv1-http-500) |
+| <a name="index-getinventoryorganizationstreev1"></a> `POST /api/inventory/v1/organizations/tree` | [`GetInventoryOrganizationsTreeV1`](#getinventoryorganizationstreev1) · deprecated | [`InventoryV1OrganizationsTreeRequest`](models-organization.md#organizationrequest) | [`*[]JurPerson`](models-jur.md#jurperson) | [200](#getinventoryorganizationstreev1-http-200) — Массив элементов `JurPerson` | [400](#getinventoryorganizationstreev1-http-400), [401](#getinventoryorganizationstreev1-http-401), [429](#getinventoryorganizationstreev1-http-429), [500](#getinventoryorganizationstreev1-http-500) |
+| <a name="index-listinventorystoresv1"></a> `POST /api/inventory/v1/stores/list` | [`ListInventoryStoresV1`](#listinventorystoresv1) · deprecated | [`InventoryV1StoresListRequest`](models-stores.md#storeslistrequest) | [`*StoreListResponse`](models-store.md#storelistresponse) | [200](#listinventorystoresv1-http-200) — Список в `stores` | [400](#listinventorystoresv1-http-400), [401](#listinventorystoresv1-http-401), [429](#listinventorystoresv1-http-429), [500](#listinventorystoresv1-http-500) |
+| <a name="index-getinventoryorganizationstreev2"></a> `POST /api/inventory/v2/organizations/tree` | [`GetInventoryOrganizationsTreeV2`](#getinventoryorganizationstreev2) | [`InventoryV2OrganizationsTreeRequest`](models-organization.md#organizationrequest) | [`*[]JurPersonV2`](models-jur.md#jurpersonv2) | [200](#getinventoryorganizationstreev2-http-200) — Массив элементов `JurPersonV2` | [400](#getinventoryorganizationstreev2-http-400), [401](#getinventoryorganizationstreev2-http-401), [429](#getinventoryorganizationstreev2-http-429), [500](#getinventoryorganizationstreev2-http-500) |
 
 ## ListInventoryOrganizationsSettingsV1
 
@@ -22,7 +22,7 @@
 Получает список данные ресурса `settings` в группе «Inventory.Organizations».
 
 ```go
-ListInventoryOrganizationsSettingsV1(ctx context.Context, request InventoryV1OrganizationsSettingsListJSONRequestBody, timeoutSeconds *int) (*CorporationSettings, error)
+ListInventoryOrganizationsSettingsV1(ctx context.Context, request InventoryV1OrganizationsSettingsListRequest, timeoutSeconds *int) (*CorporationSettings, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -33,7 +33,7 @@ ListInventoryOrganizationsSettingsV1(ctx context.Context, request InventoryV1Org
 
 ### Тело запроса
 
-Тип аргумента `request` — [`InventoryV1OrganizationsSettingsListJSONRequestBody`](../../api.gen.go#L29090).
+Тип аргумента `request` — [`InventoryV1OrganizationsSettingsListRequest`](../../models.gen.go#L2262).
 
 OpenAPI требует JSON-тело.
 
@@ -52,7 +52,7 @@ OpenAPI не перечисляет отдельные поля для этог�
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.InventoryV1OrganizationsSettingsListJSONRequestBody
+var request iikocloud.InventoryV1OrganizationsSettingsListRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -121,7 +121,7 @@ if err != nil {
 iiko пометила операцию как устаревшую.
 
 ```go
-GetInventoryOrganizationsTreeV1(ctx context.Context, request InventoryV1OrganizationsTreeJSONRequestBody, timeoutSeconds *int) (*[]JurPerson, error)
+GetInventoryOrganizationsTreeV1(ctx context.Context, request InventoryV1OrganizationsTreeRequest, timeoutSeconds *int) (*[]JurPerson, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -132,7 +132,7 @@ GetInventoryOrganizationsTreeV1(ctx context.Context, request InventoryV1Organiza
 
 ### Тело запроса
 
-Тип аргумента `request` — [`InventoryV1OrganizationsTreeJSONRequestBody`](../../api.gen.go#L29095).
+Тип аргумента `request` — [`InventoryV1OrganizationsTreeRequest`](../../models.gen.go#L2265).
 
 OpenAPI требует JSON-тело.
 
@@ -151,7 +151,7 @@ OpenAPI не перечисляет отдельные поля для этог�
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.InventoryV1OrganizationsTreeJSONRequestBody
+var request iikocloud.InventoryV1OrganizationsTreeRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -200,7 +200,7 @@ if err != nil {
 iiko пометила операцию как устаревшую.
 
 ```go
-ListInventoryStoresV1(ctx context.Context, request InventoryV1StoresListJSONRequestBody, timeoutSeconds *int) (*StoreListResponse, error)
+ListInventoryStoresV1(ctx context.Context, request InventoryV1StoresListRequest, timeoutSeconds *int) (*StoreListResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -211,7 +211,7 @@ ListInventoryStoresV1(ctx context.Context, request InventoryV1StoresListJSONRequ
 
 ### Тело запроса
 
-Тип аргумента `request` — [`InventoryV1StoresListJSONRequestBody`](../../api.gen.go#L29221).
+Тип аргумента `request` — [`InventoryV1StoresListRequest`](../../models.gen.go#L2373).
 
 OpenAPI требует JSON-тело.
 
@@ -236,7 +236,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.InventoryV1StoresListJSONRequestBody
+var request iikocloud.InventoryV1StoresListRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -283,7 +283,7 @@ if err != nil {
 Получает данные для `organizations/tree` в группе «Inventory.Organizations».
 
 ```go
-GetInventoryOrganizationsTreeV2(ctx context.Context, request InventoryV2OrganizationsTreeJSONRequestBody, timeoutSeconds *int) (*[]JurPersonV2, error)
+GetInventoryOrganizationsTreeV2(ctx context.Context, request InventoryV2OrganizationsTreeRequest, timeoutSeconds *int) (*[]JurPersonV2, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -294,7 +294,7 @@ GetInventoryOrganizationsTreeV2(ctx context.Context, request InventoryV2Organiza
 
 ### Тело запроса
 
-Тип аргумента `request` — [`InventoryV2OrganizationsTreeJSONRequestBody`](../../api.gen.go#L29407).
+Тип аргумента `request` — [`InventoryV2OrganizationsTreeRequest`](../../models.gen.go#L2535).
 
 OpenAPI требует JSON-тело.
 
@@ -313,7 +313,7 @@ OpenAPI не перечисляет отдельные поля для этог�
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.InventoryV2OrganizationsTreeJSONRequestBody
+var request iikocloud.InventoryV2OrganizationsTreeRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }

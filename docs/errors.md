@@ -16,7 +16,7 @@
 
 ```go
 result, err := conn.ListNomenclatureProductsV2(ctx,
-    iikocloud.NomenclatureV2ProductListJSONRequestBody{Limit: new(100)}, nil,
+    iikocloud.NomenclatureV2ProductListRequest{Limit: new(100)}, nil,
 )
 if err != nil {
     var apiErr *iikocloud.APIError

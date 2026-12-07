@@ -64,7 +64,7 @@ for customerID, apiKey := range apiKeysByCustomer {
 
 ```go
 products, err := conn.ListNomenclatureProductsV2(ctx,
-    iikocloud.NomenclatureV2ProductListJSONRequestBody{Limit: new(100)}, nil,
+    iikocloud.NomenclatureV2ProductListRequest{Limit: new(100)}, nil,
 )
 if err != nil {
     return err

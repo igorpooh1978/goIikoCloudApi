@@ -6,7 +6,7 @@
 
 ## iikotransport-publicapi-contracts-cancelcauses-cancelcause
 
-OpenAPI `iikoTransport.PublicApi.Contracts.CancelCauses.CancelCause`. Go [`IikoTransportPublicApiContractsCancelCausesCancelCause`](../../api.gen.go#L16049).
+OpenAPI `iikoTransport.PublicApi.Contracts.CancelCauses.CancelCause`. Go [`ContractsCancelCausesCancelCause`](../../models.gen.go#L123).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -16,7 +16,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.CancelCauses.CancelCause`. Go [`IikoT
 
 ## iikotransport-publicapi-contracts-cancelcauses-cancelcausesrequest
 
-OpenAPI `iikoTransport.PublicApi.Contracts.CancelCauses.CancelCausesRequest`. Go [`IikoTransportPublicApiContractsCancelCausesCancelCausesRequest`](../../api.gen.go#L16061).
+OpenAPI `iikoTransport.PublicApi.Contracts.CancelCauses.CancelCausesRequest`. Go [`ContractsCancelCausesCancelCausesRequest`](../../models.gen.go#L126).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -28,11 +28,11 @@ OpenAPI `iikoTransport.PublicApi.Contracts.CancelCauses.CancelCausesRequest`. Go
 
 ## iikotransport-publicapi-contracts-cancelcauses-cancelcausesresponse
 
-OpenAPI `iikoTransport.PublicApi.Contracts.CancelCauses.CancelCausesResponse`. Go [`IikoTransportPublicApiContractsCancelCausesCancelCausesResponse`](../../api.gen.go#L16067).
+OpenAPI `iikoTransport.PublicApi.Contracts.CancelCauses.CancelCausesResponse`. Go [`ContractsCancelCausesCancelCausesResponse`](../../models.gen.go#L129).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
-| `cancelCauses` | Список — отмена / `causes`. | массив [`IikoTransportPublicApiContractsCancelCausesCancelCause`](models-cancelcauses.md#iikotransport-publicapi-contracts-cancelcauses-cancelcause) | обязательное | — |
+| `cancelCauses` | Список — отмена / `causes`. | массив [`ContractsCancelCausesCancelCause`](models-cancelcauses.md#iikotransport-publicapi-contracts-cancelcauses-cancelcause) | обязательное | — |
 | `correlationId` | Идентификатор вызова для диагностики и обращения в поддержку. | `string` (`uuid`) | обязательное | — |
 
 Используется в операциях

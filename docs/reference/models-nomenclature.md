@@ -6,7 +6,7 @@
 
 ## iikotransport-publicapi-contracts-nomenclature-childmodifierinfo
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Nomenclature.ChildModifierInfo`. Go [`IikoTransportPublicApiContractsNomenclatureChildModifierInfo`](../../api.gen.go#L20138).
+OpenAPI `iikoTransport.PublicApi.Contracts.Nomenclature.ChildModifierInfo`. Go [`ContractsNomenclatureChildModifierInfo`](../../models.gen.go#L906).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -21,7 +21,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Nomenclature.ChildModifierInfo`. Go [
 
 ## iikotransport-publicapi-contracts-nomenclature-externalmenu
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Nomenclature.ExternalMenu`. Go [`IikoTransportPublicApiContractsNomenclatureExternalMenu`](../../api.gen.go#L20165).
+OpenAPI `iikoTransport.PublicApi.Contracts.Nomenclature.ExternalMenu`. Go [`ContractsNomenclatureExternalMenu`](../../models.gen.go#L909).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -30,11 +30,11 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Nomenclature.ExternalMenu`. Go [`Iiko
 
 ## iikotransport-publicapi-contracts-nomenclature-groupmodifierinfo
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Nomenclature.GroupModifierInfo`. Go [`IikoTransportPublicApiContractsNomenclatureGroupModifierInfo`](../../api.gen.go#L20174).
+OpenAPI `iikoTransport.PublicApi.Contracts.Nomenclature.GroupModifierInfo`. Go [`ContractsNomenclatureGroupModifierInfo`](../../models.gen.go#L912).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
-| `childModifiers` | Подробности приведены в описании схемы OpenAPI. | массив [`IikoTransportPublicApiContractsNomenclatureChildModifierInfo`](models-nomenclature.md#iikotransport-publicapi-contracts-nomenclature-childmodifierinfo) | обязательное | — |
+| `childModifiers` | Подробности приведены в описании схемы OpenAPI. | массив [`ContractsNomenclatureChildModifierInfo`](models-nomenclature.md#iikotransport-publicapi-contracts-nomenclature-childmodifierinfo) | обязательное | — |
 | `childModifiersHaveMinMaxRestrictions` | Разрешает задать дочерним модификаторам собственные пределы количества помимо общих для группы. | `boolean` | необязательное, допускает `null` | — |
 | `defaultAmount` | Данные — значение по умолчанию / количество. | `integer` (`int32`) | необязательное, допускает `null` | — |
 | `freeOfChargeAmount` | Данные — `free` / `of` / начисление / количество. | `integer` (`int32`) | необязательное, допускает `null` | — |
@@ -47,7 +47,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Nomenclature.GroupModifierInfo`. Go [
 
 ## iikotransport-publicapi-contracts-nomenclature-menurequest
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Nomenclature.MenuRequest`. Go [`IikoTransportPublicApiContractsNomenclatureMenuRequest`](../../api.gen.go#L20207).
+OpenAPI `iikoTransport.PublicApi.Contracts.Nomenclature.MenuRequest`. Go [`ContractsNomenclatureMenuRequest`](../../models.gen.go#L915).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -65,13 +65,13 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Nomenclature.MenuRequest`. Go [`IikoT
 
 ## iikotransport-publicapi-contracts-nomenclature-menusdataresponse
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Nomenclature.MenusDataResponse`. Go [`IikoTransportPublicApiContractsNomenclatureMenusDataResponse`](../../api.gen.go#L20232).
+OpenAPI `iikoTransport.PublicApi.Contracts.Nomenclature.MenusDataResponse`. Go [`ContractsNomenclatureMenusDataResponse`](../../models.gen.go#L918).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
 | `correlationId` | Идентификатор вызова для диагностики и обращения в поддержку. | `string` (`uuid`) | обязательное | — |
-| `externalMenus` | Список — внешняя система / `menus`. | массив [`IikoTransportPublicApiContractsNomenclatureExternalMenu`](models-nomenclature.md#iikotransport-publicapi-contracts-nomenclature-externalmenu) | необязательное, допускает `null` | — |
-| `priceCategories` | Список — цена / `categories`. | массив [`IikoTransportPublicApiContractsNomenclaturePriceCategory`](models-nomenclature.md#iikotransport-publicapi-contracts-nomenclature-pricecategory) | необязательное, допускает `null` | — |
+| `externalMenus` | Список — внешняя система / `menus`. | массив [`ContractsNomenclatureExternalMenu`](models-nomenclature.md#iikotransport-publicapi-contracts-nomenclature-externalmenu) | необязательное, допускает `null` | — |
+| `priceCategories` | Список — цена / `categories`. | массив [`ContractsNomenclaturePriceCategory`](models-nomenclature.md#iikotransport-publicapi-contracts-nomenclature-pricecategory) | необязательное, допускает `null` | — |
 
 Используется в операциях
 
@@ -79,7 +79,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Nomenclature.MenusDataResponse`. Go [
 
 ## iikotransport-publicapi-contracts-nomenclature-nomenclaturerequest
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Nomenclature.NomenclatureRequest`. Go [`IikoTransportPublicApiContractsNomenclatureNomenclatureRequest`](../../api.gen.go#L20244).
+OpenAPI `iikoTransport.PublicApi.Contracts.Nomenclature.NomenclatureRequest`. Go [`ContractsNomenclatureNomenclatureRequest`](../../models.gen.go#L921).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -88,20 +88,20 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Nomenclature.NomenclatureRequest`. Go
 
 ## iikotransport-publicapi-contracts-nomenclature-nomenclatureresponse
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Nomenclature.NomenclatureResponse`. Go [`IikoTransportPublicApiContractsNomenclatureNomenclatureResponse`](../../api.gen.go#L20253).
+OpenAPI `iikoTransport.PublicApi.Contracts.Nomenclature.NomenclatureResponse`. Go [`ContractsNomenclatureNomenclatureResponse`](../../models.gen.go#L924).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
 | `correlationId` | Идентификатор вызова для диагностики и обращения в поддержку. | `string` (`uuid`) | обязательное | — |
-| `groups` | Группы, входящие в результат или конфигурацию. | массив [`IikoTransportPublicApiContractsNomenclatureProductsGroupInfo`](models-nomenclature.md#iikotransport-publicapi-contracts-nomenclature-productsgroupinfo) | обязательное | — |
-| `productCategories` | Список — товар / `categories`. | массив [`IikoTransportPublicApiContractsNomenclatureProductCategoryInfo`](models-nomenclature.md#iikotransport-publicapi-contracts-nomenclature-productcategoryinfo) | обязательное | — |
-| `products` | Товары, связанные с сущностью или возвращённые в выборке. | массив [`IikoTransportPublicApiContractsNomenclatureProductInfo`](models-nomenclature.md#iikotransport-publicapi-contracts-nomenclature-productinfo) | обязательное | — |
+| `groups` | Группы, входящие в результат или конфигурацию. | массив [`ContractsNomenclatureProductsGroupInfo`](models-nomenclature.md#iikotransport-publicapi-contracts-nomenclature-productsgroupinfo) | обязательное | — |
+| `productCategories` | Список — товар / `categories`. | массив [`ContractsNomenclatureProductCategoryInfo`](models-nomenclature.md#iikotransport-publicapi-contracts-nomenclature-productcategoryinfo) | обязательное | — |
+| `products` | Товары, связанные с сущностью или возвращённые в выборке. | массив [`ContractsNomenclatureProductInfo`](models-nomenclature.md#iikotransport-publicapi-contracts-nomenclature-productinfo) | обязательное | — |
 | `revision` | Версия записи для выгрузки изменений и синхронизации. | `integer` (`int64`) | обязательное | — |
-| `sizes` | Варианты размера позиции. | массив [`IikoTransportPublicApiContractsNomenclatureSize`](models-nomenclature.md#iikotransport-publicapi-contracts-nomenclature-size) | обязательное | — |
+| `sizes` | Варианты размера позиции. | массив [`ContractsNomenclatureSize`](models-nomenclature.md#iikotransport-publicapi-contracts-nomenclature-size) | обязательное | — |
 
 ## iikotransport-publicapi-contracts-nomenclature-orderitemtype
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Nomenclature.OrderItemType`. Go [`IikoTransportPublicApiContractsNomenclatureOrderItemType`](../../api.gen.go#L20274).
+OpenAPI `iikoTransport.PublicApi.Contracts.Nomenclature.OrderItemType`. Go [`ContractsNomenclatureOrderItemType`](../../models.gen.go#L927).
 
 Тип JSON — `string`.
 
@@ -109,7 +109,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Nomenclature.OrderItemType`. Go [`Iik
 
 ## iikotransport-publicapi-contracts-nomenclature-price
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Nomenclature.Price`. Go [`IikoTransportPublicApiContractsNomenclaturePrice`](../../api.gen.go#L20277).
+OpenAPI `iikoTransport.PublicApi.Contracts.Nomenclature.Price`. Go [`ContractsNomenclaturePrice`](../../models.gen.go#L930).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -121,7 +121,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Nomenclature.Price`. Go [`IikoTranspo
 
 ## iikotransport-publicapi-contracts-nomenclature-pricecategory
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Nomenclature.PriceCategory`. Go [`IikoTransportPublicApiContractsNomenclaturePriceCategory`](../../api.gen.go#L20295).
+OpenAPI `iikoTransport.PublicApi.Contracts.Nomenclature.PriceCategory`. Go [`ContractsNomenclaturePriceCategory`](../../models.gen.go#L933).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -130,7 +130,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Nomenclature.PriceCategory`. Go [`Iik
 
 ## iikotransport-publicapi-contracts-nomenclature-productcategoryinfo
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Nomenclature.ProductCategoryInfo`. Go [`IikoTransportPublicApiContractsNomenclatureProductCategoryInfo`](../../api.gen.go#L20304).
+OpenAPI `iikoTransport.PublicApi.Contracts.Nomenclature.ProductCategoryInfo`. Go [`ContractsNomenclatureProductCategoryInfo`](../../models.gen.go#L936).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -140,7 +140,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Nomenclature.ProductCategoryInfo`. Go
 
 ## iikotransport-publicapi-contracts-nomenclature-productinfo
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Nomenclature.ProductInfo`. Go [`IikoTransportPublicApiContractsNomenclatureProductInfo`](../../api.gen.go#L20316).
+OpenAPI `iikoTransport.PublicApi.Contracts.Nomenclature.ProductInfo`. Go [`ContractsNomenclatureProductInfo`](../../models.gen.go#L939).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -157,17 +157,17 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Nomenclature.ProductInfo`. Go [`IikoT
 | `fatFullAmount` | Данные — `fat` / `full` / количество. | `number` (`double`) | необязательное, допускает `null` | — |
 | `fullNameEnglish` | Данные — `full` / название / `english`. | `string` | необязательное, допускает `null` | — |
 | `groupId` | Идентификатор — группа. | `string` (`uuid`) | необязательное, допускает `null` | — |
-| `groupModifiers` | Список — группа / `modifiers`. | массив [`IikoTransportPublicApiContractsNomenclatureGroupModifierInfo`](models-nomenclature.md#iikotransport-publicapi-contracts-nomenclature-groupmodifierinfo) | необязательное | — |
+| `groupModifiers` | Список — группа / `modifiers`. | массив [`ContractsNomenclatureGroupModifierInfo`](models-nomenclature.md#iikotransport-publicapi-contracts-nomenclature-groupmodifierinfo) | необязательное | — |
 | `id` | Идентификатор этой записи в iikoCloud. | `string` (`uuid`) | обязательное | — |
 | `imageLinks` | Список — изображение / `links`. | массив `string` | необязательное | — |
 | `isDeleted` | Указывает, помечена ли запись как удалённая. | `boolean` | необязательное | — |
 | `measureUnit` | Данные — `measure` / единица измерения. | `string` | необязательное | — |
 | `modifierSchemaId` | Идентификатор — модификатор / `schema`. | `string` (`uuid`) | необязательное, допускает `null` | — |
 | `modifierSchemaName` | Название — модификатор / `schema`. | `string` | необязательное, допускает `null` | — |
-| `modifiers` | Модификаторы позиции и их параметры. | массив [`IikoTransportPublicApiContractsNomenclatureSimpleModifierInfo`](models-nomenclature.md#iikotransport-publicapi-contracts-nomenclature-simplemodifierinfo) | необязательное | — |
+| `modifiers` | Модификаторы позиции и их параметры. | массив [`ContractsNomenclatureSimpleModifierInfo`](models-nomenclature.md#iikotransport-publicapi-contracts-nomenclature-simplemodifierinfo) | необязательное | — |
 | `name` | Отображаемое наименование записи. | `string` | обязательное | — |
 | `order` | Данные заказа. Состав позиций, оплат и других блоков задаёт вложенная модель. | `integer` (`int32`) | необязательное | — |
-| `orderItemType` | Вид — заказ / позиция. | `allOf` ([`IikoTransportPublicApiContractsNomenclatureOrderItemType`](models-nomenclature.md#iikotransport-publicapi-contracts-nomenclature-orderitemtype)) | необязательное | — |
+| `orderItemType` | Вид — заказ / позиция. | `allOf` ([`ContractsNomenclatureOrderItemType`](models-nomenclature.md#iikotransport-publicapi-contracts-nomenclature-orderitemtype)) | необязательное | — |
 | `parentGroup` | Идентификатор — родительская запись / группа. | `string` (`uuid`) | необязательное, допускает `null` | — |
 | `paymentSubject` | Данные — оплата / `subject`. | `string` | необязательное, допускает `null` | — |
 | `productCategoryId` | Идентификатор — товар / категория. | `string` (`uuid`) | необязательное, допускает `null` | — |
@@ -177,7 +177,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Nomenclature.ProductInfo`. Go [`IikoT
 | `seoKeywords` | Подробности приведены в описании схемы OpenAPI. | `string` | необязательное, допускает `null` | — |
 | `seoText` | Данные — `seo` / текст. | `string` | необязательное, допускает `null` | — |
 | `seoTitle` | Подробности приведены в описании схемы OpenAPI. | `string` | необязательное, допускает `null` | — |
-| `sizePrices` | Список — размер / `prices`. | массив [`IikoTransportPublicApiContractsNomenclatureSizePrice`](models-nomenclature.md#iikotransport-publicapi-contracts-nomenclature-sizeprice) | необязательное | — |
+| `sizePrices` | Список — размер / `prices`. | массив [`ContractsNomenclatureSizePrice`](models-nomenclature.md#iikotransport-publicapi-contracts-nomenclature-sizeprice) | необязательное | — |
 | `splittable` | Указывает, можно ли делить позицию. | `boolean` | обязательное | — |
 | `tags` | Теги, присвоенные записи. | массив `string` | необязательное, допускает `null` | — |
 | `type` | Вид записи или операции. Его значение выбирает допустимую модель либо вариант обработки. | `string` | необязательное, допускает `null` | — |
@@ -186,7 +186,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Nomenclature.ProductInfo`. Go [`IikoT
 
 ## iikotransport-publicapi-contracts-nomenclature-productsgroupinfo
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Nomenclature.ProductsGroupInfo`. Go [`IikoTransportPublicApiContractsNomenclatureProductsGroupInfo`](../../api.gen.go#L20436).
+OpenAPI `iikoTransport.PublicApi.Contracts.Nomenclature.ProductsGroupInfo`. Go [`ContractsNomenclatureProductsGroupInfo`](../../models.gen.go#L942).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -209,7 +209,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Nomenclature.ProductsGroupInfo`. Go [
 
 ## iikotransport-publicapi-contracts-nomenclature-simplemodifierinfo
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Nomenclature.SimpleModifierInfo`. Go [`IikoTransportPublicApiContractsNomenclatureSimpleModifierInfo`](../../api.gen.go#L20487).
+OpenAPI `iikoTransport.PublicApi.Contracts.Nomenclature.SimpleModifierInfo`. Go [`ContractsNomenclatureSimpleModifierInfo`](../../models.gen.go#L945).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -224,7 +224,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Nomenclature.SimpleModifierInfo`. Go 
 
 ## iikotransport-publicapi-contracts-nomenclature-size
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Nomenclature.Size`. Go [`IikoTransportPublicApiContractsNomenclatureSize`](../../api.gen.go#L20514).
+OpenAPI `iikoTransport.PublicApi.Contracts.Nomenclature.Size`. Go [`ContractsNomenclatureSize`](../../models.gen.go#L948).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -235,11 +235,11 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Nomenclature.Size`. Go [`IikoTranspor
 
 ## iikotransport-publicapi-contracts-nomenclature-sizeprice
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Nomenclature.SizePrice`. Go [`IikoTransportPublicApiContractsNomenclatureSizePrice`](../../api.gen.go#L20529).
+OpenAPI `iikoTransport.PublicApi.Contracts.Nomenclature.SizePrice`. Go [`ContractsNomenclatureSizePrice`](../../models.gen.go#L951).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
-| `price` | Цена позиции в контексте этого документа или каталога. | `allOf` ([`IikoTransportPublicApiContractsNomenclaturePrice`](models-nomenclature.md#iikotransport-publicapi-contracts-nomenclature-price)) | обязательное | — |
+| `price` | Цена позиции в контексте этого документа или каталога. | `allOf` ([`ContractsNomenclaturePrice`](models-nomenclature.md#iikotransport-publicapi-contracts-nomenclature-price)) | обязательное | — |
 | `sizeId` | Идентификатор размера позиции. | `string` (`uuid`) | обязательное, допускает `null` | — |
 
 ## nomenclaturecategorycreaterequest
@@ -446,7 +446,7 @@ OpenAPI `NomenclatureGroupListRequest`. Go [`NomenclatureGroupListRequest`](../.
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
-| `filters` | Условия, по которым отбираются записи. | массив [`InternalDocumentNomenclatureGroupV2Filter`](models-internal-document-nomenclature-group-v2.md#internal-document-nomenclature-group-v2-filter) | обязательное | — |
+| `filters` | Условия, по которым отбираются записи. | массив [`NomenclatureGroupV2Filter`](models-internal-document-nomenclature-group-v2.md#internal-document-nomenclature-group-v2-filter) | обязательное | — |
 | `limit` | Верхняя граница числа элементов в одной странице выдачи. Допустимые значения от 1 до 1000. | `integer` | обязательное | — |
 | `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | обязательное | — |
 
@@ -848,7 +848,7 @@ OpenAPI `NomenclatureProductListRequest`. Go [`NomenclatureProductListRequest`](
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
-| `filters` | Фильтры по полям номенклатуры. Запись должна удовлетворять всем переданным условиям одновременно. | массив [`InternalDocumentNomenclatureProductV2Filter`](models-internal-document-nomenclature-product-v2.md#internal-document-nomenclature-product-v2-filter) | необязательное | — |
+| `filters` | Фильтры по полям номенклатуры. Запись должна удовлетворять всем переданным условиям одновременно. | массив [`NomenclatureProductV2Filter`](models-internal-document-nomenclature-product-v2.md#internal-document-nomenclature-product-v2-filter) | необязательное | — |
 | `limit` | Верхняя граница числа элементов в одной странице выдачи. Допустимые значения от 1 до 1000. | `integer` | необязательное | — |
 | `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
 

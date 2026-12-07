@@ -1,6 +1,7 @@
 package contract_test
 
 import (
+	"context"
 	"encoding/json"
 	"errors"
 	"fmt"
@@ -17,6 +18,13 @@ import (
 	"testing"
 
 	iiko "github.com/igorpooh1978/goIikoCloudApi"
+)
+
+// Both signatures must remain assignable to the same SDK method.
+var (
+	_ func(*iiko.Connection, context.Context, *iiko.V1CitiesRequest, *int) (*iiko.ContractsAddressCitiesResponse, error)                               = (*iiko.Connection).GetCitiesV1
+	_ func(*iiko.Connection, context.Context, *iiko.V1CitiesJSONRequestBody, *int) (*iiko.IikoTransportPublicApiContractsAddressCitiesResponse, error) = (*iiko.Connection).GetCitiesV1
+	_ *iiko.ContractsAddressCity                                                                                                                       = (*iiko.IikoTransportPublicApiContractsAddressCity)(nil)
 )
 
 type documentedOperation struct {
@@ -197,7 +205,7 @@ func TestOperationReferenceCoversContract(t *testing.T) {
 		}
 		switch {
 		case name == "RefreshAccessToken":
-			if !strings.Contains(requestCell, "`V2AccessTokenJSONRequestBody`") ||
+			if !strings.Contains(requestCell, "`V2AccessTokenRequest`") ||
 				!strings.Contains(responseCell, "`Token`") {
 				t.Error("authentication row must show the wire model and SDK Token")
 			}

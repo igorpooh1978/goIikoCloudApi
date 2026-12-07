@@ -6,7 +6,7 @@
 
 ## internaltransfercreateitem
 
-OpenAPI `InternalTransferCreateItem`. Go [`InternalTransferCreateItem`](../../api.gen.go#L7203).
+OpenAPI `InternalTransferCreateItem`. Go [`TransferCreateItem`](../../models.gen.go#L3069).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -18,7 +18,7 @@ OpenAPI `InternalTransferCreateItem`. Go [`InternalTransferCreateItem`](../../ap
 
 ## internaltransfercreaterequest
 
-OpenAPI `InternalTransferCreateRequest`. Go [`InternalTransferCreateRequest`](../../api.gen.go#L7221).
+OpenAPI `InternalTransferCreateRequest`. Go [`TransferCreateRequest`](../../models.gen.go#L3072).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -28,7 +28,7 @@ OpenAPI `InternalTransferCreateRequest`. Go [`InternalTransferCreateRequest`](..
 | `documentId` | Идентификатор документа. Для изменения существующего документа используйте ID из чтения этого типа документа. | `string` | необязательное | — |
 | `isAutomatic` | Признак автоматического формирования записи или выполнения действия. | `boolean` | необязательное | — |
 | `isEditable` | Указывает, разрешено ли редактирование записи. | `boolean` | необязательное | — |
-| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`InternalTransferCreateItem`](models-internaltransfer.md#internaltransfercreateitem) | обязательное | — |
+| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`TransferCreateItem`](models-internaltransfer.md#internaltransfercreateitem) | обязательное | — |
 | `number` | Номер записи или документа. | `string` | необязательное | — |
 | `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` | обязательное | — |
 | `storeFrom` | Склад-источник перемещения. | `string` | обязательное | — |
@@ -40,7 +40,7 @@ OpenAPI `InternalTransferCreateRequest`. Go [`InternalTransferCreateRequest`](..
 
 ## internaltransfercreaterequestv2
 
-OpenAPI `InternalTransferCreateRequestV2`. Go [`InternalTransferCreateRequestV2`](../../api.gen.go#L7257).
+OpenAPI `InternalTransferCreateRequestV2`. Go [`TransferCreateRequestV2`](../../models.gen.go#L3075).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -50,7 +50,7 @@ OpenAPI `InternalTransferCreateRequestV2`. Go [`InternalTransferCreateRequestV2`
 | `documentId` | Идентификатор документа. Для изменения существующего документа используйте ID из чтения этого типа документа. | `string` | необязательное | — |
 | `isAutomatic` | Признак автоматического формирования записи или выполнения действия. | `boolean` | необязательное | — |
 | `isEditable` | Указывает, разрешено ли редактирование записи. | `boolean` | необязательное | — |
-| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`InternalTransferCreateItem`](models-internaltransfer.md#internaltransfercreateitem) | обязательное | — |
+| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`TransferCreateItem`](models-internaltransfer.md#internaltransfercreateitem) | обязательное | — |
 | `number` | Номер записи или документа. | `string` | необязательное | — |
 | `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` | обязательное | — |
 | `storageFrom` | Склад, с которого списывается или перемещается товар. | `string` | обязательное | — |
@@ -62,7 +62,7 @@ OpenAPI `InternalTransferCreateRequestV2`. Go [`InternalTransferCreateRequestV2`
 
 ## internaltransfergetitem
 
-OpenAPI `InternalTransferGetItem`. Go [`InternalTransferGetItem`](../../api.gen.go#L7293).
+OpenAPI `InternalTransferGetItem`. Go [`TransferGetItem`](../../models.gen.go#L3078).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -74,7 +74,7 @@ OpenAPI `InternalTransferGetItem`. Go [`InternalTransferGetItem`](../../api.gen.
 
 ## internaltransfergetresponse
 
-OpenAPI `InternalTransferGetResponse`. Go [`InternalTransferGetResponse`](../../api.gen.go#L7311).
+OpenAPI `InternalTransferGetResponse`. Go [`TransferGetResponse`](../../models.gen.go#L3081).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -86,7 +86,7 @@ OpenAPI `InternalTransferGetResponse`. Go [`InternalTransferGetResponse`](../../
 | `documentId` | Идентификатор документа. Для изменения существующего документа используйте ID из чтения этого типа документа. | `string` | необязательное | — |
 | `isAutomatic` | Признак автоматического формирования записи или выполнения действия. | `boolean` | необязательное | — |
 | `isEditable` | Указывает, разрешено ли редактирование записи. | `boolean` | необязательное | — |
-| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`InternalTransferGetItem`](models-internaltransfer.md#internaltransfergetitem) | необязательное | — |
+| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`TransferGetItem`](models-internaltransfer.md#internaltransfergetitem) | необязательное | — |
 | `number` | Номер записи или документа. | `string` | необязательное | — |
 | `revision` | Версия записи для выгрузки изменений и синхронизации. | `integer` | необязательное | — |
 | `status` | Состояние записи в её жизненном цикле. Допустимые значения задаёт модель статуса. | `string` | необязательное | — |
@@ -101,7 +101,7 @@ OpenAPI `InternalTransferGetResponse`. Go [`InternalTransferGetResponse`](../../
 
 ## internaltransfergetresponsev2
 
-OpenAPI `InternalTransferGetResponseV2`. Go [`InternalTransferGetResponseV2`](../../api.gen.go#L7362).
+OpenAPI `InternalTransferGetResponseV2`. Go [`TransferGetResponseV2`](../../models.gen.go#L3084).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -113,7 +113,7 @@ OpenAPI `InternalTransferGetResponseV2`. Go [`InternalTransferGetResponseV2`](..
 | `documentId` | Идентификатор документа. Для изменения существующего документа используйте ID из чтения этого типа документа. | `string` | необязательное | — |
 | `isAutomatic` | Признак автоматического формирования записи или выполнения действия. | `boolean` | необязательное | — |
 | `isEditable` | Указывает, разрешено ли редактирование записи. | `boolean` | необязательное | — |
-| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`InternalTransferGetItem`](models-internaltransfer.md#internaltransfergetitem) | необязательное | — |
+| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`TransferGetItem`](models-internaltransfer.md#internaltransfergetitem) | необязательное | — |
 | `number` | Номер записи или документа. | `string` | необязательное | — |
 | `revision` | Версия записи для выгрузки изменений и синхронизации. | `integer` | необязательное | — |
 | `status` | Состояние записи в её жизненном цикле. Допустимые значения задаёт модель статуса. | `string` | необязательное | — |
@@ -128,7 +128,7 @@ OpenAPI `InternalTransferGetResponseV2`. Go [`InternalTransferGetResponseV2`](..
 
 ## internaltransferlistitem
 
-OpenAPI `InternalTransferListItem`. Go [`InternalTransferListItem`](../../api.gen.go#L7413).
+OpenAPI `InternalTransferListItem`. Go [`TransferListItem`](../../models.gen.go#L3087).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -140,7 +140,7 @@ OpenAPI `InternalTransferListItem`. Go [`InternalTransferListItem`](../../api.ge
 | `deleted` | Указывает, помечена ли запись как удалённая. | `boolean` | необязательное | — |
 | `documentId` | Идентификатор документа. Для изменения существующего документа используйте ID из чтения этого типа документа. | `string` | необязательное | — |
 | `isEditable` | Указывает, разрешено ли редактирование записи. | `boolean` | необязательное | — |
-| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`InternalTransferGetItem`](models-internaltransfer.md#internaltransfergetitem) | необязательное | — |
+| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`TransferGetItem`](models-internaltransfer.md#internaltransfergetitem) | необязательное | — |
 | `number` | Номер записи или документа. | `string` | необязательное | — |
 | `processed` | Указывает, обработана ли запись или операция. | `boolean` | необязательное | — |
 | `revision` | Версия записи для выгрузки изменений и синхронизации. | `integer` | необязательное | — |
@@ -157,7 +157,7 @@ OpenAPI `InternalTransferListItem`. Go [`InternalTransferListItem`](../../api.ge
 
 ## internaltransferlistitemv2
 
-OpenAPI `InternalTransferListItemV2`. Go [`InternalTransferListItemV2`](../../api.gen.go#L7470).
+OpenAPI `InternalTransferListItemV2`. Go [`TransferListItemV2`](../../models.gen.go#L3090).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -169,7 +169,7 @@ OpenAPI `InternalTransferListItemV2`. Go [`InternalTransferListItemV2`](../../ap
 | `deleted` | Указывает, помечена ли запись как удалённая. | `boolean` | необязательное | — |
 | `documentId` | Идентификатор документа. Для изменения существующего документа используйте ID из чтения этого типа документа. | `string` | необязательное | — |
 | `isEditable` | Указывает, разрешено ли редактирование записи. | `boolean` | необязательное | — |
-| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`InternalTransferGetItem`](models-internaltransfer.md#internaltransfergetitem) | необязательное | — |
+| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`TransferGetItem`](models-internaltransfer.md#internaltransfergetitem) | необязательное | — |
 | `number` | Номер записи или документа. | `string` | необязательное | — |
 | `processed` | Указывает, обработана ли запись или операция. | `boolean` | необязательное | — |
 | `revision` | Версия записи для выгрузки изменений и синхронизации. | `integer` | необязательное | — |
@@ -186,7 +186,7 @@ OpenAPI `InternalTransferListItemV2`. Go [`InternalTransferListItemV2`](../../ap
 
 ## internaltransfersaveresponse
 
-OpenAPI `InternalTransferSaveResponse`. Go [`InternalTransferSaveResponse`](../../api.gen.go#L7527).
+OpenAPI `InternalTransferSaveResponse`. Go [`TransferSaveResponse`](../../models.gen.go#L3093).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -208,7 +208,7 @@ OpenAPI `InternalTransferSaveResponse`. Go [`InternalTransferSaveResponse`](../.
 
 ## internaltransferupdaterequest
 
-OpenAPI `InternalTransferUpdateRequest`. Go [`InternalTransferUpdateRequest`](../../api.gen.go#L7539).
+OpenAPI `InternalTransferUpdateRequest`. Go [`TransferUpdateRequest`](../../models.gen.go#L3096).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -218,7 +218,7 @@ OpenAPI `InternalTransferUpdateRequest`. Go [`InternalTransferUpdateRequest`](..
 | `documentId` | Идентификатор документа. Для изменения существующего документа используйте ID из чтения этого типа документа. | `string` | обязательное | — |
 | `isAutomatic` | Признак автоматического формирования записи или выполнения действия. | `boolean` | необязательное | — |
 | `isEditable` | Указывает, разрешено ли редактирование записи. | `boolean` | необязательное | — |
-| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`InternalTransferCreateItem`](models-internaltransfer.md#internaltransfercreateitem) | обязательное | — |
+| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`TransferCreateItem`](models-internaltransfer.md#internaltransfercreateitem) | обязательное | — |
 | `number` | Номер записи или документа. | `string` | обязательное | — |
 | `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` | обязательное | — |
 | `storeFrom` | Склад-источник перемещения. | `string` | обязательное | — |
@@ -230,7 +230,7 @@ OpenAPI `InternalTransferUpdateRequest`. Go [`InternalTransferUpdateRequest`](..
 
 ## internaltransferupdaterequestv2
 
-OpenAPI `InternalTransferUpdateRequestV2`. Go [`InternalTransferUpdateRequestV2`](../../api.gen.go#L7575).
+OpenAPI `InternalTransferUpdateRequestV2`. Go [`TransferUpdateRequestV2`](../../models.gen.go#L3099).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -240,7 +240,7 @@ OpenAPI `InternalTransferUpdateRequestV2`. Go [`InternalTransferUpdateRequestV2`
 | `documentId` | Идентификатор документа. Для изменения существующего документа используйте ID из чтения этого типа документа. | `string` | обязательное | — |
 | `isAutomatic` | Признак автоматического формирования записи или выполнения действия. | `boolean` | необязательное | — |
 | `isEditable` | Указывает, разрешено ли редактирование записи. | `boolean` | необязательное | — |
-| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`InternalTransferCreateItem`](models-internaltransfer.md#internaltransfercreateitem) | обязательное | — |
+| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`TransferCreateItem`](models-internaltransfer.md#internaltransfercreateitem) | обязательное | — |
 | `number` | Номер записи или документа. | `string` | обязательное | — |
 | `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` | обязательное | — |
 | `storageFrom` | Склад, с которого списывается или перемещается товар. | `string` | обязательное | — |

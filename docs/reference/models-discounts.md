@@ -6,7 +6,7 @@
 
 ## iikotransport-publicapi-contracts-discounts-discountcardmode
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Discounts.DiscountCardMode`. Go [`IikoTransportPublicApiContractsDiscountsDiscountCardMode`](../../api.gen.go#L19254).
+OpenAPI `iikoTransport.PublicApi.Contracts.Discounts.DiscountCardMode`. Go [`ContractsDiscountsDiscountCardMode`](../../models.gen.go#L678).
 
 Тип JSON — `string`.
 
@@ -14,7 +14,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Discounts.DiscountCardMode`. Go [`Iik
 
 ## iikotransport-publicapi-contracts-discounts-discountcardtypeinfo
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Discounts.DiscountCardTypeInfo`. Go [`IikoTransportPublicApiContractsDiscountsDiscountCardTypeInfo`](../../api.gen.go#L19257).
+OpenAPI `iikoTransport.PublicApi.Contracts.Discounts.DiscountCardTypeInfo`. Go [`ContractsDiscountsDiscountCardTypeInfo`](../../models.gen.go#L681).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -28,15 +28,15 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Discounts.DiscountCardTypeInfo`. Go [
 | `isDeleted` | Указывает, помечена ли запись как удалённая. | `boolean` | необязательное | — |
 | `isManual` | Признак — ручной ввод. | `boolean` | обязательное | — |
 | `minOrderSum` | Денежная сумма — `min` / заказ. | `number` (`double`) | необязательное, допускает `null` | — |
-| `mode` | Подробности приведены в описании схемы OpenAPI. См. [GetDiscountsV1](dictionaries.md#getdiscountsv1). | `allOf` ([`IikoTransportPublicApiContractsDiscountsDiscountCardMode`](models-discounts.md#iikotransport-publicapi-contracts-discounts-discountcardmode)) | обязательное | — |
+| `mode` | Подробности приведены в описании схемы OpenAPI. См. [GetDiscountsV1](dictionaries.md#getdiscountsv1). | `allOf` ([`ContractsDiscountsDiscountCardMode`](models-discounts.md#iikotransport-publicapi-contracts-discounts-discountcardmode)) | обязательное | — |
 | `name` | Отображаемое наименование записи. | `string` | обязательное, допускает `null` | — |
 | `percent` | Данные — процент. | `number` (`double`) | обязательное | — |
-| `productCategoryDiscounts` | Список — товар / категория / `discounts`. | массив [`IikoTransportPublicApiContractsDiscountsProductCategoryDiscount`](models-discounts.md#iikotransport-publicapi-contracts-discounts-productcategorydiscount) | обязательное | — |
+| `productCategoryDiscounts` | Список — товар / категория / `discounts`. | массив [`ContractsDiscountsProductCategoryDiscount`](models-discounts.md#iikotransport-publicapi-contracts-discounts-productcategorydiscount) | обязательное | — |
 | `sum` | Денежная сумма по позиции или документу. | `number` (`double`) | обязательное | — |
 
 ## iikotransport-publicapi-contracts-discounts-discountsrequest
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Discounts.DiscountsRequest`. Go [`IikoTransportPublicApiContractsDiscountsDiscountsRequest`](../../api.gen.go#L19305).
+OpenAPI `iikoTransport.PublicApi.Contracts.Discounts.DiscountsRequest`. Go [`ContractsDiscountsDiscountsRequest`](../../models.gen.go#L687).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -48,12 +48,12 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Discounts.DiscountsRequest`. Go [`Iik
 
 ## iikotransport-publicapi-contracts-discounts-discountsresponse
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Discounts.DiscountsResponse`. Go [`IikoTransportPublicApiContractsDiscountsDiscountsResponse`](../../api.gen.go#L19311).
+OpenAPI `iikoTransport.PublicApi.Contracts.Discounts.DiscountsResponse`. Go [`ContractsDiscountsDiscountsResponse`](../../models.gen.go#L690).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
 | `correlationId` | Идентификатор вызова для диагностики и обращения в поддержку. | `string` (`uuid`) | обязательное | — |
-| `discounts` | Скидки, связанные с позициями или итогами заказа. | массив [`IikoTransportPublicApiContractsCommonRmsItemsResponseWrapper1IikoTransportPublicApiContractsDiscountsDiscountCardTypeInfoIikoTransportPublicApiContractsVersion9952CultureNeutralPublicKeyTokenNull`](models-common.md#iikotransport-publicapi-contracts-common-rmsitemsresponsewrapper-1-iikotransport-publicapi-contracts-discounts-discountcardtypeinfo-iikotransport-publicapi-contracts-version-9-9-5-2-culture-neutral-publickeytoken-null) | обязательное | — |
+| `discounts` | Скидки, связанные с позициями или итогами заказа. | массив [`ContractsDiscountsDiscountCardTypeInfoItems`](models-common.md#iikotransport-publicapi-contracts-common-rmsitemsresponsewrapper-1-iikotransport-publicapi-contracts-discounts-discountcardtypeinfo-iikotransport-publicapi-contracts-version-9-9-5-2-culture-neutral-publickeytoken-null) | обязательное | — |
 
 Используется в операциях
 
@@ -61,7 +61,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Discounts.DiscountsResponse`. Go [`Ii
 
 ## iikotransport-publicapi-contracts-discounts-productcategorydiscount
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Discounts.ProductCategoryDiscount`. Go [`IikoTransportPublicApiContractsDiscountsProductCategoryDiscount`](../../api.gen.go#L19320).
+OpenAPI `iikoTransport.PublicApi.Contracts.Discounts.ProductCategoryDiscount`. Go [`ContractsDiscountsProductCategoryDiscount`](../../models.gen.go#L693).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |

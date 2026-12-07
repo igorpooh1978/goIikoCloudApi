@@ -8,12 +8,12 @@
 
 | HTTP | Метод Connection | Request | Response | Успех | Ошибки по OpenAPI |
 | --- | --- | --- | --- | --- | --- |
-| <a name="index-getdeliveriesbydeliverydateandphonev1"></a> `POST /api/1/deliveries/by_delivery_date_and_phone` | [`GetDeliveriesByDeliveryDateAndPhoneV1`](#getdeliveriesbydeliverydateandphonev1) | [`*V1DeliveriesByDeliveryDateAndPhoneJSONRequestBody`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-request-ordersbydeliverydateandphonerequest) | [`*IikoTransportPublicApiContractsDeliveriesResponseOrdersWithRevisionResponse`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-response-orderswithrevisionresponse) | [200](#getdeliveriesbydeliverydateandphonev1-http-200) — Поля `maxRevision`, `ordersByOrganizations` | [400](#getdeliveriesbydeliverydateandphonev1-http-400), [401](#getdeliveriesbydeliverydateandphonev1-http-401), [408](#getdeliveriesbydeliverydateandphonev1-http-408), [500](#getdeliveriesbydeliverydateandphonev1-http-500) |
-| <a name="index-getdeliveriesbydeliverydateandsourcekeyandfilterv1"></a> `POST /api/1/deliveries/by_delivery_date_and_source_key_and_filter` | [`GetDeliveriesByDeliveryDateAndSourceKeyAndFilterV1`](#getdeliveriesbydeliverydateandsourcekeyandfilterv1) | [`*V1DeliveriesByDeliveryDateAndSourceKeyAndFilterJSONRequestBody`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-request-ordersbydeliverydateandfilterrequest) | [`*IikoTransportPublicApiContractsDeliveriesResponseOrdersWithRevisionResponse`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-response-orderswithrevisionresponse) | [200](#getdeliveriesbydeliverydateandsourcekeyandfilterv1-http-200) — Поля `maxRevision`, `ordersByOrganizations` | [400](#getdeliveriesbydeliverydateandsourcekeyandfilterv1-http-400), [401](#getdeliveriesbydeliverydateandsourcekeyandfilterv1-http-401), [408](#getdeliveriesbydeliverydateandsourcekeyandfilterv1-http-408), [500](#getdeliveriesbydeliverydateandsourcekeyandfilterv1-http-500) |
-| <a name="index-getdeliveriesbydeliverydateandstatusv1"></a> `POST /api/1/deliveries/by_delivery_date_and_status` | [`GetDeliveriesByDeliveryDateAndStatusV1`](#getdeliveriesbydeliverydateandstatusv1) | [`*V1DeliveriesByDeliveryDateAndStatusJSONRequestBody`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-request-ordersbydeliverydateandstatusrequest) | [`*IikoTransportPublicApiContractsDeliveriesResponseOrdersWithRevisionResponse`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-response-orderswithrevisionresponse) | [200](#getdeliveriesbydeliverydateandstatusv1-http-200) — Поля `maxRevision`, `ordersByOrganizations` | [400](#getdeliveriesbydeliverydateandstatusv1-http-400), [401](#getdeliveriesbydeliverydateandstatusv1-http-401), [408](#getdeliveriesbydeliverydateandstatusv1-http-408), [500](#getdeliveriesbydeliverydateandstatusv1-http-500) |
-| <a name="index-getdeliveriesbyidv1"></a> `POST /api/1/deliveries/by_id` | [`GetDeliveriesByIDV1`](#getdeliveriesbyidv1) | [`*V1DeliveriesByIdJSONRequestBody`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-request-ordersbyidrequest) | [`*IikoTransportPublicApiContractsDeliveriesResponseOrdersResponse`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-response-ordersresponse) | [200](#getdeliveriesbyidv1-http-200) — Список в `orders` | [400](#getdeliveriesbyidv1-http-400), [401](#getdeliveriesbyidv1-http-401), [408](#getdeliveriesbyidv1-http-408), [500](#getdeliveriesbyidv1-http-500) |
-| <a name="index-getdeliveriesbyrevisionv1"></a> `POST /api/1/deliveries/by_revision` | [`GetDeliveriesByRevisionV1`](#getdeliveriesbyrevisionv1) | [`*V1DeliveriesByRevisionJSONRequestBody`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-request-ordersbyrevisionrequest) | [`*IikoTransportPublicApiContractsDeliveriesResponseOrdersWithRevisionResponse`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-response-orderswithrevisionresponse) | [200](#getdeliveriesbyrevisionv1-http-200) — Поля `maxRevision`, `ordersByOrganizations` | [400](#getdeliveriesbyrevisionv1-http-400), [401](#getdeliveriesbyrevisionv1-http-401), [408](#getdeliveriesbyrevisionv1-http-408), [500](#getdeliveriesbyrevisionv1-http-500) |
-| <a name="index-getdeliverieshistorybydeliverydateandphonev1"></a> `POST /api/1/deliveries/history/by_delivery_date_and_phone` | [`GetDeliveriesHistoryByDeliveryDateAndPhoneV1`](#getdeliverieshistorybydeliverydateandphonev1) | [`*V1DeliveriesHistoryByDeliveryDateAndPhoneJSONRequestBody`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-request-ordershistorybydeliverydateandphonerequest) | [`*IikoTransportPublicApiContractsDeliveriesResponseOrdersWithRevisionResponse`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-response-orderswithrevisionresponse) | [200](#getdeliverieshistorybydeliverydateandphonev1-http-200) — Поля `maxRevision`, `ordersByOrganizations` | [400](#getdeliverieshistorybydeliverydateandphonev1-http-400), [401](#getdeliverieshistorybydeliverydateandphonev1-http-401), [408](#getdeliverieshistorybydeliverydateandphonev1-http-408), [500](#getdeliverieshistorybydeliverydateandphonev1-http-500) |
+| <a name="index-getdeliveriesbydeliverydateandphonev1"></a> `POST /api/1/deliveries/by_delivery_date_and_phone` | [`GetDeliveriesByDeliveryDateAndPhoneV1`](#getdeliveriesbydeliverydateandphonev1) | [`*V1DeliveriesByDeliveryDateAndPhoneRequest`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-request-ordersbydeliverydateandphonerequest) | [`*ContractsDeliveriesResponseOrdersWithRevisionResponse`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-response-orderswithrevisionresponse) | [200](#getdeliveriesbydeliverydateandphonev1-http-200) — Поля `maxRevision`, `ordersByOrganizations` | [400](#getdeliveriesbydeliverydateandphonev1-http-400), [401](#getdeliveriesbydeliverydateandphonev1-http-401), [408](#getdeliveriesbydeliverydateandphonev1-http-408), [500](#getdeliveriesbydeliverydateandphonev1-http-500) |
+| <a name="index-getdeliveriesbydeliverydateandsourcekeyandfilterv1"></a> `POST /api/1/deliveries/by_delivery_date_and_source_key_and_filter` | [`GetDeliveriesByDeliveryDateAndSourceKeyAndFilterV1`](#getdeliveriesbydeliverydateandsourcekeyandfilterv1) | [`*V1DeliveriesByDeliveryDateAndSourceKeyAndFilterRequest`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-request-ordersbydeliverydateandfilterrequest) | [`*ContractsDeliveriesResponseOrdersWithRevisionResponse`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-response-orderswithrevisionresponse) | [200](#getdeliveriesbydeliverydateandsourcekeyandfilterv1-http-200) — Поля `maxRevision`, `ordersByOrganizations` | [400](#getdeliveriesbydeliverydateandsourcekeyandfilterv1-http-400), [401](#getdeliveriesbydeliverydateandsourcekeyandfilterv1-http-401), [408](#getdeliveriesbydeliverydateandsourcekeyandfilterv1-http-408), [500](#getdeliveriesbydeliverydateandsourcekeyandfilterv1-http-500) |
+| <a name="index-getdeliveriesbydeliverydateandstatusv1"></a> `POST /api/1/deliveries/by_delivery_date_and_status` | [`GetDeliveriesByDeliveryDateAndStatusV1`](#getdeliveriesbydeliverydateandstatusv1) | [`*V1DeliveriesByDeliveryDateAndStatusRequest`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-request-ordersbydeliverydateandstatusrequest) | [`*ContractsDeliveriesResponseOrdersWithRevisionResponse`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-response-orderswithrevisionresponse) | [200](#getdeliveriesbydeliverydateandstatusv1-http-200) — Поля `maxRevision`, `ordersByOrganizations` | [400](#getdeliveriesbydeliverydateandstatusv1-http-400), [401](#getdeliveriesbydeliverydateandstatusv1-http-401), [408](#getdeliveriesbydeliverydateandstatusv1-http-408), [500](#getdeliveriesbydeliverydateandstatusv1-http-500) |
+| <a name="index-getdeliveriesbyidv1"></a> `POST /api/1/deliveries/by_id` | [`GetDeliveriesByIDV1`](#getdeliveriesbyidv1) | [`*V1DeliveriesByIdRequest`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-request-ordersbyidrequest) | [`*ContractsDeliveriesResponseOrdersResponse`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-response-ordersresponse) | [200](#getdeliveriesbyidv1-http-200) — Список в `orders` | [400](#getdeliveriesbyidv1-http-400), [401](#getdeliveriesbyidv1-http-401), [408](#getdeliveriesbyidv1-http-408), [500](#getdeliveriesbyidv1-http-500) |
+| <a name="index-getdeliveriesbyrevisionv1"></a> `POST /api/1/deliveries/by_revision` | [`GetDeliveriesByRevisionV1`](#getdeliveriesbyrevisionv1) | [`*V1DeliveriesByRevisionRequest`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-request-ordersbyrevisionrequest) | [`*ContractsDeliveriesResponseOrdersWithRevisionResponse`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-response-orderswithrevisionresponse) | [200](#getdeliveriesbyrevisionv1-http-200) — Поля `maxRevision`, `ordersByOrganizations` | [400](#getdeliveriesbyrevisionv1-http-400), [401](#getdeliveriesbyrevisionv1-http-401), [408](#getdeliveriesbyrevisionv1-http-408), [500](#getdeliveriesbyrevisionv1-http-500) |
+| <a name="index-getdeliverieshistorybydeliverydateandphonev1"></a> `POST /api/1/deliveries/history/by_delivery_date_and_phone` | [`GetDeliveriesHistoryByDeliveryDateAndPhoneV1`](#getdeliverieshistorybydeliverydateandphonev1) | [`*V1DeliveriesHistoryByDeliveryDateAndPhoneRequest`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-request-ordershistorybydeliverydateandphonerequest) | [`*ContractsDeliveriesResponseOrdersWithRevisionResponse`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-response-orderswithrevisionresponse) | [200](#getdeliverieshistorybydeliverydateandphonev1-http-200) — Поля `maxRevision`, `ordersByOrganizations` | [400](#getdeliverieshistorybydeliverydateandphonev1-http-400), [401](#getdeliverieshistorybydeliverydateandphonev1-http-401), [408](#getdeliverieshistorybydeliverydateandphonev1-http-408), [500](#getdeliverieshistorybydeliverydateandphonev1-http-500) |
 
 ## GetDeliveriesByDeliveryDateAndPhoneV1
 
@@ -24,7 +24,7 @@
 Получает данные для `deliveries/by_delivery_date_and_phone` в группе «Deliveries: Retrieve».
 
 ```go
-GetDeliveriesByDeliveryDateAndPhoneV1(ctx context.Context, request *V1DeliveriesByDeliveryDateAndPhoneJSONRequestBody, timeoutSeconds *int) (*IikoTransportPublicApiContractsDeliveriesResponseOrdersWithRevisionResponse, error)
+GetDeliveriesByDeliveryDateAndPhoneV1(ctx context.Context, request *V1DeliveriesByDeliveryDateAndPhoneRequest, timeoutSeconds *int) (*ContractsDeliveriesResponseOrdersWithRevisionResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -35,11 +35,11 @@ GetDeliveriesByDeliveryDateAndPhoneV1(ctx context.Context, request *V1Deliveries
 
 ### Тело запроса
 
-Тип аргумента `request` — [`*V1DeliveriesByDeliveryDateAndPhoneJSONRequestBody`](../../api.gen.go#L28349).
+Тип аргумента `request` — [`*V1DeliveriesByDeliveryDateAndPhoneRequest`](../../models.gen.go#L3123).
 
 При `nil` SDK отправляет запрос без тела. Обязательные поля в таблице относятся к переданному JSON.
 
-Модель JSON — [`IikoTransportPublicApiContractsDeliveriesRequestOrdersByDeliveryDateAndPhoneRequest`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-request-ordersbydeliverydateandphonerequest).
+Модель JSON — [`ContractsDeliveriesRequestOrdersByDeliveryDateAndPhoneRequest`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-request-ordersbydeliverydateandphonerequest).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -67,7 +67,7 @@ GetDeliveriesByDeliveryDateAndPhoneV1(ctx context.Context, request *V1Deliveries
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.V1DeliveriesByDeliveryDateAndPhoneJSONRequestBody
+var request iikocloud.V1DeliveriesByDeliveryDateAndPhoneRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -82,11 +82,11 @@ if err != nil {
 
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| [200 OK](#getdeliveriesbydeliverydateandphonev1-http-200) | Поля `maxRevision`, `ordersByOrganizations` | [`IikoTransportPublicApiContractsDeliveriesResponseOrdersWithRevisionResponse`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-response-orderswithrevisionresponse) | [`*IikoTransportPublicApiContractsDeliveriesResponseOrdersWithRevisionResponse`](../../api.gen.go#L18877) |
-| [400 Bad Request](../errors.md#http-400) | <a name="getdeliveriesbydeliverydateandphonev1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="getdeliveriesbydeliverydateandphonev1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [408 Request Timeout](../errors.md#http-408) | <a name="getdeliveriesbydeliverydateandphonev1-http-408"></a> Истекло время, отведённое на обработку запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="getdeliveriesbydeliverydateandphonev1-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#getdeliveriesbydeliverydateandphonev1-http-200) | Поля `maxRevision`, `ordersByOrganizations` | [`ContractsDeliveriesResponseOrdersWithRevisionResponse`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-response-orderswithrevisionresponse) | [`*ContractsDeliveriesResponseOrdersWithRevisionResponse`](../../models.gen.go#L609) |
+| [400 Bad Request](../errors.md#http-400) | <a name="getdeliveriesbydeliverydateandphonev1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="getdeliveriesbydeliverydateandphonev1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [408 Request Timeout](../errors.md#http-408) | <a name="getdeliveriesbydeliverydateandphonev1-http-408"></a> Истекло время, отведённое на обработку запроса. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="getdeliveriesbydeliverydateandphonev1-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
@@ -99,7 +99,7 @@ if err != nil {
 | --- | --- | --- | --- | --- |
 | `correlationId` | Идентификатор вызова для диагностики и обращения в поддержку. | `string` (`uuid`) | обязательное | — |
 | `maxRevision` | Ревизия — `max`. | `integer` (`int64`) | обязательное | — |
-| `ordersByOrganizations` | Подробности приведены в описании схемы OpenAPI. | массив [`IikoTransportPublicApiContractsDeliveriesResponseOrdersByOrganization`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-response-ordersbyorganization) | обязательное | — |
+| `ordersByOrganizations` | Подробности приведены в описании схемы OpenAPI. | массив [`ContractsDeliveriesResponseOrdersByOrganization`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-response-ordersbyorganization) | обязательное | — |
 
 Пример структуры JSON. Значения демонстрационные.
 
@@ -132,7 +132,7 @@ if err != nil {
 Получает данные для `deliveries/by_delivery_date_and_source_key_and_filter` в группе «Deliveries: Retrieve».
 
 ```go
-GetDeliveriesByDeliveryDateAndSourceKeyAndFilterV1(ctx context.Context, request *V1DeliveriesByDeliveryDateAndSourceKeyAndFilterJSONRequestBody, timeoutSeconds *int) (*IikoTransportPublicApiContractsDeliveriesResponseOrdersWithRevisionResponse, error)
+GetDeliveriesByDeliveryDateAndSourceKeyAndFilterV1(ctx context.Context, request *V1DeliveriesByDeliveryDateAndSourceKeyAndFilterRequest, timeoutSeconds *int) (*ContractsDeliveriesResponseOrdersWithRevisionResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -143,11 +143,11 @@ GetDeliveriesByDeliveryDateAndSourceKeyAndFilterV1(ctx context.Context, request 
 
 ### Тело запроса
 
-Тип аргумента `request` — [`*V1DeliveriesByDeliveryDateAndSourceKeyAndFilterJSONRequestBody`](../../api.gen.go#L28352).
+Тип аргумента `request` — [`*V1DeliveriesByDeliveryDateAndSourceKeyAndFilterRequest`](../../models.gen.go#L3126).
 
 При `nil` SDK отправляет запрос без тела. Обязательные поля в таблице относятся к переданному JSON.
 
-Модель JSON — [`IikoTransportPublicApiContractsDeliveriesRequestOrdersByDeliveryDateAndFilterRequest`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-request-ordersbydeliverydateandfilterrequest).
+Модель JSON — [`ContractsDeliveriesRequestOrdersByDeliveryDateAndFilterRequest`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-request-ordersbydeliverydateandfilterrequest).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -156,15 +156,15 @@ GetDeliveriesByDeliveryDateAndSourceKeyAndFilterV1(ctx context.Context, request 
 | `deliveryDateTo` | Данные — доставка / дата / конечная граница или получатель. | `string` (`yyyy-MM-dd HH:mm:ss.fff`) | необязательное, допускает `null` | — |
 | `hasProblem` | Подробности приведены в описании схемы OpenAPI. | `boolean` | необязательное, допускает `null` | — |
 | `orderIds` | Список идентификаторов — заказ. | массив `string` (`uuid`) | необязательное, допускает `null` | — |
-| `orderServiceType` | Вид — заказ / `service`. | `allOf` ([`IikoTransportPublicApiContractsDeliveriesRequestCreateOrderOrderServiceType`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-request-createorder-orderservicetype)) | необязательное, допускает `null` | — |
+| `orderServiceType` | Вид — заказ / `service`. | `allOf` ([`ContractsDeliveriesRequestCreateOrderOrderServiceType`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-request-createorder-orderservicetype)) | необязательное, допускает `null` | — |
 | `organizationIds` | Организации, по которым запрашиваются данные. См. [GetOrganizations](organizations.md#getorganizations). | массив `string` (`uuid`) | обязательное | — |
 | `posOrderIds` | Список идентификаторов — `pos` / заказ. | массив `string` (`uuid`) | необязательное, допускает `null` | — |
 | `rowsCount` | Количество — `rows`. | `integer` (`int32`) | необязательное | — |
 | `searchText` | Данные — `search` / текст. | `string` | необязательное, допускает `null` | — |
-| `sortDirection` | Данные — сортировка / `direction`. | `allOf` ([`IikoTransportPublicApiContractsCommonSortDirection`](models-common.md#iikotransport-publicapi-contracts-common-sortdirection)) | необязательное | — |
-| `sortProperty` | Данные — сортировка / `property`. | `allOf` ([`IikoTransportPublicApiContractsDeliveriesRequestOrderSortProperty`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-request-ordersortproperty)) | необязательное | — |
+| `sortDirection` | Данные — сортировка / `direction`. | `allOf` ([`ContractsCommonSortDirection`](models-common.md#iikotransport-publicapi-contracts-common-sortdirection)) | необязательное | — |
+| `sortProperty` | Данные — сортировка / `property`. | `allOf` ([`ContractsDeliveriesRequestOrderSortProperty`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-request-ordersortproperty)) | необязательное | — |
 | `sourceKeys` | Список — источник / `keys`. | массив `string` | необязательное, допускает `null` | — |
-| `statuses` | Состояния объектов или операций, перечисленные в ответе. | массив [`IikoTransportPublicApiContractsDeliveriesCommonDeliveryStatus`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-common-deliverystatus) | необязательное, допускает `null` | — |
+| `statuses` | Состояния объектов или операций, перечисленные в ответе. | массив [`ContractsDeliveriesCommonDeliveryStatus`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-common-deliverystatus) | необязательное, допускает `null` | — |
 | `terminalGroupIds` | Идентификаторы групп терминалов iikoFront. См. [GetTerminalGroupsV1](terminal-groups.md#getterminalgroupsv1). | массив `string` (`uuid`) | необязательное, допускает `null` | — |
 | `timeToCookingErrorTimeout` | Данные — время / конечная граница или получатель / `cooking` / ошибка / ожидание ответа. | `integer` (`int32`) | необязательное | — |
 
@@ -183,7 +183,7 @@ GetDeliveriesByDeliveryDateAndSourceKeyAndFilterV1(ctx context.Context, request 
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.V1DeliveriesByDeliveryDateAndSourceKeyAndFilterJSONRequestBody
+var request iikocloud.V1DeliveriesByDeliveryDateAndSourceKeyAndFilterRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -198,11 +198,11 @@ if err != nil {
 
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| [200 OK](#getdeliveriesbydeliverydateandsourcekeyandfilterv1-http-200) | Поля `maxRevision`, `ordersByOrganizations` | [`IikoTransportPublicApiContractsDeliveriesResponseOrdersWithRevisionResponse`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-response-orderswithrevisionresponse) | [`*IikoTransportPublicApiContractsDeliveriesResponseOrdersWithRevisionResponse`](../../api.gen.go#L18877) |
-| [400 Bad Request](../errors.md#http-400) | <a name="getdeliveriesbydeliverydateandsourcekeyandfilterv1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="getdeliveriesbydeliverydateandsourcekeyandfilterv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [408 Request Timeout](../errors.md#http-408) | <a name="getdeliveriesbydeliverydateandsourcekeyandfilterv1-http-408"></a> Истекло время, отведённое на обработку запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="getdeliveriesbydeliverydateandsourcekeyandfilterv1-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#getdeliveriesbydeliverydateandsourcekeyandfilterv1-http-200) | Поля `maxRevision`, `ordersByOrganizations` | [`ContractsDeliveriesResponseOrdersWithRevisionResponse`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-response-orderswithrevisionresponse) | [`*ContractsDeliveriesResponseOrdersWithRevisionResponse`](../../models.gen.go#L609) |
+| [400 Bad Request](../errors.md#http-400) | <a name="getdeliveriesbydeliverydateandsourcekeyandfilterv1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="getdeliveriesbydeliverydateandsourcekeyandfilterv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [408 Request Timeout](../errors.md#http-408) | <a name="getdeliveriesbydeliverydateandsourcekeyandfilterv1-http-408"></a> Истекло время, отведённое на обработку запроса. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="getdeliveriesbydeliverydateandsourcekeyandfilterv1-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
@@ -215,7 +215,7 @@ if err != nil {
 | --- | --- | --- | --- | --- |
 | `correlationId` | Идентификатор вызова для диагностики и обращения в поддержку. | `string` (`uuid`) | обязательное | — |
 | `maxRevision` | Ревизия — `max`. | `integer` (`int64`) | обязательное | — |
-| `ordersByOrganizations` | Подробности приведены в описании схемы OpenAPI. | массив [`IikoTransportPublicApiContractsDeliveriesResponseOrdersByOrganization`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-response-ordersbyorganization) | обязательное | — |
+| `ordersByOrganizations` | Подробности приведены в описании схемы OpenAPI. | массив [`ContractsDeliveriesResponseOrdersByOrganization`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-response-ordersbyorganization) | обязательное | — |
 
 Пример структуры JSON. Значения демонстрационные.
 
@@ -248,7 +248,7 @@ if err != nil {
 Получает данные для `deliveries/by_delivery_date_and_status` в группе «Deliveries: Retrieve».
 
 ```go
-GetDeliveriesByDeliveryDateAndStatusV1(ctx context.Context, request *V1DeliveriesByDeliveryDateAndStatusJSONRequestBody, timeoutSeconds *int) (*IikoTransportPublicApiContractsDeliveriesResponseOrdersWithRevisionResponse, error)
+GetDeliveriesByDeliveryDateAndStatusV1(ctx context.Context, request *V1DeliveriesByDeliveryDateAndStatusRequest, timeoutSeconds *int) (*ContractsDeliveriesResponseOrdersWithRevisionResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -259,11 +259,11 @@ GetDeliveriesByDeliveryDateAndStatusV1(ctx context.Context, request *V1Deliverie
 
 ### Тело запроса
 
-Тип аргумента `request` — [`*V1DeliveriesByDeliveryDateAndStatusJSONRequestBody`](../../api.gen.go#L28355).
+Тип аргумента `request` — [`*V1DeliveriesByDeliveryDateAndStatusRequest`](../../models.gen.go#L3129).
 
 При `nil` SDK отправляет запрос без тела. Обязательные поля в таблице относятся к переданному JSON.
 
-Модель JSON — [`IikoTransportPublicApiContractsDeliveriesRequestOrdersByDeliveryDateAndStatusRequest`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-request-ordersbydeliverydateandstatusrequest).
+Модель JSON — [`ContractsDeliveriesRequestOrdersByDeliveryDateAndStatusRequest`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-request-ordersbydeliverydateandstatusrequest).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -272,7 +272,7 @@ GetDeliveriesByDeliveryDateAndStatusV1(ctx context.Context, request *V1Deliverie
 | `deliveryDateTo` | Данные — доставка / дата / конечная граница или получатель. | `string` (`yyyy-MM-dd HH:mm:ss.fff`) | необязательное, допускает `null` | — |
 | `organizationIds` | Организации, по которым запрашиваются данные. См. [GetOrganizations](organizations.md#getorganizations). | массив `string` (`uuid`) | обязательное | — |
 | `sourceKeys` | Список — источник / `keys`. | массив `string` | необязательное, допускает `null` | — |
-| `statuses` | Состояния объектов или операций, перечисленные в ответе. | массив [`IikoTransportPublicApiContractsDeliveriesCommonDeliveryStatus`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-common-deliverystatus) | необязательное, допускает `null` | — |
+| `statuses` | Состояния объектов или операций, перечисленные в ответе. | массив [`ContractsDeliveriesCommonDeliveryStatus`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-common-deliverystatus) | необязательное, допускает `null` | — |
 
 ### Пример тела
 
@@ -290,7 +290,7 @@ GetDeliveriesByDeliveryDateAndStatusV1(ctx context.Context, request *V1Deliverie
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.V1DeliveriesByDeliveryDateAndStatusJSONRequestBody
+var request iikocloud.V1DeliveriesByDeliveryDateAndStatusRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -305,11 +305,11 @@ if err != nil {
 
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| [200 OK](#getdeliveriesbydeliverydateandstatusv1-http-200) | Поля `maxRevision`, `ordersByOrganizations` | [`IikoTransportPublicApiContractsDeliveriesResponseOrdersWithRevisionResponse`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-response-orderswithrevisionresponse) | [`*IikoTransportPublicApiContractsDeliveriesResponseOrdersWithRevisionResponse`](../../api.gen.go#L18877) |
-| [400 Bad Request](../errors.md#http-400) | <a name="getdeliveriesbydeliverydateandstatusv1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="getdeliveriesbydeliverydateandstatusv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [408 Request Timeout](../errors.md#http-408) | <a name="getdeliveriesbydeliverydateandstatusv1-http-408"></a> Истекло время, отведённое на обработку запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="getdeliveriesbydeliverydateandstatusv1-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#getdeliveriesbydeliverydateandstatusv1-http-200) | Поля `maxRevision`, `ordersByOrganizations` | [`ContractsDeliveriesResponseOrdersWithRevisionResponse`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-response-orderswithrevisionresponse) | [`*ContractsDeliveriesResponseOrdersWithRevisionResponse`](../../models.gen.go#L609) |
+| [400 Bad Request](../errors.md#http-400) | <a name="getdeliveriesbydeliverydateandstatusv1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="getdeliveriesbydeliverydateandstatusv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [408 Request Timeout](../errors.md#http-408) | <a name="getdeliveriesbydeliverydateandstatusv1-http-408"></a> Истекло время, отведённое на обработку запроса. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="getdeliveriesbydeliverydateandstatusv1-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
@@ -322,7 +322,7 @@ if err != nil {
 | --- | --- | --- | --- | --- |
 | `correlationId` | Идентификатор вызова для диагностики и обращения в поддержку. | `string` (`uuid`) | обязательное | — |
 | `maxRevision` | Ревизия — `max`. | `integer` (`int64`) | обязательное | — |
-| `ordersByOrganizations` | Подробности приведены в описании схемы OpenAPI. | массив [`IikoTransportPublicApiContractsDeliveriesResponseOrdersByOrganization`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-response-ordersbyorganization) | обязательное | — |
+| `ordersByOrganizations` | Подробности приведены в описании схемы OpenAPI. | массив [`ContractsDeliveriesResponseOrdersByOrganization`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-response-ordersbyorganization) | обязательное | — |
 
 Пример структуры JSON. Значения демонстрационные.
 
@@ -355,7 +355,7 @@ if err != nil {
 Получает данные для `deliveries/by_id` в группе «Deliveries: Retrieve».
 
 ```go
-GetDeliveriesByIDV1(ctx context.Context, request *V1DeliveriesByIdJSONRequestBody, timeoutSeconds *int) (*IikoTransportPublicApiContractsDeliveriesResponseOrdersResponse, error)
+GetDeliveriesByIDV1(ctx context.Context, request *V1DeliveriesByIdRequest, timeoutSeconds *int) (*ContractsDeliveriesResponseOrdersResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -366,11 +366,11 @@ GetDeliveriesByIDV1(ctx context.Context, request *V1DeliveriesByIdJSONRequestBod
 
 ### Тело запроса
 
-Тип аргумента `request` — [`*V1DeliveriesByIdJSONRequestBody`](../../api.gen.go#L28358).
+Тип аргумента `request` — [`*V1DeliveriesByIdRequest`](../../models.gen.go#L3132).
 
 При `nil` SDK отправляет запрос без тела. Обязательные поля в таблице относятся к переданному JSON.
 
-Модель JSON — [`IikoTransportPublicApiContractsDeliveriesRequestOrdersByIdRequest`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-request-ordersbyidrequest).
+Модель JSON — [`ContractsDeliveriesRequestOrdersByIdRequest`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-request-ordersbyidrequest).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -394,7 +394,7 @@ GetDeliveriesByIDV1(ctx context.Context, request *V1DeliveriesByIdJSONRequestBod
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.V1DeliveriesByIdJSONRequestBody
+var request iikocloud.V1DeliveriesByIdRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -409,11 +409,11 @@ if err != nil {
 
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| [200 OK](#getdeliveriesbyidv1-http-200) | Список в `orders` | [`IikoTransportPublicApiContractsDeliveriesResponseOrdersResponse`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-response-ordersresponse) | [`*IikoTransportPublicApiContractsDeliveriesResponseOrdersResponse`](../../api.gen.go#L18868) |
-| [400 Bad Request](../errors.md#http-400) | <a name="getdeliveriesbyidv1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="getdeliveriesbyidv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [408 Request Timeout](../errors.md#http-408) | <a name="getdeliveriesbyidv1-http-408"></a> Истекло время, отведённое на обработку запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="getdeliveriesbyidv1-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#getdeliveriesbyidv1-http-200) | Список в `orders` | [`ContractsDeliveriesResponseOrdersResponse`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-response-ordersresponse) | [`*ContractsDeliveriesResponseOrdersResponse`](../../models.gen.go#L606) |
+| [400 Bad Request](../errors.md#http-400) | <a name="getdeliveriesbyidv1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="getdeliveriesbyidv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [408 Request Timeout](../errors.md#http-408) | <a name="getdeliveriesbyidv1-http-408"></a> Истекло время, отведённое на обработку запроса. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="getdeliveriesbyidv1-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
@@ -425,7 +425,7 @@ if err != nil {
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
 | `correlationId` | Идентификатор вызова для диагностики и обращения в поддержку. | `string` (`uuid`) | обязательное | — |
-| `orders` | Подробности приведены в описании схемы OpenAPI. | массив [`IikoTransportPublicApiContractsDeliveriesResponseOrderOrderInfo`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-response-order-orderinfo) | обязательное | — |
+| `orders` | Подробности приведены в описании схемы OpenAPI. | массив [`ContractsDeliveriesResponseOrderOrderInfo`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-response-order-orderinfo) | обязательное | — |
 
 Пример структуры JSON. Значения демонстрационные.
 
@@ -452,7 +452,7 @@ if err != nil {
 Получает данные для `deliveries/by_revision` в группе «Deliveries: Retrieve».
 
 ```go
-GetDeliveriesByRevisionV1(ctx context.Context, request *V1DeliveriesByRevisionJSONRequestBody, timeoutSeconds *int) (*IikoTransportPublicApiContractsDeliveriesResponseOrdersWithRevisionResponse, error)
+GetDeliveriesByRevisionV1(ctx context.Context, request *V1DeliveriesByRevisionRequest, timeoutSeconds *int) (*ContractsDeliveriesResponseOrdersWithRevisionResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -463,11 +463,11 @@ GetDeliveriesByRevisionV1(ctx context.Context, request *V1DeliveriesByRevisionJS
 
 ### Тело запроса
 
-Тип аргумента `request` — [`*V1DeliveriesByRevisionJSONRequestBody`](../../api.gen.go#L28361).
+Тип аргумента `request` — [`*V1DeliveriesByRevisionRequest`](../../models.gen.go#L3135).
 
 При `nil` SDK отправляет запрос без тела. Обязательные поля в таблице относятся к переданному JSON.
 
-Модель JSON — [`IikoTransportPublicApiContractsDeliveriesRequestOrdersByRevisionRequest`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-request-ordersbyrevisionrequest).
+Модель JSON — [`ContractsDeliveriesRequestOrdersByRevisionRequest`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-request-ordersbyrevisionrequest).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -491,7 +491,7 @@ GetDeliveriesByRevisionV1(ctx context.Context, request *V1DeliveriesByRevisionJS
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.V1DeliveriesByRevisionJSONRequestBody
+var request iikocloud.V1DeliveriesByRevisionRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -506,11 +506,11 @@ if err != nil {
 
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| [200 OK](#getdeliveriesbyrevisionv1-http-200) | Поля `maxRevision`, `ordersByOrganizations` | [`IikoTransportPublicApiContractsDeliveriesResponseOrdersWithRevisionResponse`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-response-orderswithrevisionresponse) | [`*IikoTransportPublicApiContractsDeliveriesResponseOrdersWithRevisionResponse`](../../api.gen.go#L18877) |
-| [400 Bad Request](../errors.md#http-400) | <a name="getdeliveriesbyrevisionv1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="getdeliveriesbyrevisionv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [408 Request Timeout](../errors.md#http-408) | <a name="getdeliveriesbyrevisionv1-http-408"></a> Истекло время, отведённое на обработку запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="getdeliveriesbyrevisionv1-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#getdeliveriesbyrevisionv1-http-200) | Поля `maxRevision`, `ordersByOrganizations` | [`ContractsDeliveriesResponseOrdersWithRevisionResponse`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-response-orderswithrevisionresponse) | [`*ContractsDeliveriesResponseOrdersWithRevisionResponse`](../../models.gen.go#L609) |
+| [400 Bad Request](../errors.md#http-400) | <a name="getdeliveriesbyrevisionv1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="getdeliveriesbyrevisionv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [408 Request Timeout](../errors.md#http-408) | <a name="getdeliveriesbyrevisionv1-http-408"></a> Истекло время, отведённое на обработку запроса. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="getdeliveriesbyrevisionv1-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
@@ -523,7 +523,7 @@ if err != nil {
 | --- | --- | --- | --- | --- |
 | `correlationId` | Идентификатор вызова для диагностики и обращения в поддержку. | `string` (`uuid`) | обязательное | — |
 | `maxRevision` | Ревизия — `max`. | `integer` (`int64`) | обязательное | — |
-| `ordersByOrganizations` | Подробности приведены в описании схемы OpenAPI. | массив [`IikoTransportPublicApiContractsDeliveriesResponseOrdersByOrganization`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-response-ordersbyorganization) | обязательное | — |
+| `ordersByOrganizations` | Подробности приведены в описании схемы OpenAPI. | массив [`ContractsDeliveriesResponseOrdersByOrganization`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-response-ordersbyorganization) | обязательное | — |
 
 Пример структуры JSON. Значения демонстрационные.
 
@@ -556,7 +556,7 @@ if err != nil {
 Получает данные для `history/by_delivery_date_and_phone` в группе «Deliveries: Retrieve».
 
 ```go
-GetDeliveriesHistoryByDeliveryDateAndPhoneV1(ctx context.Context, request *V1DeliveriesHistoryByDeliveryDateAndPhoneJSONRequestBody, timeoutSeconds *int) (*IikoTransportPublicApiContractsDeliveriesResponseOrdersWithRevisionResponse, error)
+GetDeliveriesHistoryByDeliveryDateAndPhoneV1(ctx context.Context, request *V1DeliveriesHistoryByDeliveryDateAndPhoneRequest, timeoutSeconds *int) (*ContractsDeliveriesResponseOrdersWithRevisionResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -567,11 +567,11 @@ GetDeliveriesHistoryByDeliveryDateAndPhoneV1(ctx context.Context, request *V1Del
 
 ### Тело запроса
 
-Тип аргумента `request` — [`*V1DeliveriesHistoryByDeliveryDateAndPhoneJSONRequestBody`](../../api.gen.go#L28427).
+Тип аргумента `request` — [`*V1DeliveriesHistoryByDeliveryDateAndPhoneRequest`](../../models.gen.go#L3201).
 
 При `nil` SDK отправляет запрос без тела. Обязательные поля в таблице относятся к переданному JSON.
 
-Модель JSON — [`IikoTransportPublicApiContractsDeliveriesRequestOrdersHistoryByDeliveryDateAndPhoneRequest`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-request-ordershistorybydeliverydateandphonerequest).
+Модель JSON — [`ContractsDeliveriesRequestOrdersHistoryByDeliveryDateAndPhoneRequest`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-request-ordershistorybydeliverydateandphonerequest).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -600,7 +600,7 @@ GetDeliveriesHistoryByDeliveryDateAndPhoneV1(ctx context.Context, request *V1Del
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.V1DeliveriesHistoryByDeliveryDateAndPhoneJSONRequestBody
+var request iikocloud.V1DeliveriesHistoryByDeliveryDateAndPhoneRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -615,11 +615,11 @@ if err != nil {
 
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| [200 OK](#getdeliverieshistorybydeliverydateandphonev1-http-200) | Поля `maxRevision`, `ordersByOrganizations` | [`IikoTransportPublicApiContractsDeliveriesResponseOrdersWithRevisionResponse`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-response-orderswithrevisionresponse) | [`*IikoTransportPublicApiContractsDeliveriesResponseOrdersWithRevisionResponse`](../../api.gen.go#L18877) |
-| [400 Bad Request](../errors.md#http-400) | <a name="getdeliverieshistorybydeliverydateandphonev1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="getdeliverieshistorybydeliverydateandphonev1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [408 Request Timeout](../errors.md#http-408) | <a name="getdeliverieshistorybydeliverydateandphonev1-http-408"></a> Истекло время, отведённое на обработку запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="getdeliverieshistorybydeliverydateandphonev1-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#getdeliverieshistorybydeliverydateandphonev1-http-200) | Поля `maxRevision`, `ordersByOrganizations` | [`ContractsDeliveriesResponseOrdersWithRevisionResponse`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-response-orderswithrevisionresponse) | [`*ContractsDeliveriesResponseOrdersWithRevisionResponse`](../../models.gen.go#L609) |
+| [400 Bad Request](../errors.md#http-400) | <a name="getdeliverieshistorybydeliverydateandphonev1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="getdeliverieshistorybydeliverydateandphonev1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [408 Request Timeout](../errors.md#http-408) | <a name="getdeliverieshistorybydeliverydateandphonev1-http-408"></a> Истекло время, отведённое на обработку запроса. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="getdeliverieshistorybydeliverydateandphonev1-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
@@ -632,7 +632,7 @@ if err != nil {
 | --- | --- | --- | --- | --- |
 | `correlationId` | Идентификатор вызова для диагностики и обращения в поддержку. | `string` (`uuid`) | обязательное | — |
 | `maxRevision` | Ревизия — `max`. | `integer` (`int64`) | обязательное | — |
-| `ordersByOrganizations` | Подробности приведены в описании схемы OpenAPI. | массив [`IikoTransportPublicApiContractsDeliveriesResponseOrdersByOrganization`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-response-ordersbyorganization) | обязательное | — |
+| `ordersByOrganizations` | Подробности приведены в описании схемы OpenAPI. | массив [`ContractsDeliveriesResponseOrdersByOrganization`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-response-ordersbyorganization) | обязательное | — |
 
 Пример структуры JSON. Значения демонстрационные.
 

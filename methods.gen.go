@@ -7,7 +7,7 @@ import "context"
 // GetCancelCausesV1 sends POST /api/1/cancel_causes using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
 // A nil request omits the HTTP body.
-func (c *Connection) GetCancelCausesV1(ctx context.Context, request *V1CancelCausesJSONRequestBody, timeoutSeconds *int) (*IikoTransportPublicApiContractsCancelCausesCancelCausesResponse, error) {
+func (c *Connection) GetCancelCausesV1(ctx context.Context, request *V1CancelCausesRequest, timeoutSeconds *int) (*ContractsCancelCausesCancelCausesResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -34,7 +34,7 @@ func (c *Connection) GetCancelCausesV1(ctx context.Context, request *V1CancelCau
 // GetCitiesV1 sends POST /api/1/cities using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
 // A nil request omits the HTTP body.
-func (c *Connection) GetCitiesV1(ctx context.Context, request *V1CitiesJSONRequestBody, timeoutSeconds *int) (*IikoTransportPublicApiContractsAddressCitiesResponse, error) {
+func (c *Connection) GetCitiesV1(ctx context.Context, request *V1CitiesRequest, timeoutSeconds *int) (*ContractsAddressCitiesResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -61,7 +61,7 @@ func (c *Connection) GetCitiesV1(ctx context.Context, request *V1CitiesJSONReque
 // GetComboV1 sends POST /api/1/combo using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
 // A nil request omits the HTTP body.
-func (c *Connection) GetComboV1(ctx context.Context, request *V1ComboJSONRequestBody, timeoutSeconds *int) (*IikoNetServiceContractsApiIikoTransportLoyaltyResultGetCombosInfoResponse, error) {
+func (c *Connection) GetComboV1(ctx context.Context, request *V1ComboRequest, timeoutSeconds *int) (*IikoNetLoyaltyResultGetCombosInfoResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -88,7 +88,7 @@ func (c *Connection) GetComboV1(ctx context.Context, request *V1ComboJSONRequest
 // CalculateComboV1 sends POST /api/1/combo/calculate using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
 // A nil request omits the HTTP body.
-func (c *Connection) CalculateComboV1(ctx context.Context, request *V1ComboCalculateJSONRequestBody, timeoutSeconds *int) (*IikoNetServiceContractsApiIikoTransportLoyaltyResultCalculateComboPriceResponse, error) {
+func (c *Connection) CalculateComboV1(ctx context.Context, request *V1ComboCalculateRequest, timeoutSeconds *int) (*IikoNetLoyaltyResultCalculateComboPriceResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -115,7 +115,7 @@ func (c *Connection) CalculateComboV1(ctx context.Context, request *V1ComboCalcu
 // GetCommandStatusV1 sends POST /api/1/commands/status using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
 // A nil request omits the HTTP body.
-func (c *Connection) GetCommandStatusV1(ctx context.Context, request *V1CommandsStatusJSONRequestBody, timeoutSeconds *int) (*IikoTransportPublicApiContractsCommandsGetCommandStatusResponse, error) {
+func (c *Connection) GetCommandStatusV1(ctx context.Context, request *V1CommandsStatusRequest, timeoutSeconds *int) (*ContractsCommandsGetCommandStatusResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -142,7 +142,7 @@ func (c *Connection) GetCommandStatusV1(ctx context.Context, request *V1Commands
 // AddDeliveriesItemsV1 sends POST /api/1/deliveries/add_items using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
 // A nil request omits the HTTP body.
-func (c *Connection) AddDeliveriesItemsV1(ctx context.Context, request *V1DeliveriesAddItemsJSONRequestBody, timeoutSeconds *int) (*IikoTransportPublicApiContractsCommonCorrelationIdResponse, error) {
+func (c *Connection) AddDeliveriesItemsV1(ctx context.Context, request *V1DeliveriesAddItemsRequest, timeoutSeconds *int) (*ContractsCommonCorrelationIdResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -169,7 +169,7 @@ func (c *Connection) AddDeliveriesItemsV1(ctx context.Context, request *V1Delive
 // AddDeliveriesPaymentsV1 sends POST /api/1/deliveries/add_payments using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
 // A nil request omits the HTTP body.
-func (c *Connection) AddDeliveriesPaymentsV1(ctx context.Context, request *V1DeliveriesAddPaymentsJSONRequestBody, timeoutSeconds *int) (*IikoTransportPublicApiContractsCommonCorrelationIdResponse, error) {
+func (c *Connection) AddDeliveriesPaymentsV1(ctx context.Context, request *V1DeliveriesAddPaymentsRequest, timeoutSeconds *int) (*ContractsCommonCorrelationIdResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -196,7 +196,7 @@ func (c *Connection) AddDeliveriesPaymentsV1(ctx context.Context, request *V1Del
 // GetDeliveriesByDeliveryDateAndPhoneV1 sends POST /api/1/deliveries/by_delivery_date_and_phone using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
 // A nil request omits the HTTP body.
-func (c *Connection) GetDeliveriesByDeliveryDateAndPhoneV1(ctx context.Context, request *V1DeliveriesByDeliveryDateAndPhoneJSONRequestBody, timeoutSeconds *int) (*IikoTransportPublicApiContractsDeliveriesResponseOrdersWithRevisionResponse, error) {
+func (c *Connection) GetDeliveriesByDeliveryDateAndPhoneV1(ctx context.Context, request *V1DeliveriesByDeliveryDateAndPhoneRequest, timeoutSeconds *int) (*ContractsDeliveriesResponseOrdersWithRevisionResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -223,7 +223,7 @@ func (c *Connection) GetDeliveriesByDeliveryDateAndPhoneV1(ctx context.Context, 
 // GetDeliveriesByDeliveryDateAndSourceKeyAndFilterV1 sends POST /api/1/deliveries/by_delivery_date_and_source_key_and_filter using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
 // A nil request omits the HTTP body.
-func (c *Connection) GetDeliveriesByDeliveryDateAndSourceKeyAndFilterV1(ctx context.Context, request *V1DeliveriesByDeliveryDateAndSourceKeyAndFilterJSONRequestBody, timeoutSeconds *int) (*IikoTransportPublicApiContractsDeliveriesResponseOrdersWithRevisionResponse, error) {
+func (c *Connection) GetDeliveriesByDeliveryDateAndSourceKeyAndFilterV1(ctx context.Context, request *V1DeliveriesByDeliveryDateAndSourceKeyAndFilterRequest, timeoutSeconds *int) (*ContractsDeliveriesResponseOrdersWithRevisionResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -250,7 +250,7 @@ func (c *Connection) GetDeliveriesByDeliveryDateAndSourceKeyAndFilterV1(ctx cont
 // GetDeliveriesByDeliveryDateAndStatusV1 sends POST /api/1/deliveries/by_delivery_date_and_status using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
 // A nil request omits the HTTP body.
-func (c *Connection) GetDeliveriesByDeliveryDateAndStatusV1(ctx context.Context, request *V1DeliveriesByDeliveryDateAndStatusJSONRequestBody, timeoutSeconds *int) (*IikoTransportPublicApiContractsDeliveriesResponseOrdersWithRevisionResponse, error) {
+func (c *Connection) GetDeliveriesByDeliveryDateAndStatusV1(ctx context.Context, request *V1DeliveriesByDeliveryDateAndStatusRequest, timeoutSeconds *int) (*ContractsDeliveriesResponseOrdersWithRevisionResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -277,7 +277,7 @@ func (c *Connection) GetDeliveriesByDeliveryDateAndStatusV1(ctx context.Context,
 // GetDeliveriesByIDV1 sends POST /api/1/deliveries/by_id using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
 // A nil request omits the HTTP body.
-func (c *Connection) GetDeliveriesByIDV1(ctx context.Context, request *V1DeliveriesByIdJSONRequestBody, timeoutSeconds *int) (*IikoTransportPublicApiContractsDeliveriesResponseOrdersResponse, error) {
+func (c *Connection) GetDeliveriesByIDV1(ctx context.Context, request *V1DeliveriesByIdRequest, timeoutSeconds *int) (*ContractsDeliveriesResponseOrdersResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -304,7 +304,7 @@ func (c *Connection) GetDeliveriesByIDV1(ctx context.Context, request *V1Deliver
 // GetDeliveriesByRevisionV1 sends POST /api/1/deliveries/by_revision using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
 // A nil request omits the HTTP body.
-func (c *Connection) GetDeliveriesByRevisionV1(ctx context.Context, request *V1DeliveriesByRevisionJSONRequestBody, timeoutSeconds *int) (*IikoTransportPublicApiContractsDeliveriesResponseOrdersWithRevisionResponse, error) {
+func (c *Connection) GetDeliveriesByRevisionV1(ctx context.Context, request *V1DeliveriesByRevisionRequest, timeoutSeconds *int) (*ContractsDeliveriesResponseOrdersWithRevisionResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -331,7 +331,7 @@ func (c *Connection) GetDeliveriesByRevisionV1(ctx context.Context, request *V1D
 // CancelDeliveriesV1 sends POST /api/1/deliveries/cancel using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
 // A nil request omits the HTTP body.
-func (c *Connection) CancelDeliveriesV1(ctx context.Context, request *V1DeliveriesCancelJSONRequestBody, timeoutSeconds *int) (*IikoTransportPublicApiContractsCommonCorrelationIdResponse, error) {
+func (c *Connection) CancelDeliveriesV1(ctx context.Context, request *V1DeliveriesCancelRequest, timeoutSeconds *int) (*ContractsCommonCorrelationIdResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -358,7 +358,7 @@ func (c *Connection) CancelDeliveriesV1(ctx context.Context, request *V1Deliveri
 // CancelDeliveriesConfirmationV1 sends POST /api/1/deliveries/cancel_confirmation using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
 // A nil request omits the HTTP body.
-func (c *Connection) CancelDeliveriesConfirmationV1(ctx context.Context, request *V1DeliveriesCancelConfirmationJSONRequestBody, timeoutSeconds *int) (*IikoTransportPublicApiContractsCommonCorrelationIdResponse, error) {
+func (c *Connection) CancelDeliveriesConfirmationV1(ctx context.Context, request *V1DeliveriesCancelConfirmationRequest, timeoutSeconds *int) (*ContractsCommonCorrelationIdResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -385,7 +385,7 @@ func (c *Connection) CancelDeliveriesConfirmationV1(ctx context.Context, request
 // ChangeDeliveriesCommentV1 sends POST /api/1/deliveries/change_comment using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
 // A nil request omits the HTTP body.
-func (c *Connection) ChangeDeliveriesCommentV1(ctx context.Context, request *V1DeliveriesChangeCommentJSONRequestBody, timeoutSeconds *int) (*IikoTransportPublicApiContractsCommonCorrelationIdResponse, error) {
+func (c *Connection) ChangeDeliveriesCommentV1(ctx context.Context, request *V1DeliveriesChangeCommentRequest, timeoutSeconds *int) (*ContractsCommonCorrelationIdResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -412,7 +412,7 @@ func (c *Connection) ChangeDeliveriesCommentV1(ctx context.Context, request *V1D
 // ChangeDeliveriesCompleteBeforeV1 sends POST /api/1/deliveries/change_complete_before using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
 // A nil request omits the HTTP body.
-func (c *Connection) ChangeDeliveriesCompleteBeforeV1(ctx context.Context, request *V1DeliveriesChangeCompleteBeforeJSONRequestBody, timeoutSeconds *int) (*IikoTransportPublicApiContractsCommonCorrelationIdResponse, error) {
+func (c *Connection) ChangeDeliveriesCompleteBeforeV1(ctx context.Context, request *V1DeliveriesChangeCompleteBeforeRequest, timeoutSeconds *int) (*ContractsCommonCorrelationIdResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -439,7 +439,7 @@ func (c *Connection) ChangeDeliveriesCompleteBeforeV1(ctx context.Context, reque
 // ChangeDeliveriesDeliveryPointV1 sends POST /api/1/deliveries/change_delivery_point using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
 // A nil request omits the HTTP body.
-func (c *Connection) ChangeDeliveriesDeliveryPointV1(ctx context.Context, request *V1DeliveriesChangeDeliveryPointJSONRequestBody, timeoutSeconds *int) (*IikoTransportPublicApiContractsCommonCorrelationIdResponse, error) {
+func (c *Connection) ChangeDeliveriesDeliveryPointV1(ctx context.Context, request *V1DeliveriesChangeDeliveryPointRequest, timeoutSeconds *int) (*ContractsCommonCorrelationIdResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -466,7 +466,7 @@ func (c *Connection) ChangeDeliveriesDeliveryPointV1(ctx context.Context, reques
 // ChangeDeliveriesDriverInfoV1 sends POST /api/1/deliveries/change_driver_info using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
 // A nil request omits the HTTP body.
-func (c *Connection) ChangeDeliveriesDriverInfoV1(ctx context.Context, request *V1DeliveriesChangeDriverInfoJSONRequestBody, timeoutSeconds *int) (*IikoTransportPublicApiContractsCommonCorrelationIdResponse, error) {
+func (c *Connection) ChangeDeliveriesDriverInfoV1(ctx context.Context, request *V1DeliveriesChangeDriverInfoRequest, timeoutSeconds *int) (*ContractsCommonCorrelationIdResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -493,7 +493,7 @@ func (c *Connection) ChangeDeliveriesDriverInfoV1(ctx context.Context, request *
 // ChangeDeliveriesExternalDataV1 sends POST /api/1/deliveries/change_external_data using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
 // A nil request omits the HTTP body.
-func (c *Connection) ChangeDeliveriesExternalDataV1(ctx context.Context, request *V1DeliveriesChangeExternalDataJSONRequestBody, timeoutSeconds *int) (*IikoTransportPublicApiContractsCommonCorrelationIdResponse, error) {
+func (c *Connection) ChangeDeliveriesExternalDataV1(ctx context.Context, request *V1DeliveriesChangeExternalDataRequest, timeoutSeconds *int) (*ContractsCommonCorrelationIdResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -520,7 +520,7 @@ func (c *Connection) ChangeDeliveriesExternalDataV1(ctx context.Context, request
 // ChangeDeliveriesOperatorV1 sends POST /api/1/deliveries/change_operator using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
 // A nil request omits the HTTP body.
-func (c *Connection) ChangeDeliveriesOperatorV1(ctx context.Context, request *V1DeliveriesChangeOperatorJSONRequestBody, timeoutSeconds *int) (*IikoTransportPublicApiContractsCommonCorrelationIdResponse, error) {
+func (c *Connection) ChangeDeliveriesOperatorV1(ctx context.Context, request *V1DeliveriesChangeOperatorRequest, timeoutSeconds *int) (*ContractsCommonCorrelationIdResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -547,7 +547,7 @@ func (c *Connection) ChangeDeliveriesOperatorV1(ctx context.Context, request *V1
 // ChangeDeliveriesPaymentsV1 sends POST /api/1/deliveries/change_payments using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
 // A nil request omits the HTTP body.
-func (c *Connection) ChangeDeliveriesPaymentsV1(ctx context.Context, request *V1DeliveriesChangePaymentsJSONRequestBody, timeoutSeconds *int) (*IikoTransportPublicApiContractsCommonCorrelationIdResponse, error) {
+func (c *Connection) ChangeDeliveriesPaymentsV1(ctx context.Context, request *V1DeliveriesChangePaymentsRequest, timeoutSeconds *int) (*ContractsCommonCorrelationIdResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -574,7 +574,7 @@ func (c *Connection) ChangeDeliveriesPaymentsV1(ctx context.Context, request *V1
 // ChangeDeliveriesServiceTypeV1 sends POST /api/1/deliveries/change_service_type using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
 // A nil request omits the HTTP body.
-func (c *Connection) ChangeDeliveriesServiceTypeV1(ctx context.Context, request *V1DeliveriesChangeServiceTypeJSONRequestBody, timeoutSeconds *int) (*IikoTransportPublicApiContractsCommonCorrelationIdResponse, error) {
+func (c *Connection) ChangeDeliveriesServiceTypeV1(ctx context.Context, request *V1DeliveriesChangeServiceTypeRequest, timeoutSeconds *int) (*ContractsCommonCorrelationIdResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -601,7 +601,7 @@ func (c *Connection) ChangeDeliveriesServiceTypeV1(ctx context.Context, request 
 // CloseDeliveriesV1 sends POST /api/1/deliveries/close using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
 // A nil request omits the HTTP body.
-func (c *Connection) CloseDeliveriesV1(ctx context.Context, request *V1DeliveriesCloseJSONRequestBody, timeoutSeconds *int) (*IikoTransportPublicApiContractsCommonCorrelationIdResponse, error) {
+func (c *Connection) CloseDeliveriesV1(ctx context.Context, request *V1DeliveriesCloseRequest, timeoutSeconds *int) (*ContractsCommonCorrelationIdResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -628,7 +628,7 @@ func (c *Connection) CloseDeliveriesV1(ctx context.Context, request *V1Deliverie
 // ConfirmDeliveriesV1 sends POST /api/1/deliveries/confirm using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
 // A nil request omits the HTTP body.
-func (c *Connection) ConfirmDeliveriesV1(ctx context.Context, request *V1DeliveriesConfirmJSONRequestBody, timeoutSeconds *int) (*IikoTransportPublicApiContractsCommonCorrelationIdResponse, error) {
+func (c *Connection) ConfirmDeliveriesV1(ctx context.Context, request *V1DeliveriesConfirmRequest, timeoutSeconds *int) (*ContractsCommonCorrelationIdResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -655,7 +655,7 @@ func (c *Connection) ConfirmDeliveriesV1(ctx context.Context, request *V1Deliver
 // CreateDeliveryV1 sends POST /api/1/deliveries/create using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
 // A nil request omits the HTTP body.
-func (c *Connection) CreateDeliveryV1(ctx context.Context, request *V1DeliveriesCreateJSONRequestBody, timeoutSeconds *int) (*IikoTransportPublicApiContractsDeliveriesResponseOrderResponse, error) {
+func (c *Connection) CreateDeliveryV1(ctx context.Context, request *V1DeliveriesCreateRequest, timeoutSeconds *int) (*ContractsDeliveriesResponseOrderResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -682,7 +682,7 @@ func (c *Connection) CreateDeliveryV1(ctx context.Context, request *V1Deliveries
 // GetDeliveriesDraftsByFilterV1 sends POST /api/1/deliveries/drafts/by_filter using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
 // A nil request omits the HTTP body.
-func (c *Connection) GetDeliveriesDraftsByFilterV1(ctx context.Context, request *V1DeliveriesDraftsByFilterJSONRequestBody, timeoutSeconds *int) (*IikoTransportPublicApiContractsDeliveriesDraftsFilterDraftsResponse, error) {
+func (c *Connection) GetDeliveriesDraftsByFilterV1(ctx context.Context, request *V1DeliveriesDraftsByFilterRequest, timeoutSeconds *int) (*ContractsDeliveriesDraftsFilterDraftsResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -709,7 +709,7 @@ func (c *Connection) GetDeliveriesDraftsByFilterV1(ctx context.Context, request 
 // GetDeliveriesDraftsByIDV1 sends POST /api/1/deliveries/drafts/by_id using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
 // A nil request omits the HTTP body.
-func (c *Connection) GetDeliveriesDraftsByIDV1(ctx context.Context, request *V1DeliveriesDraftsByIdJSONRequestBody, timeoutSeconds *int) (*IikoTransportPublicApiContractsDeliveriesDraftsGetDraftResponse, error) {
+func (c *Connection) GetDeliveriesDraftsByIDV1(ctx context.Context, request *V1DeliveriesDraftsByIdRequest, timeoutSeconds *int) (*ContractsDeliveriesDraftsGetDraftResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -736,7 +736,7 @@ func (c *Connection) GetDeliveriesDraftsByIDV1(ctx context.Context, request *V1D
 // GetDeliveriesDraftsCommitV1 sends POST /api/1/deliveries/drafts/commit using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
 // A nil request omits the HTTP body.
-func (c *Connection) GetDeliveriesDraftsCommitV1(ctx context.Context, request *V1DeliveriesDraftsCommitJSONRequestBody, timeoutSeconds *int) (*IikoTransportPublicApiContractsDeliveriesResponseOrderResponse, error) {
+func (c *Connection) GetDeliveriesDraftsCommitV1(ctx context.Context, request *V1DeliveriesDraftsCommitRequest, timeoutSeconds *int) (*ContractsDeliveriesResponseOrderResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -763,7 +763,7 @@ func (c *Connection) GetDeliveriesDraftsCommitV1(ctx context.Context, request *V
 // CreateDeliveriesDraftsV1 sends POST /api/1/deliveries/drafts/create using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
 // A nil request omits the HTTP body.
-func (c *Connection) CreateDeliveriesDraftsV1(ctx context.Context, request *V1DeliveriesDraftsCreateJSONRequestBody, timeoutSeconds *int) (*IikoTransportPublicApiContractsDeliveriesDraftsCreateOrSaveDraftResponse, error) {
+func (c *Connection) CreateDeliveriesDraftsV1(ctx context.Context, request *V1DeliveriesDraftsCreateRequest, timeoutSeconds *int) (*ContractsDeliveriesDraftsCreateOrSaveDraftResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -790,7 +790,7 @@ func (c *Connection) CreateDeliveriesDraftsV1(ctx context.Context, request *V1De
 // DeleteDeliveriesDraftsV1 sends POST /api/1/deliveries/drafts/delete using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
 // A nil request omits the HTTP body.
-func (c *Connection) DeleteDeliveriesDraftsV1(ctx context.Context, request *V1DeliveriesDraftsDeleteJSONRequestBody, timeoutSeconds *int) (*IikoTransportPublicApiContractsCommonCorrelationIdResponse, error) {
+func (c *Connection) DeleteDeliveriesDraftsV1(ctx context.Context, request *V1DeliveriesDraftsDeleteRequest, timeoutSeconds *int) (*ContractsCommonCorrelationIdResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -817,7 +817,7 @@ func (c *Connection) DeleteDeliveriesDraftsV1(ctx context.Context, request *V1De
 // GetDeliveriesDraftsLockV1 sends POST /api/1/deliveries/drafts/lock using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
 // A nil request omits the HTTP body.
-func (c *Connection) GetDeliveriesDraftsLockV1(ctx context.Context, request *V1DeliveriesDraftsLockJSONRequestBody, timeoutSeconds *int) (*IikoTransportPublicApiContractsCommonCorrelationIdResponse, error) {
+func (c *Connection) GetDeliveriesDraftsLockV1(ctx context.Context, request *V1DeliveriesDraftsLockRequest, timeoutSeconds *int) (*ContractsCommonCorrelationIdResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -844,7 +844,7 @@ func (c *Connection) GetDeliveriesDraftsLockV1(ctx context.Context, request *V1D
 // GetDeliveriesDraftsSaveV1 sends POST /api/1/deliveries/drafts/save using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
 // A nil request omits the HTTP body.
-func (c *Connection) GetDeliveriesDraftsSaveV1(ctx context.Context, request *V1DeliveriesDraftsSaveJSONRequestBody, timeoutSeconds *int) (*IikoTransportPublicApiContractsDeliveriesDraftsCreateOrSaveDraftResponse, error) {
+func (c *Connection) GetDeliveriesDraftsSaveV1(ctx context.Context, request *V1DeliveriesDraftsSaveRequest, timeoutSeconds *int) (*ContractsDeliveriesDraftsCreateOrSaveDraftResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -871,7 +871,7 @@ func (c *Connection) GetDeliveriesDraftsSaveV1(ctx context.Context, request *V1D
 // GetDeliveriesDraftsUnlockV1 sends POST /api/1/deliveries/drafts/unlock using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
 // A nil request omits the HTTP body.
-func (c *Connection) GetDeliveriesDraftsUnlockV1(ctx context.Context, request *V1DeliveriesDraftsUnlockJSONRequestBody, timeoutSeconds *int) (*IikoTransportPublicApiContractsCommonCorrelationIdResponse, error) {
+func (c *Connection) GetDeliveriesDraftsUnlockV1(ctx context.Context, request *V1DeliveriesDraftsUnlockRequest, timeoutSeconds *int) (*ContractsCommonCorrelationIdResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -898,7 +898,7 @@ func (c *Connection) GetDeliveriesDraftsUnlockV1(ctx context.Context, request *V
 // GetDeliveriesHistoryByDeliveryDateAndPhoneV1 sends POST /api/1/deliveries/history/by_delivery_date_and_phone using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
 // A nil request omits the HTTP body.
-func (c *Connection) GetDeliveriesHistoryByDeliveryDateAndPhoneV1(ctx context.Context, request *V1DeliveriesHistoryByDeliveryDateAndPhoneJSONRequestBody, timeoutSeconds *int) (*IikoTransportPublicApiContractsDeliveriesResponseOrdersWithRevisionResponse, error) {
+func (c *Connection) GetDeliveriesHistoryByDeliveryDateAndPhoneV1(ctx context.Context, request *V1DeliveriesHistoryByDeliveryDateAndPhoneRequest, timeoutSeconds *int) (*ContractsDeliveriesResponseOrdersWithRevisionResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -925,7 +925,7 @@ func (c *Connection) GetDeliveriesHistoryByDeliveryDateAndPhoneV1(ctx context.Co
 // GetDeliveriesOrderTypesV1 sends POST /api/1/deliveries/order_types using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
 // A nil request omits the HTTP body.
-func (c *Connection) GetDeliveriesOrderTypesV1(ctx context.Context, request *V1DeliveriesOrderTypesJSONRequestBody, timeoutSeconds *int) (*IikoTransportPublicApiContractsOrderTypesOrderTypesResponse, error) {
+func (c *Connection) GetDeliveriesOrderTypesV1(ctx context.Context, request *V1DeliveriesOrderTypesRequest, timeoutSeconds *int) (*ContractsOrderTypesOrderTypesResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -952,7 +952,7 @@ func (c *Connection) GetDeliveriesOrderTypesV1(ctx context.Context, request *V1D
 // PrintDeliveriesDeliveryBillV1 sends POST /api/1/deliveries/print_delivery_bill using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
 // A nil request omits the HTTP body.
-func (c *Connection) PrintDeliveriesDeliveryBillV1(ctx context.Context, request *V1DeliveriesPrintDeliveryBillJSONRequestBody, timeoutSeconds *int) (*IikoTransportPublicApiContractsCommonCorrelationIdResponse, error) {
+func (c *Connection) PrintDeliveriesDeliveryBillV1(ctx context.Context, request *V1DeliveriesPrintDeliveryBillRequest, timeoutSeconds *int) (*ContractsCommonCorrelationIdResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -981,7 +981,7 @@ func (c *Connection) PrintDeliveriesDeliveryBillV1(ctx context.Context, request 
 // A nil request omits the HTTP body.
 //
 // Deprecated: iiko marks this operation as deprecated.
-func (c *Connection) UpdateDeliveriesOrderCourierV1(ctx context.Context, request *V1DeliveriesUpdateOrderCourierJSONRequestBody, timeoutSeconds *int) (*IikoTransportPublicApiContractsCommonCorrelationIdResponse, error) {
+func (c *Connection) UpdateDeliveriesOrderCourierV1(ctx context.Context, request *V1DeliveriesUpdateOrderCourierRequest, timeoutSeconds *int) (*ContractsCommonCorrelationIdResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -1008,7 +1008,7 @@ func (c *Connection) UpdateDeliveriesOrderCourierV1(ctx context.Context, request
 // UpdateDeliveriesOrderDeliveryStatusV1 sends POST /api/1/deliveries/update_order_delivery_status using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
 // A nil request omits the HTTP body.
-func (c *Connection) UpdateDeliveriesOrderDeliveryStatusV1(ctx context.Context, request *V1DeliveriesUpdateOrderDeliveryStatusJSONRequestBody, timeoutSeconds *int) (*IikoTransportPublicApiContractsCommonCorrelationIdResponse, error) {
+func (c *Connection) UpdateDeliveriesOrderDeliveryStatusV1(ctx context.Context, request *V1DeliveriesUpdateOrderDeliveryStatusRequest, timeoutSeconds *int) (*ContractsCommonCorrelationIdResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -1037,7 +1037,7 @@ func (c *Connection) UpdateDeliveriesOrderDeliveryStatusV1(ctx context.Context, 
 // A nil request omits the HTTP body.
 //
 // Deprecated: iiko marks this operation as deprecated.
-func (c *Connection) UpdateDeliveriesOrderPaymentsV1(ctx context.Context, request *V1DeliveriesUpdateOrderPaymentsJSONRequestBody, timeoutSeconds *int) (*IikoTransportPublicApiContractsCommonCorrelationIdResponse, error) {
+func (c *Connection) UpdateDeliveriesOrderPaymentsV1(ctx context.Context, request *V1DeliveriesUpdateOrderPaymentsRequest, timeoutSeconds *int) (*ContractsCommonCorrelationIdResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -1064,7 +1064,7 @@ func (c *Connection) UpdateDeliveriesOrderPaymentsV1(ctx context.Context, reques
 // UpdateDeliveriesOrderProblemV1 sends POST /api/1/deliveries/update_order_problem using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
 // A nil request omits the HTTP body.
-func (c *Connection) UpdateDeliveriesOrderProblemV1(ctx context.Context, request *V1DeliveriesUpdateOrderProblemJSONRequestBody, timeoutSeconds *int) (*IikoTransportPublicApiContractsCommonCorrelationIdResponse, error) {
+func (c *Connection) UpdateDeliveriesOrderProblemV1(ctx context.Context, request *V1DeliveriesUpdateOrderProblemRequest, timeoutSeconds *int) (*ContractsCommonCorrelationIdResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -1091,7 +1091,7 @@ func (c *Connection) UpdateDeliveriesOrderProblemV1(ctx context.Context, request
 // UpdateDeliveryTrackingLinkV1 sends POST /api/1/deliveries/update_tracking_link using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
 // A nil request omits the HTTP body.
-func (c *Connection) UpdateDeliveryTrackingLinkV1(ctx context.Context, request *V1DeliveriesUpdateTrackingLinkJSONRequestBody, timeoutSeconds *int) error {
+func (c *Connection) UpdateDeliveryTrackingLinkV1(ctx context.Context, request *V1DeliveriesUpdateTrackingLinkRequest, timeoutSeconds *int) error {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return err
@@ -1115,7 +1115,7 @@ func (c *Connection) UpdateDeliveryTrackingLinkV1(ctx context.Context, request *
 // GetDeliveryRestrictionsV1 sends POST /api/1/delivery_restrictions using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
 // A nil request omits the HTTP body.
-func (c *Connection) GetDeliveryRestrictionsV1(ctx context.Context, request *V1DeliveryRestrictionsJSONRequestBody, timeoutSeconds *int) (*IikoTransportPublicApiContractsDeliveryRestrictionsGetDeliveryRestrictionsResponse, error) {
+func (c *Connection) GetDeliveryRestrictionsV1(ctx context.Context, request *V1DeliveryRestrictionsRequest, timeoutSeconds *int) (*ContractsDeliveryRestrictionsGetDeliveryRestrictionsResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -1142,7 +1142,7 @@ func (c *Connection) GetDeliveryRestrictionsV1(ctx context.Context, request *V1D
 // AllowedDeliveryRestrictionsV1 sends POST /api/1/delivery_restrictions/allowed using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
 // A nil request omits the HTTP body.
-func (c *Connection) AllowedDeliveryRestrictionsV1(ctx context.Context, request *V1DeliveryRestrictionsAllowedJSONRequestBody, timeoutSeconds *int) (*IikoTransportPublicApiContractsDeliveryRestrictionsAllowedRestrictionsGetAllowedRestrictionsResponse, error) {
+func (c *Connection) AllowedDeliveryRestrictionsV1(ctx context.Context, request *V1DeliveryRestrictionsAllowedRequest, timeoutSeconds *int) (*ContractsDeliveryRestrictionsGetAllowedRestrictionsResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -1169,7 +1169,7 @@ func (c *Connection) AllowedDeliveryRestrictionsV1(ctx context.Context, request 
 // GetDiscountsV1 sends POST /api/1/discounts using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
 // A nil request omits the HTTP body.
-func (c *Connection) GetDiscountsV1(ctx context.Context, request *V1DiscountsJSONRequestBody, timeoutSeconds *int) (*IikoTransportPublicApiContractsDiscountsDiscountsResponse, error) {
+func (c *Connection) GetDiscountsV1(ctx context.Context, request *V1DiscountsRequest, timeoutSeconds *int) (*ContractsDiscountsDiscountsResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -1196,7 +1196,7 @@ func (c *Connection) GetDiscountsV1(ctx context.Context, request *V1DiscountsJSO
 // GetEmployeesCouriersV1 sends POST /api/1/employees/couriers using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
 // A nil request omits the HTTP body.
-func (c *Connection) GetEmployeesCouriersV1(ctx context.Context, request *V1EmployeesCouriersJSONRequestBody, timeoutSeconds *int) (*IikoTransportPublicApiContractsEmployeesEmployeesResponse, error) {
+func (c *Connection) GetEmployeesCouriersV1(ctx context.Context, request *V1EmployeesCouriersRequest, timeoutSeconds *int) (*ContractsEmployeesEmployeesResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -1223,7 +1223,7 @@ func (c *Connection) GetEmployeesCouriersV1(ctx context.Context, request *V1Empl
 // GetEmployeesCouriersActiveLocationV1 sends POST /api/1/employees/couriers/active_location using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
 // A nil request omits the HTTP body.
-func (c *Connection) GetEmployeesCouriersActiveLocationV1(ctx context.Context, request *V1EmployeesCouriersActiveLocationJSONRequestBody, timeoutSeconds *int) (*IikoTransportPublicApiContractsEmployeesActiveCourierLocationsResponse, error) {
+func (c *Connection) GetEmployeesCouriersActiveLocationV1(ctx context.Context, request *V1EmployeesCouriersActiveLocationRequest, timeoutSeconds *int) (*ContractsEmployeesActiveCourierLocationsResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -1250,7 +1250,7 @@ func (c *Connection) GetEmployeesCouriersActiveLocationV1(ctx context.Context, r
 // GetEmployeesCouriersActiveLocationByTerminalV1 sends POST /api/1/employees/couriers/active_location/by_terminal using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
 // A nil request omits the HTTP body.
-func (c *Connection) GetEmployeesCouriersActiveLocationByTerminalV1(ctx context.Context, request *V1EmployeesCouriersActiveLocationByTerminalJSONRequestBody, timeoutSeconds *int) (*IikoTransportPublicApiContractsEmployeesActiveCourierLocationsResponse, error) {
+func (c *Connection) GetEmployeesCouriersActiveLocationByTerminalV1(ctx context.Context, request *V1EmployeesCouriersActiveLocationByTerminalRequest, timeoutSeconds *int) (*ContractsEmployeesActiveCourierLocationsResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -1277,7 +1277,7 @@ func (c *Connection) GetEmployeesCouriersActiveLocationByTerminalV1(ctx context.
 // GetEmployeesCouriersByRoleV1 sends POST /api/1/employees/couriers/by_role using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
 // A nil request omits the HTTP body.
-func (c *Connection) GetEmployeesCouriersByRoleV1(ctx context.Context, request *V1EmployeesCouriersByRoleJSONRequestBody, timeoutSeconds *int) (*IikoTransportPublicApiContractsEmployeesEmployeesWithRoleSignResponse, error) {
+func (c *Connection) GetEmployeesCouriersByRoleV1(ctx context.Context, request *V1EmployeesCouriersByRoleRequest, timeoutSeconds *int) (*ContractsEmployeesEmployeesWithRoleSignResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -1304,7 +1304,7 @@ func (c *Connection) GetEmployeesCouriersByRoleV1(ctx context.Context, request *
 // GetEmployeesCouriersLocationsByTimeOffsetV1 sends POST /api/1/employees/couriers/locations/by_time_offset using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
 // A nil request omits the HTTP body.
-func (c *Connection) GetEmployeesCouriersLocationsByTimeOffsetV1(ctx context.Context, request *V1EmployeesCouriersLocationsByTimeOffsetJSONRequestBody, timeoutSeconds *int) (*IikoTransportPublicApiContractsEmployeesCourierLocationsByTimeOffsetResponse, error) {
+func (c *Connection) GetEmployeesCouriersLocationsByTimeOffsetV1(ctx context.Context, request *V1EmployeesCouriersLocationsByTimeOffsetRequest, timeoutSeconds *int) (*ContractsEmployeesCourierLocationsByTimeOffsetResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -1331,7 +1331,7 @@ func (c *Connection) GetEmployeesCouriersLocationsByTimeOffsetV1(ctx context.Con
 // GetEmployeesInfoV1 sends POST /api/1/employees/info using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
 // A nil request omits the HTTP body.
-func (c *Connection) GetEmployeesInfoV1(ctx context.Context, request *V1EmployeesInfoJSONRequestBody, timeoutSeconds *int) (*IikoTransportPublicApiContractsEmployeesEmployeeInfoResponse, error) {
+func (c *Connection) GetEmployeesInfoV1(ctx context.Context, request *V1EmployeesInfoRequest, timeoutSeconds *int) (*ContractsEmployeesEmployeeInfoResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -1358,7 +1358,7 @@ func (c *Connection) GetEmployeesInfoV1(ctx context.Context, request *V1Employee
 // GetEmployeesShiftClockinV1 sends POST /api/1/employees/shift/clockin using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
 // A nil request omits the HTTP body.
-func (c *Connection) GetEmployeesShiftClockinV1(ctx context.Context, request *V1EmployeesShiftClockinJSONRequestBody, timeoutSeconds *int) (*IikoTransportPublicApiContractsEmployeesChangePersonalSessionResponse, error) {
+func (c *Connection) GetEmployeesShiftClockinV1(ctx context.Context, request *V1EmployeesShiftClockinRequest, timeoutSeconds *int) (*ContractsEmployeesChangePersonalSessionResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -1385,7 +1385,7 @@ func (c *Connection) GetEmployeesShiftClockinV1(ctx context.Context, request *V1
 // GetEmployeesShiftClockoutV1 sends POST /api/1/employees/shift/clockout using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
 // A nil request omits the HTTP body.
-func (c *Connection) GetEmployeesShiftClockoutV1(ctx context.Context, request *V1EmployeesShiftClockoutJSONRequestBody, timeoutSeconds *int) (*IikoTransportPublicApiContractsEmployeesChangePersonalSessionResponse, error) {
+func (c *Connection) GetEmployeesShiftClockoutV1(ctx context.Context, request *V1EmployeesShiftClockoutRequest, timeoutSeconds *int) (*ContractsEmployeesChangePersonalSessionResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -1412,7 +1412,7 @@ func (c *Connection) GetEmployeesShiftClockoutV1(ctx context.Context, request *V
 // GetEmployeesShiftIsOpenV1 sends POST /api/1/employees/shift/is_open using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
 // A nil request omits the HTTP body.
-func (c *Connection) GetEmployeesShiftIsOpenV1(ctx context.Context, request *V1EmployeesShiftIsOpenJSONRequestBody, timeoutSeconds *int) (*IikoTransportPublicApiContractsEmployeesGetPersonalSessionInfoResponse, error) {
+func (c *Connection) GetEmployeesShiftIsOpenV1(ctx context.Context, request *V1EmployeesShiftIsOpenRequest, timeoutSeconds *int) (*ContractsEmployeesGetPersonalSessionInfoResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -1439,7 +1439,7 @@ func (c *Connection) GetEmployeesShiftIsOpenV1(ctx context.Context, request *V1E
 // GetEmployeesShiftsByCourierV1 sends POST /api/1/employees/shifts/by_courier using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
 // A nil request omits the HTTP body.
-func (c *Connection) GetEmployeesShiftsByCourierV1(ctx context.Context, request *V1EmployeesShiftsByCourierJSONRequestBody, timeoutSeconds *int) (*IikoTransportPublicApiContractsEmployeesGetTerminalGroupsOfEmployeeResponse, error) {
+func (c *Connection) GetEmployeesShiftsByCourierV1(ctx context.Context, request *V1EmployeesShiftsByCourierRequest, timeoutSeconds *int) (*ContractsEmployeesGetTerminalGroupsOfEmployeeResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -1466,7 +1466,7 @@ func (c *Connection) GetEmployeesShiftsByCourierV1(ctx context.Context, request 
 // CalculateLoyaltyIikoV1 sends POST /api/1/loyalty/iiko/calculate using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
 // A nil request omits the HTTP body.
-func (c *Connection) CalculateLoyaltyIikoV1(ctx context.Context, request *V1LoyaltyIikoCalculateJSONRequestBody, timeoutSeconds *int) (*IikoNetServiceContractsApiIikoTransportLoyaltyResultCalculateCheckinResponse, error) {
+func (c *Connection) CalculateLoyaltyIikoV1(ctx context.Context, request *V1LoyaltyIikoCalculateRequest, timeoutSeconds *int) (*IikoNetLoyaltyResultCalculateCheckinResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -1493,7 +1493,7 @@ func (c *Connection) CalculateLoyaltyIikoV1(ctx context.Context, request *V1Loya
 // CheckLoyaltyIikoSmsSendingPossibilityV1 sends POST /api/1/loyalty/iiko/check_sms_sending_possibility using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
 // A nil request omits the HTTP body.
-func (c *Connection) CheckLoyaltyIikoSmsSendingPossibilityV1(ctx context.Context, request *V1LoyaltyIikoCheckSmsSendingPossibilityJSONRequestBody, timeoutSeconds *int) (*IikoNetServiceContractsApiIikoTransportNotificationSmsSendingPossibilityResponse, error) {
+func (c *Connection) CheckLoyaltyIikoSmsSendingPossibilityV1(ctx context.Context, request *V1LoyaltyIikoCheckSmsSendingPossibilityRequest, timeoutSeconds *int) (*IikoNetNotificationSmsSendingPossibilityResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -1520,7 +1520,7 @@ func (c *Connection) CheckLoyaltyIikoSmsSendingPossibilityV1(ctx context.Context
 // CheckLoyaltyIikoSmsStatusV1 sends POST /api/1/loyalty/iiko/check_sms_status using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
 // A nil request omits the HTTP body.
-func (c *Connection) CheckLoyaltyIikoSmsStatusV1(ctx context.Context, request *V1LoyaltyIikoCheckSmsStatusJSONRequestBody, timeoutSeconds *int) (*IikoNetServiceContractsApiIikoTransportNotificationCheckSmsStatusResponse, error) {
+func (c *Connection) CheckLoyaltyIikoSmsStatusV1(ctx context.Context, request *V1LoyaltyIikoCheckSmsStatusRequest, timeoutSeconds *int) (*IikoNetNotificationCheckSmsStatusResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -1547,7 +1547,7 @@ func (c *Connection) CheckLoyaltyIikoSmsStatusV1(ctx context.Context, request *V
 // GetLoyaltyIikoCouponsBySeriesV1 sends POST /api/1/loyalty/iiko/coupons/by_series using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
 // A nil request omits the HTTP body.
-func (c *Connection) GetLoyaltyIikoCouponsBySeriesV1(ctx context.Context, request *V1LoyaltyIikoCouponsBySeriesJSONRequestBody, timeoutSeconds *int) (*IikoNetServiceContractsApiIikoTransportLoyaltyResultNotActivatedCouponResponse, error) {
+func (c *Connection) GetLoyaltyIikoCouponsBySeriesV1(ctx context.Context, request *V1LoyaltyIikoCouponsBySeriesRequest, timeoutSeconds *int) (*IikoNetLoyaltyResultNotActivatedCouponResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -1574,7 +1574,7 @@ func (c *Connection) GetLoyaltyIikoCouponsBySeriesV1(ctx context.Context, reques
 // GetLoyaltyIikoCouponsInfoV1 sends POST /api/1/loyalty/iiko/coupons/info using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
 // A nil request omits the HTTP body.
-func (c *Connection) GetLoyaltyIikoCouponsInfoV1(ctx context.Context, request *V1LoyaltyIikoCouponsInfoJSONRequestBody, timeoutSeconds *int) (*IikoNetServiceContractsApiIikoTransportLoyaltyResultCouponInfoResponse, error) {
+func (c *Connection) GetLoyaltyIikoCouponsInfoV1(ctx context.Context, request *V1LoyaltyIikoCouponsInfoRequest, timeoutSeconds *int) (*IikoNetLoyaltyResultCouponInfoResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -1601,7 +1601,7 @@ func (c *Connection) GetLoyaltyIikoCouponsInfoV1(ctx context.Context, request *V
 // GetLoyaltyIikoCouponsSeriesV1 sends POST /api/1/loyalty/iiko/coupons/series using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
 // A nil request omits the HTTP body.
-func (c *Connection) GetLoyaltyIikoCouponsSeriesV1(ctx context.Context, request *V1LoyaltyIikoCouponsSeriesJSONRequestBody, timeoutSeconds *int) (*IikoNetServiceContractsApiIikoTransportLoyaltyResultSeriesWithNotActivatedCouponsResponse, error) {
+func (c *Connection) GetLoyaltyIikoCouponsSeriesV1(ctx context.Context, request *V1LoyaltyIikoCouponsSeriesRequest, timeoutSeconds *int) (*IikoNetLoyaltyResultSeriesWithNotActivatedCouponsResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -1628,7 +1628,7 @@ func (c *Connection) GetLoyaltyIikoCouponsSeriesV1(ctx context.Context, request 
 // AddLoyaltyIikoCustomerCardV1 sends POST /api/1/loyalty/iiko/customer/card/add using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
 // A nil request omits the HTTP body.
-func (c *Connection) AddLoyaltyIikoCustomerCardV1(ctx context.Context, request *V1LoyaltyIikoCustomerCardAddJSONRequestBody, timeoutSeconds *int) (*IikoNetServiceContractsApiIikoTransportCustomerAddMagnetCardResponse, error) {
+func (c *Connection) AddLoyaltyIikoCustomerCardV1(ctx context.Context, request *V1LoyaltyIikoCustomerCardAddRequest, timeoutSeconds *int) (*IikoNetCustomerAddMagnetCardResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -1655,7 +1655,7 @@ func (c *Connection) AddLoyaltyIikoCustomerCardV1(ctx context.Context, request *
 // RemoveLoyaltyIikoCustomerCardV1 sends POST /api/1/loyalty/iiko/customer/card/remove using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
 // A nil request omits the HTTP body.
-func (c *Connection) RemoveLoyaltyIikoCustomerCardV1(ctx context.Context, request *V1LoyaltyIikoCustomerCardRemoveJSONRequestBody, timeoutSeconds *int) (*IikoNetServiceContractsApiIikoTransportCustomerDeleteMagnetCardResponse, error) {
+func (c *Connection) RemoveLoyaltyIikoCustomerCardV1(ctx context.Context, request *V1LoyaltyIikoCustomerCardRemoveRequest, timeoutSeconds *int) (*IikoNetCustomerDeleteMagnetCardResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -1682,7 +1682,7 @@ func (c *Connection) RemoveLoyaltyIikoCustomerCardV1(ctx context.Context, reques
 // CreateLoyaltyIikoCustomerOrUpdateV1 sends POST /api/1/loyalty/iiko/customer/create_or_update using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
 // A nil request omits the HTTP body.
-func (c *Connection) CreateLoyaltyIikoCustomerOrUpdateV1(ctx context.Context, request *V1LoyaltyIikoCustomerCreateOrUpdateJSONRequestBody, timeoutSeconds *int) (*IikoNetServiceContractsApiIikoTransportCustomerCreateOrUpdateCustomerResponse, error) {
+func (c *Connection) CreateLoyaltyIikoCustomerOrUpdateV1(ctx context.Context, request *V1LoyaltyIikoCustomerCreateOrUpdateRequest, timeoutSeconds *int) (*IikoNetCustomerCreateOrUpdateCustomerResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -1709,7 +1709,7 @@ func (c *Connection) CreateLoyaltyIikoCustomerOrUpdateV1(ctx context.Context, re
 // GetLoyaltyIikoCustomerInfoV1 sends POST /api/1/loyalty/iiko/customer/info using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
 // A nil request omits the HTTP body.
-func (c *Connection) GetLoyaltyIikoCustomerInfoV1(ctx context.Context, request *V1LoyaltyIikoCustomerInfoJSONRequestBody, timeoutSeconds *int) (*IikoNetServiceContractsApiIikoTransportCustomerGetCustomerInfoResponse, error) {
+func (c *Connection) GetLoyaltyIikoCustomerInfoV1(ctx context.Context, request *V1LoyaltyIikoCustomerInfoRequest, timeoutSeconds *int) (*IikoNetCustomerGetCustomerInfoResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -1736,7 +1736,7 @@ func (c *Connection) GetLoyaltyIikoCustomerInfoV1(ctx context.Context, request *
 // AddLoyaltyIikoCustomerProgramV1 sends POST /api/1/loyalty/iiko/customer/program/add using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
 // A nil request omits the HTTP body.
-func (c *Connection) AddLoyaltyIikoCustomerProgramV1(ctx context.Context, request *V1LoyaltyIikoCustomerProgramAddJSONRequestBody, timeoutSeconds *int) (*IikoNetServiceContractsApiIikoTransportCustomerAddCustomerToProgramResponse, error) {
+func (c *Connection) AddLoyaltyIikoCustomerProgramV1(ctx context.Context, request *V1LoyaltyIikoCustomerProgramAddRequest, timeoutSeconds *int) (*IikoNetCustomerAddCustomerToProgramResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -1763,7 +1763,7 @@ func (c *Connection) AddLoyaltyIikoCustomerProgramV1(ctx context.Context, reques
 // GetLoyaltyIikoCustomerTransactionsByDateV1 sends POST /api/1/loyalty/iiko/customer/transactions/by_date using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
 // A nil request omits the HTTP body.
-func (c *Connection) GetLoyaltyIikoCustomerTransactionsByDateV1(ctx context.Context, request *V1LoyaltyIikoCustomerTransactionsByDateJSONRequestBody, timeoutSeconds *int) (*IikoNetServiceContractsApiIikoTransportReportGetTransactionsReportByPeriodResponse, error) {
+func (c *Connection) GetLoyaltyIikoCustomerTransactionsByDateV1(ctx context.Context, request *V1LoyaltyIikoCustomerTransactionsByDateRequest, timeoutSeconds *int) (*IikoNetReportGetTransactionsReportByPeriodResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -1790,7 +1790,7 @@ func (c *Connection) GetLoyaltyIikoCustomerTransactionsByDateV1(ctx context.Cont
 // GetLoyaltyIikoCustomerTransactionsByRevisionV1 sends POST /api/1/loyalty/iiko/customer/transactions/by_revision using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
 // A nil request omits the HTTP body.
-func (c *Connection) GetLoyaltyIikoCustomerTransactionsByRevisionV1(ctx context.Context, request *V1LoyaltyIikoCustomerTransactionsByRevisionJSONRequestBody, timeoutSeconds *int) (*IikoNetServiceContractsApiIikoTransportReportGetTransactionsReportByRevisionResponse, error) {
+func (c *Connection) GetLoyaltyIikoCustomerTransactionsByRevisionV1(ctx context.Context, request *V1LoyaltyIikoCustomerTransactionsByRevisionRequest, timeoutSeconds *int) (*IikoNetReportGetTransactionsReportByRevisionResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -1817,7 +1817,7 @@ func (c *Connection) GetLoyaltyIikoCustomerTransactionsByRevisionV1(ctx context.
 // CancelLoyaltyIikoCustomerWalletHoldV1 sends POST /api/1/loyalty/iiko/customer/wallet/cancel_hold using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
 // A nil request omits the HTTP body.
-func (c *Connection) CancelLoyaltyIikoCustomerWalletHoldV1(ctx context.Context, request *V1LoyaltyIikoCustomerWalletCancelHoldJSONRequestBody, timeoutSeconds *int) (*IikoNetServiceContractsApiIikoTransportCustomerCancelHoldMoneyResponse, error) {
+func (c *Connection) CancelLoyaltyIikoCustomerWalletHoldV1(ctx context.Context, request *V1LoyaltyIikoCustomerWalletCancelHoldRequest, timeoutSeconds *int) (*IikoNetCustomerCancelHoldMoneyResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -1844,7 +1844,7 @@ func (c *Connection) CancelLoyaltyIikoCustomerWalletHoldV1(ctx context.Context, 
 // GetLoyaltyIikoCustomerWalletChargeoffV1 sends POST /api/1/loyalty/iiko/customer/wallet/chargeoff using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
 // A nil request omits the HTTP body.
-func (c *Connection) GetLoyaltyIikoCustomerWalletChargeoffV1(ctx context.Context, request *V1LoyaltyIikoCustomerWalletChargeoffJSONRequestBody, timeoutSeconds *int) (*IikoNetServiceContractsApiIikoTransportOrganizationWithdrawUserBalanceResponse, error) {
+func (c *Connection) GetLoyaltyIikoCustomerWalletChargeoffV1(ctx context.Context, request *V1LoyaltyIikoCustomerWalletChargeoffRequest, timeoutSeconds *int) (*IikoNetOrganizationWithdrawUserBalanceResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -1871,7 +1871,7 @@ func (c *Connection) GetLoyaltyIikoCustomerWalletChargeoffV1(ctx context.Context
 // GetLoyaltyIikoCustomerWalletHoldV1 sends POST /api/1/loyalty/iiko/customer/wallet/hold using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
 // A nil request omits the HTTP body.
-func (c *Connection) GetLoyaltyIikoCustomerWalletHoldV1(ctx context.Context, request *V1LoyaltyIikoCustomerWalletHoldJSONRequestBody, timeoutSeconds *int) (*IikoNetServiceContractsApiIikoTransportCustomerHoldMoneyResponse, error) {
+func (c *Connection) GetLoyaltyIikoCustomerWalletHoldV1(ctx context.Context, request *V1LoyaltyIikoCustomerWalletHoldRequest, timeoutSeconds *int) (*IikoNetCustomerHoldMoneyResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -1898,7 +1898,7 @@ func (c *Connection) GetLoyaltyIikoCustomerWalletHoldV1(ctx context.Context, req
 // GetLoyaltyIikoCustomerWalletTopupV1 sends POST /api/1/loyalty/iiko/customer/wallet/topup using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
 // A nil request omits the HTTP body.
-func (c *Connection) GetLoyaltyIikoCustomerWalletTopupV1(ctx context.Context, request *V1LoyaltyIikoCustomerWalletTopupJSONRequestBody, timeoutSeconds *int) (*IikoNetServiceContractsApiIikoTransportOrganizationRefillUserBalanceResponse, error) {
+func (c *Connection) GetLoyaltyIikoCustomerWalletTopupV1(ctx context.Context, request *V1LoyaltyIikoCustomerWalletTopupRequest, timeoutSeconds *int) (*IikoNetOrganizationRefillUserBalanceResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -1925,7 +1925,7 @@ func (c *Connection) GetLoyaltyIikoCustomerWalletTopupV1(ctx context.Context, re
 // GetLoyaltyIikoCustomerCategoryV1 sends POST /api/1/loyalty/iiko/customer_category using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
 // A nil request omits the HTTP body.
-func (c *Connection) GetLoyaltyIikoCustomerCategoryV1(ctx context.Context, request *V1LoyaltyIikoCustomerCategoryJSONRequestBody, timeoutSeconds *int) (*IikoNetServiceContractsApiIikoTransportCustomerGetCategoriesResponse, error) {
+func (c *Connection) GetLoyaltyIikoCustomerCategoryV1(ctx context.Context, request *V1LoyaltyIikoCustomerCategoryRequest, timeoutSeconds *int) (*IikoNetCustomerGetCategoriesResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -1952,7 +1952,7 @@ func (c *Connection) GetLoyaltyIikoCustomerCategoryV1(ctx context.Context, reque
 // AddLoyaltyIikoCustomerCategoryV1 sends POST /api/1/loyalty/iiko/customer_category/add using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
 // A nil request omits the HTTP body.
-func (c *Connection) AddLoyaltyIikoCustomerCategoryV1(ctx context.Context, request *V1LoyaltyIikoCustomerCategoryAddJSONRequestBody, timeoutSeconds *int) (*IikoNetServiceContractsApiIikoTransportCustomerChangeCategoryForCustomerResponse, error) {
+func (c *Connection) AddLoyaltyIikoCustomerCategoryV1(ctx context.Context, request *V1LoyaltyIikoCustomerCategoryAddRequest, timeoutSeconds *int) (*IikoNetCustomerChangeCategoryForCustomerResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -1979,7 +1979,7 @@ func (c *Connection) AddLoyaltyIikoCustomerCategoryV1(ctx context.Context, reque
 // RemoveLoyaltyIikoCustomerCategoryV1 sends POST /api/1/loyalty/iiko/customer_category/remove using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
 // A nil request omits the HTTP body.
-func (c *Connection) RemoveLoyaltyIikoCustomerCategoryV1(ctx context.Context, request *V1LoyaltyIikoCustomerCategoryRemoveJSONRequestBody, timeoutSeconds *int) (*IikoNetServiceContractsApiIikoTransportCustomerChangeCategoryForCustomerResponse, error) {
+func (c *Connection) RemoveLoyaltyIikoCustomerCategoryV1(ctx context.Context, request *V1LoyaltyIikoCustomerCategoryRemoveRequest, timeoutSeconds *int) (*IikoNetCustomerChangeCategoryForCustomerResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -2006,7 +2006,7 @@ func (c *Connection) RemoveLoyaltyIikoCustomerCategoryV1(ctx context.Context, re
 // DeleteLoyaltyIikoCustomersV1 sends POST /api/1/loyalty/iiko/delete_customers using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
 // A nil request omits the HTTP body.
-func (c *Connection) DeleteLoyaltyIikoCustomersV1(ctx context.Context, request *V1LoyaltyIikoDeleteCustomersJSONRequestBody, timeoutSeconds *int) (*IikoNetServiceContractsApiIikoTransportCustomerDeleteCustomersResponse, error) {
+func (c *Connection) DeleteLoyaltyIikoCustomersV1(ctx context.Context, request *V1LoyaltyIikoDeleteCustomersRequest, timeoutSeconds *int) (*IikoNetCustomerDeleteCustomersResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -2033,7 +2033,7 @@ func (c *Connection) DeleteLoyaltyIikoCustomersV1(ctx context.Context, request *
 // GetLoyaltyIikoCountersV1 sends POST /api/1/loyalty/iiko/get_counters using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
 // A nil request omits the HTTP body.
-func (c *Connection) GetLoyaltyIikoCountersV1(ctx context.Context, request *V1LoyaltyIikoGetCountersJSONRequestBody, timeoutSeconds *int) (*IikoNetServiceContractsApiIikoTransportLoyaltyResultGetCountersResponse, error) {
+func (c *Connection) GetLoyaltyIikoCountersV1(ctx context.Context, request *V1LoyaltyIikoGetCountersRequest, timeoutSeconds *int) (*IikoNetLoyaltyResultGetCountersResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -2060,7 +2060,7 @@ func (c *Connection) GetLoyaltyIikoCountersV1(ctx context.Context, request *V1Lo
 // GetLoyaltyIikoManualConditionV1 sends POST /api/1/loyalty/iiko/manual_condition using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
 // A nil request omits the HTTP body.
-func (c *Connection) GetLoyaltyIikoManualConditionV1(ctx context.Context, request *V1LoyaltyIikoManualConditionJSONRequestBody, timeoutSeconds *int) (*IikoNetServiceContractsApiIikoTransportLoyaltyResultGetManualConditionsResponse, error) {
+func (c *Connection) GetLoyaltyIikoManualConditionV1(ctx context.Context, request *V1LoyaltyIikoManualConditionRequest, timeoutSeconds *int) (*IikoNetLoyaltyResultGetManualConditionsResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -2087,7 +2087,7 @@ func (c *Connection) GetLoyaltyIikoManualConditionV1(ctx context.Context, reques
 // SendLoyaltyIikoMessageEmailV1 sends POST /api/1/loyalty/iiko/message/send_email using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
 // A nil request omits the HTTP body.
-func (c *Connection) SendLoyaltyIikoMessageEmailV1(ctx context.Context, request *V1LoyaltyIikoMessageSendEmailJSONRequestBody, timeoutSeconds *int) (*IikoNetServiceContractsApiIikoTransportNotificationSendEmailResponse, error) {
+func (c *Connection) SendLoyaltyIikoMessageEmailV1(ctx context.Context, request *V1LoyaltyIikoMessageSendEmailRequest, timeoutSeconds *int) (*IikoNetNotificationSendEmailResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -2114,7 +2114,7 @@ func (c *Connection) SendLoyaltyIikoMessageEmailV1(ctx context.Context, request 
 // SendLoyaltyIikoMessageSmsV1 sends POST /api/1/loyalty/iiko/message/send_sms using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
 // A nil request omits the HTTP body.
-func (c *Connection) SendLoyaltyIikoMessageSmsV1(ctx context.Context, request *V1LoyaltyIikoMessageSendSmsJSONRequestBody, timeoutSeconds *int) (*IikoNetServiceContractsApiIikoTransportNotificationSendSmsResponse, error) {
+func (c *Connection) SendLoyaltyIikoMessageSmsV1(ctx context.Context, request *V1LoyaltyIikoMessageSendSmsRequest, timeoutSeconds *int) (*IikoNetNotificationSendSmsResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -2141,7 +2141,7 @@ func (c *Connection) SendLoyaltyIikoMessageSmsV1(ctx context.Context, request *V
 // GetLoyaltyIikoProgramV1 sends POST /api/1/loyalty/iiko/program using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
 // A nil request omits the HTTP body.
-func (c *Connection) GetLoyaltyIikoProgramV1(ctx context.Context, request *V1LoyaltyIikoProgramJSONRequestBody, timeoutSeconds *int) (*IikoNetServiceContractsApiIikoTransportOrganizationGetProgramsResponse, error) {
+func (c *Connection) GetLoyaltyIikoProgramV1(ctx context.Context, request *V1LoyaltyIikoProgramRequest, timeoutSeconds *int) (*IikoNetOrganizationGetProgramsResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -2168,7 +2168,7 @@ func (c *Connection) GetLoyaltyIikoProgramV1(ctx context.Context, request *V1Loy
 // RestoreLoyaltyIikoCustomersV1 sends POST /api/1/loyalty/iiko/restore_customers using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
 // A nil request omits the HTTP body.
-func (c *Connection) RestoreLoyaltyIikoCustomersV1(ctx context.Context, request *V1LoyaltyIikoRestoreCustomersJSONRequestBody, timeoutSeconds *int) (*IikoNetServiceContractsApiIikoTransportCustomerRestoreCustomersResponse, error) {
+func (c *Connection) RestoreLoyaltyIikoCustomersV1(ctx context.Context, request *V1LoyaltyIikoRestoreCustomersRequest, timeoutSeconds *int) (*IikoNetCustomerRestoreCustomersResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -2195,7 +2195,7 @@ func (c *Connection) RestoreLoyaltyIikoCustomersV1(ctx context.Context, request 
 // GetMarketingSourcesV1 sends POST /api/1/marketing_sources using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
 // A nil request omits the HTTP body.
-func (c *Connection) GetMarketingSourcesV1(ctx context.Context, request *V1MarketingSourcesJSONRequestBody, timeoutSeconds *int) (*IikoTransportPublicApiContractsMarketingSourcesMarketingSourcesResponse, error) {
+func (c *Connection) GetMarketingSourcesV1(ctx context.Context, request *V1MarketingSourcesRequest, timeoutSeconds *int) (*ContractsMarketingSourcesMarketingSourcesResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -2222,7 +2222,7 @@ func (c *Connection) GetMarketingSourcesV1(ctx context.Context, request *V1Marke
 // SendNotificationsV1 sends POST /api/1/notifications/send using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
 // A nil request omits the HTTP body.
-func (c *Connection) SendNotificationsV1(ctx context.Context, request *V1NotificationsSendJSONRequestBody, timeoutSeconds *int) (*IikoTransportPublicApiContractsCommonCorrelationIdResponse, error) {
+func (c *Connection) SendNotificationsV1(ctx context.Context, request *V1NotificationsSendRequest, timeoutSeconds *int) (*ContractsCommonCorrelationIdResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -2249,7 +2249,7 @@ func (c *Connection) SendNotificationsV1(ctx context.Context, request *V1Notific
 // AddOrderCustomerV1 sends POST /api/1/order/add_customer using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
 // A nil request omits the HTTP body.
-func (c *Connection) AddOrderCustomerV1(ctx context.Context, request *V1OrderAddCustomerJSONRequestBody, timeoutSeconds *int) (*IikoTransportPublicApiContractsCommonCorrelationIdResponse, error) {
+func (c *Connection) AddOrderCustomerV1(ctx context.Context, request *V1OrderAddCustomerRequest, timeoutSeconds *int) (*ContractsCommonCorrelationIdResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -2276,7 +2276,7 @@ func (c *Connection) AddOrderCustomerV1(ctx context.Context, request *V1OrderAdd
 // AddOrderItemsV1 sends POST /api/1/order/add_items using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
 // A nil request omits the HTTP body.
-func (c *Connection) AddOrderItemsV1(ctx context.Context, request *V1OrderAddItemsJSONRequestBody, timeoutSeconds *int) (*IikoTransportPublicApiContractsCommonCorrelationIdResponse, error) {
+func (c *Connection) AddOrderItemsV1(ctx context.Context, request *V1OrderAddItemsRequest, timeoutSeconds *int) (*ContractsCommonCorrelationIdResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -2303,7 +2303,7 @@ func (c *Connection) AddOrderItemsV1(ctx context.Context, request *V1OrderAddIte
 // AddOrderPaymentsV1 sends POST /api/1/order/add_payments using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
 // A nil request omits the HTTP body.
-func (c *Connection) AddOrderPaymentsV1(ctx context.Context, request *V1OrderAddPaymentsJSONRequestBody, timeoutSeconds *int) (*IikoTransportPublicApiContractsCommonCorrelationIdResponse, error) {
+func (c *Connection) AddOrderPaymentsV1(ctx context.Context, request *V1OrderAddPaymentsRequest, timeoutSeconds *int) (*ContractsCommonCorrelationIdResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -2330,7 +2330,7 @@ func (c *Connection) AddOrderPaymentsV1(ctx context.Context, request *V1OrderAdd
 // GetOrderByIDV1 sends POST /api/1/order/by_id using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
 // A nil request omits the HTTP body.
-func (c *Connection) GetOrderByIDV1(ctx context.Context, request *V1OrderByIdJSONRequestBody, timeoutSeconds *int) (*IikoTransportPublicApiContractsTableOrdersResponseTableOrdersResponse, error) {
+func (c *Connection) GetOrderByIDV1(ctx context.Context, request *V1OrderByIdRequest, timeoutSeconds *int) (*ContractsTableOrdersResponseTableOrdersResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -2357,7 +2357,7 @@ func (c *Connection) GetOrderByIDV1(ctx context.Context, request *V1OrderByIdJSO
 // GetOrderByTableV1 sends POST /api/1/order/by_table using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
 // A nil request omits the HTTP body.
-func (c *Connection) GetOrderByTableV1(ctx context.Context, request *V1OrderByTableJSONRequestBody, timeoutSeconds *int) (*IikoTransportPublicApiContractsTableOrdersResponseTableOrdersResponse, error) {
+func (c *Connection) GetOrderByTableV1(ctx context.Context, request *V1OrderByTableRequest, timeoutSeconds *int) (*ContractsTableOrdersResponseTableOrdersResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -2384,7 +2384,7 @@ func (c *Connection) GetOrderByTableV1(ctx context.Context, request *V1OrderByTa
 // CancelOrderV1 sends POST /api/1/order/cancel using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
 // A nil request omits the HTTP body.
-func (c *Connection) CancelOrderV1(ctx context.Context, request *V1OrderCancelJSONRequestBody, timeoutSeconds *int) (*IikoTransportPublicApiContractsCommonCorrelationIdResponse, error) {
+func (c *Connection) CancelOrderV1(ctx context.Context, request *V1OrderCancelRequest, timeoutSeconds *int) (*ContractsCommonCorrelationIdResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -2411,7 +2411,7 @@ func (c *Connection) CancelOrderV1(ctx context.Context, request *V1OrderCancelJS
 // ChangeOrderExternalDataV1 sends POST /api/1/order/change_external_data using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
 // A nil request omits the HTTP body.
-func (c *Connection) ChangeOrderExternalDataV1(ctx context.Context, request *V1OrderChangeExternalDataJSONRequestBody, timeoutSeconds *int) (*IikoTransportPublicApiContractsCommonCorrelationIdResponse, error) {
+func (c *Connection) ChangeOrderExternalDataV1(ctx context.Context, request *V1OrderChangeExternalDataRequest, timeoutSeconds *int) (*ContractsCommonCorrelationIdResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -2438,7 +2438,7 @@ func (c *Connection) ChangeOrderExternalDataV1(ctx context.Context, request *V1O
 // ChangeOrderPaymentsV1 sends POST /api/1/order/change_payments using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
 // A nil request omits the HTTP body.
-func (c *Connection) ChangeOrderPaymentsV1(ctx context.Context, request *V1OrderChangePaymentsJSONRequestBody, timeoutSeconds *int) (*IikoTransportPublicApiContractsCommonCorrelationIdResponse, error) {
+func (c *Connection) ChangeOrderPaymentsV1(ctx context.Context, request *V1OrderChangePaymentsRequest, timeoutSeconds *int) (*ContractsCommonCorrelationIdResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -2465,7 +2465,7 @@ func (c *Connection) ChangeOrderPaymentsV1(ctx context.Context, request *V1Order
 // CloseOrderV1 sends POST /api/1/order/close using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
 // A nil request omits the HTTP body.
-func (c *Connection) CloseOrderV1(ctx context.Context, request *V1OrderCloseJSONRequestBody, timeoutSeconds *int) (*IikoTransportPublicApiContractsCommonCorrelationIdResponse, error) {
+func (c *Connection) CloseOrderV1(ctx context.Context, request *V1OrderCloseRequest, timeoutSeconds *int) (*ContractsCommonCorrelationIdResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -2492,7 +2492,7 @@ func (c *Connection) CloseOrderV1(ctx context.Context, request *V1OrderCloseJSON
 // CreateOrderV1 sends POST /api/1/order/create using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
 // A nil request omits the HTTP body.
-func (c *Connection) CreateOrderV1(ctx context.Context, request *V1OrderCreateJSONRequestBody, timeoutSeconds *int) (*IikoTransportPublicApiContractsTableOrdersResponseTableOrderResponse, error) {
+func (c *Connection) CreateOrderV1(ctx context.Context, request *V1OrderCreateRequest, timeoutSeconds *int) (*ContractsTableOrdersResponseTableOrderResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -2519,7 +2519,7 @@ func (c *Connection) CreateOrderV1(ctx context.Context, request *V1OrderCreateJS
 // InitOrderByPosorderV1 sends POST /api/1/order/init_by_posOrder using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
 // A nil request omits the HTTP body.
-func (c *Connection) InitOrderByPosorderV1(ctx context.Context, request *V1OrderInitByPosOrderJSONRequestBody, timeoutSeconds *int) (*IikoTransportPublicApiContractsCommonCorrelationIdResponse, error) {
+func (c *Connection) InitOrderByPosorderV1(ctx context.Context, request *V1OrderInitByPosOrderRequest, timeoutSeconds *int) (*ContractsCommonCorrelationIdResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -2546,7 +2546,7 @@ func (c *Connection) InitOrderByPosorderV1(ctx context.Context, request *V1Order
 // InitOrderByTableV1 sends POST /api/1/order/init_by_table using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
 // A nil request omits the HTTP body.
-func (c *Connection) InitOrderByTableV1(ctx context.Context, request *V1OrderInitByTableJSONRequestBody, timeoutSeconds *int) (*IikoTransportPublicApiContractsCommonCorrelationIdResponse, error) {
+func (c *Connection) InitOrderByTableV1(ctx context.Context, request *V1OrderInitByTableRequest, timeoutSeconds *int) (*ContractsCommonCorrelationIdResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -2573,7 +2573,7 @@ func (c *Connection) InitOrderByTableV1(ctx context.Context, request *V1OrderIni
 // PrintOrderBillV1 sends POST /api/1/order/print_bill using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
 // A nil request omits the HTTP body.
-func (c *Connection) PrintOrderBillV1(ctx context.Context, request *V1OrderPrintBillJSONRequestBody, timeoutSeconds *int) (*IikoTransportPublicApiContractsCommonCorrelationIdResponse, error) {
+func (c *Connection) PrintOrderBillV1(ctx context.Context, request *V1OrderPrintBillRequest, timeoutSeconds *int) (*ContractsCommonCorrelationIdResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -2601,7 +2601,7 @@ func (c *Connection) PrintOrderBillV1(ctx context.Context, request *V1OrderPrint
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
 //
 // Deprecated: iiko marks this operation as deprecated.
-func (c *Connection) GetOrganizationsLegacyV1(ctx context.Context, timeoutSeconds *int) (*IikoTransportPublicApiContractsOrganizationsGetSimpleOrganizationsResponse, error) {
+func (c *Connection) GetOrganizationsLegacyV1(ctx context.Context, timeoutSeconds *int) (*ContractsOrganizationsGetSimpleOrganizationsResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -2623,7 +2623,7 @@ func (c *Connection) GetOrganizationsLegacyV1(ctx context.Context, timeoutSecond
 // GetPaymentTypesV1 sends POST /api/1/payment_types using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
 // A nil request omits the HTTP body.
-func (c *Connection) GetPaymentTypesV1(ctx context.Context, request *V1PaymentTypesJSONRequestBody, timeoutSeconds *int) (*IikoTransportPublicApiContractsPaymentTypesPaymentTypesResponse, error) {
+func (c *Connection) GetPaymentTypesV1(ctx context.Context, request *V1PaymentTypesRequest, timeoutSeconds *int) (*ContractsPaymentTypesPaymentTypesResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -2650,7 +2650,7 @@ func (c *Connection) GetPaymentTypesV1(ctx context.Context, request *V1PaymentTy
 // GetRegionsV1 sends POST /api/1/regions using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
 // A nil request omits the HTTP body.
-func (c *Connection) GetRegionsV1(ctx context.Context, request *V1RegionsJSONRequestBody, timeoutSeconds *int) (*IikoTransportPublicApiContractsAddressRegionsResponse, error) {
+func (c *Connection) GetRegionsV1(ctx context.Context, request *V1RegionsRequest, timeoutSeconds *int) (*ContractsAddressRegionsResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -2677,7 +2677,7 @@ func (c *Connection) GetRegionsV1(ctx context.Context, request *V1RegionsJSONReq
 // GetRemovalTypesV1 sends POST /api/1/removal_types using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
 // A nil request omits the HTTP body.
-func (c *Connection) GetRemovalTypesV1(ctx context.Context, request *V1RemovalTypesJSONRequestBody, timeoutSeconds *int) (*IikoTransportPublicApiContractsRemovalTypesRemovalTypesResponse, error) {
+func (c *Connection) GetRemovalTypesV1(ctx context.Context, request *V1RemovalTypesRequest, timeoutSeconds *int) (*ContractsRemovalTypesRemovalTypesResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -2704,7 +2704,7 @@ func (c *Connection) GetRemovalTypesV1(ctx context.Context, request *V1RemovalTy
 // AddReserveItemsV1 sends POST /api/1/reserve/add_items using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
 // A nil request omits the HTTP body.
-func (c *Connection) AddReserveItemsV1(ctx context.Context, request *V1ReserveAddItemsJSONRequestBody, timeoutSeconds *int) (*IikoTransportPublicApiContractsCommonCorrelationIdResponse, error) {
+func (c *Connection) AddReserveItemsV1(ctx context.Context, request *V1ReserveAddItemsRequest, timeoutSeconds *int) (*ContractsCommonCorrelationIdResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -2731,7 +2731,7 @@ func (c *Connection) AddReserveItemsV1(ctx context.Context, request *V1ReserveAd
 // AddReservePaymentsV1 sends POST /api/1/reserve/add_payments using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
 // A nil request omits the HTTP body.
-func (c *Connection) AddReservePaymentsV1(ctx context.Context, request *V1ReserveAddPaymentsJSONRequestBody, timeoutSeconds *int) (*IikoTransportPublicApiContractsCommonCorrelationIdResponse, error) {
+func (c *Connection) AddReservePaymentsV1(ctx context.Context, request *V1ReserveAddPaymentsRequest, timeoutSeconds *int) (*ContractsCommonCorrelationIdResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -2758,7 +2758,7 @@ func (c *Connection) AddReservePaymentsV1(ctx context.Context, request *V1Reserv
 // GetReserveAvailableOrganizationsV1 sends POST /api/1/reserve/available_organizations using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
 // A nil request omits the HTTP body.
-func (c *Connection) GetReserveAvailableOrganizationsV1(ctx context.Context, request *V1ReserveAvailableOrganizationsJSONRequestBody, timeoutSeconds *int) (*IikoTransportPublicApiContractsOrganizationsGetOrganizationsResponse, error) {
+func (c *Connection) GetReserveAvailableOrganizationsV1(ctx context.Context, request *V1ReserveAvailableOrganizationsRequest, timeoutSeconds *int) (*ContractsOrganizationsGetOrganizationsResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -2785,7 +2785,7 @@ func (c *Connection) GetReserveAvailableOrganizationsV1(ctx context.Context, req
 // GetReserveAvailableRestaurantSectionsV1 sends POST /api/1/reserve/available_restaurant_sections using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
 // A nil request omits the HTTP body.
-func (c *Connection) GetReserveAvailableRestaurantSectionsV1(ctx context.Context, request *V1ReserveAvailableRestaurantSectionsJSONRequestBody, timeoutSeconds *int) (*IikoTransportPublicApiContractsReservesGetRestaurantSectionsResponse, error) {
+func (c *Connection) GetReserveAvailableRestaurantSectionsV1(ctx context.Context, request *V1ReserveAvailableRestaurantSectionsRequest, timeoutSeconds *int) (*ContractsReservesGetRestaurantSectionsResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -2812,7 +2812,7 @@ func (c *Connection) GetReserveAvailableRestaurantSectionsV1(ctx context.Context
 // GetReserveAvailableTerminalGroupsV1 sends POST /api/1/reserve/available_terminal_groups using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
 // A nil request omits the HTTP body.
-func (c *Connection) GetReserveAvailableTerminalGroupsV1(ctx context.Context, request *V1ReserveAvailableTerminalGroupsJSONRequestBody, timeoutSeconds *int) (*IikoTransportPublicApiContractsTerminalsTerminalGroupsResponse, error) {
+func (c *Connection) GetReserveAvailableTerminalGroupsV1(ctx context.Context, request *V1ReserveAvailableTerminalGroupsRequest, timeoutSeconds *int) (*ContractsTerminalsTerminalGroupsResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -2839,7 +2839,7 @@ func (c *Connection) GetReserveAvailableTerminalGroupsV1(ctx context.Context, re
 // CancelReserveV1 sends POST /api/1/reserve/cancel using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
 // A nil request omits the HTTP body.
-func (c *Connection) CancelReserveV1(ctx context.Context, request *V1ReserveCancelJSONRequestBody, timeoutSeconds *int) (*IikoTransportPublicApiContractsCommonCorrelationIdResponse, error) {
+func (c *Connection) CancelReserveV1(ctx context.Context, request *V1ReserveCancelRequest, timeoutSeconds *int) (*ContractsCommonCorrelationIdResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -2866,7 +2866,7 @@ func (c *Connection) CancelReserveV1(ctx context.Context, request *V1ReserveCanc
 // ChangeReserveEstimatedStartTimeV1 sends POST /api/1/reserve/change_estimated_start_time using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
 // A nil request omits the HTTP body.
-func (c *Connection) ChangeReserveEstimatedStartTimeV1(ctx context.Context, request *V1ReserveChangeEstimatedStartTimeJSONRequestBody, timeoutSeconds *int) (*IikoTransportPublicApiContractsCommonCorrelationIdResponse, error) {
+func (c *Connection) ChangeReserveEstimatedStartTimeV1(ctx context.Context, request *V1ReserveChangeEstimatedStartTimeRequest, timeoutSeconds *int) (*ContractsCommonCorrelationIdResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -2893,7 +2893,7 @@ func (c *Connection) ChangeReserveEstimatedStartTimeV1(ctx context.Context, requ
 // ChangeReserveItemsV1 sends POST /api/1/reserve/change_items using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
 // A nil request omits the HTTP body.
-func (c *Connection) ChangeReserveItemsV1(ctx context.Context, request *V1ReserveChangeItemsJSONRequestBody, timeoutSeconds *int) (*IikoTransportPublicApiContractsCommonCorrelationIdResponse, error) {
+func (c *Connection) ChangeReserveItemsV1(ctx context.Context, request *V1ReserveChangeItemsRequest, timeoutSeconds *int) (*ContractsCommonCorrelationIdResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -2920,7 +2920,7 @@ func (c *Connection) ChangeReserveItemsV1(ctx context.Context, request *V1Reserv
 // ChangeReserveTablesV1 sends POST /api/1/reserve/change_tables using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
 // A nil request omits the HTTP body.
-func (c *Connection) ChangeReserveTablesV1(ctx context.Context, request *V1ReserveChangeTablesJSONRequestBody, timeoutSeconds *int) (*IikoTransportPublicApiContractsCommonCorrelationIdResponse, error) {
+func (c *Connection) ChangeReserveTablesV1(ctx context.Context, request *V1ReserveChangeTablesRequest, timeoutSeconds *int) (*ContractsCommonCorrelationIdResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -2947,7 +2947,7 @@ func (c *Connection) ChangeReserveTablesV1(ctx context.Context, request *V1Reser
 // CreateReserveV1 sends POST /api/1/reserve/create using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
 // A nil request omits the HTTP body.
-func (c *Connection) CreateReserveV1(ctx context.Context, request *V1ReserveCreateJSONRequestBody, timeoutSeconds *int) (*IikoTransportPublicApiContractsReservesReserveResponse, error) {
+func (c *Connection) CreateReserveV1(ctx context.Context, request *V1ReserveCreateRequest, timeoutSeconds *int) (*ContractsReservesReserveResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -2974,7 +2974,7 @@ func (c *Connection) CreateReserveV1(ctx context.Context, request *V1ReserveCrea
 // GetReserveRestaurantSectionsWorkloadV1 sends POST /api/1/reserve/restaurant_sections_workload using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
 // A nil request omits the HTTP body.
-func (c *Connection) GetReserveRestaurantSectionsWorkloadV1(ctx context.Context, request *V1ReserveRestaurantSectionsWorkloadJSONRequestBody, timeoutSeconds *int) (*IikoTransportPublicApiContractsReservesGetRestaurantSectionsWorkloadResponse, error) {
+func (c *Connection) GetReserveRestaurantSectionsWorkloadV1(ctx context.Context, request *V1ReserveRestaurantSectionsWorkloadRequest, timeoutSeconds *int) (*ContractsReservesGetRestaurantSectionsWorkloadResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -3001,7 +3001,7 @@ func (c *Connection) GetReserveRestaurantSectionsWorkloadV1(ctx context.Context,
 // GetReserveStatusByIDV1 sends POST /api/1/reserve/status_by_id using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
 // A nil request omits the HTTP body.
-func (c *Connection) GetReserveStatusByIDV1(ctx context.Context, request *V1ReserveStatusByIdJSONRequestBody, timeoutSeconds *int) (*IikoTransportPublicApiContractsReservesReservesResponse, error) {
+func (c *Connection) GetReserveStatusByIDV1(ctx context.Context, request *V1ReserveStatusByIdRequest, timeoutSeconds *int) (*ContractsReservesReservesResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -3028,7 +3028,7 @@ func (c *Connection) GetReserveStatusByIDV1(ctx context.Context, request *V1Rese
 // GetStopListsV1 sends POST /api/1/stop_lists using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
 // A nil request omits the HTTP body.
-func (c *Connection) GetStopListsV1(ctx context.Context, request *V1StopListsJSONRequestBody, timeoutSeconds *int) (*IikoTransportPublicApiContractsStopListsStopListsResponse, error) {
+func (c *Connection) GetStopListsV1(ctx context.Context, request *V1StopListsRequest, timeoutSeconds *int) (*ContractsStopListsStopListsResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -3055,7 +3055,7 @@ func (c *Connection) GetStopListsV1(ctx context.Context, request *V1StopListsJSO
 // AddStopListsV1 sends POST /api/1/stop_lists/add using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
 // A nil request omits the HTTP body.
-func (c *Connection) AddStopListsV1(ctx context.Context, request *V1StopListsAddJSONRequestBody, timeoutSeconds *int) (*IikoTransportPublicApiContractsCommonCorrelationIdResponse, error) {
+func (c *Connection) AddStopListsV1(ctx context.Context, request *V1StopListsAddRequest, timeoutSeconds *int) (*ContractsCommonCorrelationIdResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -3082,7 +3082,7 @@ func (c *Connection) AddStopListsV1(ctx context.Context, request *V1StopListsAdd
 // CheckStopListsV1 sends POST /api/1/stop_lists/check using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
 // A nil request omits the HTTP body.
-func (c *Connection) CheckStopListsV1(ctx context.Context, request *V1StopListsCheckJSONRequestBody, timeoutSeconds *int) (*IikoTransportPublicApiContractsStopListsCheckStopListResponse, error) {
+func (c *Connection) CheckStopListsV1(ctx context.Context, request *V1StopListsCheckRequest, timeoutSeconds *int) (*ContractsStopListsCheckStopListResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -3109,7 +3109,7 @@ func (c *Connection) CheckStopListsV1(ctx context.Context, request *V1StopListsC
 // GetStopListsClearV1 sends POST /api/1/stop_lists/clear using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
 // A nil request omits the HTTP body.
-func (c *Connection) GetStopListsClearV1(ctx context.Context, request *V1StopListsClearJSONRequestBody, timeoutSeconds *int) (*IikoTransportPublicApiContractsCommonCorrelationIdResponse, error) {
+func (c *Connection) GetStopListsClearV1(ctx context.Context, request *V1StopListsClearRequest, timeoutSeconds *int) (*ContractsCommonCorrelationIdResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -3136,7 +3136,7 @@ func (c *Connection) GetStopListsClearV1(ctx context.Context, request *V1StopLis
 // RemoveStopListsV1 sends POST /api/1/stop_lists/remove using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
 // A nil request omits the HTTP body.
-func (c *Connection) RemoveStopListsV1(ctx context.Context, request *V1StopListsRemoveJSONRequestBody, timeoutSeconds *int) (*IikoTransportPublicApiContractsCommonCorrelationIdResponse, error) {
+func (c *Connection) RemoveStopListsV1(ctx context.Context, request *V1StopListsRemoveRequest, timeoutSeconds *int) (*ContractsCommonCorrelationIdResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -3163,7 +3163,7 @@ func (c *Connection) RemoveStopListsV1(ctx context.Context, request *V1StopLists
 // GetStreetsByCityV1 sends POST /api/1/streets/by_city using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
 // A nil request omits the HTTP body.
-func (c *Connection) GetStreetsByCityV1(ctx context.Context, request *V1StreetsByCityJSONRequestBody, timeoutSeconds *int) (*IikoTransportPublicApiContractsAddressStreetsResponse, error) {
+func (c *Connection) GetStreetsByCityV1(ctx context.Context, request *V1StreetsByCityRequest, timeoutSeconds *int) (*ContractsAddressStreetsResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -3190,7 +3190,7 @@ func (c *Connection) GetStreetsByCityV1(ctx context.Context, request *V1StreetsB
 // GetStreetsByIDV1 sends POST /api/1/streets/by_id using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
 // A nil request omits the HTTP body.
-func (c *Connection) GetStreetsByIDV1(ctx context.Context, request *V1StreetsByIdJSONRequestBody, timeoutSeconds *int) (*IikoTransportPublicApiContractsAddressStreetsByIdResponse, error) {
+func (c *Connection) GetStreetsByIDV1(ctx context.Context, request *V1StreetsByIdRequest, timeoutSeconds *int) (*ContractsAddressStreetsByIdResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -3217,7 +3217,7 @@ func (c *Connection) GetStreetsByIDV1(ctx context.Context, request *V1StreetsByI
 // GetTerminalGroupsV1 sends POST /api/1/terminal_groups using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
 // A nil request omits the HTTP body.
-func (c *Connection) GetTerminalGroupsV1(ctx context.Context, request *V1TerminalGroupsJSONRequestBody, timeoutSeconds *int) (*IikoTransportPublicApiContractsTerminalsTerminalGroupsResponse, error) {
+func (c *Connection) GetTerminalGroupsV1(ctx context.Context, request *V1TerminalGroupsRequest, timeoutSeconds *int) (*ContractsTerminalsTerminalGroupsResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -3244,7 +3244,7 @@ func (c *Connection) GetTerminalGroupsV1(ctx context.Context, request *V1Termina
 // AwakeTerminalGroupsV1 sends POST /api/1/terminal_groups/awake using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
 // A nil request omits the HTTP body.
-func (c *Connection) AwakeTerminalGroupsV1(ctx context.Context, request *V1TerminalGroupsAwakeJSONRequestBody, timeoutSeconds *int) (*IikoTransportPublicApiContractsTerminalsAwakeTerminalGroupsResponse, error) {
+func (c *Connection) AwakeTerminalGroupsV1(ctx context.Context, request *V1TerminalGroupsAwakeRequest, timeoutSeconds *int) (*ContractsTerminalsAwakeTerminalGroupsResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -3271,7 +3271,7 @@ func (c *Connection) AwakeTerminalGroupsV1(ctx context.Context, request *V1Termi
 // GetTerminalGroupsIsAliveV1 sends POST /api/1/terminal_groups/is_alive using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
 // A nil request omits the HTTP body.
-func (c *Connection) GetTerminalGroupsIsAliveV1(ctx context.Context, request *V1TerminalGroupsIsAliveJSONRequestBody, timeoutSeconds *int) (*IikoTransportPublicApiContractsTerminalsTerminalGroupsIsAliveResponse, error) {
+func (c *Connection) GetTerminalGroupsIsAliveV1(ctx context.Context, request *V1TerminalGroupsIsAliveRequest, timeoutSeconds *int) (*ContractsTerminalsTerminalGroupsIsAliveResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -3297,7 +3297,7 @@ func (c *Connection) GetTerminalGroupsIsAliveV1(ctx context.Context, request *V1
 
 // GetTipsTypesV1 sends POST /api/1/tips_types using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) GetTipsTypesV1(ctx context.Context, timeoutSeconds *int) (*IikoTransportPublicApiContractsTipsTypesTipsTypesResponse, error) {
+func (c *Connection) GetTipsTypesV1(ctx context.Context, timeoutSeconds *int) (*ContractsTipsTypesTipsTypesResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -3319,7 +3319,7 @@ func (c *Connection) GetTipsTypesV1(ctx context.Context, timeoutSeconds *int) (*
 // GetWebhooksSettingsV1 sends POST /api/1/webhooks/settings using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
 // A nil request omits the HTTP body.
-func (c *Connection) GetWebhooksSettingsV1(ctx context.Context, request *V1WebhooksSettingsJSONRequestBody, timeoutSeconds *int) (*IikoTransportPublicApiContractsWebHooksGetWebHookSettingsResponse, error) {
+func (c *Connection) GetWebhooksSettingsV1(ctx context.Context, request *V1WebhooksSettingsRequest, timeoutSeconds *int) (*ContractsWebHooksGetWebHookSettingsResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -3346,7 +3346,7 @@ func (c *Connection) GetWebhooksSettingsV1(ctx context.Context, request *V1Webho
 // UpdateWebhooksSettingsV1 sends POST /api/1/webhooks/update_settings using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
 // A nil request omits the HTTP body.
-func (c *Connection) UpdateWebhooksSettingsV1(ctx context.Context, request *V1WebhooksUpdateSettingsJSONRequestBody, timeoutSeconds *int) (*IikoTransportPublicApiContractsCommonCorrelationIdResponse, error) {
+func (c *Connection) UpdateWebhooksSettingsV1(ctx context.Context, request *V1WebhooksUpdateSettingsRequest, timeoutSeconds *int) (*ContractsCommonCorrelationIdResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -3372,7 +3372,7 @@ func (c *Connection) UpdateWebhooksSettingsV1(ctx context.Context, request *V1We
 
 // ListExternalMenusV2 sends POST /api/2/menu using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) ListExternalMenusV2(ctx context.Context, timeoutSeconds *int) (*IikoTransportPublicApiContractsNomenclatureMenusDataResponse, error) {
+func (c *Connection) ListExternalMenusV2(ctx context.Context, timeoutSeconds *int) (*ContractsNomenclatureMenusDataResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -3396,7 +3396,7 @@ func (c *Connection) ListExternalMenusV2(ctx context.Context, timeoutSeconds *in
 // A nil request omits the HTTP body.
 //
 // Deprecated: iiko marks this operation as deprecated.
-func (c *Connection) GetExternalMenuByIDV2(ctx context.Context, request *V2MenuByIdJSONRequestBody, timeoutSeconds *int) (*V2MenuById200JSONResponseBody, error) {
+func (c *Connection) GetExternalMenuByIDV2(ctx context.Context, request *V2MenuByIdRequest, timeoutSeconds *int) (*V2MenuById200JSONResponseBody, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -3423,7 +3423,7 @@ func (c *Connection) GetExternalMenuByIDV2(ctx context.Context, request *V2MenuB
 // AllowedBusinessHoursAndMappingV2 sends POST /api/business_hours_and_mapping/v2/allowed using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
 // A nil request omits the HTTP body.
-func (c *Connection) AllowedBusinessHoursAndMappingV2(ctx context.Context, request *BusinessHoursAndMappingV2AllowedJSONRequestBody, timeoutSeconds *int) (*IikoTransportPublicApiContractsIikoWebAllowedDeliveryRestrictionsGetAllowedRestrictionsV2Response, error) {
+func (c *Connection) AllowedBusinessHoursAndMappingV2(ctx context.Context, request *BusinessHoursAndMappingV2AllowedRequest, timeoutSeconds *int) (*ContractsIikoWebAllowedDeliveryRestrictionsGetAllowedRestrictionsV2Response, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -3450,7 +3450,7 @@ func (c *Connection) AllowedBusinessHoursAndMappingV2(ctx context.Context, reque
 // ListBusinessHoursAndMappingsV2 sends POST /api/business_hours_and_mapping/v2/list using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
 // A nil request omits the HTTP body.
-func (c *Connection) ListBusinessHoursAndMappingsV2(ctx context.Context, request *BusinessHoursAndMappingV2ListJSONRequestBody, timeoutSeconds *int) (*IikoTransportPublicApiContractsIikoWebDeliveryRestrictionsGetDeliveryRestrictionsV2Response, error) {
+func (c *Connection) ListBusinessHoursAndMappingsV2(ctx context.Context, request *BusinessHoursAndMappingV2ListRequest, timeoutSeconds *int) (*ContractsIikoWebDeliveryRestrictionsGetDeliveryRestrictionsV2Response, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -3476,7 +3476,7 @@ func (c *Connection) ListBusinessHoursAndMappingsV2(ctx context.Context, request
 
 // ListEmployeesAttendanceTypesV1 sends POST /api/employees/v1/attendance-type/list using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) ListEmployeesAttendanceTypesV1(ctx context.Context, request EmployeesV1AttendanceTypeListJSONRequestBody, timeoutSeconds *int) (*InternalAttendanceAttendanceTypeListResponse, error) {
+func (c *Connection) ListEmployeesAttendanceTypesV1(ctx context.Context, request EmployeesV1AttendanceTypeListRequest, timeoutSeconds *int) (*AttendanceAttendanceTypeListResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -3497,7 +3497,7 @@ func (c *Connection) ListEmployeesAttendanceTypesV1(ctx context.Context, request
 
 // ListEmployeesAttendanceAvailabilitiesV1 sends POST /api/employees/v1/attendance/availability/list using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) ListEmployeesAttendanceAvailabilitiesV1(ctx context.Context, request EmployeesV1AttendanceAvailabilityListJSONRequestBody, timeoutSeconds *int) (*InternalAttendanceAvailabilityListResponse, error) {
+func (c *Connection) ListEmployeesAttendanceAvailabilitiesV1(ctx context.Context, request EmployeesV1AttendanceAvailabilityListRequest, timeoutSeconds *int) (*AttendanceAvailabilityListResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -3518,7 +3518,7 @@ func (c *Connection) ListEmployeesAttendanceAvailabilitiesV1(ctx context.Context
 
 // CreateEmployeesAttendanceV1 sends POST /api/employees/v1/attendance/create using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) CreateEmployeesAttendanceV1(ctx context.Context, request EmployeesV1AttendanceCreateJSONRequestBody, timeoutSeconds *int) (*InternalAttendanceAttendanceCreateResponse, error) {
+func (c *Connection) CreateEmployeesAttendanceV1(ctx context.Context, request EmployeesV1AttendanceCreateRequest, timeoutSeconds *int) (*AttendanceAttendanceCreateResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -3539,7 +3539,7 @@ func (c *Connection) CreateEmployeesAttendanceV1(ctx context.Context, request Em
 
 // DeleteEmployeesAttendanceV1 sends POST /api/employees/v1/attendance/delete using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) DeleteEmployeesAttendanceV1(ctx context.Context, request EmployeesV1AttendanceDeleteJSONRequestBody, timeoutSeconds *int) (*InternalAttendanceAttendanceDeleteResponse, error) {
+func (c *Connection) DeleteEmployeesAttendanceV1(ctx context.Context, request EmployeesV1AttendanceDeleteRequest, timeoutSeconds *int) (*AttendanceAttendanceDeleteResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -3560,7 +3560,7 @@ func (c *Connection) DeleteEmployeesAttendanceV1(ctx context.Context, request Em
 
 // ListEmployeesAttendancesV1 sends POST /api/employees/v1/attendance/list using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) ListEmployeesAttendancesV1(ctx context.Context, request EmployeesV1AttendanceListJSONRequestBody, timeoutSeconds *int) (*InternalAttendanceAttendanceListResponse, error) {
+func (c *Connection) ListEmployeesAttendancesV1(ctx context.Context, request EmployeesV1AttendanceListRequest, timeoutSeconds *int) (*AttendanceAttendanceListResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -3581,7 +3581,7 @@ func (c *Connection) ListEmployeesAttendancesV1(ctx context.Context, request Emp
 
 // UpdateEmployeesAttendanceV1 sends POST /api/employees/v1/attendance/update using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) UpdateEmployeesAttendanceV1(ctx context.Context, request EmployeesV1AttendanceUpdateJSONRequestBody, timeoutSeconds *int) (*InternalAttendanceAttendanceUpdateResponse, error) {
+func (c *Connection) UpdateEmployeesAttendanceV1(ctx context.Context, request EmployeesV1AttendanceUpdateRequest, timeoutSeconds *int) (*AttendanceAttendanceUpdateResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -3602,7 +3602,7 @@ func (c *Connection) UpdateEmployeesAttendanceV1(ctx context.Context, request Em
 
 // CreateEmployeesEmployeeV1 sends POST /api/employees/v1/employee/create using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) CreateEmployeesEmployeeV1(ctx context.Context, request EmployeesV1EmployeeCreateJSONRequestBody, timeoutSeconds *int) (*InternalEmployeesEmployeeResponse, error) {
+func (c *Connection) CreateEmployeesEmployeeV1(ctx context.Context, request EmployeesV1EmployeeCreateRequest, timeoutSeconds *int) (*EmployeesEmployeeResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -3623,7 +3623,7 @@ func (c *Connection) CreateEmployeesEmployeeV1(ctx context.Context, request Empl
 
 // FireEmployeesEmployeeV1 sends POST /api/employees/v1/employee/fire using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) FireEmployeesEmployeeV1(ctx context.Context, request EmployeesV1EmployeeFireJSONRequestBody, timeoutSeconds *int) (*InternalEmployeesEmployeeFireResponse, error) {
+func (c *Connection) FireEmployeesEmployeeV1(ctx context.Context, request EmployeesV1EmployeeFireRequest, timeoutSeconds *int) (*EmployeesEmployeeFireResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -3644,7 +3644,7 @@ func (c *Connection) FireEmployeesEmployeeV1(ctx context.Context, request Employ
 
 // GetEmployeesEmployeeV1 sends POST /api/employees/v1/employee/get using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) GetEmployeesEmployeeV1(ctx context.Context, request EmployeesV1EmployeeGetJSONRequestBody, timeoutSeconds *int) (*InternalEmployeesEmployeeResponse, error) {
+func (c *Connection) GetEmployeesEmployeeV1(ctx context.Context, request EmployeesV1EmployeeGetRequest, timeoutSeconds *int) (*EmployeesEmployeeResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -3665,7 +3665,7 @@ func (c *Connection) GetEmployeesEmployeeV1(ctx context.Context, request Employe
 
 // ListEmployeesEmployeesV1 sends POST /api/employees/v1/employee/list using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) ListEmployeesEmployeesV1(ctx context.Context, request EmployeesV1EmployeeListJSONRequestBody, timeoutSeconds *int) (*InternalEmployeesSwaggerEmployeeListResponse, error) {
+func (c *Connection) ListEmployeesEmployeesV1(ctx context.Context, request EmployeesV1EmployeeListRequest, timeoutSeconds *int) (*EmployeesSwaggerEmployeeListResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -3686,7 +3686,7 @@ func (c *Connection) ListEmployeesEmployeesV1(ctx context.Context, request Emplo
 
 // RestoreEmployeesEmployeeV1 sends POST /api/employees/v1/employee/restore using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) RestoreEmployeesEmployeeV1(ctx context.Context, request EmployeesV1EmployeeRestoreJSONRequestBody, timeoutSeconds *int) (*InternalEmployeesEmployeeRestoreResponse, error) {
+func (c *Connection) RestoreEmployeesEmployeeV1(ctx context.Context, request EmployeesV1EmployeeRestoreRequest, timeoutSeconds *int) (*EmployeesEmployeeRestoreResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -3707,7 +3707,7 @@ func (c *Connection) RestoreEmployeesEmployeeV1(ctx context.Context, request Emp
 
 // UpdateEmployeesEmployeeV1 sends POST /api/employees/v1/employee/update using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) UpdateEmployeesEmployeeV1(ctx context.Context, request EmployeesV1EmployeeUpdateJSONRequestBody, timeoutSeconds *int) (*InternalEmployeesEmployeeResponse, error) {
+func (c *Connection) UpdateEmployeesEmployeeV1(ctx context.Context, request EmployeesV1EmployeeUpdateRequest, timeoutSeconds *int) (*EmployeesEmployeeResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -3728,7 +3728,7 @@ func (c *Connection) UpdateEmployeesEmployeeV1(ctx context.Context, request Empl
 
 // GetEmployeesPositionsV1 sends POST /api/employees/v1/positions/get using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) GetEmployeesPositionsV1(ctx context.Context, request EmployeesV1PositionsGetJSONRequestBody, timeoutSeconds *int) (*EmployeePositionResponse, error) {
+func (c *Connection) GetEmployeesPositionsV1(ctx context.Context, request EmployeesV1PositionsGetRequest, timeoutSeconds *int) (*EmployeePositionResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -3749,7 +3749,7 @@ func (c *Connection) GetEmployeesPositionsV1(ctx context.Context, request Employ
 
 // ListEmployeesPositionsV1 sends POST /api/employees/v1/positions/list using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) ListEmployeesPositionsV1(ctx context.Context, request EmployeesV1PositionsListJSONRequestBody, timeoutSeconds *int) (*ListPositionsResponse, error) {
+func (c *Connection) ListEmployeesPositionsV1(ctx context.Context, request EmployeesV1PositionsListRequest, timeoutSeconds *int) (*ListPositionsResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -3770,7 +3770,7 @@ func (c *Connection) ListEmployeesPositionsV1(ctx context.Context, request Emplo
 
 // GetEmployeesReportsPersonalV1 sends POST /api/employees/v1/reports/personal using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) GetEmployeesReportsPersonalV1(ctx context.Context, request EmployeesV1ReportsPersonalJSONRequestBody, timeoutSeconds *int) (*InternalReportsPersonalReportResponse, error) {
+func (c *Connection) GetEmployeesReportsPersonalV1(ctx context.Context, request EmployeesV1ReportsPersonalRequest, timeoutSeconds *int) (*ReportsPersonalReportResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -3791,7 +3791,7 @@ func (c *Connection) GetEmployeesReportsPersonalV1(ctx context.Context, request 
 
 // GetEmployeesReportsTransactionTotalsV1 sends POST /api/employees/v1/reports/transaction_totals using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) GetEmployeesReportsTransactionTotalsV1(ctx context.Context, request EmployeesV1ReportsTransactionTotalsJSONRequestBody, timeoutSeconds *int) (*InternalReportsTransactionTotalsResponse, error) {
+func (c *Connection) GetEmployeesReportsTransactionTotalsV1(ctx context.Context, request EmployeesV1ReportsTransactionTotalsRequest, timeoutSeconds *int) (*ReportsTransactionTotalsResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -3812,7 +3812,7 @@ func (c *Connection) GetEmployeesReportsTransactionTotalsV1(ctx context.Context,
 
 // GetEmployeesSalaryV1 sends POST /api/employees/v1/salary/get using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) GetEmployeesSalaryV1(ctx context.Context, request EmployeesV1SalaryGetJSONRequestBody, timeoutSeconds *int) (*InternalSalarySalaryResponse, error) {
+func (c *Connection) GetEmployeesSalaryV1(ctx context.Context, request EmployeesV1SalaryGetRequest, timeoutSeconds *int) (*SalarySalaryResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -3833,7 +3833,7 @@ func (c *Connection) GetEmployeesSalaryV1(ctx context.Context, request Employees
 
 // ListEmployeesSalariesV1 sends POST /api/employees/v1/salary/list using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) ListEmployeesSalariesV1(ctx context.Context, request EmployeesV1SalaryListJSONRequestBody, timeoutSeconds *int) (*InternalSalarySalaryListResponse, error) {
+func (c *Connection) ListEmployeesSalariesV1(ctx context.Context, request EmployeesV1SalaryListRequest, timeoutSeconds *int) (*SalarySalaryListResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -3854,7 +3854,7 @@ func (c *Connection) ListEmployeesSalariesV1(ctx context.Context, request Employ
 
 // SetEmployeesSalaryV1 sends POST /api/employees/v1/salary/set using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) SetEmployeesSalaryV1(ctx context.Context, request EmployeesV1SalarySetJSONRequestBody, timeoutSeconds *int) (*InternalSalarySalaryResponse, error) {
+func (c *Connection) SetEmployeesSalaryV1(ctx context.Context, request EmployeesV1SalarySetRequest, timeoutSeconds *int) (*SalarySalaryResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -3875,7 +3875,7 @@ func (c *Connection) SetEmployeesSalaryV1(ctx context.Context, request Employees
 
 // CreateEmployeesScheduleV1 sends POST /api/employees/v1/schedule/create using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) CreateEmployeesScheduleV1(ctx context.Context, request EmployeesV1ScheduleCreateJSONRequestBody, timeoutSeconds *int) (*InternalScheduleScheduleResponse, error) {
+func (c *Connection) CreateEmployeesScheduleV1(ctx context.Context, request EmployeesV1ScheduleCreateRequest, timeoutSeconds *int) (*ScheduleScheduleResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -3896,7 +3896,7 @@ func (c *Connection) CreateEmployeesScheduleV1(ctx context.Context, request Empl
 
 // DeleteEmployeesScheduleV1 sends POST /api/employees/v1/schedule/delete using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) DeleteEmployeesScheduleV1(ctx context.Context, request EmployeesV1ScheduleDeleteJSONRequestBody, timeoutSeconds *int) (*InternalScheduleScheduleDeleteResponse, error) {
+func (c *Connection) DeleteEmployeesScheduleV1(ctx context.Context, request EmployeesV1ScheduleDeleteRequest, timeoutSeconds *int) (*ScheduleScheduleDeleteResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -3917,7 +3917,7 @@ func (c *Connection) DeleteEmployeesScheduleV1(ctx context.Context, request Empl
 
 // ListEmployeesSchedulesV1 sends POST /api/employees/v1/schedule/list using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) ListEmployeesSchedulesV1(ctx context.Context, request EmployeesV1ScheduleListJSONRequestBody, timeoutSeconds *int) (*InternalScheduleScheduleListResponse, error) {
+func (c *Connection) ListEmployeesSchedulesV1(ctx context.Context, request EmployeesV1ScheduleListRequest, timeoutSeconds *int) (*ScheduleScheduleListResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -3938,7 +3938,7 @@ func (c *Connection) ListEmployeesSchedulesV1(ctx context.Context, request Emplo
 
 // ListEmployeesScheduleScheduleTypesV1 sends POST /api/employees/v1/schedule/schedule_types/list using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) ListEmployeesScheduleScheduleTypesV1(ctx context.Context, request EmployeesV1ScheduleScheduleTypesListJSONRequestBody, timeoutSeconds *int) (*InternalScheduleScheduleTypeListResponse, error) {
+func (c *Connection) ListEmployeesScheduleScheduleTypesV1(ctx context.Context, request EmployeesV1ScheduleScheduleTypesListRequest, timeoutSeconds *int) (*ScheduleScheduleTypeListResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -3959,7 +3959,7 @@ func (c *Connection) ListEmployeesScheduleScheduleTypesV1(ctx context.Context, r
 
 // UpdateEmployeesScheduleV1 sends POST /api/employees/v1/schedule/update using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) UpdateEmployeesScheduleV1(ctx context.Context, request EmployeesV1ScheduleUpdateJSONRequestBody, timeoutSeconds *int) (*InternalScheduleScheduleResponse, error) {
+func (c *Connection) UpdateEmployeesScheduleV1(ctx context.Context, request EmployeesV1ScheduleUpdateRequest, timeoutSeconds *int) (*ScheduleScheduleResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -3980,7 +3980,7 @@ func (c *Connection) UpdateEmployeesScheduleV1(ctx context.Context, request Empl
 
 // ListFinanceAccountPostingsV1 sends POST /api/finance/v1/account-posting/list using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) ListFinanceAccountPostingsV1(ctx context.Context, request FinanceV1AccountPostingListJSONRequestBody, timeoutSeconds *int) (*InternalFinanceAccountpostingAccountPostingListResponse, error) {
+func (c *Connection) ListFinanceAccountPostingsV1(ctx context.Context, request FinanceV1AccountPostingListRequest, timeoutSeconds *int) (*FinanceAccountpostingAccountPostingListResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -4001,7 +4001,7 @@ func (c *Connection) ListFinanceAccountPostingsV1(ctx context.Context, request F
 
 // ListFinanceAccountTypesV1 sends POST /api/finance/v1/account-type/list using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) ListFinanceAccountTypesV1(ctx context.Context, request FinanceV1AccountTypeListJSONRequestBody, timeoutSeconds *int) (*[]AccountType, error) {
+func (c *Connection) ListFinanceAccountTypesV1(ctx context.Context, request FinanceV1AccountTypeListRequest, timeoutSeconds *int) (*[]AccountType, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -4022,7 +4022,7 @@ func (c *Connection) ListFinanceAccountTypesV1(ctx context.Context, request Fina
 
 // CreateFinanceAccountV1 sends POST /api/finance/v1/account/create using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) CreateFinanceAccountV1(ctx context.Context, request FinanceV1AccountCreateJSONRequestBody, timeoutSeconds *int) (*InternalFinanceAccountsAccountResponse, error) {
+func (c *Connection) CreateFinanceAccountV1(ctx context.Context, request FinanceV1AccountCreateRequest, timeoutSeconds *int) (*FinanceAccountsAccountResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -4043,7 +4043,7 @@ func (c *Connection) CreateFinanceAccountV1(ctx context.Context, request Finance
 
 // DeleteFinanceAccountV1 sends POST /api/finance/v1/account/delete using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) DeleteFinanceAccountV1(ctx context.Context, request FinanceV1AccountDeleteJSONRequestBody, timeoutSeconds *int) (*InternalFinanceAccountsAccountDeleteResponse, error) {
+func (c *Connection) DeleteFinanceAccountV1(ctx context.Context, request FinanceV1AccountDeleteRequest, timeoutSeconds *int) (*FinanceAccountsAccountDeleteResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -4064,7 +4064,7 @@ func (c *Connection) DeleteFinanceAccountV1(ctx context.Context, request Finance
 
 // GetFinanceAccountV1 sends POST /api/finance/v1/account/get using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) GetFinanceAccountV1(ctx context.Context, request FinanceV1AccountGetJSONRequestBody, timeoutSeconds *int) (*InternalFinanceAccountsAccountResponse, error) {
+func (c *Connection) GetFinanceAccountV1(ctx context.Context, request FinanceV1AccountGetRequest, timeoutSeconds *int) (*FinanceAccountsAccountResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -4085,7 +4085,7 @@ func (c *Connection) GetFinanceAccountV1(ctx context.Context, request FinanceV1A
 
 // ListFinanceAccountsV1 sends POST /api/finance/v1/account/list using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) ListFinanceAccountsV1(ctx context.Context, request FinanceV1AccountListJSONRequestBody, timeoutSeconds *int) (*InternalFinanceAccountsAccountListResponse, error) {
+func (c *Connection) ListFinanceAccountsV1(ctx context.Context, request FinanceV1AccountListRequest, timeoutSeconds *int) (*FinanceAccountsAccountListResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -4106,7 +4106,7 @@ func (c *Connection) ListFinanceAccountsV1(ctx context.Context, request FinanceV
 
 // RestoreFinanceAccountV1 sends POST /api/finance/v1/account/restore using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) RestoreFinanceAccountV1(ctx context.Context, request FinanceV1AccountRestoreJSONRequestBody, timeoutSeconds *int) (*InternalFinanceAccountsAccountRestoreResponse, error) {
+func (c *Connection) RestoreFinanceAccountV1(ctx context.Context, request FinanceV1AccountRestoreRequest, timeoutSeconds *int) (*FinanceAccountsAccountRestoreResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -4127,7 +4127,7 @@ func (c *Connection) RestoreFinanceAccountV1(ctx context.Context, request Financ
 
 // UpdateFinanceAccountV1 sends POST /api/finance/v1/account/update using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) UpdateFinanceAccountV1(ctx context.Context, request FinanceV1AccountUpdateJSONRequestBody, timeoutSeconds *int) (*InternalFinanceAccountsAccountResponse, error) {
+func (c *Connection) UpdateFinanceAccountV1(ctx context.Context, request FinanceV1AccountUpdateRequest, timeoutSeconds *int) (*FinanceAccountsAccountResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -4148,7 +4148,7 @@ func (c *Connection) UpdateFinanceAccountV1(ctx context.Context, request Finance
 
 // ListFinanceAccountTransactionsV1 sends POST /api/finance/v1/account_transactions/list using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) ListFinanceAccountTransactionsV1(ctx context.Context, request FinanceV1AccountTransactionsListJSONRequestBody, timeoutSeconds *int) (*AccountTransactionsResponse, error) {
+func (c *Connection) ListFinanceAccountTransactionsV1(ctx context.Context, request FinanceV1AccountTransactionsListRequest, timeoutSeconds *int) (*AccountTransactionsResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -4169,7 +4169,7 @@ func (c *Connection) ListFinanceAccountTransactionsV1(ctx context.Context, reque
 
 // ListFinanceBalanceSheetsV1 sends POST /api/finance/v1/balance-sheet/list using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) ListFinanceBalanceSheetsV1(ctx context.Context, request FinanceV1BalanceSheetListJSONRequestBody, timeoutSeconds *int) (*InternalFinanceBalancesheetBalanceSheetListResponse, error) {
+func (c *Connection) ListFinanceBalanceSheetsV1(ctx context.Context, request FinanceV1BalanceSheetListRequest, timeoutSeconds *int) (*FinanceBalancesheetBalanceSheetListResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -4190,7 +4190,7 @@ func (c *Connection) ListFinanceBalanceSheetsV1(ctx context.Context, request Fin
 
 // CreateFinanceCashFlowCategoryV1 sends POST /api/finance/v1/cash-flow-category/create using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) CreateFinanceCashFlowCategoryV1(ctx context.Context, request FinanceV1CashFlowCategoryCreateJSONRequestBody, timeoutSeconds *int) (*InternalFinanceCashflowcategoriesCashFlowCategoryResponse, error) {
+func (c *Connection) CreateFinanceCashFlowCategoryV1(ctx context.Context, request FinanceV1CashFlowCategoryCreateRequest, timeoutSeconds *int) (*FinanceCashflowcategoriesCashFlowCategoryResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -4211,7 +4211,7 @@ func (c *Connection) CreateFinanceCashFlowCategoryV1(ctx context.Context, reques
 
 // DeleteFinanceCashFlowCategoryV1 sends POST /api/finance/v1/cash-flow-category/delete using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) DeleteFinanceCashFlowCategoryV1(ctx context.Context, request FinanceV1CashFlowCategoryDeleteJSONRequestBody, timeoutSeconds *int) (*InternalFinanceCashflowcategoriesCashFlowCategoryCascadeResponse, error) {
+func (c *Connection) DeleteFinanceCashFlowCategoryV1(ctx context.Context, request FinanceV1CashFlowCategoryDeleteRequest, timeoutSeconds *int) (*FinanceCashflowcategoriesCashFlowCategoryCascadeResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -4232,7 +4232,7 @@ func (c *Connection) DeleteFinanceCashFlowCategoryV1(ctx context.Context, reques
 
 // GetFinanceCashFlowCategoryV1 sends POST /api/finance/v1/cash-flow-category/get using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) GetFinanceCashFlowCategoryV1(ctx context.Context, request FinanceV1CashFlowCategoryGetJSONRequestBody, timeoutSeconds *int) (*InternalFinanceCashflowcategoriesCashFlowCategoryResponse, error) {
+func (c *Connection) GetFinanceCashFlowCategoryV1(ctx context.Context, request FinanceV1CashFlowCategoryGetRequest, timeoutSeconds *int) (*FinanceCashflowcategoriesCashFlowCategoryResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -4253,7 +4253,7 @@ func (c *Connection) GetFinanceCashFlowCategoryV1(ctx context.Context, request F
 
 // ListFinanceCashFlowCategoriesV1 sends POST /api/finance/v1/cash-flow-category/list using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) ListFinanceCashFlowCategoriesV1(ctx context.Context, request FinanceV1CashFlowCategoryListJSONRequestBody, timeoutSeconds *int) (*InternalFinanceCashflowcategoriesCashFlowCategoryListResponse, error) {
+func (c *Connection) ListFinanceCashFlowCategoriesV1(ctx context.Context, request FinanceV1CashFlowCategoryListRequest, timeoutSeconds *int) (*FinanceCashflowcategoriesCashFlowCategoryListResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -4274,7 +4274,7 @@ func (c *Connection) ListFinanceCashFlowCategoriesV1(ctx context.Context, reques
 
 // RestoreFinanceCashFlowCategoryV1 sends POST /api/finance/v1/cash-flow-category/restore using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) RestoreFinanceCashFlowCategoryV1(ctx context.Context, request FinanceV1CashFlowCategoryRestoreJSONRequestBody, timeoutSeconds *int) (*InternalFinanceCashflowcategoriesCashFlowCategoryCascadeResponse, error) {
+func (c *Connection) RestoreFinanceCashFlowCategoryV1(ctx context.Context, request FinanceV1CashFlowCategoryRestoreRequest, timeoutSeconds *int) (*FinanceCashflowcategoriesCashFlowCategoryCascadeResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -4295,7 +4295,7 @@ func (c *Connection) RestoreFinanceCashFlowCategoryV1(ctx context.Context, reque
 
 // UpdateFinanceCashFlowCategoryV1 sends POST /api/finance/v1/cash-flow-category/update using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) UpdateFinanceCashFlowCategoryV1(ctx context.Context, request FinanceV1CashFlowCategoryUpdateJSONRequestBody, timeoutSeconds *int) (*InternalFinanceCashflowcategoriesCashFlowCategoryResponse, error) {
+func (c *Connection) UpdateFinanceCashFlowCategoryV1(ctx context.Context, request FinanceV1CashFlowCategoryUpdateRequest, timeoutSeconds *int) (*FinanceCashflowcategoriesCashFlowCategoryResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -4316,7 +4316,7 @@ func (c *Connection) UpdateFinanceCashFlowCategoryV1(ctx context.Context, reques
 
 // ListFinanceChartOfAccountsV1 sends POST /api/finance/v1/chart-of-accounts/list using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) ListFinanceChartOfAccountsV1(ctx context.Context, request FinanceV1ChartOfAccountsListJSONRequestBody, timeoutSeconds *int) (*InternalFinanceChartofaccountsChartOfAccountsListResponse, error) {
+func (c *Connection) ListFinanceChartOfAccountsV1(ctx context.Context, request FinanceV1ChartOfAccountsListRequest, timeoutSeconds *int) (*FinanceChartofaccountsChartOfAccountsListResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -4337,7 +4337,7 @@ func (c *Connection) ListFinanceChartOfAccountsV1(ctx context.Context, request F
 
 // ListFinanceDocumentTransactionsV1 sends POST /api/finance/v1/document_transactions/list using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) ListFinanceDocumentTransactionsV1(ctx context.Context, request FinanceV1DocumentTransactionsListJSONRequestBody, timeoutSeconds *int) (*[]DocumentTransactionItem, error) {
+func (c *Connection) ListFinanceDocumentTransactionsV1(ctx context.Context, request FinanceV1DocumentTransactionsListRequest, timeoutSeconds *int) (*[]DocumentTransactionItem, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -4358,7 +4358,7 @@ func (c *Connection) ListFinanceDocumentTransactionsV1(ctx context.Context, requ
 
 // CancelFinanceIncomingServiceV1 sends POST /api/finance/v1/incoming_service/cancel using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) CancelFinanceIncomingServiceV1(ctx context.Context, request FinanceV1IncomingServiceCancelJSONRequestBody, timeoutSeconds *int) (*IncomingServiceSaveResponse, error) {
+func (c *Connection) CancelFinanceIncomingServiceV1(ctx context.Context, request FinanceV1IncomingServiceCancelRequest, timeoutSeconds *int) (*IncomingServiceSaveResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -4379,7 +4379,7 @@ func (c *Connection) CancelFinanceIncomingServiceV1(ctx context.Context, request
 
 // CreateFinanceIncomingServiceV1 sends POST /api/finance/v1/incoming_service/create using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) CreateFinanceIncomingServiceV1(ctx context.Context, request FinanceV1IncomingServiceCreateJSONRequestBody, timeoutSeconds *int) (*IncomingServiceSaveResponse, error) {
+func (c *Connection) CreateFinanceIncomingServiceV1(ctx context.Context, request FinanceV1IncomingServiceCreateRequest, timeoutSeconds *int) (*IncomingServiceSaveResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -4400,7 +4400,7 @@ func (c *Connection) CreateFinanceIncomingServiceV1(ctx context.Context, request
 
 // GetFinanceIncomingServiceV1 sends POST /api/finance/v1/incoming_service/get using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) GetFinanceIncomingServiceV1(ctx context.Context, request FinanceV1IncomingServiceGetJSONRequestBody, timeoutSeconds *int) (*IncomingServiceGetResponse, error) {
+func (c *Connection) GetFinanceIncomingServiceV1(ctx context.Context, request FinanceV1IncomingServiceGetRequest, timeoutSeconds *int) (*IncomingServiceGetResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -4421,7 +4421,7 @@ func (c *Connection) GetFinanceIncomingServiceV1(ctx context.Context, request Fi
 
 // ListFinanceIncomingServicesV1 sends POST /api/finance/v1/incoming_service/list using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) ListFinanceIncomingServicesV1(ctx context.Context, request FinanceV1IncomingServiceListJSONRequestBody, timeoutSeconds *int) (*[]IncomingServiceListItem, error) {
+func (c *Connection) ListFinanceIncomingServicesV1(ctx context.Context, request FinanceV1IncomingServiceListRequest, timeoutSeconds *int) (*[]IncomingServiceListItem, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -4442,7 +4442,7 @@ func (c *Connection) ListFinanceIncomingServicesV1(ctx context.Context, request 
 
 // PostFinanceIncomingServiceV1 sends POST /api/finance/v1/incoming_service/post using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) PostFinanceIncomingServiceV1(ctx context.Context, request FinanceV1IncomingServicePostJSONRequestBody, timeoutSeconds *int) (*IncomingServiceSaveResponse, error) {
+func (c *Connection) PostFinanceIncomingServiceV1(ctx context.Context, request FinanceV1IncomingServicePostRequest, timeoutSeconds *int) (*IncomingServiceSaveResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -4463,7 +4463,7 @@ func (c *Connection) PostFinanceIncomingServiceV1(ctx context.Context, request F
 
 // UnpostFinanceIncomingServiceV1 sends POST /api/finance/v1/incoming_service/unpost using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) UnpostFinanceIncomingServiceV1(ctx context.Context, request FinanceV1IncomingServiceUnpostJSONRequestBody, timeoutSeconds *int) (*IncomingServiceSaveResponse, error) {
+func (c *Connection) UnpostFinanceIncomingServiceV1(ctx context.Context, request FinanceV1IncomingServiceUnpostRequest, timeoutSeconds *int) (*IncomingServiceSaveResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -4484,7 +4484,7 @@ func (c *Connection) UnpostFinanceIncomingServiceV1(ctx context.Context, request
 
 // UpdateFinanceIncomingServiceV1 sends POST /api/finance/v1/incoming_service/update using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) UpdateFinanceIncomingServiceV1(ctx context.Context, request FinanceV1IncomingServiceUpdateJSONRequestBody, timeoutSeconds *int) (*IncomingServiceSaveResponse, error) {
+func (c *Connection) UpdateFinanceIncomingServiceV1(ctx context.Context, request FinanceV1IncomingServiceUpdateRequest, timeoutSeconds *int) (*IncomingServiceSaveResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -4505,7 +4505,7 @@ func (c *Connection) UpdateFinanceIncomingServiceV1(ctx context.Context, request
 
 // ListFinanceItemCategoriesV1 sends POST /api/finance/v1/item-category/list using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) ListFinanceItemCategoriesV1(ctx context.Context, request FinanceV1ItemCategoryListJSONRequestBody, timeoutSeconds *int) (*ItemCategoryListResponse, error) {
+func (c *Connection) ListFinanceItemCategoriesV1(ctx context.Context, request FinanceV1ItemCategoryListRequest, timeoutSeconds *int) (*ItemCategoryListResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -4526,7 +4526,7 @@ func (c *Connection) ListFinanceItemCategoriesV1(ctx context.Context, request Fi
 
 // CancelFinanceOutgoingServiceV1 sends POST /api/finance/v1/outgoing_service/cancel using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) CancelFinanceOutgoingServiceV1(ctx context.Context, request FinanceV1OutgoingServiceCancelJSONRequestBody, timeoutSeconds *int) (*OutgoingServiceSaveResponse, error) {
+func (c *Connection) CancelFinanceOutgoingServiceV1(ctx context.Context, request FinanceV1OutgoingServiceCancelRequest, timeoutSeconds *int) (*OutgoingServiceSaveResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -4547,7 +4547,7 @@ func (c *Connection) CancelFinanceOutgoingServiceV1(ctx context.Context, request
 
 // CreateFinanceOutgoingServiceV1 sends POST /api/finance/v1/outgoing_service/create using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) CreateFinanceOutgoingServiceV1(ctx context.Context, request FinanceV1OutgoingServiceCreateJSONRequestBody, timeoutSeconds *int) (*OutgoingServiceSaveResponse, error) {
+func (c *Connection) CreateFinanceOutgoingServiceV1(ctx context.Context, request FinanceV1OutgoingServiceCreateRequest, timeoutSeconds *int) (*OutgoingServiceSaveResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -4568,7 +4568,7 @@ func (c *Connection) CreateFinanceOutgoingServiceV1(ctx context.Context, request
 
 // GetFinanceOutgoingServiceV1 sends POST /api/finance/v1/outgoing_service/get using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) GetFinanceOutgoingServiceV1(ctx context.Context, request FinanceV1OutgoingServiceGetJSONRequestBody, timeoutSeconds *int) (*OutgoingServiceGetResponse, error) {
+func (c *Connection) GetFinanceOutgoingServiceV1(ctx context.Context, request FinanceV1OutgoingServiceGetRequest, timeoutSeconds *int) (*OutgoingServiceGetResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -4589,7 +4589,7 @@ func (c *Connection) GetFinanceOutgoingServiceV1(ctx context.Context, request Fi
 
 // ListFinanceOutgoingServicesV1 sends POST /api/finance/v1/outgoing_service/list using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) ListFinanceOutgoingServicesV1(ctx context.Context, request FinanceV1OutgoingServiceListJSONRequestBody, timeoutSeconds *int) (*[]OutgoingServiceListItem, error) {
+func (c *Connection) ListFinanceOutgoingServicesV1(ctx context.Context, request FinanceV1OutgoingServiceListRequest, timeoutSeconds *int) (*[]OutgoingServiceListItem, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -4610,7 +4610,7 @@ func (c *Connection) ListFinanceOutgoingServicesV1(ctx context.Context, request 
 
 // PostFinanceOutgoingServiceV1 sends POST /api/finance/v1/outgoing_service/post using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) PostFinanceOutgoingServiceV1(ctx context.Context, request FinanceV1OutgoingServicePostJSONRequestBody, timeoutSeconds *int) (*OutgoingServiceSaveResponse, error) {
+func (c *Connection) PostFinanceOutgoingServiceV1(ctx context.Context, request FinanceV1OutgoingServicePostRequest, timeoutSeconds *int) (*OutgoingServiceSaveResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -4631,7 +4631,7 @@ func (c *Connection) PostFinanceOutgoingServiceV1(ctx context.Context, request F
 
 // UnpostFinanceOutgoingServiceV1 sends POST /api/finance/v1/outgoing_service/unpost using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) UnpostFinanceOutgoingServiceV1(ctx context.Context, request FinanceV1OutgoingServiceUnpostJSONRequestBody, timeoutSeconds *int) (*OutgoingServiceSaveResponse, error) {
+func (c *Connection) UnpostFinanceOutgoingServiceV1(ctx context.Context, request FinanceV1OutgoingServiceUnpostRequest, timeoutSeconds *int) (*OutgoingServiceSaveResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -4652,7 +4652,7 @@ func (c *Connection) UnpostFinanceOutgoingServiceV1(ctx context.Context, request
 
 // UpdateFinanceOutgoingServiceV1 sends POST /api/finance/v1/outgoing_service/update using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) UpdateFinanceOutgoingServiceV1(ctx context.Context, request FinanceV1OutgoingServiceUpdateJSONRequestBody, timeoutSeconds *int) (*OutgoingServiceSaveResponse, error) {
+func (c *Connection) UpdateFinanceOutgoingServiceV1(ctx context.Context, request FinanceV1OutgoingServiceUpdateRequest, timeoutSeconds *int) (*OutgoingServiceSaveResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -4673,7 +4673,7 @@ func (c *Connection) UpdateFinanceOutgoingServiceV1(ctx context.Context, request
 
 // ListFinanceTaxCategoriesV1 sends POST /api/finance/v1/tax-category/list using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) ListFinanceTaxCategoriesV1(ctx context.Context, request FinanceV1TaxCategoryListJSONRequestBody, timeoutSeconds *int) (*TaxCategoryListResponse, error) {
+func (c *Connection) ListFinanceTaxCategoriesV1(ctx context.Context, request FinanceV1TaxCategoryListRequest, timeoutSeconds *int) (*TaxCategoryListResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -4694,7 +4694,7 @@ func (c *Connection) ListFinanceTaxCategoriesV1(ctx context.Context, request Fin
 
 // GetInventoryAccountingCategoriesV1 sends POST /api/inventory/v1/accounting_categories/get using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) GetInventoryAccountingCategoriesV1(ctx context.Context, request InventoryV1AccountingCategoriesGetJSONRequestBody, timeoutSeconds *int) (*AccountingCategory, error) {
+func (c *Connection) GetInventoryAccountingCategoriesV1(ctx context.Context, request InventoryV1AccountingCategoriesGetRequest, timeoutSeconds *int) (*AccountingCategory, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -4715,7 +4715,7 @@ func (c *Connection) GetInventoryAccountingCategoriesV1(ctx context.Context, req
 
 // ListInventoryAccountingCategoriesV1 sends POST /api/inventory/v1/accounting_categories/list using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) ListInventoryAccountingCategoriesV1(ctx context.Context, request InventoryV1AccountingCategoriesListJSONRequestBody, timeoutSeconds *int) (*AccountingCategoryListResponse, error) {
+func (c *Connection) ListInventoryAccountingCategoriesV1(ctx context.Context, request InventoryV1AccountingCategoriesListRequest, timeoutSeconds *int) (*AccountingCategoryListResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -4736,7 +4736,7 @@ func (c *Connection) ListInventoryAccountingCategoriesV1(ctx context.Context, re
 
 // GetInventoryConceptionsV1 sends POST /api/inventory/v1/conceptions/get using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) GetInventoryConceptionsV1(ctx context.Context, request InventoryV1ConceptionsGetJSONRequestBody, timeoutSeconds *int) (*Conception, error) {
+func (c *Connection) GetInventoryConceptionsV1(ctx context.Context, request InventoryV1ConceptionsGetRequest, timeoutSeconds *int) (*Conception, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -4757,7 +4757,7 @@ func (c *Connection) GetInventoryConceptionsV1(ctx context.Context, request Inve
 
 // ListInventoryConceptionsV1 sends POST /api/inventory/v1/conceptions/list using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) ListInventoryConceptionsV1(ctx context.Context, request InventoryV1ConceptionsListJSONRequestBody, timeoutSeconds *int) (*ConceptionListResponse, error) {
+func (c *Connection) ListInventoryConceptionsV1(ctx context.Context, request InventoryV1ConceptionsListRequest, timeoutSeconds *int) (*ConceptionListResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -4780,7 +4780,7 @@ func (c *Connection) ListInventoryConceptionsV1(ctx context.Context, request Inv
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
 //
 // Deprecated: iiko marks this operation as deprecated.
-func (c *Connection) CalculateInventoryCostingsV1(ctx context.Context, request InventoryV1CostingsCalculateJSONRequestBody, timeoutSeconds *int) (*GetCostPricesResponse, error) {
+func (c *Connection) CalculateInventoryCostingsV1(ctx context.Context, request InventoryV1CostingsCalculateRequest, timeoutSeconds *int) (*GetCostPricesResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -4801,7 +4801,7 @@ func (c *Connection) CalculateInventoryCostingsV1(ctx context.Context, request I
 
 // CreateInventoryCounteragentsV1 sends POST /api/inventory/v1/counteragents/create using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) CreateInventoryCounteragentsV1(ctx context.Context, request InventoryV1CounteragentsCreateJSONRequestBody, timeoutSeconds *int) (*SaveCounteragentResponse, error) {
+func (c *Connection) CreateInventoryCounteragentsV1(ctx context.Context, request InventoryV1CounteragentsCreateRequest, timeoutSeconds *int) (*SaveCounteragentResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -4822,7 +4822,7 @@ func (c *Connection) CreateInventoryCounteragentsV1(ctx context.Context, request
 
 // GetInventoryCounteragentsV1 sends POST /api/inventory/v1/counteragents/get using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) GetInventoryCounteragentsV1(ctx context.Context, request InventoryV1CounteragentsGetJSONRequestBody, timeoutSeconds *int) (*Counteragent, error) {
+func (c *Connection) GetInventoryCounteragentsV1(ctx context.Context, request InventoryV1CounteragentsGetRequest, timeoutSeconds *int) (*Counteragent, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -4843,7 +4843,7 @@ func (c *Connection) GetInventoryCounteragentsV1(ctx context.Context, request In
 
 // ListInventoryCounteragentsV1 sends POST /api/inventory/v1/counteragents/list using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) ListInventoryCounteragentsV1(ctx context.Context, request InventoryV1CounteragentsListJSONRequestBody, timeoutSeconds *int) (*GetCounteragentsResponse, error) {
+func (c *Connection) ListInventoryCounteragentsV1(ctx context.Context, request InventoryV1CounteragentsListRequest, timeoutSeconds *int) (*GetCounteragentsResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -4864,7 +4864,7 @@ func (c *Connection) ListInventoryCounteragentsV1(ctx context.Context, request I
 
 // CreateInventoryCounteragentsPricelistV1 sends POST /api/inventory/v1/counteragents/pricelist/create using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) CreateInventoryCounteragentsPricelistV1(ctx context.Context, request InventoryV1CounteragentsPricelistCreateJSONRequestBody, timeoutSeconds *int) (*SupplierPriceListSaveResponse, error) {
+func (c *Connection) CreateInventoryCounteragentsPricelistV1(ctx context.Context, request InventoryV1CounteragentsPricelistCreateRequest, timeoutSeconds *int) (*SupplierPriceListSaveResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -4885,7 +4885,7 @@ func (c *Connection) CreateInventoryCounteragentsPricelistV1(ctx context.Context
 
 // DeleteInventoryCounteragentsPricelistV1 sends POST /api/inventory/v1/counteragents/pricelist/delete using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) DeleteInventoryCounteragentsPricelistV1(ctx context.Context, request InventoryV1CounteragentsPricelistDeleteJSONRequestBody, timeoutSeconds *int) (*SupplierPriceListDeleteResponse, error) {
+func (c *Connection) DeleteInventoryCounteragentsPricelistV1(ctx context.Context, request InventoryV1CounteragentsPricelistDeleteRequest, timeoutSeconds *int) (*SupplierPriceListDeleteResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -4906,7 +4906,7 @@ func (c *Connection) DeleteInventoryCounteragentsPricelistV1(ctx context.Context
 
 // ListInventoryCounteragentsPricelistsV1 sends POST /api/inventory/v1/counteragents/pricelist/list using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) ListInventoryCounteragentsPricelistsV1(ctx context.Context, request InventoryV1CounteragentsPricelistListJSONRequestBody, timeoutSeconds *int) (*GetPriceListResponse, error) {
+func (c *Connection) ListInventoryCounteragentsPricelistsV1(ctx context.Context, request InventoryV1CounteragentsPricelistListRequest, timeoutSeconds *int) (*GetPriceListResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -4927,7 +4927,7 @@ func (c *Connection) ListInventoryCounteragentsPricelistsV1(ctx context.Context,
 
 // UpdateInventoryCounteragentsPricelistV1 sends POST /api/inventory/v1/counteragents/pricelist/update using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) UpdateInventoryCounteragentsPricelistV1(ctx context.Context, request InventoryV1CounteragentsPricelistUpdateJSONRequestBody, timeoutSeconds *int) (*SupplierPriceListSaveResponse, error) {
+func (c *Connection) UpdateInventoryCounteragentsPricelistV1(ctx context.Context, request InventoryV1CounteragentsPricelistUpdateRequest, timeoutSeconds *int) (*SupplierPriceListSaveResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -4948,7 +4948,7 @@ func (c *Connection) UpdateInventoryCounteragentsPricelistV1(ctx context.Context
 
 // UpdateInventoryCounteragentsV1 sends POST /api/inventory/v1/counteragents/update using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) UpdateInventoryCounteragentsV1(ctx context.Context, request InventoryV1CounteragentsUpdateJSONRequestBody, timeoutSeconds *int) (*SaveCounteragentResponse, error) {
+func (c *Connection) UpdateInventoryCounteragentsV1(ctx context.Context, request InventoryV1CounteragentsUpdateRequest, timeoutSeconds *int) (*SaveCounteragentResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -4971,7 +4971,7 @@ func (c *Connection) UpdateInventoryCounteragentsV1(ctx context.Context, request
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
 //
 // Deprecated: iiko marks this operation as deprecated.
-func (c *Connection) CancelInventoryDisassembleDocumentV1(ctx context.Context, request InventoryV1DisassembleDocumentCancelJSONRequestBody, timeoutSeconds *int) (*DisassembleDocumentSaveResponse, error) {
+func (c *Connection) CancelInventoryDisassembleDocumentV1(ctx context.Context, request InventoryV1DisassembleDocumentCancelRequest, timeoutSeconds *int) (*DisassembleDocumentSaveResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -4994,7 +4994,7 @@ func (c *Connection) CancelInventoryDisassembleDocumentV1(ctx context.Context, r
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
 //
 // Deprecated: iiko marks this operation as deprecated.
-func (c *Connection) CreateInventoryDisassembleDocumentV1(ctx context.Context, request InventoryV1DisassembleDocumentCreateJSONRequestBody, timeoutSeconds *int) (*DisassembleDocumentSaveResponse, error) {
+func (c *Connection) CreateInventoryDisassembleDocumentV1(ctx context.Context, request InventoryV1DisassembleDocumentCreateRequest, timeoutSeconds *int) (*DisassembleDocumentSaveResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -5017,7 +5017,7 @@ func (c *Connection) CreateInventoryDisassembleDocumentV1(ctx context.Context, r
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
 //
 // Deprecated: iiko marks this operation as deprecated.
-func (c *Connection) GetInventoryDisassembleDocumentV1(ctx context.Context, request InventoryV1DisassembleDocumentGetJSONRequestBody, timeoutSeconds *int) (*DisassembleDocumentGetResponse, error) {
+func (c *Connection) GetInventoryDisassembleDocumentV1(ctx context.Context, request InventoryV1DisassembleDocumentGetRequest, timeoutSeconds *int) (*DisassembleDocumentGetResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -5040,7 +5040,7 @@ func (c *Connection) GetInventoryDisassembleDocumentV1(ctx context.Context, requ
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
 //
 // Deprecated: iiko marks this operation as deprecated.
-func (c *Connection) ListInventoryDisassembleDocumentsV1(ctx context.Context, request InventoryV1DisassembleDocumentListJSONRequestBody, timeoutSeconds *int) (*[]DisassembleDocumentListItem, error) {
+func (c *Connection) ListInventoryDisassembleDocumentsV1(ctx context.Context, request InventoryV1DisassembleDocumentListRequest, timeoutSeconds *int) (*[]DisassembleDocumentListItem, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -5061,7 +5061,7 @@ func (c *Connection) ListInventoryDisassembleDocumentsV1(ctx context.Context, re
 
 // PostInventoryDisassembleDocumentV1 sends POST /api/inventory/v1/disassemble_document/post using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) PostInventoryDisassembleDocumentV1(ctx context.Context, request InventoryV1DisassembleDocumentPostJSONRequestBody, timeoutSeconds *int) (*DisassembleDocumentSaveResponse, error) {
+func (c *Connection) PostInventoryDisassembleDocumentV1(ctx context.Context, request InventoryV1DisassembleDocumentPostRequest, timeoutSeconds *int) (*DisassembleDocumentSaveResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -5082,7 +5082,7 @@ func (c *Connection) PostInventoryDisassembleDocumentV1(ctx context.Context, req
 
 // UnpostInventoryDisassembleDocumentV1 sends POST /api/inventory/v1/disassemble_document/unpost using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) UnpostInventoryDisassembleDocumentV1(ctx context.Context, request InventoryV1DisassembleDocumentUnpostJSONRequestBody, timeoutSeconds *int) (*DisassembleDocumentSaveResponse, error) {
+func (c *Connection) UnpostInventoryDisassembleDocumentV1(ctx context.Context, request InventoryV1DisassembleDocumentUnpostRequest, timeoutSeconds *int) (*DisassembleDocumentSaveResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -5105,7 +5105,7 @@ func (c *Connection) UnpostInventoryDisassembleDocumentV1(ctx context.Context, r
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
 //
 // Deprecated: iiko marks this operation as deprecated.
-func (c *Connection) UpdateInventoryDisassembleDocumentV1(ctx context.Context, request InventoryV1DisassembleDocumentUpdateJSONRequestBody, timeoutSeconds *int) (*DisassembleDocumentSaveResponse, error) {
+func (c *Connection) UpdateInventoryDisassembleDocumentV1(ctx context.Context, request InventoryV1DisassembleDocumentUpdateRequest, timeoutSeconds *int) (*DisassembleDocumentSaveResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -5128,7 +5128,7 @@ func (c *Connection) UpdateInventoryDisassembleDocumentV1(ctx context.Context, r
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
 //
 // Deprecated: iiko marks this operation as deprecated.
-func (c *Connection) CancelInventoryIncomingInventoryV1(ctx context.Context, request InventoryV1IncomingInventoryCancelJSONRequestBody, timeoutSeconds *int) (*IncomingInventorySaveResponse, error) {
+func (c *Connection) CancelInventoryIncomingInventoryV1(ctx context.Context, request InventoryV1IncomingInventoryCancelRequest, timeoutSeconds *int) (*IncomingInventorySaveResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -5149,7 +5149,7 @@ func (c *Connection) CancelInventoryIncomingInventoryV1(ctx context.Context, req
 
 // CreateInventoryIncomingInventoryV1 sends POST /api/inventory/v1/incoming_inventory/create using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) CreateInventoryIncomingInventoryV1(ctx context.Context, request InventoryV1IncomingInventoryCreateJSONRequestBody, timeoutSeconds *int) (*IncomingInventorySaveResponse, error) {
+func (c *Connection) CreateInventoryIncomingInventoryV1(ctx context.Context, request InventoryV1IncomingInventoryCreateRequest, timeoutSeconds *int) (*IncomingInventorySaveResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -5170,7 +5170,7 @@ func (c *Connection) CreateInventoryIncomingInventoryV1(ctx context.Context, req
 
 // GetInventoryIncomingInventoryV1 sends POST /api/inventory/v1/incoming_inventory/get using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) GetInventoryIncomingInventoryV1(ctx context.Context, request InventoryV1IncomingInventoryGetJSONRequestBody, timeoutSeconds *int) (*IncomingInventoryGetResponse, error) {
+func (c *Connection) GetInventoryIncomingInventoryV1(ctx context.Context, request InventoryV1IncomingInventoryGetRequest, timeoutSeconds *int) (*IncomingInventoryGetResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -5193,7 +5193,7 @@ func (c *Connection) GetInventoryIncomingInventoryV1(ctx context.Context, reques
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
 //
 // Deprecated: iiko marks this operation as deprecated.
-func (c *Connection) ListInventoryIncomingInventoriesV1(ctx context.Context, request InventoryV1IncomingInventoryListJSONRequestBody, timeoutSeconds *int) (*[]IncomingInventoryListItem, error) {
+func (c *Connection) ListInventoryIncomingInventoriesV1(ctx context.Context, request InventoryV1IncomingInventoryListRequest, timeoutSeconds *int) (*[]IncomingInventoryListItem, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -5214,7 +5214,7 @@ func (c *Connection) ListInventoryIncomingInventoriesV1(ctx context.Context, req
 
 // PostInventoryIncomingInventoryV1 sends POST /api/inventory/v1/incoming_inventory/post using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) PostInventoryIncomingInventoryV1(ctx context.Context, request InventoryV1IncomingInventoryPostJSONRequestBody, timeoutSeconds *int) (*IncomingInventorySaveResponse, error) {
+func (c *Connection) PostInventoryIncomingInventoryV1(ctx context.Context, request InventoryV1IncomingInventoryPostRequest, timeoutSeconds *int) (*IncomingInventorySaveResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -5235,7 +5235,7 @@ func (c *Connection) PostInventoryIncomingInventoryV1(ctx context.Context, reque
 
 // UnpostInventoryIncomingInventoryV1 sends POST /api/inventory/v1/incoming_inventory/unpost using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) UnpostInventoryIncomingInventoryV1(ctx context.Context, request InventoryV1IncomingInventoryUnpostJSONRequestBody, timeoutSeconds *int) (*IncomingInventorySaveResponse, error) {
+func (c *Connection) UnpostInventoryIncomingInventoryV1(ctx context.Context, request InventoryV1IncomingInventoryUnpostRequest, timeoutSeconds *int) (*IncomingInventorySaveResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -5256,7 +5256,7 @@ func (c *Connection) UnpostInventoryIncomingInventoryV1(ctx context.Context, req
 
 // UpdateInventoryIncomingInventoryV1 sends POST /api/inventory/v1/incoming_inventory/update using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) UpdateInventoryIncomingInventoryV1(ctx context.Context, request InventoryV1IncomingInventoryUpdateJSONRequestBody, timeoutSeconds *int) (*IncomingInventorySaveResponse, error) {
+func (c *Connection) UpdateInventoryIncomingInventoryV1(ctx context.Context, request InventoryV1IncomingInventoryUpdateRequest, timeoutSeconds *int) (*IncomingInventorySaveResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -5279,7 +5279,7 @@ func (c *Connection) UpdateInventoryIncomingInventoryV1(ctx context.Context, req
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
 //
 // Deprecated: iiko marks this operation as deprecated.
-func (c *Connection) CancelInventoryIncomingInvoiceV1(ctx context.Context, request InventoryV1IncomingInvoiceCancelJSONRequestBody, timeoutSeconds *int) (*IncomingInvoiceSaveResponse, error) {
+func (c *Connection) CancelInventoryIncomingInvoiceV1(ctx context.Context, request InventoryV1IncomingInvoiceCancelRequest, timeoutSeconds *int) (*IncomingInvoiceSaveResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -5300,7 +5300,7 @@ func (c *Connection) CancelInventoryIncomingInvoiceV1(ctx context.Context, reque
 
 // CreateInventoryIncomingInvoiceV1 sends POST /api/inventory/v1/incoming_invoice/create using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) CreateInventoryIncomingInvoiceV1(ctx context.Context, request InventoryV1IncomingInvoiceCreateJSONRequestBody, timeoutSeconds *int) (*IncomingInvoiceSaveResponse, error) {
+func (c *Connection) CreateInventoryIncomingInvoiceV1(ctx context.Context, request InventoryV1IncomingInvoiceCreateRequest, timeoutSeconds *int) (*IncomingInvoiceSaveResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -5321,7 +5321,7 @@ func (c *Connection) CreateInventoryIncomingInvoiceV1(ctx context.Context, reque
 
 // GetInventoryIncomingInvoiceV1 sends POST /api/inventory/v1/incoming_invoice/get using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) GetInventoryIncomingInvoiceV1(ctx context.Context, request InventoryV1IncomingInvoiceGetJSONRequestBody, timeoutSeconds *int) (*IncomingInvoice, error) {
+func (c *Connection) GetInventoryIncomingInvoiceV1(ctx context.Context, request InventoryV1IncomingInvoiceGetRequest, timeoutSeconds *int) (*IncomingInvoice, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -5342,7 +5342,7 @@ func (c *Connection) GetInventoryIncomingInvoiceV1(ctx context.Context, request 
 
 // ListInventoryIncomingInvoicesV1 sends POST /api/inventory/v1/incoming_invoice/list using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) ListInventoryIncomingInvoicesV1(ctx context.Context, request InventoryV1IncomingInvoiceListJSONRequestBody, timeoutSeconds *int) (*[]IncomingInvoiceListItem, error) {
+func (c *Connection) ListInventoryIncomingInvoicesV1(ctx context.Context, request InventoryV1IncomingInvoiceListRequest, timeoutSeconds *int) (*[]IncomingInvoiceListItem, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -5363,7 +5363,7 @@ func (c *Connection) ListInventoryIncomingInvoicesV1(ctx context.Context, reques
 
 // AddInventoryIncomingInvoiceModifyPaymentV1 sends POST /api/inventory/v1/incoming_invoice/modify/add_payment using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) AddInventoryIncomingInvoiceModifyPaymentV1(ctx context.Context, request InventoryV1IncomingInvoiceModifyAddPaymentJSONRequestBody, timeoutSeconds *int) (*AccountingTransactionUserResponse, error) {
+func (c *Connection) AddInventoryIncomingInvoiceModifyPaymentV1(ctx context.Context, request InventoryV1IncomingInvoiceModifyAddPaymentRequest, timeoutSeconds *int) (*AccountingTransactionUserResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -5384,7 +5384,7 @@ func (c *Connection) AddInventoryIncomingInvoiceModifyPaymentV1(ctx context.Cont
 
 // SetInventoryIncomingInvoicePatchPaymentDateV1 sends POST /api/inventory/v1/incoming_invoice/patch/set_payment_date using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) SetInventoryIncomingInvoicePatchPaymentDateV1(ctx context.Context, request InventoryV1IncomingInvoicePatchSetPaymentDateJSONRequestBody, timeoutSeconds *int) (*SetPaymentDateResponse, error) {
+func (c *Connection) SetInventoryIncomingInvoicePatchPaymentDateV1(ctx context.Context, request InventoryV1IncomingInvoicePatchSetPaymentDateRequest, timeoutSeconds *int) (*SetPaymentDateResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -5405,7 +5405,7 @@ func (c *Connection) SetInventoryIncomingInvoicePatchPaymentDateV1(ctx context.C
 
 // PostInventoryIncomingInvoiceV1 sends POST /api/inventory/v1/incoming_invoice/post using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) PostInventoryIncomingInvoiceV1(ctx context.Context, request InventoryV1IncomingInvoicePostJSONRequestBody, timeoutSeconds *int) (*IncomingInvoiceSaveResponse, error) {
+func (c *Connection) PostInventoryIncomingInvoiceV1(ctx context.Context, request InventoryV1IncomingInvoicePostRequest, timeoutSeconds *int) (*IncomingInvoiceSaveResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -5426,7 +5426,7 @@ func (c *Connection) PostInventoryIncomingInvoiceV1(ctx context.Context, request
 
 // UnpostInventoryIncomingInvoiceV1 sends POST /api/inventory/v1/incoming_invoice/unpost using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) UnpostInventoryIncomingInvoiceV1(ctx context.Context, request InventoryV1IncomingInvoiceUnpostJSONRequestBody, timeoutSeconds *int) (*IncomingInvoiceSaveResponse, error) {
+func (c *Connection) UnpostInventoryIncomingInvoiceV1(ctx context.Context, request InventoryV1IncomingInvoiceUnpostRequest, timeoutSeconds *int) (*IncomingInvoiceSaveResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -5447,7 +5447,7 @@ func (c *Connection) UnpostInventoryIncomingInvoiceV1(ctx context.Context, reque
 
 // UpdateInventoryIncomingInvoiceV1 sends POST /api/inventory/v1/incoming_invoice/update using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) UpdateInventoryIncomingInvoiceV1(ctx context.Context, request InventoryV1IncomingInvoiceUpdateJSONRequestBody, timeoutSeconds *int) (*IncomingInvoiceSaveResponse, error) {
+func (c *Connection) UpdateInventoryIncomingInvoiceV1(ctx context.Context, request InventoryV1IncomingInvoiceUpdateRequest, timeoutSeconds *int) (*IncomingInvoiceSaveResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -5470,7 +5470,7 @@ func (c *Connection) UpdateInventoryIncomingInvoiceV1(ctx context.Context, reque
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
 //
 // Deprecated: iiko marks this operation as deprecated.
-func (c *Connection) CancelInventoryIncomingReturnedInvoiceV1(ctx context.Context, request InventoryV1IncomingReturnedInvoiceCancelJSONRequestBody, timeoutSeconds *int) (*IncomingReturnedInvoiceSaveResponse, error) {
+func (c *Connection) CancelInventoryIncomingReturnedInvoiceV1(ctx context.Context, request InventoryV1IncomingReturnedInvoiceCancelRequest, timeoutSeconds *int) (*IncomingReturnedInvoiceSaveResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -5491,7 +5491,7 @@ func (c *Connection) CancelInventoryIncomingReturnedInvoiceV1(ctx context.Contex
 
 // CreateInventoryIncomingReturnedInvoiceV1 sends POST /api/inventory/v1/incoming_returned_invoice/create using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) CreateInventoryIncomingReturnedInvoiceV1(ctx context.Context, request InventoryV1IncomingReturnedInvoiceCreateJSONRequestBody, timeoutSeconds *int) (*IncomingReturnedInvoiceSaveResponse, error) {
+func (c *Connection) CreateInventoryIncomingReturnedInvoiceV1(ctx context.Context, request InventoryV1IncomingReturnedInvoiceCreateRequest, timeoutSeconds *int) (*IncomingReturnedInvoiceSaveResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -5512,7 +5512,7 @@ func (c *Connection) CreateInventoryIncomingReturnedInvoiceV1(ctx context.Contex
 
 // GetInventoryIncomingReturnedInvoiceV1 sends POST /api/inventory/v1/incoming_returned_invoice/get using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) GetInventoryIncomingReturnedInvoiceV1(ctx context.Context, request InventoryV1IncomingReturnedInvoiceGetJSONRequestBody, timeoutSeconds *int) (*IncomingReturnedInvoiceGetResponse, error) {
+func (c *Connection) GetInventoryIncomingReturnedInvoiceV1(ctx context.Context, request InventoryV1IncomingReturnedInvoiceGetRequest, timeoutSeconds *int) (*IncomingReturnedInvoiceGetResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -5533,7 +5533,7 @@ func (c *Connection) GetInventoryIncomingReturnedInvoiceV1(ctx context.Context, 
 
 // ListInventoryIncomingReturnedInvoicesV1 sends POST /api/inventory/v1/incoming_returned_invoice/list using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) ListInventoryIncomingReturnedInvoicesV1(ctx context.Context, request InventoryV1IncomingReturnedInvoiceListJSONRequestBody, timeoutSeconds *int) (*[]IncomingReturnedInvoiceListItem, error) {
+func (c *Connection) ListInventoryIncomingReturnedInvoicesV1(ctx context.Context, request InventoryV1IncomingReturnedInvoiceListRequest, timeoutSeconds *int) (*[]IncomingReturnedInvoiceListItem, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -5554,7 +5554,7 @@ func (c *Connection) ListInventoryIncomingReturnedInvoicesV1(ctx context.Context
 
 // PostInventoryIncomingReturnedInvoiceV1 sends POST /api/inventory/v1/incoming_returned_invoice/post using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) PostInventoryIncomingReturnedInvoiceV1(ctx context.Context, request InventoryV1IncomingReturnedInvoicePostJSONRequestBody, timeoutSeconds *int) (*IncomingReturnedInvoiceSaveResponse, error) {
+func (c *Connection) PostInventoryIncomingReturnedInvoiceV1(ctx context.Context, request InventoryV1IncomingReturnedInvoicePostRequest, timeoutSeconds *int) (*IncomingReturnedInvoiceSaveResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -5575,7 +5575,7 @@ func (c *Connection) PostInventoryIncomingReturnedInvoiceV1(ctx context.Context,
 
 // UnpostInventoryIncomingReturnedInvoiceV1 sends POST /api/inventory/v1/incoming_returned_invoice/unpost using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) UnpostInventoryIncomingReturnedInvoiceV1(ctx context.Context, request InventoryV1IncomingReturnedInvoiceUnpostJSONRequestBody, timeoutSeconds *int) (*IncomingReturnedInvoiceSaveResponse, error) {
+func (c *Connection) UnpostInventoryIncomingReturnedInvoiceV1(ctx context.Context, request InventoryV1IncomingReturnedInvoiceUnpostRequest, timeoutSeconds *int) (*IncomingReturnedInvoiceSaveResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -5596,7 +5596,7 @@ func (c *Connection) UnpostInventoryIncomingReturnedInvoiceV1(ctx context.Contex
 
 // UpdateInventoryIncomingReturnedInvoiceV1 sends POST /api/inventory/v1/incoming_returned_invoice/update using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) UpdateInventoryIncomingReturnedInvoiceV1(ctx context.Context, request InventoryV1IncomingReturnedInvoiceUpdateJSONRequestBody, timeoutSeconds *int) (*IncomingReturnedInvoiceSaveResponse, error) {
+func (c *Connection) UpdateInventoryIncomingReturnedInvoiceV1(ctx context.Context, request InventoryV1IncomingReturnedInvoiceUpdateRequest, timeoutSeconds *int) (*IncomingReturnedInvoiceSaveResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -5617,7 +5617,7 @@ func (c *Connection) UpdateInventoryIncomingReturnedInvoiceV1(ctx context.Contex
 
 // CreateInventoryIndependentPriceListV1 sends POST /api/inventory/v1/independent-price-list/create using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) CreateInventoryIndependentPriceListV1(ctx context.Context, request InventoryV1IndependentPriceListCreateJSONRequestBody, timeoutSeconds *int) (*IndependentPriceListSaveResponse, error) {
+func (c *Connection) CreateInventoryIndependentPriceListV1(ctx context.Context, request InventoryV1IndependentPriceListCreateRequest, timeoutSeconds *int) (*IndependentPriceListSaveResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -5638,7 +5638,7 @@ func (c *Connection) CreateInventoryIndependentPriceListV1(ctx context.Context, 
 
 // DeleteInventoryIndependentPriceListV1 sends POST /api/inventory/v1/independent-price-list/delete using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) DeleteInventoryIndependentPriceListV1(ctx context.Context, request InventoryV1IndependentPriceListDeleteJSONRequestBody, timeoutSeconds *int) (*IndependentPriceListDeleteResponse, error) {
+func (c *Connection) DeleteInventoryIndependentPriceListV1(ctx context.Context, request InventoryV1IndependentPriceListDeleteRequest, timeoutSeconds *int) (*IndependentPriceListDeleteResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -5659,7 +5659,7 @@ func (c *Connection) DeleteInventoryIndependentPriceListV1(ctx context.Context, 
 
 // ListInventoryIndependentPriceListsV1 sends POST /api/inventory/v1/independent-price-list/list using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) ListInventoryIndependentPriceListsV1(ctx context.Context, request InventoryV1IndependentPriceListListJSONRequestBody, timeoutSeconds *int) (*IndependentPriceListListResponse, error) {
+func (c *Connection) ListInventoryIndependentPriceListsV1(ctx context.Context, request InventoryV1IndependentPriceListListRequest, timeoutSeconds *int) (*IndependentPriceListListResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -5680,7 +5680,7 @@ func (c *Connection) ListInventoryIndependentPriceListsV1(ctx context.Context, r
 
 // UpdateInventoryIndependentPriceListV1 sends POST /api/inventory/v1/independent-price-list/update using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) UpdateInventoryIndependentPriceListV1(ctx context.Context, request InventoryV1IndependentPriceListUpdateJSONRequestBody, timeoutSeconds *int) (*IndependentPriceListSaveResponse, error) {
+func (c *Connection) UpdateInventoryIndependentPriceListV1(ctx context.Context, request InventoryV1IndependentPriceListUpdateRequest, timeoutSeconds *int) (*IndependentPriceListSaveResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -5703,7 +5703,7 @@ func (c *Connection) UpdateInventoryIndependentPriceListV1(ctx context.Context, 
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
 //
 // Deprecated: iiko marks this operation as deprecated.
-func (c *Connection) CancelInventoryInternalTransferV1(ctx context.Context, request InventoryV1InternalTransferCancelJSONRequestBody, timeoutSeconds *int) (*InternalTransferSaveResponse, error) {
+func (c *Connection) CancelInventoryInternalTransferV1(ctx context.Context, request InventoryV1InternalTransferCancelRequest, timeoutSeconds *int) (*TransferSaveResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -5726,7 +5726,7 @@ func (c *Connection) CancelInventoryInternalTransferV1(ctx context.Context, requ
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
 //
 // Deprecated: iiko marks this operation as deprecated.
-func (c *Connection) CreateInventoryInternalTransferV1(ctx context.Context, request InventoryV1InternalTransferCreateJSONRequestBody, timeoutSeconds *int) (*InternalTransferSaveResponse, error) {
+func (c *Connection) CreateInventoryInternalTransferV1(ctx context.Context, request InventoryV1InternalTransferCreateRequest, timeoutSeconds *int) (*TransferSaveResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -5749,7 +5749,7 @@ func (c *Connection) CreateInventoryInternalTransferV1(ctx context.Context, requ
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
 //
 // Deprecated: iiko marks this operation as deprecated.
-func (c *Connection) GetInventoryInternalTransferV1(ctx context.Context, request InventoryV1InternalTransferGetJSONRequestBody, timeoutSeconds *int) (*InternalTransferGetResponse, error) {
+func (c *Connection) GetInventoryInternalTransferV1(ctx context.Context, request InventoryV1InternalTransferGetRequest, timeoutSeconds *int) (*TransferGetResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -5772,7 +5772,7 @@ func (c *Connection) GetInventoryInternalTransferV1(ctx context.Context, request
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
 //
 // Deprecated: iiko marks this operation as deprecated.
-func (c *Connection) ListInventoryInternalTransfersV1(ctx context.Context, request InventoryV1InternalTransferListJSONRequestBody, timeoutSeconds *int) (*[]InternalTransferListItem, error) {
+func (c *Connection) ListInventoryInternalTransfersV1(ctx context.Context, request InventoryV1InternalTransferListRequest, timeoutSeconds *int) (*[]TransferListItem, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -5793,7 +5793,7 @@ func (c *Connection) ListInventoryInternalTransfersV1(ctx context.Context, reque
 
 // PostInventoryInternalTransferV1 sends POST /api/inventory/v1/internal_transfer/post using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) PostInventoryInternalTransferV1(ctx context.Context, request InventoryV1InternalTransferPostJSONRequestBody, timeoutSeconds *int) (*InternalTransferSaveResponse, error) {
+func (c *Connection) PostInventoryInternalTransferV1(ctx context.Context, request InventoryV1InternalTransferPostRequest, timeoutSeconds *int) (*TransferSaveResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -5814,7 +5814,7 @@ func (c *Connection) PostInventoryInternalTransferV1(ctx context.Context, reques
 
 // UnpostInventoryInternalTransferV1 sends POST /api/inventory/v1/internal_transfer/unpost using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) UnpostInventoryInternalTransferV1(ctx context.Context, request InventoryV1InternalTransferUnpostJSONRequestBody, timeoutSeconds *int) (*InternalTransferSaveResponse, error) {
+func (c *Connection) UnpostInventoryInternalTransferV1(ctx context.Context, request InventoryV1InternalTransferUnpostRequest, timeoutSeconds *int) (*TransferSaveResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -5837,7 +5837,7 @@ func (c *Connection) UnpostInventoryInternalTransferV1(ctx context.Context, requ
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
 //
 // Deprecated: iiko marks this operation as deprecated.
-func (c *Connection) UpdateInventoryInternalTransferV1(ctx context.Context, request InventoryV1InternalTransferUpdateJSONRequestBody, timeoutSeconds *int) (*InternalTransferSaveResponse, error) {
+func (c *Connection) UpdateInventoryInternalTransferV1(ctx context.Context, request InventoryV1InternalTransferUpdateRequest, timeoutSeconds *int) (*TransferSaveResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -5858,7 +5858,7 @@ func (c *Connection) UpdateInventoryInternalTransferV1(ctx context.Context, requ
 
 // GetInventoryMeasureUnitsV1 sends POST /api/inventory/v1/measure_units/get using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) GetInventoryMeasureUnitsV1(ctx context.Context, request InventoryV1MeasureUnitsGetJSONRequestBody, timeoutSeconds *int) (*MeasureUnit, error) {
+func (c *Connection) GetInventoryMeasureUnitsV1(ctx context.Context, request InventoryV1MeasureUnitsGetRequest, timeoutSeconds *int) (*MeasureUnit, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -5879,7 +5879,7 @@ func (c *Connection) GetInventoryMeasureUnitsV1(ctx context.Context, request Inv
 
 // ListInventoryMeasureUnitsV1 sends POST /api/inventory/v1/measure_units/list using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) ListInventoryMeasureUnitsV1(ctx context.Context, request InventoryV1MeasureUnitsListJSONRequestBody, timeoutSeconds *int) (*MeasureUnitListResponse, error) {
+func (c *Connection) ListInventoryMeasureUnitsV1(ctx context.Context, request InventoryV1MeasureUnitsListRequest, timeoutSeconds *int) (*MeasureUnitListResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -5900,7 +5900,7 @@ func (c *Connection) ListInventoryMeasureUnitsV1(ctx context.Context, request In
 
 // ListInventoryOrganizationsSettingsV1 sends POST /api/inventory/v1/organizations/settings/list using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) ListInventoryOrganizationsSettingsV1(ctx context.Context, request InventoryV1OrganizationsSettingsListJSONRequestBody, timeoutSeconds *int) (*CorporationSettings, error) {
+func (c *Connection) ListInventoryOrganizationsSettingsV1(ctx context.Context, request InventoryV1OrganizationsSettingsListRequest, timeoutSeconds *int) (*CorporationSettings, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -5923,7 +5923,7 @@ func (c *Connection) ListInventoryOrganizationsSettingsV1(ctx context.Context, r
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
 //
 // Deprecated: iiko marks this operation as deprecated.
-func (c *Connection) GetInventoryOrganizationsTreeV1(ctx context.Context, request InventoryV1OrganizationsTreeJSONRequestBody, timeoutSeconds *int) (*[]JurPerson, error) {
+func (c *Connection) GetInventoryOrganizationsTreeV1(ctx context.Context, request InventoryV1OrganizationsTreeRequest, timeoutSeconds *int) (*[]JurPerson, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -5946,7 +5946,7 @@ func (c *Connection) GetInventoryOrganizationsTreeV1(ctx context.Context, reques
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
 //
 // Deprecated: iiko marks this operation as deprecated.
-func (c *Connection) CancelInventoryOutgoingInvoiceV1(ctx context.Context, request InventoryV1OutgoingInvoiceCancelJSONRequestBody, timeoutSeconds *int) (*OutgoingInvoiceSaveResponse, error) {
+func (c *Connection) CancelInventoryOutgoingInvoiceV1(ctx context.Context, request InventoryV1OutgoingInvoiceCancelRequest, timeoutSeconds *int) (*OutgoingInvoiceSaveResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -5967,7 +5967,7 @@ func (c *Connection) CancelInventoryOutgoingInvoiceV1(ctx context.Context, reque
 
 // CreateInventoryOutgoingInvoiceV1 sends POST /api/inventory/v1/outgoing_invoice/create using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) CreateInventoryOutgoingInvoiceV1(ctx context.Context, request InventoryV1OutgoingInvoiceCreateJSONRequestBody, timeoutSeconds *int) (*OutgoingInvoiceSaveResponse, error) {
+func (c *Connection) CreateInventoryOutgoingInvoiceV1(ctx context.Context, request InventoryV1OutgoingInvoiceCreateRequest, timeoutSeconds *int) (*OutgoingInvoiceSaveResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -5988,7 +5988,7 @@ func (c *Connection) CreateInventoryOutgoingInvoiceV1(ctx context.Context, reque
 
 // GetInventoryOutgoingInvoiceV1 sends POST /api/inventory/v1/outgoing_invoice/get using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) GetInventoryOutgoingInvoiceV1(ctx context.Context, request InventoryV1OutgoingInvoiceGetJSONRequestBody, timeoutSeconds *int) (*OutgoingInvoice, error) {
+func (c *Connection) GetInventoryOutgoingInvoiceV1(ctx context.Context, request InventoryV1OutgoingInvoiceGetRequest, timeoutSeconds *int) (*OutgoingInvoice, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -6009,7 +6009,7 @@ func (c *Connection) GetInventoryOutgoingInvoiceV1(ctx context.Context, request 
 
 // ListInventoryOutgoingInvoicesV1 sends POST /api/inventory/v1/outgoing_invoice/list using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) ListInventoryOutgoingInvoicesV1(ctx context.Context, request InventoryV1OutgoingInvoiceListJSONRequestBody, timeoutSeconds *int) (*[]OutgoingInvoiceListItem, error) {
+func (c *Connection) ListInventoryOutgoingInvoicesV1(ctx context.Context, request InventoryV1OutgoingInvoiceListRequest, timeoutSeconds *int) (*[]OutgoingInvoiceListItem, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -6030,7 +6030,7 @@ func (c *Connection) ListInventoryOutgoingInvoicesV1(ctx context.Context, reques
 
 // AddInventoryOutgoingInvoiceModifyPaymentV1 sends POST /api/inventory/v1/outgoing_invoice/modify/add_payment using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) AddInventoryOutgoingInvoiceModifyPaymentV1(ctx context.Context, request InventoryV1OutgoingInvoiceModifyAddPaymentJSONRequestBody, timeoutSeconds *int) (*AccountingTransactionUserResponse, error) {
+func (c *Connection) AddInventoryOutgoingInvoiceModifyPaymentV1(ctx context.Context, request InventoryV1OutgoingInvoiceModifyAddPaymentRequest, timeoutSeconds *int) (*AccountingTransactionUserResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -6051,7 +6051,7 @@ func (c *Connection) AddInventoryOutgoingInvoiceModifyPaymentV1(ctx context.Cont
 
 // SetInventoryOutgoingInvoicePatchPaymentDateV1 sends POST /api/inventory/v1/outgoing_invoice/patch/set_payment_date using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) SetInventoryOutgoingInvoicePatchPaymentDateV1(ctx context.Context, request InventoryV1OutgoingInvoicePatchSetPaymentDateJSONRequestBody, timeoutSeconds *int) (*SetPaymentDateOutgoingResponse, error) {
+func (c *Connection) SetInventoryOutgoingInvoicePatchPaymentDateV1(ctx context.Context, request InventoryV1OutgoingInvoicePatchSetPaymentDateRequest, timeoutSeconds *int) (*SetPaymentDateOutgoingResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -6072,7 +6072,7 @@ func (c *Connection) SetInventoryOutgoingInvoicePatchPaymentDateV1(ctx context.C
 
 // PostInventoryOutgoingInvoiceV1 sends POST /api/inventory/v1/outgoing_invoice/post using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) PostInventoryOutgoingInvoiceV1(ctx context.Context, request InventoryV1OutgoingInvoicePostJSONRequestBody, timeoutSeconds *int) (*OutgoingInvoiceSaveResponse, error) {
+func (c *Connection) PostInventoryOutgoingInvoiceV1(ctx context.Context, request InventoryV1OutgoingInvoicePostRequest, timeoutSeconds *int) (*OutgoingInvoiceSaveResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -6093,7 +6093,7 @@ func (c *Connection) PostInventoryOutgoingInvoiceV1(ctx context.Context, request
 
 // UnpostInventoryOutgoingInvoiceV1 sends POST /api/inventory/v1/outgoing_invoice/unpost using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) UnpostInventoryOutgoingInvoiceV1(ctx context.Context, request InventoryV1OutgoingInvoiceUnpostJSONRequestBody, timeoutSeconds *int) (*OutgoingInvoiceSaveResponse, error) {
+func (c *Connection) UnpostInventoryOutgoingInvoiceV1(ctx context.Context, request InventoryV1OutgoingInvoiceUnpostRequest, timeoutSeconds *int) (*OutgoingInvoiceSaveResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -6114,7 +6114,7 @@ func (c *Connection) UnpostInventoryOutgoingInvoiceV1(ctx context.Context, reque
 
 // UpdateInventoryOutgoingInvoiceV1 sends POST /api/inventory/v1/outgoing_invoice/update using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) UpdateInventoryOutgoingInvoiceV1(ctx context.Context, request InventoryV1OutgoingInvoiceUpdateJSONRequestBody, timeoutSeconds *int) (*OutgoingInvoiceSaveResponse, error) {
+func (c *Connection) UpdateInventoryOutgoingInvoiceV1(ctx context.Context, request InventoryV1OutgoingInvoiceUpdateRequest, timeoutSeconds *int) (*OutgoingInvoiceSaveResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -6135,7 +6135,7 @@ func (c *Connection) UpdateInventoryOutgoingInvoiceV1(ctx context.Context, reque
 
 // GetInventoryPaymentTypesV1 sends POST /api/inventory/v1/payment_types/get using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) GetInventoryPaymentTypesV1(ctx context.Context, request InventoryV1PaymentTypesGetJSONRequestBody, timeoutSeconds *int) (*PaymentType, error) {
+func (c *Connection) GetInventoryPaymentTypesV1(ctx context.Context, request InventoryV1PaymentTypesGetRequest, timeoutSeconds *int) (*PaymentType, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -6156,7 +6156,7 @@ func (c *Connection) GetInventoryPaymentTypesV1(ctx context.Context, request Inv
 
 // ListInventoryPaymentTypesV1 sends POST /api/inventory/v1/payment_types/list using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) ListInventoryPaymentTypesV1(ctx context.Context, request InventoryV1PaymentTypesListJSONRequestBody, timeoutSeconds *int) (*PaymentTypeListResponse, error) {
+func (c *Connection) ListInventoryPaymentTypesV1(ctx context.Context, request InventoryV1PaymentTypesListRequest, timeoutSeconds *int) (*PaymentTypeListResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -6177,7 +6177,7 @@ func (c *Connection) ListInventoryPaymentTypesV1(ctx context.Context, request In
 
 // ListInventoryPriceListsV1 sends POST /api/inventory/v1/price-list/list using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) ListInventoryPriceListsV1(ctx context.Context, request InventoryV1PriceListListJSONRequestBody, timeoutSeconds *int) (*PriceListDeltaResponse, error) {
+func (c *Connection) ListInventoryPriceListsV1(ctx context.Context, request InventoryV1PriceListListRequest, timeoutSeconds *int) (*PriceListDeltaResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -6200,7 +6200,7 @@ func (c *Connection) ListInventoryPriceListsV1(ctx context.Context, request Inve
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
 //
 // Deprecated: iiko marks this operation as deprecated.
-func (c *Connection) CancelInventoryProductionDocumentV1(ctx context.Context, request InventoryV1ProductionDocumentCancelJSONRequestBody, timeoutSeconds *int) (*ProductionDocumentSaveResponse, error) {
+func (c *Connection) CancelInventoryProductionDocumentV1(ctx context.Context, request InventoryV1ProductionDocumentCancelRequest, timeoutSeconds *int) (*ProductionDocumentSaveResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -6223,7 +6223,7 @@ func (c *Connection) CancelInventoryProductionDocumentV1(ctx context.Context, re
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
 //
 // Deprecated: iiko marks this operation as deprecated.
-func (c *Connection) CreateInventoryProductionDocumentV1(ctx context.Context, request InventoryV1ProductionDocumentCreateJSONRequestBody, timeoutSeconds *int) (*ProductionDocumentSaveResponse, error) {
+func (c *Connection) CreateInventoryProductionDocumentV1(ctx context.Context, request InventoryV1ProductionDocumentCreateRequest, timeoutSeconds *int) (*ProductionDocumentSaveResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -6246,7 +6246,7 @@ func (c *Connection) CreateInventoryProductionDocumentV1(ctx context.Context, re
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
 //
 // Deprecated: iiko marks this operation as deprecated.
-func (c *Connection) GetInventoryProductionDocumentV1(ctx context.Context, request InventoryV1ProductionDocumentGetJSONRequestBody, timeoutSeconds *int) (*ProductionDocumentGetResponse, error) {
+func (c *Connection) GetInventoryProductionDocumentV1(ctx context.Context, request InventoryV1ProductionDocumentGetRequest, timeoutSeconds *int) (*ProductionDocumentGetResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -6269,7 +6269,7 @@ func (c *Connection) GetInventoryProductionDocumentV1(ctx context.Context, reque
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
 //
 // Deprecated: iiko marks this operation as deprecated.
-func (c *Connection) ListInventoryProductionDocumentsV1(ctx context.Context, request InventoryV1ProductionDocumentListJSONRequestBody, timeoutSeconds *int) (*[]ProductionDocumentListItem, error) {
+func (c *Connection) ListInventoryProductionDocumentsV1(ctx context.Context, request InventoryV1ProductionDocumentListRequest, timeoutSeconds *int) (*[]ProductionDocumentListItem, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -6290,7 +6290,7 @@ func (c *Connection) ListInventoryProductionDocumentsV1(ctx context.Context, req
 
 // PostInventoryProductionDocumentV1 sends POST /api/inventory/v1/production_document/post using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) PostInventoryProductionDocumentV1(ctx context.Context, request InventoryV1ProductionDocumentPostJSONRequestBody, timeoutSeconds *int) (*ProductionDocumentSaveResponse, error) {
+func (c *Connection) PostInventoryProductionDocumentV1(ctx context.Context, request InventoryV1ProductionDocumentPostRequest, timeoutSeconds *int) (*ProductionDocumentSaveResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -6311,7 +6311,7 @@ func (c *Connection) PostInventoryProductionDocumentV1(ctx context.Context, requ
 
 // UnpostInventoryProductionDocumentV1 sends POST /api/inventory/v1/production_document/unpost using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) UnpostInventoryProductionDocumentV1(ctx context.Context, request InventoryV1ProductionDocumentUnpostJSONRequestBody, timeoutSeconds *int) (*ProductionDocumentSaveResponse, error) {
+func (c *Connection) UnpostInventoryProductionDocumentV1(ctx context.Context, request InventoryV1ProductionDocumentUnpostRequest, timeoutSeconds *int) (*ProductionDocumentSaveResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -6334,7 +6334,7 @@ func (c *Connection) UnpostInventoryProductionDocumentV1(ctx context.Context, re
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
 //
 // Deprecated: iiko marks this operation as deprecated.
-func (c *Connection) UpdateInventoryProductionDocumentV1(ctx context.Context, request InventoryV1ProductionDocumentUpdateJSONRequestBody, timeoutSeconds *int) (*ProductionDocumentSaveResponse, error) {
+func (c *Connection) UpdateInventoryProductionDocumentV1(ctx context.Context, request InventoryV1ProductionDocumentUpdateRequest, timeoutSeconds *int) (*ProductionDocumentSaveResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -6357,7 +6357,7 @@ func (c *Connection) UpdateInventoryProductionDocumentV1(ctx context.Context, re
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
 //
 // Deprecated: iiko marks this operation as deprecated.
-func (c *Connection) CancelInventoryReturnedInvoiceV1(ctx context.Context, request InventoryV1ReturnedInvoiceCancelJSONRequestBody, timeoutSeconds *int) (*ReturnedInvoiceSaveResponse, error) {
+func (c *Connection) CancelInventoryReturnedInvoiceV1(ctx context.Context, request InventoryV1ReturnedInvoiceCancelRequest, timeoutSeconds *int) (*ReturnedInvoiceSaveResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -6378,7 +6378,7 @@ func (c *Connection) CancelInventoryReturnedInvoiceV1(ctx context.Context, reque
 
 // CreateInventoryReturnedInvoiceV1 sends POST /api/inventory/v1/returned_invoice/create using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) CreateInventoryReturnedInvoiceV1(ctx context.Context, request InventoryV1ReturnedInvoiceCreateJSONRequestBody, timeoutSeconds *int) (*ReturnedInvoiceSaveResponse, error) {
+func (c *Connection) CreateInventoryReturnedInvoiceV1(ctx context.Context, request InventoryV1ReturnedInvoiceCreateRequest, timeoutSeconds *int) (*ReturnedInvoiceSaveResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -6399,7 +6399,7 @@ func (c *Connection) CreateInventoryReturnedInvoiceV1(ctx context.Context, reque
 
 // GetInventoryReturnedInvoiceV1 sends POST /api/inventory/v1/returned_invoice/get using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) GetInventoryReturnedInvoiceV1(ctx context.Context, request InventoryV1ReturnedInvoiceGetJSONRequestBody, timeoutSeconds *int) (*ReturnedInvoiceGetResponse, error) {
+func (c *Connection) GetInventoryReturnedInvoiceV1(ctx context.Context, request InventoryV1ReturnedInvoiceGetRequest, timeoutSeconds *int) (*ReturnedInvoiceGetResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -6420,7 +6420,7 @@ func (c *Connection) GetInventoryReturnedInvoiceV1(ctx context.Context, request 
 
 // ListInventoryReturnedInvoicesV1 sends POST /api/inventory/v1/returned_invoice/list using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) ListInventoryReturnedInvoicesV1(ctx context.Context, request InventoryV1ReturnedInvoiceListJSONRequestBody, timeoutSeconds *int) (*[]ReturnedInvoiceListItem, error) {
+func (c *Connection) ListInventoryReturnedInvoicesV1(ctx context.Context, request InventoryV1ReturnedInvoiceListRequest, timeoutSeconds *int) (*[]ReturnedInvoiceListItem, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -6441,7 +6441,7 @@ func (c *Connection) ListInventoryReturnedInvoicesV1(ctx context.Context, reques
 
 // PostInventoryReturnedInvoiceV1 sends POST /api/inventory/v1/returned_invoice/post using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) PostInventoryReturnedInvoiceV1(ctx context.Context, request InventoryV1ReturnedInvoicePostJSONRequestBody, timeoutSeconds *int) (*ReturnedInvoiceSaveResponse, error) {
+func (c *Connection) PostInventoryReturnedInvoiceV1(ctx context.Context, request InventoryV1ReturnedInvoicePostRequest, timeoutSeconds *int) (*ReturnedInvoiceSaveResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -6462,7 +6462,7 @@ func (c *Connection) PostInventoryReturnedInvoiceV1(ctx context.Context, request
 
 // UnpostInventoryReturnedInvoiceV1 sends POST /api/inventory/v1/returned_invoice/unpost using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) UnpostInventoryReturnedInvoiceV1(ctx context.Context, request InventoryV1ReturnedInvoiceUnpostJSONRequestBody, timeoutSeconds *int) (*ReturnedInvoiceSaveResponse, error) {
+func (c *Connection) UnpostInventoryReturnedInvoiceV1(ctx context.Context, request InventoryV1ReturnedInvoiceUnpostRequest, timeoutSeconds *int) (*ReturnedInvoiceSaveResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -6483,7 +6483,7 @@ func (c *Connection) UnpostInventoryReturnedInvoiceV1(ctx context.Context, reque
 
 // UpdateInventoryReturnedInvoiceV1 sends POST /api/inventory/v1/returned_invoice/update using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) UpdateInventoryReturnedInvoiceV1(ctx context.Context, request InventoryV1ReturnedInvoiceUpdateJSONRequestBody, timeoutSeconds *int) (*ReturnedInvoiceSaveResponse, error) {
+func (c *Connection) UpdateInventoryReturnedInvoiceV1(ctx context.Context, request InventoryV1ReturnedInvoiceUpdateRequest, timeoutSeconds *int) (*ReturnedInvoiceSaveResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -6506,7 +6506,7 @@ func (c *Connection) UpdateInventoryReturnedInvoiceV1(ctx context.Context, reque
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
 //
 // Deprecated: iiko marks this operation as deprecated.
-func (c *Connection) CancelInventorySalesDocumentV1(ctx context.Context, request InventoryV1SalesDocumentCancelJSONRequestBody, timeoutSeconds *int) (*SalesDocumentSaveResponse, error) {
+func (c *Connection) CancelInventorySalesDocumentV1(ctx context.Context, request InventoryV1SalesDocumentCancelRequest, timeoutSeconds *int) (*SalesDocumentSaveResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -6527,7 +6527,7 @@ func (c *Connection) CancelInventorySalesDocumentV1(ctx context.Context, request
 
 // CreateInventorySalesDocumentV1 sends POST /api/inventory/v1/sales_document/create using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) CreateInventorySalesDocumentV1(ctx context.Context, request InventoryV1SalesDocumentCreateJSONRequestBody, timeoutSeconds *int) (*SalesDocumentSaveResponse, error) {
+func (c *Connection) CreateInventorySalesDocumentV1(ctx context.Context, request InventoryV1SalesDocumentCreateRequest, timeoutSeconds *int) (*SalesDocumentSaveResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -6548,7 +6548,7 @@ func (c *Connection) CreateInventorySalesDocumentV1(ctx context.Context, request
 
 // GetInventorySalesDocumentV1 sends POST /api/inventory/v1/sales_document/get using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) GetInventorySalesDocumentV1(ctx context.Context, request InventoryV1SalesDocumentGetJSONRequestBody, timeoutSeconds *int) (*SalesDocumentGetResponse, error) {
+func (c *Connection) GetInventorySalesDocumentV1(ctx context.Context, request InventoryV1SalesDocumentGetRequest, timeoutSeconds *int) (*SalesDocumentGetResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -6569,7 +6569,7 @@ func (c *Connection) GetInventorySalesDocumentV1(ctx context.Context, request In
 
 // ListInventorySalesDocumentsV1 sends POST /api/inventory/v1/sales_document/list using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) ListInventorySalesDocumentsV1(ctx context.Context, request InventoryV1SalesDocumentListJSONRequestBody, timeoutSeconds *int) (*[]SalesDocumentListItem, error) {
+func (c *Connection) ListInventorySalesDocumentsV1(ctx context.Context, request InventoryV1SalesDocumentListRequest, timeoutSeconds *int) (*[]SalesDocumentListItem, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -6590,7 +6590,7 @@ func (c *Connection) ListInventorySalesDocumentsV1(ctx context.Context, request 
 
 // PostInventorySalesDocumentV1 sends POST /api/inventory/v1/sales_document/post using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) PostInventorySalesDocumentV1(ctx context.Context, request InventoryV1SalesDocumentPostJSONRequestBody, timeoutSeconds *int) (*SalesDocumentSaveResponse, error) {
+func (c *Connection) PostInventorySalesDocumentV1(ctx context.Context, request InventoryV1SalesDocumentPostRequest, timeoutSeconds *int) (*SalesDocumentSaveResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -6611,7 +6611,7 @@ func (c *Connection) PostInventorySalesDocumentV1(ctx context.Context, request I
 
 // UnpostInventorySalesDocumentV1 sends POST /api/inventory/v1/sales_document/unpost using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) UnpostInventorySalesDocumentV1(ctx context.Context, request InventoryV1SalesDocumentUnpostJSONRequestBody, timeoutSeconds *int) (*SalesDocumentSaveResponse, error) {
+func (c *Connection) UnpostInventorySalesDocumentV1(ctx context.Context, request InventoryV1SalesDocumentUnpostRequest, timeoutSeconds *int) (*SalesDocumentSaveResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -6632,7 +6632,7 @@ func (c *Connection) UnpostInventorySalesDocumentV1(ctx context.Context, request
 
 // UpdateInventorySalesDocumentV1 sends POST /api/inventory/v1/sales_document/update using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) UpdateInventorySalesDocumentV1(ctx context.Context, request InventoryV1SalesDocumentUpdateJSONRequestBody, timeoutSeconds *int) (*SalesDocumentSaveResponse, error) {
+func (c *Connection) UpdateInventorySalesDocumentV1(ctx context.Context, request InventoryV1SalesDocumentUpdateRequest, timeoutSeconds *int) (*SalesDocumentSaveResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -6653,7 +6653,7 @@ func (c *Connection) UpdateInventorySalesDocumentV1(ctx context.Context, request
 
 // CalculateInventoryStockOperationsV1 sends POST /api/inventory/v1/stock-operations/calculate using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) CalculateInventoryStockOperationsV1(ctx context.Context, request InventoryV1StockOperationsCalculateJSONRequestBody, timeoutSeconds *int) (*StockOperationsCalculateResponse, error) {
+func (c *Connection) CalculateInventoryStockOperationsV1(ctx context.Context, request InventoryV1StockOperationsCalculateRequest, timeoutSeconds *int) (*StockOperationsCalculateResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -6674,7 +6674,7 @@ func (c *Connection) CalculateInventoryStockOperationsV1(ctx context.Context, re
 
 // ListInventoryStockBalancesV1 sends POST /api/inventory/v1/stock_balance/list using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) ListInventoryStockBalancesV1(ctx context.Context, request InventoryV1StockBalanceListJSONRequestBody, timeoutSeconds *int) (*StockBalanceListResponse, error) {
+func (c *Connection) ListInventoryStockBalancesV1(ctx context.Context, request InventoryV1StockBalanceListRequest, timeoutSeconds *int) (*StockBalanceListResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -6697,7 +6697,7 @@ func (c *Connection) ListInventoryStockBalancesV1(ctx context.Context, request I
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
 //
 // Deprecated: iiko marks this operation as deprecated.
-func (c *Connection) ListInventoryStoresV1(ctx context.Context, request InventoryV1StoresListJSONRequestBody, timeoutSeconds *int) (*StoreListResponse, error) {
+func (c *Connection) ListInventoryStoresV1(ctx context.Context, request InventoryV1StoresListRequest, timeoutSeconds *int) (*StoreListResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -6720,7 +6720,7 @@ func (c *Connection) ListInventoryStoresV1(ctx context.Context, request Inventor
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
 //
 // Deprecated: iiko marks this operation as deprecated.
-func (c *Connection) CancelInventoryTransformationDocumentV1(ctx context.Context, request InventoryV1TransformationDocumentCancelJSONRequestBody, timeoutSeconds *int) (*TransformationDocumentSaveResponse, error) {
+func (c *Connection) CancelInventoryTransformationDocumentV1(ctx context.Context, request InventoryV1TransformationDocumentCancelRequest, timeoutSeconds *int) (*TransformationDocumentSaveResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -6743,7 +6743,7 @@ func (c *Connection) CancelInventoryTransformationDocumentV1(ctx context.Context
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
 //
 // Deprecated: iiko marks this operation as deprecated.
-func (c *Connection) CreateInventoryTransformationDocumentV1(ctx context.Context, request InventoryV1TransformationDocumentCreateJSONRequestBody, timeoutSeconds *int) (*TransformationDocumentSaveResponse, error) {
+func (c *Connection) CreateInventoryTransformationDocumentV1(ctx context.Context, request InventoryV1TransformationDocumentCreateRequest, timeoutSeconds *int) (*TransformationDocumentSaveResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -6766,7 +6766,7 @@ func (c *Connection) CreateInventoryTransformationDocumentV1(ctx context.Context
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
 //
 // Deprecated: iiko marks this operation as deprecated.
-func (c *Connection) GetInventoryTransformationDocumentV1(ctx context.Context, request InventoryV1TransformationDocumentGetJSONRequestBody, timeoutSeconds *int) (*TransformationDocumentGetResponse, error) {
+func (c *Connection) GetInventoryTransformationDocumentV1(ctx context.Context, request InventoryV1TransformationDocumentGetRequest, timeoutSeconds *int) (*TransformationDocumentGetResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -6789,7 +6789,7 @@ func (c *Connection) GetInventoryTransformationDocumentV1(ctx context.Context, r
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
 //
 // Deprecated: iiko marks this operation as deprecated.
-func (c *Connection) ListInventoryTransformationDocumentsV1(ctx context.Context, request InventoryV1TransformationDocumentListJSONRequestBody, timeoutSeconds *int) (*[]TransformationDocumentListItem, error) {
+func (c *Connection) ListInventoryTransformationDocumentsV1(ctx context.Context, request InventoryV1TransformationDocumentListRequest, timeoutSeconds *int) (*[]TransformationDocumentListItem, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -6812,7 +6812,7 @@ func (c *Connection) ListInventoryTransformationDocumentsV1(ctx context.Context,
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
 //
 // Deprecated: iiko marks this operation as deprecated.
-func (c *Connection) PostInventoryTransformationDocumentV1(ctx context.Context, request InventoryV1TransformationDocumentPostJSONRequestBody, timeoutSeconds *int) (*TransformationDocumentSaveResponse, error) {
+func (c *Connection) PostInventoryTransformationDocumentV1(ctx context.Context, request InventoryV1TransformationDocumentPostRequest, timeoutSeconds *int) (*TransformationDocumentSaveResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -6835,7 +6835,7 @@ func (c *Connection) PostInventoryTransformationDocumentV1(ctx context.Context, 
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
 //
 // Deprecated: iiko marks this operation as deprecated.
-func (c *Connection) UnpostInventoryTransformationDocumentV1(ctx context.Context, request InventoryV1TransformationDocumentUnpostJSONRequestBody, timeoutSeconds *int) (*TransformationDocumentSaveResponse, error) {
+func (c *Connection) UnpostInventoryTransformationDocumentV1(ctx context.Context, request InventoryV1TransformationDocumentUnpostRequest, timeoutSeconds *int) (*TransformationDocumentSaveResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -6858,7 +6858,7 @@ func (c *Connection) UnpostInventoryTransformationDocumentV1(ctx context.Context
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
 //
 // Deprecated: iiko marks this operation as deprecated.
-func (c *Connection) UpdateInventoryTransformationDocumentV1(ctx context.Context, request InventoryV1TransformationDocumentUpdateJSONRequestBody, timeoutSeconds *int) (*TransformationDocumentSaveResponse, error) {
+func (c *Connection) UpdateInventoryTransformationDocumentV1(ctx context.Context, request InventoryV1TransformationDocumentUpdateRequest, timeoutSeconds *int) (*TransformationDocumentSaveResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -6881,7 +6881,7 @@ func (c *Connection) UpdateInventoryTransformationDocumentV1(ctx context.Context
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
 //
 // Deprecated: iiko marks this operation as deprecated.
-func (c *Connection) CancelInventoryWriteoffDocumentV1(ctx context.Context, request InventoryV1WriteoffDocumentCancelJSONRequestBody, timeoutSeconds *int) (*WriteoffDocumentSaveResponse, error) {
+func (c *Connection) CancelInventoryWriteoffDocumentV1(ctx context.Context, request InventoryV1WriteoffDocumentCancelRequest, timeoutSeconds *int) (*WriteoffDocumentSaveResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -6904,7 +6904,7 @@ func (c *Connection) CancelInventoryWriteoffDocumentV1(ctx context.Context, requ
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
 //
 // Deprecated: iiko marks this operation as deprecated.
-func (c *Connection) CreateInventoryWriteoffDocumentV1(ctx context.Context, request InventoryV1WriteoffDocumentCreateJSONRequestBody, timeoutSeconds *int) (*WriteoffDocumentSaveResponse, error) {
+func (c *Connection) CreateInventoryWriteoffDocumentV1(ctx context.Context, request InventoryV1WriteoffDocumentCreateRequest, timeoutSeconds *int) (*WriteoffDocumentSaveResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -6927,7 +6927,7 @@ func (c *Connection) CreateInventoryWriteoffDocumentV1(ctx context.Context, requ
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
 //
 // Deprecated: iiko marks this operation as deprecated.
-func (c *Connection) GetInventoryWriteoffDocumentV1(ctx context.Context, request InventoryV1WriteoffDocumentGetJSONRequestBody, timeoutSeconds *int) (*WriteoffDocumentGetResponse, error) {
+func (c *Connection) GetInventoryWriteoffDocumentV1(ctx context.Context, request InventoryV1WriteoffDocumentGetRequest, timeoutSeconds *int) (*WriteoffDocumentGetResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -6950,7 +6950,7 @@ func (c *Connection) GetInventoryWriteoffDocumentV1(ctx context.Context, request
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
 //
 // Deprecated: iiko marks this operation as deprecated.
-func (c *Connection) ListInventoryWriteoffDocumentsV1(ctx context.Context, request InventoryV1WriteoffDocumentListJSONRequestBody, timeoutSeconds *int) (*[]WriteoffDocumentListItem, error) {
+func (c *Connection) ListInventoryWriteoffDocumentsV1(ctx context.Context, request InventoryV1WriteoffDocumentListRequest, timeoutSeconds *int) (*[]WriteoffDocumentListItem, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -6971,7 +6971,7 @@ func (c *Connection) ListInventoryWriteoffDocumentsV1(ctx context.Context, reque
 
 // PostInventoryWriteoffDocumentV1 sends POST /api/inventory/v1/writeoff_document/post using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) PostInventoryWriteoffDocumentV1(ctx context.Context, request InventoryV1WriteoffDocumentPostJSONRequestBody, timeoutSeconds *int) (*WriteoffDocumentSaveResponse, error) {
+func (c *Connection) PostInventoryWriteoffDocumentV1(ctx context.Context, request InventoryV1WriteoffDocumentPostRequest, timeoutSeconds *int) (*WriteoffDocumentSaveResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -6992,7 +6992,7 @@ func (c *Connection) PostInventoryWriteoffDocumentV1(ctx context.Context, reques
 
 // UnpostInventoryWriteoffDocumentV1 sends POST /api/inventory/v1/writeoff_document/unpost using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) UnpostInventoryWriteoffDocumentV1(ctx context.Context, request InventoryV1WriteoffDocumentUnpostJSONRequestBody, timeoutSeconds *int) (*WriteoffDocumentSaveResponse, error) {
+func (c *Connection) UnpostInventoryWriteoffDocumentV1(ctx context.Context, request InventoryV1WriteoffDocumentUnpostRequest, timeoutSeconds *int) (*WriteoffDocumentSaveResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -7015,7 +7015,7 @@ func (c *Connection) UnpostInventoryWriteoffDocumentV1(ctx context.Context, requ
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
 //
 // Deprecated: iiko marks this operation as deprecated.
-func (c *Connection) UpdateInventoryWriteoffDocumentV1(ctx context.Context, request InventoryV1WriteoffDocumentUpdateJSONRequestBody, timeoutSeconds *int) (*WriteoffDocumentSaveResponse, error) {
+func (c *Connection) UpdateInventoryWriteoffDocumentV1(ctx context.Context, request InventoryV1WriteoffDocumentUpdateRequest, timeoutSeconds *int) (*WriteoffDocumentSaveResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -7036,7 +7036,7 @@ func (c *Connection) UpdateInventoryWriteoffDocumentV1(ctx context.Context, requ
 
 // CalculateInventoryCostingsV2 sends POST /api/inventory/v2/costings/calculate using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) CalculateInventoryCostingsV2(ctx context.Context, request InventoryV2CostingsCalculateJSONRequestBody, timeoutSeconds *int) (*GetCostPricesResponseV2, error) {
+func (c *Connection) CalculateInventoryCostingsV2(ctx context.Context, request InventoryV2CostingsCalculateRequest, timeoutSeconds *int) (*GetCostPricesResponseV2, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -7057,7 +7057,7 @@ func (c *Connection) CalculateInventoryCostingsV2(ctx context.Context, request I
 
 // CreateInventoryDisassembleDocumentV2 sends POST /api/inventory/v2/disassemble_document/create using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) CreateInventoryDisassembleDocumentV2(ctx context.Context, request InventoryV2DisassembleDocumentCreateJSONRequestBody, timeoutSeconds *int) (*DisassembleDocumentSaveResponse, error) {
+func (c *Connection) CreateInventoryDisassembleDocumentV2(ctx context.Context, request InventoryV2DisassembleDocumentCreateRequest, timeoutSeconds *int) (*DisassembleDocumentSaveResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -7078,7 +7078,7 @@ func (c *Connection) CreateInventoryDisassembleDocumentV2(ctx context.Context, r
 
 // DeleteInventoryDisassembleDocumentV2 sends POST /api/inventory/v2/disassemble_document/delete using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) DeleteInventoryDisassembleDocumentV2(ctx context.Context, request InventoryV2DisassembleDocumentDeleteJSONRequestBody, timeoutSeconds *int) (*DisassembleDocumentSaveResponse, error) {
+func (c *Connection) DeleteInventoryDisassembleDocumentV2(ctx context.Context, request InventoryV2DisassembleDocumentDeleteRequest, timeoutSeconds *int) (*DisassembleDocumentSaveResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -7099,7 +7099,7 @@ func (c *Connection) DeleteInventoryDisassembleDocumentV2(ctx context.Context, r
 
 // GetInventoryDisassembleDocumentV2 sends POST /api/inventory/v2/disassemble_document/get using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) GetInventoryDisassembleDocumentV2(ctx context.Context, request InventoryV2DisassembleDocumentGetJSONRequestBody, timeoutSeconds *int) (*DisassembleDocumentGetResponseV2, error) {
+func (c *Connection) GetInventoryDisassembleDocumentV2(ctx context.Context, request InventoryV2DisassembleDocumentGetRequest, timeoutSeconds *int) (*DisassembleDocumentGetResponseV2, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -7120,7 +7120,7 @@ func (c *Connection) GetInventoryDisassembleDocumentV2(ctx context.Context, requ
 
 // ListInventoryDisassembleDocumentsV2 sends POST /api/inventory/v2/disassemble_document/list using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) ListInventoryDisassembleDocumentsV2(ctx context.Context, request InventoryV2DisassembleDocumentListJSONRequestBody, timeoutSeconds *int) (*[]DisassembleDocumentListItemV2, error) {
+func (c *Connection) ListInventoryDisassembleDocumentsV2(ctx context.Context, request InventoryV2DisassembleDocumentListRequest, timeoutSeconds *int) (*[]DisassembleDocumentListItemV2, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -7141,7 +7141,7 @@ func (c *Connection) ListInventoryDisassembleDocumentsV2(ctx context.Context, re
 
 // RestoreInventoryDisassembleDocumentV2 sends POST /api/inventory/v2/disassemble_document/restore using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) RestoreInventoryDisassembleDocumentV2(ctx context.Context, request InventoryV2DisassembleDocumentRestoreJSONRequestBody, timeoutSeconds *int) (*DisassembleDocumentSaveResponse, error) {
+func (c *Connection) RestoreInventoryDisassembleDocumentV2(ctx context.Context, request InventoryV2DisassembleDocumentRestoreRequest, timeoutSeconds *int) (*DisassembleDocumentSaveResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -7162,7 +7162,7 @@ func (c *Connection) RestoreInventoryDisassembleDocumentV2(ctx context.Context, 
 
 // UpdateInventoryDisassembleDocumentV2 sends POST /api/inventory/v2/disassemble_document/update using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) UpdateInventoryDisassembleDocumentV2(ctx context.Context, request InventoryV2DisassembleDocumentUpdateJSONRequestBody, timeoutSeconds *int) (*DisassembleDocumentSaveResponse, error) {
+func (c *Connection) UpdateInventoryDisassembleDocumentV2(ctx context.Context, request InventoryV2DisassembleDocumentUpdateRequest, timeoutSeconds *int) (*DisassembleDocumentSaveResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -7183,7 +7183,7 @@ func (c *Connection) UpdateInventoryDisassembleDocumentV2(ctx context.Context, r
 
 // CreateInventoryIncomingInventoryV2 sends POST /api/inventory/v2/incoming_inventory/create using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) CreateInventoryIncomingInventoryV2(ctx context.Context, request InventoryV2IncomingInventoryCreateJSONRequestBody, timeoutSeconds *int) (*IncomingInventorySaveResponse, error) {
+func (c *Connection) CreateInventoryIncomingInventoryV2(ctx context.Context, request InventoryV2IncomingInventoryCreateRequest, timeoutSeconds *int) (*IncomingInventorySaveResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -7204,7 +7204,7 @@ func (c *Connection) CreateInventoryIncomingInventoryV2(ctx context.Context, req
 
 // DeleteInventoryIncomingInventoryV2 sends POST /api/inventory/v2/incoming_inventory/delete using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) DeleteInventoryIncomingInventoryV2(ctx context.Context, request InventoryV2IncomingInventoryDeleteJSONRequestBody, timeoutSeconds *int) (*IncomingInventorySaveResponse, error) {
+func (c *Connection) DeleteInventoryIncomingInventoryV2(ctx context.Context, request InventoryV2IncomingInventoryDeleteRequest, timeoutSeconds *int) (*IncomingInventorySaveResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -7225,7 +7225,7 @@ func (c *Connection) DeleteInventoryIncomingInventoryV2(ctx context.Context, req
 
 // GetInventoryIncomingInventoryV2 sends POST /api/inventory/v2/incoming_inventory/get using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) GetInventoryIncomingInventoryV2(ctx context.Context, request InventoryV2IncomingInventoryGetJSONRequestBody, timeoutSeconds *int) (*IncomingInventoryGetResponse, error) {
+func (c *Connection) GetInventoryIncomingInventoryV2(ctx context.Context, request InventoryV2IncomingInventoryGetRequest, timeoutSeconds *int) (*IncomingInventoryGetResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -7246,7 +7246,7 @@ func (c *Connection) GetInventoryIncomingInventoryV2(ctx context.Context, reques
 
 // ListInventoryIncomingInventoriesV2 sends POST /api/inventory/v2/incoming_inventory/list using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) ListInventoryIncomingInventoriesV2(ctx context.Context, request InventoryV2IncomingInventoryListJSONRequestBody, timeoutSeconds *int) (*[]IncomingInventoryListItemV2, error) {
+func (c *Connection) ListInventoryIncomingInventoriesV2(ctx context.Context, request InventoryV2IncomingInventoryListRequest, timeoutSeconds *int) (*[]IncomingInventoryListItemV2, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -7267,7 +7267,7 @@ func (c *Connection) ListInventoryIncomingInventoriesV2(ctx context.Context, req
 
 // PostInventoryIncomingInventoryV2 sends POST /api/inventory/v2/incoming_inventory/post using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) PostInventoryIncomingInventoryV2(ctx context.Context, request InventoryV2IncomingInventoryPostJSONRequestBody, timeoutSeconds *int) (*IncomingInventorySaveResponse, error) {
+func (c *Connection) PostInventoryIncomingInventoryV2(ctx context.Context, request InventoryV2IncomingInventoryPostRequest, timeoutSeconds *int) (*IncomingInventorySaveResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -7288,7 +7288,7 @@ func (c *Connection) PostInventoryIncomingInventoryV2(ctx context.Context, reque
 
 // RestoreInventoryIncomingInventoryV2 sends POST /api/inventory/v2/incoming_inventory/restore using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) RestoreInventoryIncomingInventoryV2(ctx context.Context, request InventoryV2IncomingInventoryRestoreJSONRequestBody, timeoutSeconds *int) (*IncomingInventorySaveResponse, error) {
+func (c *Connection) RestoreInventoryIncomingInventoryV2(ctx context.Context, request InventoryV2IncomingInventoryRestoreRequest, timeoutSeconds *int) (*IncomingInventorySaveResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -7309,7 +7309,7 @@ func (c *Connection) RestoreInventoryIncomingInventoryV2(ctx context.Context, re
 
 // UnpostInventoryIncomingInventoryV2 sends POST /api/inventory/v2/incoming_inventory/unpost using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) UnpostInventoryIncomingInventoryV2(ctx context.Context, request InventoryV2IncomingInventoryUnpostJSONRequestBody, timeoutSeconds *int) (*IncomingInventorySaveResponse, error) {
+func (c *Connection) UnpostInventoryIncomingInventoryV2(ctx context.Context, request InventoryV2IncomingInventoryUnpostRequest, timeoutSeconds *int) (*IncomingInventorySaveResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -7330,7 +7330,7 @@ func (c *Connection) UnpostInventoryIncomingInventoryV2(ctx context.Context, req
 
 // UpdateInventoryIncomingInventoryV2 sends POST /api/inventory/v2/incoming_inventory/update using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) UpdateInventoryIncomingInventoryV2(ctx context.Context, request InventoryV2IncomingInventoryUpdateJSONRequestBody, timeoutSeconds *int) (*IncomingInventorySaveResponse, error) {
+func (c *Connection) UpdateInventoryIncomingInventoryV2(ctx context.Context, request InventoryV2IncomingInventoryUpdateRequest, timeoutSeconds *int) (*IncomingInventorySaveResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -7351,7 +7351,7 @@ func (c *Connection) UpdateInventoryIncomingInventoryV2(ctx context.Context, req
 
 // CreateInventoryIncomingInvoiceV2 sends POST /api/inventory/v2/incoming_invoice/create using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) CreateInventoryIncomingInvoiceV2(ctx context.Context, request InventoryV2IncomingInvoiceCreateJSONRequestBody, timeoutSeconds *int) (*IncomingInvoiceSaveResponse, error) {
+func (c *Connection) CreateInventoryIncomingInvoiceV2(ctx context.Context, request InventoryV2IncomingInvoiceCreateRequest, timeoutSeconds *int) (*IncomingInvoiceSaveResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -7372,7 +7372,7 @@ func (c *Connection) CreateInventoryIncomingInvoiceV2(ctx context.Context, reque
 
 // DeleteInventoryIncomingInvoiceV2 sends POST /api/inventory/v2/incoming_invoice/delete using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) DeleteInventoryIncomingInvoiceV2(ctx context.Context, request InventoryV2IncomingInvoiceDeleteJSONRequestBody, timeoutSeconds *int) (*IncomingInvoiceSaveResponse, error) {
+func (c *Connection) DeleteInventoryIncomingInvoiceV2(ctx context.Context, request InventoryV2IncomingInvoiceDeleteRequest, timeoutSeconds *int) (*IncomingInvoiceSaveResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -7393,7 +7393,7 @@ func (c *Connection) DeleteInventoryIncomingInvoiceV2(ctx context.Context, reque
 
 // GetInventoryIncomingInvoiceV2 sends POST /api/inventory/v2/incoming_invoice/get using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) GetInventoryIncomingInvoiceV2(ctx context.Context, request InventoryV2IncomingInvoiceGetJSONRequestBody, timeoutSeconds *int) (*IncomingInvoice, error) {
+func (c *Connection) GetInventoryIncomingInvoiceV2(ctx context.Context, request InventoryV2IncomingInvoiceGetRequest, timeoutSeconds *int) (*IncomingInvoice, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -7414,7 +7414,7 @@ func (c *Connection) GetInventoryIncomingInvoiceV2(ctx context.Context, request 
 
 // ListInventoryIncomingInvoicesV2 sends POST /api/inventory/v2/incoming_invoice/list using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) ListInventoryIncomingInvoicesV2(ctx context.Context, request InventoryV2IncomingInvoiceListJSONRequestBody, timeoutSeconds *int) (*[]IncomingInvoiceListItem, error) {
+func (c *Connection) ListInventoryIncomingInvoicesV2(ctx context.Context, request InventoryV2IncomingInvoiceListRequest, timeoutSeconds *int) (*[]IncomingInvoiceListItem, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -7435,7 +7435,7 @@ func (c *Connection) ListInventoryIncomingInvoicesV2(ctx context.Context, reques
 
 // AddInventoryIncomingInvoiceModifyPaymentV2 sends POST /api/inventory/v2/incoming_invoice/modify/add_payment using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) AddInventoryIncomingInvoiceModifyPaymentV2(ctx context.Context, request InventoryV2IncomingInvoiceModifyAddPaymentJSONRequestBody, timeoutSeconds *int) (*AccountingTransactionUserResponse, error) {
+func (c *Connection) AddInventoryIncomingInvoiceModifyPaymentV2(ctx context.Context, request InventoryV2IncomingInvoiceModifyAddPaymentRequest, timeoutSeconds *int) (*AccountingTransactionUserResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -7456,7 +7456,7 @@ func (c *Connection) AddInventoryIncomingInvoiceModifyPaymentV2(ctx context.Cont
 
 // SetInventoryIncomingInvoicePatchPaymentDateV2 sends POST /api/inventory/v2/incoming_invoice/patch/set_payment_date using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) SetInventoryIncomingInvoicePatchPaymentDateV2(ctx context.Context, request InventoryV2IncomingInvoicePatchSetPaymentDateJSONRequestBody, timeoutSeconds *int) (*SetPaymentDateResponse, error) {
+func (c *Connection) SetInventoryIncomingInvoicePatchPaymentDateV2(ctx context.Context, request InventoryV2IncomingInvoicePatchSetPaymentDateRequest, timeoutSeconds *int) (*SetPaymentDateResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -7477,7 +7477,7 @@ func (c *Connection) SetInventoryIncomingInvoicePatchPaymentDateV2(ctx context.C
 
 // PostInventoryIncomingInvoiceV2 sends POST /api/inventory/v2/incoming_invoice/post using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) PostInventoryIncomingInvoiceV2(ctx context.Context, request InventoryV2IncomingInvoicePostJSONRequestBody, timeoutSeconds *int) (*IncomingInvoiceSaveResponse, error) {
+func (c *Connection) PostInventoryIncomingInvoiceV2(ctx context.Context, request InventoryV2IncomingInvoicePostRequest, timeoutSeconds *int) (*IncomingInvoiceSaveResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -7498,7 +7498,7 @@ func (c *Connection) PostInventoryIncomingInvoiceV2(ctx context.Context, request
 
 // RestoreInventoryIncomingInvoiceV2 sends POST /api/inventory/v2/incoming_invoice/restore using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) RestoreInventoryIncomingInvoiceV2(ctx context.Context, request InventoryV2IncomingInvoiceRestoreJSONRequestBody, timeoutSeconds *int) (*IncomingInvoiceSaveResponse, error) {
+func (c *Connection) RestoreInventoryIncomingInvoiceV2(ctx context.Context, request InventoryV2IncomingInvoiceRestoreRequest, timeoutSeconds *int) (*IncomingInvoiceSaveResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -7519,7 +7519,7 @@ func (c *Connection) RestoreInventoryIncomingInvoiceV2(ctx context.Context, requ
 
 // UnpostInventoryIncomingInvoiceV2 sends POST /api/inventory/v2/incoming_invoice/unpost using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) UnpostInventoryIncomingInvoiceV2(ctx context.Context, request InventoryV2IncomingInvoiceUnpostJSONRequestBody, timeoutSeconds *int) (*IncomingInvoiceSaveResponse, error) {
+func (c *Connection) UnpostInventoryIncomingInvoiceV2(ctx context.Context, request InventoryV2IncomingInvoiceUnpostRequest, timeoutSeconds *int) (*IncomingInvoiceSaveResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -7540,7 +7540,7 @@ func (c *Connection) UnpostInventoryIncomingInvoiceV2(ctx context.Context, reque
 
 // UpdateInventoryIncomingInvoiceV2 sends POST /api/inventory/v2/incoming_invoice/update using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) UpdateInventoryIncomingInvoiceV2(ctx context.Context, request InventoryV2IncomingInvoiceUpdateJSONRequestBody, timeoutSeconds *int) (*IncomingInvoiceSaveResponse, error) {
+func (c *Connection) UpdateInventoryIncomingInvoiceV2(ctx context.Context, request InventoryV2IncomingInvoiceUpdateRequest, timeoutSeconds *int) (*IncomingInvoiceSaveResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -7561,7 +7561,7 @@ func (c *Connection) UpdateInventoryIncomingInvoiceV2(ctx context.Context, reque
 
 // CreateInventoryIncomingReturnedInvoiceV2 sends POST /api/inventory/v2/incoming_returned_invoice/create using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) CreateInventoryIncomingReturnedInvoiceV2(ctx context.Context, request InventoryV2IncomingReturnedInvoiceCreateJSONRequestBody, timeoutSeconds *int) (*IncomingReturnedInvoiceSaveResponse, error) {
+func (c *Connection) CreateInventoryIncomingReturnedInvoiceV2(ctx context.Context, request InventoryV2IncomingReturnedInvoiceCreateRequest, timeoutSeconds *int) (*IncomingReturnedInvoiceSaveResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -7582,7 +7582,7 @@ func (c *Connection) CreateInventoryIncomingReturnedInvoiceV2(ctx context.Contex
 
 // DeleteInventoryIncomingReturnedInvoiceV2 sends POST /api/inventory/v2/incoming_returned_invoice/delete using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) DeleteInventoryIncomingReturnedInvoiceV2(ctx context.Context, request InventoryV2IncomingReturnedInvoiceDeleteJSONRequestBody, timeoutSeconds *int) (*IncomingReturnedInvoiceSaveResponse, error) {
+func (c *Connection) DeleteInventoryIncomingReturnedInvoiceV2(ctx context.Context, request InventoryV2IncomingReturnedInvoiceDeleteRequest, timeoutSeconds *int) (*IncomingReturnedInvoiceSaveResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -7603,7 +7603,7 @@ func (c *Connection) DeleteInventoryIncomingReturnedInvoiceV2(ctx context.Contex
 
 // GetInventoryIncomingReturnedInvoiceV2 sends POST /api/inventory/v2/incoming_returned_invoice/get using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) GetInventoryIncomingReturnedInvoiceV2(ctx context.Context, request InventoryV2IncomingReturnedInvoiceGetJSONRequestBody, timeoutSeconds *int) (*IncomingReturnedInvoiceGetResponse, error) {
+func (c *Connection) GetInventoryIncomingReturnedInvoiceV2(ctx context.Context, request InventoryV2IncomingReturnedInvoiceGetRequest, timeoutSeconds *int) (*IncomingReturnedInvoiceGetResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -7624,7 +7624,7 @@ func (c *Connection) GetInventoryIncomingReturnedInvoiceV2(ctx context.Context, 
 
 // ListInventoryIncomingReturnedInvoicesV2 sends POST /api/inventory/v2/incoming_returned_invoice/list using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) ListInventoryIncomingReturnedInvoicesV2(ctx context.Context, request InventoryV2IncomingReturnedInvoiceListJSONRequestBody, timeoutSeconds *int) (*[]IncomingReturnedInvoiceListItem, error) {
+func (c *Connection) ListInventoryIncomingReturnedInvoicesV2(ctx context.Context, request InventoryV2IncomingReturnedInvoiceListRequest, timeoutSeconds *int) (*[]IncomingReturnedInvoiceListItem, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -7645,7 +7645,7 @@ func (c *Connection) ListInventoryIncomingReturnedInvoicesV2(ctx context.Context
 
 // PostInventoryIncomingReturnedInvoiceV2 sends POST /api/inventory/v2/incoming_returned_invoice/post using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) PostInventoryIncomingReturnedInvoiceV2(ctx context.Context, request InventoryV2IncomingReturnedInvoicePostJSONRequestBody, timeoutSeconds *int) (*IncomingReturnedInvoiceSaveResponse, error) {
+func (c *Connection) PostInventoryIncomingReturnedInvoiceV2(ctx context.Context, request InventoryV2IncomingReturnedInvoicePostRequest, timeoutSeconds *int) (*IncomingReturnedInvoiceSaveResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -7666,7 +7666,7 @@ func (c *Connection) PostInventoryIncomingReturnedInvoiceV2(ctx context.Context,
 
 // RestoreInventoryIncomingReturnedInvoiceV2 sends POST /api/inventory/v2/incoming_returned_invoice/restore using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) RestoreInventoryIncomingReturnedInvoiceV2(ctx context.Context, request InventoryV2IncomingReturnedInvoiceRestoreJSONRequestBody, timeoutSeconds *int) (*IncomingReturnedInvoiceSaveResponse, error) {
+func (c *Connection) RestoreInventoryIncomingReturnedInvoiceV2(ctx context.Context, request InventoryV2IncomingReturnedInvoiceRestoreRequest, timeoutSeconds *int) (*IncomingReturnedInvoiceSaveResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -7687,7 +7687,7 @@ func (c *Connection) RestoreInventoryIncomingReturnedInvoiceV2(ctx context.Conte
 
 // UnpostInventoryIncomingReturnedInvoiceV2 sends POST /api/inventory/v2/incoming_returned_invoice/unpost using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) UnpostInventoryIncomingReturnedInvoiceV2(ctx context.Context, request InventoryV2IncomingReturnedInvoiceUnpostJSONRequestBody, timeoutSeconds *int) (*IncomingReturnedInvoiceSaveResponse, error) {
+func (c *Connection) UnpostInventoryIncomingReturnedInvoiceV2(ctx context.Context, request InventoryV2IncomingReturnedInvoiceUnpostRequest, timeoutSeconds *int) (*IncomingReturnedInvoiceSaveResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -7708,7 +7708,7 @@ func (c *Connection) UnpostInventoryIncomingReturnedInvoiceV2(ctx context.Contex
 
 // UpdateInventoryIncomingReturnedInvoiceV2 sends POST /api/inventory/v2/incoming_returned_invoice/update using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) UpdateInventoryIncomingReturnedInvoiceV2(ctx context.Context, request InventoryV2IncomingReturnedInvoiceUpdateJSONRequestBody, timeoutSeconds *int) (*IncomingReturnedInvoiceSaveResponse, error) {
+func (c *Connection) UpdateInventoryIncomingReturnedInvoiceV2(ctx context.Context, request InventoryV2IncomingReturnedInvoiceUpdateRequest, timeoutSeconds *int) (*IncomingReturnedInvoiceSaveResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -7729,7 +7729,7 @@ func (c *Connection) UpdateInventoryIncomingReturnedInvoiceV2(ctx context.Contex
 
 // CreateInventoryInternalTransferV2 sends POST /api/inventory/v2/internal_transfer/create using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) CreateInventoryInternalTransferV2(ctx context.Context, request InventoryV2InternalTransferCreateJSONRequestBody, timeoutSeconds *int) (*InternalTransferSaveResponse, error) {
+func (c *Connection) CreateInventoryInternalTransferV2(ctx context.Context, request InventoryV2InternalTransferCreateRequest, timeoutSeconds *int) (*TransferSaveResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -7750,7 +7750,7 @@ func (c *Connection) CreateInventoryInternalTransferV2(ctx context.Context, requ
 
 // DeleteInventoryInternalTransferV2 sends POST /api/inventory/v2/internal_transfer/delete using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) DeleteInventoryInternalTransferV2(ctx context.Context, request InventoryV2InternalTransferDeleteJSONRequestBody, timeoutSeconds *int) (*InternalTransferSaveResponse, error) {
+func (c *Connection) DeleteInventoryInternalTransferV2(ctx context.Context, request InventoryV2InternalTransferDeleteRequest, timeoutSeconds *int) (*TransferSaveResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -7771,7 +7771,7 @@ func (c *Connection) DeleteInventoryInternalTransferV2(ctx context.Context, requ
 
 // GetInventoryInternalTransferV2 sends POST /api/inventory/v2/internal_transfer/get using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) GetInventoryInternalTransferV2(ctx context.Context, request InventoryV2InternalTransferGetJSONRequestBody, timeoutSeconds *int) (*InternalTransferGetResponseV2, error) {
+func (c *Connection) GetInventoryInternalTransferV2(ctx context.Context, request InventoryV2InternalTransferGetRequest, timeoutSeconds *int) (*TransferGetResponseV2, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -7792,7 +7792,7 @@ func (c *Connection) GetInventoryInternalTransferV2(ctx context.Context, request
 
 // ListInventoryInternalTransfersV2 sends POST /api/inventory/v2/internal_transfer/list using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) ListInventoryInternalTransfersV2(ctx context.Context, request InventoryV2InternalTransferListJSONRequestBody, timeoutSeconds *int) (*[]InternalTransferListItemV2, error) {
+func (c *Connection) ListInventoryInternalTransfersV2(ctx context.Context, request InventoryV2InternalTransferListRequest, timeoutSeconds *int) (*[]TransferListItemV2, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -7813,7 +7813,7 @@ func (c *Connection) ListInventoryInternalTransfersV2(ctx context.Context, reque
 
 // RestoreInventoryInternalTransferV2 sends POST /api/inventory/v2/internal_transfer/restore using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) RestoreInventoryInternalTransferV2(ctx context.Context, request InventoryV2InternalTransferRestoreJSONRequestBody, timeoutSeconds *int) (*InternalTransferSaveResponse, error) {
+func (c *Connection) RestoreInventoryInternalTransferV2(ctx context.Context, request InventoryV2InternalTransferRestoreRequest, timeoutSeconds *int) (*TransferSaveResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -7834,7 +7834,7 @@ func (c *Connection) RestoreInventoryInternalTransferV2(ctx context.Context, req
 
 // UpdateInventoryInternalTransferV2 sends POST /api/inventory/v2/internal_transfer/update using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) UpdateInventoryInternalTransferV2(ctx context.Context, request InventoryV2InternalTransferUpdateJSONRequestBody, timeoutSeconds *int) (*InternalTransferSaveResponse, error) {
+func (c *Connection) UpdateInventoryInternalTransferV2(ctx context.Context, request InventoryV2InternalTransferUpdateRequest, timeoutSeconds *int) (*TransferSaveResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -7855,7 +7855,7 @@ func (c *Connection) UpdateInventoryInternalTransferV2(ctx context.Context, requ
 
 // GetInventoryOrganizationsTreeV2 sends POST /api/inventory/v2/organizations/tree using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) GetInventoryOrganizationsTreeV2(ctx context.Context, request InventoryV2OrganizationsTreeJSONRequestBody, timeoutSeconds *int) (*[]JurPersonV2, error) {
+func (c *Connection) GetInventoryOrganizationsTreeV2(ctx context.Context, request InventoryV2OrganizationsTreeRequest, timeoutSeconds *int) (*[]JurPersonV2, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -7876,7 +7876,7 @@ func (c *Connection) GetInventoryOrganizationsTreeV2(ctx context.Context, reques
 
 // CreateInventoryOutgoingInvoiceV2 sends POST /api/inventory/v2/outgoing_invoice/create using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) CreateInventoryOutgoingInvoiceV2(ctx context.Context, request InventoryV2OutgoingInvoiceCreateJSONRequestBody, timeoutSeconds *int) (*OutgoingInvoiceSaveResponse, error) {
+func (c *Connection) CreateInventoryOutgoingInvoiceV2(ctx context.Context, request InventoryV2OutgoingInvoiceCreateRequest, timeoutSeconds *int) (*OutgoingInvoiceSaveResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -7897,7 +7897,7 @@ func (c *Connection) CreateInventoryOutgoingInvoiceV2(ctx context.Context, reque
 
 // DeleteInventoryOutgoingInvoiceV2 sends POST /api/inventory/v2/outgoing_invoice/delete using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) DeleteInventoryOutgoingInvoiceV2(ctx context.Context, request InventoryV2OutgoingInvoiceDeleteJSONRequestBody, timeoutSeconds *int) (*OutgoingInvoiceSaveResponse, error) {
+func (c *Connection) DeleteInventoryOutgoingInvoiceV2(ctx context.Context, request InventoryV2OutgoingInvoiceDeleteRequest, timeoutSeconds *int) (*OutgoingInvoiceSaveResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -7918,7 +7918,7 @@ func (c *Connection) DeleteInventoryOutgoingInvoiceV2(ctx context.Context, reque
 
 // GetInventoryOutgoingInvoiceV2 sends POST /api/inventory/v2/outgoing_invoice/get using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) GetInventoryOutgoingInvoiceV2(ctx context.Context, request InventoryV2OutgoingInvoiceGetJSONRequestBody, timeoutSeconds *int) (*OutgoingInvoice, error) {
+func (c *Connection) GetInventoryOutgoingInvoiceV2(ctx context.Context, request InventoryV2OutgoingInvoiceGetRequest, timeoutSeconds *int) (*OutgoingInvoice, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -7939,7 +7939,7 @@ func (c *Connection) GetInventoryOutgoingInvoiceV2(ctx context.Context, request 
 
 // ListInventoryOutgoingInvoicesV2 sends POST /api/inventory/v2/outgoing_invoice/list using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) ListInventoryOutgoingInvoicesV2(ctx context.Context, request InventoryV2OutgoingInvoiceListJSONRequestBody, timeoutSeconds *int) (*[]OutgoingInvoiceListItem, error) {
+func (c *Connection) ListInventoryOutgoingInvoicesV2(ctx context.Context, request InventoryV2OutgoingInvoiceListRequest, timeoutSeconds *int) (*[]OutgoingInvoiceListItem, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -7960,7 +7960,7 @@ func (c *Connection) ListInventoryOutgoingInvoicesV2(ctx context.Context, reques
 
 // AddInventoryOutgoingInvoiceModifyPaymentV2 sends POST /api/inventory/v2/outgoing_invoice/modify/add_payment using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) AddInventoryOutgoingInvoiceModifyPaymentV2(ctx context.Context, request InventoryV2OutgoingInvoiceModifyAddPaymentJSONRequestBody, timeoutSeconds *int) (*AccountingTransactionUserResponse, error) {
+func (c *Connection) AddInventoryOutgoingInvoiceModifyPaymentV2(ctx context.Context, request InventoryV2OutgoingInvoiceModifyAddPaymentRequest, timeoutSeconds *int) (*AccountingTransactionUserResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -7981,7 +7981,7 @@ func (c *Connection) AddInventoryOutgoingInvoiceModifyPaymentV2(ctx context.Cont
 
 // SetInventoryOutgoingInvoicePatchPaymentDateV2 sends POST /api/inventory/v2/outgoing_invoice/patch/set_payment_date using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) SetInventoryOutgoingInvoicePatchPaymentDateV2(ctx context.Context, request InventoryV2OutgoingInvoicePatchSetPaymentDateJSONRequestBody, timeoutSeconds *int) (*SetPaymentDateOutgoingResponse, error) {
+func (c *Connection) SetInventoryOutgoingInvoicePatchPaymentDateV2(ctx context.Context, request InventoryV2OutgoingInvoicePatchSetPaymentDateRequest, timeoutSeconds *int) (*SetPaymentDateOutgoingResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -8002,7 +8002,7 @@ func (c *Connection) SetInventoryOutgoingInvoicePatchPaymentDateV2(ctx context.C
 
 // PostInventoryOutgoingInvoiceV2 sends POST /api/inventory/v2/outgoing_invoice/post using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) PostInventoryOutgoingInvoiceV2(ctx context.Context, request InventoryV2OutgoingInvoicePostJSONRequestBody, timeoutSeconds *int) (*OutgoingInvoiceSaveResponse, error) {
+func (c *Connection) PostInventoryOutgoingInvoiceV2(ctx context.Context, request InventoryV2OutgoingInvoicePostRequest, timeoutSeconds *int) (*OutgoingInvoiceSaveResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -8023,7 +8023,7 @@ func (c *Connection) PostInventoryOutgoingInvoiceV2(ctx context.Context, request
 
 // RestoreInventoryOutgoingInvoiceV2 sends POST /api/inventory/v2/outgoing_invoice/restore using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) RestoreInventoryOutgoingInvoiceV2(ctx context.Context, request InventoryV2OutgoingInvoiceRestoreJSONRequestBody, timeoutSeconds *int) (*OutgoingInvoiceSaveResponse, error) {
+func (c *Connection) RestoreInventoryOutgoingInvoiceV2(ctx context.Context, request InventoryV2OutgoingInvoiceRestoreRequest, timeoutSeconds *int) (*OutgoingInvoiceSaveResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -8044,7 +8044,7 @@ func (c *Connection) RestoreInventoryOutgoingInvoiceV2(ctx context.Context, requ
 
 // UnpostInventoryOutgoingInvoiceV2 sends POST /api/inventory/v2/outgoing_invoice/unpost using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) UnpostInventoryOutgoingInvoiceV2(ctx context.Context, request InventoryV2OutgoingInvoiceUnpostJSONRequestBody, timeoutSeconds *int) (*OutgoingInvoiceSaveResponse, error) {
+func (c *Connection) UnpostInventoryOutgoingInvoiceV2(ctx context.Context, request InventoryV2OutgoingInvoiceUnpostRequest, timeoutSeconds *int) (*OutgoingInvoiceSaveResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -8065,7 +8065,7 @@ func (c *Connection) UnpostInventoryOutgoingInvoiceV2(ctx context.Context, reque
 
 // UpdateInventoryOutgoingInvoiceV2 sends POST /api/inventory/v2/outgoing_invoice/update using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) UpdateInventoryOutgoingInvoiceV2(ctx context.Context, request InventoryV2OutgoingInvoiceUpdateJSONRequestBody, timeoutSeconds *int) (*OutgoingInvoiceSaveResponse, error) {
+func (c *Connection) UpdateInventoryOutgoingInvoiceV2(ctx context.Context, request InventoryV2OutgoingInvoiceUpdateRequest, timeoutSeconds *int) (*OutgoingInvoiceSaveResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -8086,7 +8086,7 @@ func (c *Connection) UpdateInventoryOutgoingInvoiceV2(ctx context.Context, reque
 
 // CreateInventoryProductionDocumentV2 sends POST /api/inventory/v2/production_document/create using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) CreateInventoryProductionDocumentV2(ctx context.Context, request InventoryV2ProductionDocumentCreateJSONRequestBody, timeoutSeconds *int) (*ProductionDocumentSaveResponse, error) {
+func (c *Connection) CreateInventoryProductionDocumentV2(ctx context.Context, request InventoryV2ProductionDocumentCreateRequest, timeoutSeconds *int) (*ProductionDocumentSaveResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -8107,7 +8107,7 @@ func (c *Connection) CreateInventoryProductionDocumentV2(ctx context.Context, re
 
 // DeleteInventoryProductionDocumentV2 sends POST /api/inventory/v2/production_document/delete using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) DeleteInventoryProductionDocumentV2(ctx context.Context, request InventoryV2ProductionDocumentDeleteJSONRequestBody, timeoutSeconds *int) (*ProductionDocumentSaveResponse, error) {
+func (c *Connection) DeleteInventoryProductionDocumentV2(ctx context.Context, request InventoryV2ProductionDocumentDeleteRequest, timeoutSeconds *int) (*ProductionDocumentSaveResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -8128,7 +8128,7 @@ func (c *Connection) DeleteInventoryProductionDocumentV2(ctx context.Context, re
 
 // GetInventoryProductionDocumentV2 sends POST /api/inventory/v2/production_document/get using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) GetInventoryProductionDocumentV2(ctx context.Context, request InventoryV2ProductionDocumentGetJSONRequestBody, timeoutSeconds *int) (*ProductionDocumentGetResponseV2, error) {
+func (c *Connection) GetInventoryProductionDocumentV2(ctx context.Context, request InventoryV2ProductionDocumentGetRequest, timeoutSeconds *int) (*ProductionDocumentGetResponseV2, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -8149,7 +8149,7 @@ func (c *Connection) GetInventoryProductionDocumentV2(ctx context.Context, reque
 
 // ListInventoryProductionDocumentsV2 sends POST /api/inventory/v2/production_document/list using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) ListInventoryProductionDocumentsV2(ctx context.Context, request InventoryV2ProductionDocumentListJSONRequestBody, timeoutSeconds *int) (*[]ProductionDocumentListItemV2, error) {
+func (c *Connection) ListInventoryProductionDocumentsV2(ctx context.Context, request InventoryV2ProductionDocumentListRequest, timeoutSeconds *int) (*[]ProductionDocumentListItemV2, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -8170,7 +8170,7 @@ func (c *Connection) ListInventoryProductionDocumentsV2(ctx context.Context, req
 
 // RestoreInventoryProductionDocumentV2 sends POST /api/inventory/v2/production_document/restore using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) RestoreInventoryProductionDocumentV2(ctx context.Context, request InventoryV2ProductionDocumentRestoreJSONRequestBody, timeoutSeconds *int) (*ProductionDocumentSaveResponse, error) {
+func (c *Connection) RestoreInventoryProductionDocumentV2(ctx context.Context, request InventoryV2ProductionDocumentRestoreRequest, timeoutSeconds *int) (*ProductionDocumentSaveResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -8191,7 +8191,7 @@ func (c *Connection) RestoreInventoryProductionDocumentV2(ctx context.Context, r
 
 // UpdateInventoryProductionDocumentV2 sends POST /api/inventory/v2/production_document/update using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) UpdateInventoryProductionDocumentV2(ctx context.Context, request InventoryV2ProductionDocumentUpdateJSONRequestBody, timeoutSeconds *int) (*ProductionDocumentSaveResponse, error) {
+func (c *Connection) UpdateInventoryProductionDocumentV2(ctx context.Context, request InventoryV2ProductionDocumentUpdateRequest, timeoutSeconds *int) (*ProductionDocumentSaveResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -8212,7 +8212,7 @@ func (c *Connection) UpdateInventoryProductionDocumentV2(ctx context.Context, re
 
 // CreateInventoryReturnedInvoiceV2 sends POST /api/inventory/v2/returned_invoice/create using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) CreateInventoryReturnedInvoiceV2(ctx context.Context, request InventoryV2ReturnedInvoiceCreateJSONRequestBody, timeoutSeconds *int) (*ReturnedInvoiceSaveResponse, error) {
+func (c *Connection) CreateInventoryReturnedInvoiceV2(ctx context.Context, request InventoryV2ReturnedInvoiceCreateRequest, timeoutSeconds *int) (*ReturnedInvoiceSaveResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -8233,7 +8233,7 @@ func (c *Connection) CreateInventoryReturnedInvoiceV2(ctx context.Context, reque
 
 // DeleteInventoryReturnedInvoiceV2 sends POST /api/inventory/v2/returned_invoice/delete using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) DeleteInventoryReturnedInvoiceV2(ctx context.Context, request InventoryV2ReturnedInvoiceDeleteJSONRequestBody, timeoutSeconds *int) (*ReturnedInvoiceSaveResponse, error) {
+func (c *Connection) DeleteInventoryReturnedInvoiceV2(ctx context.Context, request InventoryV2ReturnedInvoiceDeleteRequest, timeoutSeconds *int) (*ReturnedInvoiceSaveResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -8254,7 +8254,7 @@ func (c *Connection) DeleteInventoryReturnedInvoiceV2(ctx context.Context, reque
 
 // GetInventoryReturnedInvoiceV2 sends POST /api/inventory/v2/returned_invoice/get using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) GetInventoryReturnedInvoiceV2(ctx context.Context, request InventoryV2ReturnedInvoiceGetJSONRequestBody, timeoutSeconds *int) (*ReturnedInvoiceGetResponse, error) {
+func (c *Connection) GetInventoryReturnedInvoiceV2(ctx context.Context, request InventoryV2ReturnedInvoiceGetRequest, timeoutSeconds *int) (*ReturnedInvoiceGetResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -8275,7 +8275,7 @@ func (c *Connection) GetInventoryReturnedInvoiceV2(ctx context.Context, request 
 
 // ListInventoryReturnedInvoicesV2 sends POST /api/inventory/v2/returned_invoice/list using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) ListInventoryReturnedInvoicesV2(ctx context.Context, request InventoryV2ReturnedInvoiceListJSONRequestBody, timeoutSeconds *int) (*[]ReturnedInvoiceListItem, error) {
+func (c *Connection) ListInventoryReturnedInvoicesV2(ctx context.Context, request InventoryV2ReturnedInvoiceListRequest, timeoutSeconds *int) (*[]ReturnedInvoiceListItem, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -8296,7 +8296,7 @@ func (c *Connection) ListInventoryReturnedInvoicesV2(ctx context.Context, reques
 
 // PostInventoryReturnedInvoiceV2 sends POST /api/inventory/v2/returned_invoice/post using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) PostInventoryReturnedInvoiceV2(ctx context.Context, request InventoryV2ReturnedInvoicePostJSONRequestBody, timeoutSeconds *int) (*ReturnedInvoiceSaveResponse, error) {
+func (c *Connection) PostInventoryReturnedInvoiceV2(ctx context.Context, request InventoryV2ReturnedInvoicePostRequest, timeoutSeconds *int) (*ReturnedInvoiceSaveResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -8317,7 +8317,7 @@ func (c *Connection) PostInventoryReturnedInvoiceV2(ctx context.Context, request
 
 // RestoreInventoryReturnedInvoiceV2 sends POST /api/inventory/v2/returned_invoice/restore using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) RestoreInventoryReturnedInvoiceV2(ctx context.Context, request InventoryV2ReturnedInvoiceRestoreJSONRequestBody, timeoutSeconds *int) (*ReturnedInvoiceSaveResponse, error) {
+func (c *Connection) RestoreInventoryReturnedInvoiceV2(ctx context.Context, request InventoryV2ReturnedInvoiceRestoreRequest, timeoutSeconds *int) (*ReturnedInvoiceSaveResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -8338,7 +8338,7 @@ func (c *Connection) RestoreInventoryReturnedInvoiceV2(ctx context.Context, requ
 
 // UnpostInventoryReturnedInvoiceV2 sends POST /api/inventory/v2/returned_invoice/unpost using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) UnpostInventoryReturnedInvoiceV2(ctx context.Context, request InventoryV2ReturnedInvoiceUnpostJSONRequestBody, timeoutSeconds *int) (*ReturnedInvoiceSaveResponse, error) {
+func (c *Connection) UnpostInventoryReturnedInvoiceV2(ctx context.Context, request InventoryV2ReturnedInvoiceUnpostRequest, timeoutSeconds *int) (*ReturnedInvoiceSaveResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -8359,7 +8359,7 @@ func (c *Connection) UnpostInventoryReturnedInvoiceV2(ctx context.Context, reque
 
 // UpdateInventoryReturnedInvoiceV2 sends POST /api/inventory/v2/returned_invoice/update using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) UpdateInventoryReturnedInvoiceV2(ctx context.Context, request InventoryV2ReturnedInvoiceUpdateJSONRequestBody, timeoutSeconds *int) (*ReturnedInvoiceSaveResponse, error) {
+func (c *Connection) UpdateInventoryReturnedInvoiceV2(ctx context.Context, request InventoryV2ReturnedInvoiceUpdateRequest, timeoutSeconds *int) (*ReturnedInvoiceSaveResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -8380,7 +8380,7 @@ func (c *Connection) UpdateInventoryReturnedInvoiceV2(ctx context.Context, reque
 
 // CreateInventorySalesDocumentV2 sends POST /api/inventory/v2/sales_document/create using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) CreateInventorySalesDocumentV2(ctx context.Context, request InventoryV2SalesDocumentCreateJSONRequestBody, timeoutSeconds *int) (*SalesDocumentSaveResponse, error) {
+func (c *Connection) CreateInventorySalesDocumentV2(ctx context.Context, request InventoryV2SalesDocumentCreateRequest, timeoutSeconds *int) (*SalesDocumentSaveResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -8401,7 +8401,7 @@ func (c *Connection) CreateInventorySalesDocumentV2(ctx context.Context, request
 
 // DeleteInventorySalesDocumentV2 sends POST /api/inventory/v2/sales_document/delete using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) DeleteInventorySalesDocumentV2(ctx context.Context, request InventoryV2SalesDocumentDeleteJSONRequestBody, timeoutSeconds *int) (*SalesDocumentSaveResponse, error) {
+func (c *Connection) DeleteInventorySalesDocumentV2(ctx context.Context, request InventoryV2SalesDocumentDeleteRequest, timeoutSeconds *int) (*SalesDocumentSaveResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -8422,7 +8422,7 @@ func (c *Connection) DeleteInventorySalesDocumentV2(ctx context.Context, request
 
 // GetInventorySalesDocumentV2 sends POST /api/inventory/v2/sales_document/get using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) GetInventorySalesDocumentV2(ctx context.Context, request InventoryV2SalesDocumentGetJSONRequestBody, timeoutSeconds *int) (*SalesDocumentGetResponse, error) {
+func (c *Connection) GetInventorySalesDocumentV2(ctx context.Context, request InventoryV2SalesDocumentGetRequest, timeoutSeconds *int) (*SalesDocumentGetResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -8443,7 +8443,7 @@ func (c *Connection) GetInventorySalesDocumentV2(ctx context.Context, request In
 
 // ListInventorySalesDocumentsV2 sends POST /api/inventory/v2/sales_document/list using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) ListInventorySalesDocumentsV2(ctx context.Context, request InventoryV2SalesDocumentListJSONRequestBody, timeoutSeconds *int) (*[]SalesDocumentListItem, error) {
+func (c *Connection) ListInventorySalesDocumentsV2(ctx context.Context, request InventoryV2SalesDocumentListRequest, timeoutSeconds *int) (*[]SalesDocumentListItem, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -8464,7 +8464,7 @@ func (c *Connection) ListInventorySalesDocumentsV2(ctx context.Context, request 
 
 // PostInventorySalesDocumentV2 sends POST /api/inventory/v2/sales_document/post using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) PostInventorySalesDocumentV2(ctx context.Context, request InventoryV2SalesDocumentPostJSONRequestBody, timeoutSeconds *int) (*SalesDocumentSaveResponse, error) {
+func (c *Connection) PostInventorySalesDocumentV2(ctx context.Context, request InventoryV2SalesDocumentPostRequest, timeoutSeconds *int) (*SalesDocumentSaveResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -8485,7 +8485,7 @@ func (c *Connection) PostInventorySalesDocumentV2(ctx context.Context, request I
 
 // RestoreInventorySalesDocumentV2 sends POST /api/inventory/v2/sales_document/restore using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) RestoreInventorySalesDocumentV2(ctx context.Context, request InventoryV2SalesDocumentRestoreJSONRequestBody, timeoutSeconds *int) (*SalesDocumentSaveResponse, error) {
+func (c *Connection) RestoreInventorySalesDocumentV2(ctx context.Context, request InventoryV2SalesDocumentRestoreRequest, timeoutSeconds *int) (*SalesDocumentSaveResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -8506,7 +8506,7 @@ func (c *Connection) RestoreInventorySalesDocumentV2(ctx context.Context, reques
 
 // UnpostInventorySalesDocumentV2 sends POST /api/inventory/v2/sales_document/unpost using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) UnpostInventorySalesDocumentV2(ctx context.Context, request InventoryV2SalesDocumentUnpostJSONRequestBody, timeoutSeconds *int) (*SalesDocumentSaveResponse, error) {
+func (c *Connection) UnpostInventorySalesDocumentV2(ctx context.Context, request InventoryV2SalesDocumentUnpostRequest, timeoutSeconds *int) (*SalesDocumentSaveResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -8527,7 +8527,7 @@ func (c *Connection) UnpostInventorySalesDocumentV2(ctx context.Context, request
 
 // UpdateInventorySalesDocumentV2 sends POST /api/inventory/v2/sales_document/update using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) UpdateInventorySalesDocumentV2(ctx context.Context, request InventoryV2SalesDocumentUpdateJSONRequestBody, timeoutSeconds *int) (*SalesDocumentSaveResponse, error) {
+func (c *Connection) UpdateInventorySalesDocumentV2(ctx context.Context, request InventoryV2SalesDocumentUpdateRequest, timeoutSeconds *int) (*SalesDocumentSaveResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -8548,7 +8548,7 @@ func (c *Connection) UpdateInventorySalesDocumentV2(ctx context.Context, request
 
 // ListInventoryStoragesV2 sends POST /api/inventory/v2/storages/list using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) ListInventoryStoragesV2(ctx context.Context, request InventoryV2StoragesListJSONRequestBody, timeoutSeconds *int) (*StorageListResponse, error) {
+func (c *Connection) ListInventoryStoragesV2(ctx context.Context, request InventoryV2StoragesListRequest, timeoutSeconds *int) (*StorageListResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -8569,7 +8569,7 @@ func (c *Connection) ListInventoryStoragesV2(ctx context.Context, request Invent
 
 // CreateInventoryTransformationDocumentV2 sends POST /api/inventory/v2/transformation_document/create using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) CreateInventoryTransformationDocumentV2(ctx context.Context, request InventoryV2TransformationDocumentCreateJSONRequestBody, timeoutSeconds *int) (*SubstitutionRecordSaveResponse, error) {
+func (c *Connection) CreateInventoryTransformationDocumentV2(ctx context.Context, request InventoryV2TransformationDocumentCreateRequest, timeoutSeconds *int) (*SubstitutionRecordSaveResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -8590,7 +8590,7 @@ func (c *Connection) CreateInventoryTransformationDocumentV2(ctx context.Context
 
 // DeleteInventoryTransformationDocumentV2 sends POST /api/inventory/v2/transformation_document/delete using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) DeleteInventoryTransformationDocumentV2(ctx context.Context, request InventoryV2TransformationDocumentDeleteJSONRequestBody, timeoutSeconds *int) (*SubstitutionRecordSaveResponse, error) {
+func (c *Connection) DeleteInventoryTransformationDocumentV2(ctx context.Context, request InventoryV2TransformationDocumentDeleteRequest, timeoutSeconds *int) (*SubstitutionRecordSaveResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -8611,7 +8611,7 @@ func (c *Connection) DeleteInventoryTransformationDocumentV2(ctx context.Context
 
 // GetInventoryTransformationDocumentV2 sends POST /api/inventory/v2/transformation_document/get using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) GetInventoryTransformationDocumentV2(ctx context.Context, request InventoryV2TransformationDocumentGetJSONRequestBody, timeoutSeconds *int) (*SubstitutionRecordGetResponse, error) {
+func (c *Connection) GetInventoryTransformationDocumentV2(ctx context.Context, request InventoryV2TransformationDocumentGetRequest, timeoutSeconds *int) (*SubstitutionRecordGetResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -8632,7 +8632,7 @@ func (c *Connection) GetInventoryTransformationDocumentV2(ctx context.Context, r
 
 // ListInventoryTransformationDocumentsV2 sends POST /api/inventory/v2/transformation_document/list using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) ListInventoryTransformationDocumentsV2(ctx context.Context, request InventoryV2TransformationDocumentListJSONRequestBody, timeoutSeconds *int) (*[]SubstitutionRecordListItem, error) {
+func (c *Connection) ListInventoryTransformationDocumentsV2(ctx context.Context, request InventoryV2TransformationDocumentListRequest, timeoutSeconds *int) (*[]SubstitutionRecordListItem, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -8653,7 +8653,7 @@ func (c *Connection) ListInventoryTransformationDocumentsV2(ctx context.Context,
 
 // PostInventoryTransformationDocumentV2 sends POST /api/inventory/v2/transformation_document/post using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) PostInventoryTransformationDocumentV2(ctx context.Context, request InventoryV2TransformationDocumentPostJSONRequestBody, timeoutSeconds *int) (*SubstitutionRecordSaveResponse, error) {
+func (c *Connection) PostInventoryTransformationDocumentV2(ctx context.Context, request InventoryV2TransformationDocumentPostRequest, timeoutSeconds *int) (*SubstitutionRecordSaveResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -8674,7 +8674,7 @@ func (c *Connection) PostInventoryTransformationDocumentV2(ctx context.Context, 
 
 // RestoreInventoryTransformationDocumentV2 sends POST /api/inventory/v2/transformation_document/restore using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) RestoreInventoryTransformationDocumentV2(ctx context.Context, request InventoryV2TransformationDocumentRestoreJSONRequestBody, timeoutSeconds *int) (*SubstitutionRecordSaveResponse, error) {
+func (c *Connection) RestoreInventoryTransformationDocumentV2(ctx context.Context, request InventoryV2TransformationDocumentRestoreRequest, timeoutSeconds *int) (*SubstitutionRecordSaveResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -8695,7 +8695,7 @@ func (c *Connection) RestoreInventoryTransformationDocumentV2(ctx context.Contex
 
 // UnpostInventoryTransformationDocumentV2 sends POST /api/inventory/v2/transformation_document/unpost using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) UnpostInventoryTransformationDocumentV2(ctx context.Context, request InventoryV2TransformationDocumentUnpostJSONRequestBody, timeoutSeconds *int) (*SubstitutionRecordSaveResponse, error) {
+func (c *Connection) UnpostInventoryTransformationDocumentV2(ctx context.Context, request InventoryV2TransformationDocumentUnpostRequest, timeoutSeconds *int) (*SubstitutionRecordSaveResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -8716,7 +8716,7 @@ func (c *Connection) UnpostInventoryTransformationDocumentV2(ctx context.Context
 
 // UpdateInventoryTransformationDocumentV2 sends POST /api/inventory/v2/transformation_document/update using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) UpdateInventoryTransformationDocumentV2(ctx context.Context, request InventoryV2TransformationDocumentUpdateJSONRequestBody, timeoutSeconds *int) (*SubstitutionRecordSaveResponse, error) {
+func (c *Connection) UpdateInventoryTransformationDocumentV2(ctx context.Context, request InventoryV2TransformationDocumentUpdateRequest, timeoutSeconds *int) (*SubstitutionRecordSaveResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -8737,7 +8737,7 @@ func (c *Connection) UpdateInventoryTransformationDocumentV2(ctx context.Context
 
 // CreateInventoryWriteoffDocumentV2 sends POST /api/inventory/v2/writeoff_document/create using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) CreateInventoryWriteoffDocumentV2(ctx context.Context, request InventoryV2WriteoffDocumentCreateJSONRequestBody, timeoutSeconds *int) (*WriteoffDocumentSaveResponse, error) {
+func (c *Connection) CreateInventoryWriteoffDocumentV2(ctx context.Context, request InventoryV2WriteoffDocumentCreateRequest, timeoutSeconds *int) (*WriteoffDocumentSaveResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -8758,7 +8758,7 @@ func (c *Connection) CreateInventoryWriteoffDocumentV2(ctx context.Context, requ
 
 // DeleteInventoryWriteoffDocumentV2 sends POST /api/inventory/v2/writeoff_document/delete using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) DeleteInventoryWriteoffDocumentV2(ctx context.Context, request InventoryV2WriteoffDocumentDeleteJSONRequestBody, timeoutSeconds *int) (*WriteoffDocumentSaveResponse, error) {
+func (c *Connection) DeleteInventoryWriteoffDocumentV2(ctx context.Context, request InventoryV2WriteoffDocumentDeleteRequest, timeoutSeconds *int) (*WriteoffDocumentSaveResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -8779,7 +8779,7 @@ func (c *Connection) DeleteInventoryWriteoffDocumentV2(ctx context.Context, requ
 
 // GetInventoryWriteoffDocumentV2 sends POST /api/inventory/v2/writeoff_document/get using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) GetInventoryWriteoffDocumentV2(ctx context.Context, request InventoryV2WriteoffDocumentGetJSONRequestBody, timeoutSeconds *int) (*WriteoffDocumentGetResponseV2, error) {
+func (c *Connection) GetInventoryWriteoffDocumentV2(ctx context.Context, request InventoryV2WriteoffDocumentGetRequest, timeoutSeconds *int) (*WriteoffDocumentGetResponseV2, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -8800,7 +8800,7 @@ func (c *Connection) GetInventoryWriteoffDocumentV2(ctx context.Context, request
 
 // ListInventoryWriteoffDocumentsV2 sends POST /api/inventory/v2/writeoff_document/list using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) ListInventoryWriteoffDocumentsV2(ctx context.Context, request InventoryV2WriteoffDocumentListJSONRequestBody, timeoutSeconds *int) (*[]WriteoffDocumentListItemV2, error) {
+func (c *Connection) ListInventoryWriteoffDocumentsV2(ctx context.Context, request InventoryV2WriteoffDocumentListRequest, timeoutSeconds *int) (*[]WriteoffDocumentListItemV2, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -8821,7 +8821,7 @@ func (c *Connection) ListInventoryWriteoffDocumentsV2(ctx context.Context, reque
 
 // RestoreInventoryWriteoffDocumentV2 sends POST /api/inventory/v2/writeoff_document/restore using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) RestoreInventoryWriteoffDocumentV2(ctx context.Context, request InventoryV2WriteoffDocumentRestoreJSONRequestBody, timeoutSeconds *int) (*WriteoffDocumentSaveResponse, error) {
+func (c *Connection) RestoreInventoryWriteoffDocumentV2(ctx context.Context, request InventoryV2WriteoffDocumentRestoreRequest, timeoutSeconds *int) (*WriteoffDocumentSaveResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -8842,7 +8842,7 @@ func (c *Connection) RestoreInventoryWriteoffDocumentV2(ctx context.Context, req
 
 // UpdateInventoryWriteoffDocumentV2 sends POST /api/inventory/v2/writeoff_document/update using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) UpdateInventoryWriteoffDocumentV2(ctx context.Context, request InventoryV2WriteoffDocumentUpdateJSONRequestBody, timeoutSeconds *int) (*WriteoffDocumentSaveResponse, error) {
+func (c *Connection) UpdateInventoryWriteoffDocumentV2(ctx context.Context, request InventoryV2WriteoffDocumentUpdateRequest, timeoutSeconds *int) (*WriteoffDocumentSaveResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -8864,7 +8864,7 @@ func (c *Connection) UpdateInventoryWriteoffDocumentV2(ctx context.Context, requ
 // ListLicensesV2 sends POST /api/licenses/v2/list using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
 // A nil request omits the HTTP body.
-func (c *Connection) ListLicensesV2(ctx context.Context, request *LicensesV2ListJSONRequestBody, timeoutSeconds *int) (*IikoTransportPublicApiContractsLicensingGetLicenseListResponse, error) {
+func (c *Connection) ListLicensesV2(ctx context.Context, request *LicensesV2ListRequest, timeoutSeconds *int) (*ContractsLicensingGetLicenseListResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -8891,7 +8891,7 @@ func (c *Connection) ListLicensesV2(ctx context.Context, request *LicensesV2List
 // GetMenuByIDV3 sends POST /api/menu/v3/by_id using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
 // A nil request omits the HTTP body.
-func (c *Connection) GetMenuByIDV3(ctx context.Context, request *MenuV3ByIdJSONRequestBody, timeoutSeconds *int) (*IikoTransportPublicApiContractsNomenclatureV3MenuV3, error) {
+func (c *Connection) GetMenuByIDV3(ctx context.Context, request *MenuV3ByIdRequest, timeoutSeconds *int) (*ContractsNomenclatureV3MenuV3, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -8917,7 +8917,7 @@ func (c *Connection) GetMenuByIDV3(ctx context.Context, request *MenuV3ByIdJSONR
 
 // ListNomenclatureAlcoholClassesV1 sends POST /api/nomenclature/v1/alcohol-class/list using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) ListNomenclatureAlcoholClassesV1(ctx context.Context, request NomenclatureV1AlcoholClassListJSONRequestBody, timeoutSeconds *int) (*AlcoholClassListResponse, error) {
+func (c *Connection) ListNomenclatureAlcoholClassesV1(ctx context.Context, request NomenclatureV1AlcoholClassListRequest, timeoutSeconds *int) (*AlcoholClassListResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -8938,7 +8938,7 @@ func (c *Connection) ListNomenclatureAlcoholClassesV1(ctx context.Context, reque
 
 // ListNomenclatureAllergenGroupsV1 sends POST /api/nomenclature/v1/allergen-group/list using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) ListNomenclatureAllergenGroupsV1(ctx context.Context, request NomenclatureV1AllergenGroupListJSONRequestBody, timeoutSeconds *int) (*AllergenGroupListResponse, error) {
+func (c *Connection) ListNomenclatureAllergenGroupsV1(ctx context.Context, request NomenclatureV1AllergenGroupListRequest, timeoutSeconds *int) (*AllergenGroupListResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -8959,7 +8959,7 @@ func (c *Connection) ListNomenclatureAllergenGroupsV1(ctx context.Context, reque
 
 // ListNomenclatureAmountUnitsV1 sends POST /api/nomenclature/v1/amount-unit/list using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) ListNomenclatureAmountUnitsV1(ctx context.Context, request NomenclatureV1AmountUnitListJSONRequestBody, timeoutSeconds *int) (*AmountUnitListResponse, error) {
+func (c *Connection) ListNomenclatureAmountUnitsV1(ctx context.Context, request NomenclatureV1AmountUnitListRequest, timeoutSeconds *int) (*AmountUnitListResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -8982,7 +8982,7 @@ func (c *Connection) ListNomenclatureAmountUnitsV1(ctx context.Context, request 
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
 //
 // Deprecated: iiko marks this operation as deprecated.
-func (c *Connection) CreateNomenclatureAssemblyChartV1(ctx context.Context, request NomenclatureV1AssemblyChartCreateJSONRequestBody, timeoutSeconds *int) (*AssemblyChartCommonResponse, error) {
+func (c *Connection) CreateNomenclatureAssemblyChartV1(ctx context.Context, request NomenclatureV1AssemblyChartCreateRequest, timeoutSeconds *int) (*AssemblyChartCommonResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -9005,7 +9005,7 @@ func (c *Connection) CreateNomenclatureAssemblyChartV1(ctx context.Context, requ
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
 //
 // Deprecated: iiko marks this operation as deprecated.
-func (c *Connection) DeleteNomenclatureAssemblyChartV1(ctx context.Context, request NomenclatureV1AssemblyChartDeleteJSONRequestBody, timeoutSeconds *int) (*AssemblyChartCommonResponse, error) {
+func (c *Connection) DeleteNomenclatureAssemblyChartV1(ctx context.Context, request NomenclatureV1AssemblyChartDeleteRequest, timeoutSeconds *int) (*AssemblyChartCommonResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -9028,7 +9028,7 @@ func (c *Connection) DeleteNomenclatureAssemblyChartV1(ctx context.Context, requ
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
 //
 // Deprecated: iiko marks this operation as deprecated.
-func (c *Connection) GetNomenclatureAssemblyChartV1(ctx context.Context, request NomenclatureV1AssemblyChartGetJSONRequestBody, timeoutSeconds *int) (*AssemblyChartResponse, error) {
+func (c *Connection) GetNomenclatureAssemblyChartV1(ctx context.Context, request NomenclatureV1AssemblyChartGetRequest, timeoutSeconds *int) (*AssemblyChartResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -9051,7 +9051,7 @@ func (c *Connection) GetNomenclatureAssemblyChartV1(ctx context.Context, request
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
 //
 // Deprecated: iiko marks this operation as deprecated.
-func (c *Connection) ListNomenclatureAssemblyChartsV1(ctx context.Context, request NomenclatureV1AssemblyChartListJSONRequestBody, timeoutSeconds *int) (*ListResponse, error) {
+func (c *Connection) ListNomenclatureAssemblyChartsV1(ctx context.Context, request NomenclatureV1AssemblyChartListRequest, timeoutSeconds *int) (*ListResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -9074,7 +9074,7 @@ func (c *Connection) ListNomenclatureAssemblyChartsV1(ctx context.Context, reque
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
 //
 // Deprecated: iiko marks this operation as deprecated.
-func (c *Connection) UpdateNomenclatureAssemblyChartV1(ctx context.Context, request NomenclatureV1AssemblyChartUpdateJSONRequestBody, timeoutSeconds *int) (*AssemblyChartCommonResponse, error) {
+func (c *Connection) UpdateNomenclatureAssemblyChartV1(ctx context.Context, request NomenclatureV1AssemblyChartUpdateRequest, timeoutSeconds *int) (*AssemblyChartCommonResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -9095,7 +9095,7 @@ func (c *Connection) UpdateNomenclatureAssemblyChartV1(ctx context.Context, requ
 
 // CreateNomenclatureCategoryV1 sends POST /api/nomenclature/v1/category/create using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) CreateNomenclatureCategoryV1(ctx context.Context, request NomenclatureV1CategoryCreateJSONRequestBody, timeoutSeconds *int) (*NomenclatureCategoryWriteResponse, error) {
+func (c *Connection) CreateNomenclatureCategoryV1(ctx context.Context, request NomenclatureV1CategoryCreateRequest, timeoutSeconds *int) (*NomenclatureCategoryWriteResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -9116,7 +9116,7 @@ func (c *Connection) CreateNomenclatureCategoryV1(ctx context.Context, request N
 
 // DeleteNomenclatureCategoryV1 sends POST /api/nomenclature/v1/category/delete using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) DeleteNomenclatureCategoryV1(ctx context.Context, request NomenclatureV1CategoryDeleteJSONRequestBody, timeoutSeconds *int) (*NomenclatureCategoryWriteResponse, error) {
+func (c *Connection) DeleteNomenclatureCategoryV1(ctx context.Context, request NomenclatureV1CategoryDeleteRequest, timeoutSeconds *int) (*NomenclatureCategoryWriteResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -9137,7 +9137,7 @@ func (c *Connection) DeleteNomenclatureCategoryV1(ctx context.Context, request N
 
 // ListNomenclatureCategoriesV1 sends POST /api/nomenclature/v1/category/list using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) ListNomenclatureCategoriesV1(ctx context.Context, request NomenclatureV1CategoryListJSONRequestBody, timeoutSeconds *int) (*NomenclatureCategoryListResponse, error) {
+func (c *Connection) ListNomenclatureCategoriesV1(ctx context.Context, request NomenclatureV1CategoryListRequest, timeoutSeconds *int) (*NomenclatureCategoryListResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -9158,7 +9158,7 @@ func (c *Connection) ListNomenclatureCategoriesV1(ctx context.Context, request N
 
 // RestoreNomenclatureCategoryV1 sends POST /api/nomenclature/v1/category/restore using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) RestoreNomenclatureCategoryV1(ctx context.Context, request NomenclatureV1CategoryRestoreJSONRequestBody, timeoutSeconds *int) (*NomenclatureCategoryWriteResponse, error) {
+func (c *Connection) RestoreNomenclatureCategoryV1(ctx context.Context, request NomenclatureV1CategoryRestoreRequest, timeoutSeconds *int) (*NomenclatureCategoryWriteResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -9179,7 +9179,7 @@ func (c *Connection) RestoreNomenclatureCategoryV1(ctx context.Context, request 
 
 // UpdateNomenclatureCategoryV1 sends POST /api/nomenclature/v1/category/update using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) UpdateNomenclatureCategoryV1(ctx context.Context, request NomenclatureV1CategoryUpdateJSONRequestBody, timeoutSeconds *int) (*NomenclatureCategoryWriteResponse, error) {
+func (c *Connection) UpdateNomenclatureCategoryV1(ctx context.Context, request NomenclatureV1CategoryUpdateRequest, timeoutSeconds *int) (*NomenclatureCategoryWriteResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -9200,7 +9200,7 @@ func (c *Connection) UpdateNomenclatureCategoryV1(ctx context.Context, request N
 
 // ListNomenclatureContainersV1 sends POST /api/nomenclature/v1/container/list using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) ListNomenclatureContainersV1(ctx context.Context, request NomenclatureV1ContainerListJSONRequestBody, timeoutSeconds *int) (*ContainerListResponse, error) {
+func (c *Connection) ListNomenclatureContainersV1(ctx context.Context, request NomenclatureV1ContainerListRequest, timeoutSeconds *int) (*ContainerListResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -9221,7 +9221,7 @@ func (c *Connection) ListNomenclatureContainersV1(ctx context.Context, request N
 
 // ListNomenclatureCustomCategoriesV1 sends POST /api/nomenclature/v1/custom-category/list using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) ListNomenclatureCustomCategoriesV1(ctx context.Context, request NomenclatureV1CustomCategoryListJSONRequestBody, timeoutSeconds *int) (*CustomCategoryListResponse, error) {
+func (c *Connection) ListNomenclatureCustomCategoriesV1(ctx context.Context, request NomenclatureV1CustomCategoryListRequest, timeoutSeconds *int) (*CustomCategoryListResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -9242,7 +9242,7 @@ func (c *Connection) ListNomenclatureCustomCategoriesV1(ctx context.Context, req
 
 // ListNomenclatureDiscountTypesV1 sends POST /api/nomenclature/v1/discount-type/list using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) ListNomenclatureDiscountTypesV1(ctx context.Context, request NomenclatureV1DiscountTypeListJSONRequestBody, timeoutSeconds *int) (*DiscountTypeListResponse, error) {
+func (c *Connection) ListNomenclatureDiscountTypesV1(ctx context.Context, request NomenclatureV1DiscountTypeListRequest, timeoutSeconds *int) (*DiscountTypeListResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -9265,7 +9265,7 @@ func (c *Connection) ListNomenclatureDiscountTypesV1(ctx context.Context, reques
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
 //
 // Deprecated: iiko marks this operation as deprecated.
-func (c *Connection) CreateNomenclatureGroupV1(ctx context.Context, request NomenclatureV1GroupCreateJSONRequestBody, timeoutSeconds *int) (*NomenclatureGroupCreateResponse, error) {
+func (c *Connection) CreateNomenclatureGroupV1(ctx context.Context, request NomenclatureV1GroupCreateRequest, timeoutSeconds *int) (*NomenclatureGroupCreateResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -9288,7 +9288,7 @@ func (c *Connection) CreateNomenclatureGroupV1(ctx context.Context, request Nome
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
 //
 // Deprecated: iiko marks this operation as deprecated.
-func (c *Connection) DeleteNomenclatureGroupV1(ctx context.Context, request NomenclatureV1GroupDeleteJSONRequestBody, timeoutSeconds *int) (*NomenclatureGroupDeleteResponse, error) {
+func (c *Connection) DeleteNomenclatureGroupV1(ctx context.Context, request NomenclatureV1GroupDeleteRequest, timeoutSeconds *int) (*NomenclatureGroupDeleteResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -9311,7 +9311,7 @@ func (c *Connection) DeleteNomenclatureGroupV1(ctx context.Context, request Nome
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
 //
 // Deprecated: iiko marks this operation as deprecated.
-func (c *Connection) ListNomenclatureGroupsV1(ctx context.Context, request NomenclatureV1GroupListJSONRequestBody, timeoutSeconds *int) (*NomenclatureGroupListResponse, error) {
+func (c *Connection) ListNomenclatureGroupsV1(ctx context.Context, request NomenclatureV1GroupListRequest, timeoutSeconds *int) (*NomenclatureGroupListResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -9334,7 +9334,7 @@ func (c *Connection) ListNomenclatureGroupsV1(ctx context.Context, request Nomen
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
 //
 // Deprecated: iiko marks this operation as deprecated.
-func (c *Connection) RestoreNomenclatureGroupV1(ctx context.Context, request NomenclatureV1GroupRestoreJSONRequestBody, timeoutSeconds *int) (*NomenclatureGroupUndeleteResponse, error) {
+func (c *Connection) RestoreNomenclatureGroupV1(ctx context.Context, request NomenclatureV1GroupRestoreRequest, timeoutSeconds *int) (*NomenclatureGroupUndeleteResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -9357,7 +9357,7 @@ func (c *Connection) RestoreNomenclatureGroupV1(ctx context.Context, request Nom
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
 //
 // Deprecated: iiko marks this operation as deprecated.
-func (c *Connection) UpdateNomenclatureGroupV1(ctx context.Context, request NomenclatureV1GroupUpdateJSONRequestBody, timeoutSeconds *int) (*NomenclatureGroupUpdateResponse, error) {
+func (c *Connection) UpdateNomenclatureGroupV1(ctx context.Context, request NomenclatureV1GroupUpdateRequest, timeoutSeconds *int) (*NomenclatureGroupUpdateResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -9378,7 +9378,7 @@ func (c *Connection) UpdateNomenclatureGroupV1(ctx context.Context, request Nome
 
 // ListNomenclatureMenusV1 sends POST /api/nomenclature/v1/menu/list using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) ListNomenclatureMenusV1(ctx context.Context, request NomenclatureV1MenuListJSONRequestBody, timeoutSeconds *int) (*MenuSectionListResponse, error) {
+func (c *Connection) ListNomenclatureMenusV1(ctx context.Context, request NomenclatureV1MenuListRequest, timeoutSeconds *int) (*MenuSectionListResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -9399,7 +9399,7 @@ func (c *Connection) ListNomenclatureMenusV1(ctx context.Context, request Nomenc
 
 // ListNomenclatureModifierSchemasV1 sends POST /api/nomenclature/v1/modifier-schema/list using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) ListNomenclatureModifierSchemasV1(ctx context.Context, request NomenclatureV1ModifierSchemaListJSONRequestBody, timeoutSeconds *int) (*ModifierSchemaListResponse, error) {
+func (c *Connection) ListNomenclatureModifierSchemasV1(ctx context.Context, request NomenclatureV1ModifierSchemaListRequest, timeoutSeconds *int) (*ModifierSchemaListResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -9420,7 +9420,7 @@ func (c *Connection) ListNomenclatureModifierSchemasV1(ctx context.Context, requ
 
 // ListNomenclatureNutritionComponentsV1 sends POST /api/nomenclature/v1/nutrition-component/list using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) ListNomenclatureNutritionComponentsV1(ctx context.Context, request NomenclatureV1NutritionComponentListJSONRequestBody, timeoutSeconds *int) (*NutritionComponentListResponse, error) {
+func (c *Connection) ListNomenclatureNutritionComponentsV1(ctx context.Context, request NomenclatureV1NutritionComponentListRequest, timeoutSeconds *int) (*NutritionComponentListResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -9441,7 +9441,7 @@ func (c *Connection) ListNomenclatureNutritionComponentsV1(ctx context.Context, 
 
 // GetNomenclatureOuterEconomicActivityNomenclatureCodesV1 sends POST /api/nomenclature/v1/outer_economic_activity_nomenclature_codes/get using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) GetNomenclatureOuterEconomicActivityNomenclatureCodesV1(ctx context.Context, request NomenclatureV1OuterEconomicActivityNomenclatureCodesGetJSONRequestBody, timeoutSeconds *int) (*OuterEconomicActivityNomenclatureCode, error) {
+func (c *Connection) GetNomenclatureOuterEconomicActivityNomenclatureCodesV1(ctx context.Context, request NomenclatureV1OuterEconomicActivityNomenclatureCodesGetRequest, timeoutSeconds *int) (*OuterEconomicActivityNomenclatureCode, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -9462,7 +9462,7 @@ func (c *Connection) GetNomenclatureOuterEconomicActivityNomenclatureCodesV1(ctx
 
 // ListNomenclatureOuterEconomicActivityNomenclatureCodesV1 sends POST /api/nomenclature/v1/outer_economic_activity_nomenclature_codes/list using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) ListNomenclatureOuterEconomicActivityNomenclatureCodesV1(ctx context.Context, request NomenclatureV1OuterEconomicActivityNomenclatureCodesListJSONRequestBody, timeoutSeconds *int) (*OuterEconomicActivityNomenclatureCodeListResponse, error) {
+func (c *Connection) ListNomenclatureOuterEconomicActivityNomenclatureCodesV1(ctx context.Context, request NomenclatureV1OuterEconomicActivityNomenclatureCodesListRequest, timeoutSeconds *int) (*OuterEconomicActivityNomenclatureCodeListResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -9483,7 +9483,7 @@ func (c *Connection) ListNomenclatureOuterEconomicActivityNomenclatureCodesV1(ct
 
 // ListNomenclaturePayInOutTypesV1 sends POST /api/nomenclature/v1/pay-in-out-type/list using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) ListNomenclaturePayInOutTypesV1(ctx context.Context, request NomenclatureV1PayInOutTypeListJSONRequestBody, timeoutSeconds *int) (*PayInOutTypeListResponse, error) {
+func (c *Connection) ListNomenclaturePayInOutTypesV1(ctx context.Context, request NomenclatureV1PayInOutTypeListRequest, timeoutSeconds *int) (*PayInOutTypeListResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -9504,7 +9504,7 @@ func (c *Connection) ListNomenclaturePayInOutTypesV1(ctx context.Context, reques
 
 // ListNomenclaturePlaceTypesV1 sends POST /api/nomenclature/v1/place-type/list using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) ListNomenclaturePlaceTypesV1(ctx context.Context, request NomenclatureV1PlaceTypeListJSONRequestBody, timeoutSeconds *int) (*PlaceTypeListResponse, error) {
+func (c *Connection) ListNomenclaturePlaceTypesV1(ctx context.Context, request NomenclatureV1PlaceTypeListRequest, timeoutSeconds *int) (*PlaceTypeListResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -9525,7 +9525,7 @@ func (c *Connection) ListNomenclaturePlaceTypesV1(ctx context.Context, request N
 
 // ListNomenclatureProducersV1 sends POST /api/nomenclature/v1/producer/list using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) ListNomenclatureProducersV1(ctx context.Context, request NomenclatureV1ProducerListJSONRequestBody, timeoutSeconds *int) (*ProducerListResponse, error) {
+func (c *Connection) ListNomenclatureProducersV1(ctx context.Context, request NomenclatureV1ProducerListRequest, timeoutSeconds *int) (*ProducerListResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -9546,7 +9546,7 @@ func (c *Connection) ListNomenclatureProducersV1(ctx context.Context, request No
 
 // CreateNomenclatureProductScaleV1 sends POST /api/nomenclature/v1/product-scale/create using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) CreateNomenclatureProductScaleV1(ctx context.Context, request NomenclatureV1ProductScaleCreateJSONRequestBody, timeoutSeconds *int) (*ProductScaleResponse, error) {
+func (c *Connection) CreateNomenclatureProductScaleV1(ctx context.Context, request NomenclatureV1ProductScaleCreateRequest, timeoutSeconds *int) (*ProductScaleResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -9567,7 +9567,7 @@ func (c *Connection) CreateNomenclatureProductScaleV1(ctx context.Context, reque
 
 // DeleteNomenclatureProductScaleV1 sends POST /api/nomenclature/v1/product-scale/delete using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) DeleteNomenclatureProductScaleV1(ctx context.Context, request NomenclatureV1ProductScaleDeleteJSONRequestBody, timeoutSeconds *int) (*ProductScaleResponse, error) {
+func (c *Connection) DeleteNomenclatureProductScaleV1(ctx context.Context, request NomenclatureV1ProductScaleDeleteRequest, timeoutSeconds *int) (*ProductScaleResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -9588,7 +9588,7 @@ func (c *Connection) DeleteNomenclatureProductScaleV1(ctx context.Context, reque
 
 // GetNomenclatureProductScaleV1 sends POST /api/nomenclature/v1/product-scale/get using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) GetNomenclatureProductScaleV1(ctx context.Context, request NomenclatureV1ProductScaleGetJSONRequestBody, timeoutSeconds *int) (*ProductScaleResponse, error) {
+func (c *Connection) GetNomenclatureProductScaleV1(ctx context.Context, request NomenclatureV1ProductScaleGetRequest, timeoutSeconds *int) (*ProductScaleResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -9609,7 +9609,7 @@ func (c *Connection) GetNomenclatureProductScaleV1(ctx context.Context, request 
 
 // ListNomenclatureProductScalesV1 sends POST /api/nomenclature/v1/product-scale/list using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) ListNomenclatureProductScalesV1(ctx context.Context, request NomenclatureV1ProductScaleListJSONRequestBody, timeoutSeconds *int) (*ProductScaleListResponse, error) {
+func (c *Connection) ListNomenclatureProductScalesV1(ctx context.Context, request NomenclatureV1ProductScaleListRequest, timeoutSeconds *int) (*ProductScaleListResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -9630,7 +9630,7 @@ func (c *Connection) ListNomenclatureProductScalesV1(ctx context.Context, reques
 
 // UpdateNomenclatureProductScaleV1 sends POST /api/nomenclature/v1/product-scale/update using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) UpdateNomenclatureProductScaleV1(ctx context.Context, request NomenclatureV1ProductScaleUpdateJSONRequestBody, timeoutSeconds *int) (*ProductScaleResponse, error) {
+func (c *Connection) UpdateNomenclatureProductScaleV1(ctx context.Context, request NomenclatureV1ProductScaleUpdateRequest, timeoutSeconds *int) (*ProductScaleResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -9651,7 +9651,7 @@ func (c *Connection) UpdateNomenclatureProductScaleV1(ctx context.Context, reque
 
 // ListNomenclatureProductSizesV1 sends POST /api/nomenclature/v1/product-size/list using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) ListNomenclatureProductSizesV1(ctx context.Context, request NomenclatureV1ProductSizeListJSONRequestBody, timeoutSeconds *int) (*ProductSizeListResponse, error) {
+func (c *Connection) ListNomenclatureProductSizesV1(ctx context.Context, request NomenclatureV1ProductSizeListRequest, timeoutSeconds *int) (*ProductSizeListResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -9672,7 +9672,7 @@ func (c *Connection) ListNomenclatureProductSizesV1(ctx context.Context, request
 
 // ListNomenclatureProductTagsV1 sends POST /api/nomenclature/v1/product-tag/list using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) ListNomenclatureProductTagsV1(ctx context.Context, request NomenclatureV1ProductTagListJSONRequestBody, timeoutSeconds *int) (*ProductTagListResponse, error) {
+func (c *Connection) ListNomenclatureProductTagsV1(ctx context.Context, request NomenclatureV1ProductTagListRequest, timeoutSeconds *int) (*ProductTagListResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -9695,7 +9695,7 @@ func (c *Connection) ListNomenclatureProductTagsV1(ctx context.Context, request 
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
 //
 // Deprecated: iiko marks this operation as deprecated.
-func (c *Connection) CreateNomenclatureProductV1(ctx context.Context, request NomenclatureV1ProductCreateJSONRequestBody, timeoutSeconds *int) (*NomenclatureProductCreateResponse, error) {
+func (c *Connection) CreateNomenclatureProductV1(ctx context.Context, request NomenclatureV1ProductCreateRequest, timeoutSeconds *int) (*NomenclatureProductCreateResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -9718,7 +9718,7 @@ func (c *Connection) CreateNomenclatureProductV1(ctx context.Context, request No
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
 //
 // Deprecated: iiko marks this operation as deprecated.
-func (c *Connection) DeleteNomenclatureProductV1(ctx context.Context, request NomenclatureV1ProductDeleteJSONRequestBody, timeoutSeconds *int) (*NomenclatureProductDeleteResponse, error) {
+func (c *Connection) DeleteNomenclatureProductV1(ctx context.Context, request NomenclatureV1ProductDeleteRequest, timeoutSeconds *int) (*NomenclatureProductDeleteResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -9741,7 +9741,7 @@ func (c *Connection) DeleteNomenclatureProductV1(ctx context.Context, request No
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
 //
 // Deprecated: iiko marks this operation as deprecated.
-func (c *Connection) ListNomenclatureProductsV1(ctx context.Context, request NomenclatureV1ProductListJSONRequestBody, timeoutSeconds *int) (*NomenclatureProductListResponse, error) {
+func (c *Connection) ListNomenclatureProductsV1(ctx context.Context, request NomenclatureV1ProductListRequest, timeoutSeconds *int) (*NomenclatureProductListResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -9764,7 +9764,7 @@ func (c *Connection) ListNomenclatureProductsV1(ctx context.Context, request Nom
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
 //
 // Deprecated: iiko marks this operation as deprecated.
-func (c *Connection) RestoreNomenclatureProductV1(ctx context.Context, request NomenclatureV1ProductRestoreJSONRequestBody, timeoutSeconds *int) (*NomenclatureProductUndeleteResponse, error) {
+func (c *Connection) RestoreNomenclatureProductV1(ctx context.Context, request NomenclatureV1ProductRestoreRequest, timeoutSeconds *int) (*NomenclatureProductUndeleteResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -9787,7 +9787,7 @@ func (c *Connection) RestoreNomenclatureProductV1(ctx context.Context, request N
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
 //
 // Deprecated: iiko marks this operation as deprecated.
-func (c *Connection) UpdateNomenclatureProductV1(ctx context.Context, request NomenclatureV1ProductUpdateJSONRequestBody, timeoutSeconds *int) (*NomenclatureProductUpdateResponse, error) {
+func (c *Connection) UpdateNomenclatureProductV1(ctx context.Context, request NomenclatureV1ProductUpdateRequest, timeoutSeconds *int) (*NomenclatureProductUpdateResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -9810,7 +9810,7 @@ func (c *Connection) UpdateNomenclatureProductV1(ctx context.Context, request No
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
 //
 // Deprecated: iiko marks this operation as deprecated.
-func (c *Connection) UpdateNomenclatureProductBarcodesV1(ctx context.Context, request NomenclatureV1ProductUpdateBarcodesJSONRequestBody, timeoutSeconds *int) (*NomenclatureProductUpdateBarcodesResponse, error) {
+func (c *Connection) UpdateNomenclatureProductBarcodesV1(ctx context.Context, request NomenclatureV1ProductUpdateBarcodesRequest, timeoutSeconds *int) (*NomenclatureProductUpdateBarcodesResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -9831,7 +9831,7 @@ func (c *Connection) UpdateNomenclatureProductBarcodesV1(ctx context.Context, re
 
 // ListNomenclatureScheduleTypesV1 sends POST /api/nomenclature/v1/schedule-type/list using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) ListNomenclatureScheduleTypesV1(ctx context.Context, request NomenclatureV1ScheduleTypeListJSONRequestBody, timeoutSeconds *int) (*ScheduleTypeListResponse, error) {
+func (c *Connection) ListNomenclatureScheduleTypesV1(ctx context.Context, request NomenclatureV1ScheduleTypeListRequest, timeoutSeconds *int) (*ScheduleTypeListResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -9852,7 +9852,7 @@ func (c *Connection) ListNomenclatureScheduleTypesV1(ctx context.Context, reques
 
 // GetNomenclatureAssemblyChartAssembledV2 sends POST /api/nomenclature/v2/assembly-chart/assembled using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) GetNomenclatureAssemblyChartAssembledV2(ctx context.Context, request NomenclatureV2AssemblyChartAssembledJSONRequestBody, timeoutSeconds *int) (*AssemblyChartResponse, error) {
+func (c *Connection) GetNomenclatureAssemblyChartAssembledV2(ctx context.Context, request NomenclatureV2AssemblyChartAssembledRequest, timeoutSeconds *int) (*AssemblyChartResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -9873,7 +9873,7 @@ func (c *Connection) GetNomenclatureAssemblyChartAssembledV2(ctx context.Context
 
 // CreateNomenclatureAssemblyChartV2 sends POST /api/nomenclature/v2/assembly-chart/create using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) CreateNomenclatureAssemblyChartV2(ctx context.Context, request NomenclatureV2AssemblyChartCreateJSONRequestBody, timeoutSeconds *int) (*AssemblyChartCommonResponse, error) {
+func (c *Connection) CreateNomenclatureAssemblyChartV2(ctx context.Context, request NomenclatureV2AssemblyChartCreateRequest, timeoutSeconds *int) (*AssemblyChartCommonResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -9894,7 +9894,7 @@ func (c *Connection) CreateNomenclatureAssemblyChartV2(ctx context.Context, requ
 
 // DeleteNomenclatureAssemblyChartV2 sends POST /api/nomenclature/v2/assembly-chart/delete using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) DeleteNomenclatureAssemblyChartV2(ctx context.Context, request NomenclatureV2AssemblyChartDeleteJSONRequestBody, timeoutSeconds *int) (*AssemblyChartCommonResponse, error) {
+func (c *Connection) DeleteNomenclatureAssemblyChartV2(ctx context.Context, request NomenclatureV2AssemblyChartDeleteRequest, timeoutSeconds *int) (*AssemblyChartCommonResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -9915,7 +9915,7 @@ func (c *Connection) DeleteNomenclatureAssemblyChartV2(ctx context.Context, requ
 
 // GetNomenclatureAssemblyChartV2 sends POST /api/nomenclature/v2/assembly-chart/get using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) GetNomenclatureAssemblyChartV2(ctx context.Context, request NomenclatureV2AssemblyChartGetJSONRequestBody, timeoutSeconds *int) (*AssemblyChartResponse, error) {
+func (c *Connection) GetNomenclatureAssemblyChartV2(ctx context.Context, request NomenclatureV2AssemblyChartGetRequest, timeoutSeconds *int) (*AssemblyChartResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -9936,7 +9936,7 @@ func (c *Connection) GetNomenclatureAssemblyChartV2(ctx context.Context, request
 
 // ListNomenclatureAssemblyChartsV2 sends POST /api/nomenclature/v2/assembly-chart/list using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) ListNomenclatureAssemblyChartsV2(ctx context.Context, request NomenclatureV2AssemblyChartListJSONRequestBody, timeoutSeconds *int) (*AssemblyChartListResponse, error) {
+func (c *Connection) ListNomenclatureAssemblyChartsV2(ctx context.Context, request NomenclatureV2AssemblyChartListRequest, timeoutSeconds *int) (*AssemblyChartListResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -9957,7 +9957,7 @@ func (c *Connection) ListNomenclatureAssemblyChartsV2(ctx context.Context, reque
 
 // GetNomenclatureAssemblyChartPreparedV2 sends POST /api/nomenclature/v2/assembly-chart/prepared using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) GetNomenclatureAssemblyChartPreparedV2(ctx context.Context, request NomenclatureV2AssemblyChartPreparedJSONRequestBody, timeoutSeconds *int) (*PreparedChartDto, error) {
+func (c *Connection) GetNomenclatureAssemblyChartPreparedV2(ctx context.Context, request NomenclatureV2AssemblyChartPreparedRequest, timeoutSeconds *int) (*PreparedChartDto, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -9978,7 +9978,7 @@ func (c *Connection) GetNomenclatureAssemblyChartPreparedV2(ctx context.Context,
 
 // GetNomenclatureAssemblyChartTreeV2 sends POST /api/nomenclature/v2/assembly-chart/tree using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) GetNomenclatureAssemblyChartTreeV2(ctx context.Context, request NomenclatureV2AssemblyChartTreeJSONRequestBody, timeoutSeconds *int) (*ChartTreeNodeDto, error) {
+func (c *Connection) GetNomenclatureAssemblyChartTreeV2(ctx context.Context, request NomenclatureV2AssemblyChartTreeRequest, timeoutSeconds *int) (*ChartTreeNodeDto, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -9999,7 +9999,7 @@ func (c *Connection) GetNomenclatureAssemblyChartTreeV2(ctx context.Context, req
 
 // UpdateNomenclatureAssemblyChartV2 sends POST /api/nomenclature/v2/assembly-chart/update using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) UpdateNomenclatureAssemblyChartV2(ctx context.Context, request NomenclatureV2AssemblyChartUpdateJSONRequestBody, timeoutSeconds *int) (*AssemblyChartCommonResponse, error) {
+func (c *Connection) UpdateNomenclatureAssemblyChartV2(ctx context.Context, request NomenclatureV2AssemblyChartUpdateRequest, timeoutSeconds *int) (*AssemblyChartCommonResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -10020,7 +10020,7 @@ func (c *Connection) UpdateNomenclatureAssemblyChartV2(ctx context.Context, requ
 
 // CreateNomenclatureGroupV2 sends POST /api/nomenclature/v2/group/create using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) CreateNomenclatureGroupV2(ctx context.Context, request NomenclatureV2GroupCreateJSONRequestBody, timeoutSeconds *int) (*NomenclatureGroupCreateResponse, error) {
+func (c *Connection) CreateNomenclatureGroupV2(ctx context.Context, request NomenclatureV2GroupCreateRequest, timeoutSeconds *int) (*NomenclatureGroupCreateResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -10041,7 +10041,7 @@ func (c *Connection) CreateNomenclatureGroupV2(ctx context.Context, request Nome
 
 // DeleteNomenclatureGroupV2 sends POST /api/nomenclature/v2/group/delete using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) DeleteNomenclatureGroupV2(ctx context.Context, request NomenclatureV2GroupDeleteJSONRequestBody, timeoutSeconds *int) (*NomenclatureGroupDeleteResponse, error) {
+func (c *Connection) DeleteNomenclatureGroupV2(ctx context.Context, request NomenclatureV2GroupDeleteRequest, timeoutSeconds *int) (*NomenclatureGroupDeleteResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -10062,7 +10062,7 @@ func (c *Connection) DeleteNomenclatureGroupV2(ctx context.Context, request Nome
 
 // ListNomenclatureGroupsV2 sends POST /api/nomenclature/v2/group/list using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) ListNomenclatureGroupsV2(ctx context.Context, request NomenclatureV2GroupListJSONRequestBody, timeoutSeconds *int) (*NomenclatureGroupListResponse, error) {
+func (c *Connection) ListNomenclatureGroupsV2(ctx context.Context, request NomenclatureV2GroupListRequest, timeoutSeconds *int) (*NomenclatureGroupListResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -10083,7 +10083,7 @@ func (c *Connection) ListNomenclatureGroupsV2(ctx context.Context, request Nomen
 
 // RestoreNomenclatureGroupV2 sends POST /api/nomenclature/v2/group/restore using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) RestoreNomenclatureGroupV2(ctx context.Context, request NomenclatureV2GroupRestoreJSONRequestBody, timeoutSeconds *int) (*NomenclatureGroupUndeleteResponse, error) {
+func (c *Connection) RestoreNomenclatureGroupV2(ctx context.Context, request NomenclatureV2GroupRestoreRequest, timeoutSeconds *int) (*NomenclatureGroupUndeleteResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -10104,7 +10104,7 @@ func (c *Connection) RestoreNomenclatureGroupV2(ctx context.Context, request Nom
 
 // UpdateNomenclatureGroupV2 sends POST /api/nomenclature/v2/group/update using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) UpdateNomenclatureGroupV2(ctx context.Context, request NomenclatureV2GroupUpdateJSONRequestBody, timeoutSeconds *int) (*NomenclatureGroupUpdateResponse, error) {
+func (c *Connection) UpdateNomenclatureGroupV2(ctx context.Context, request NomenclatureV2GroupUpdateRequest, timeoutSeconds *int) (*NomenclatureGroupUpdateResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -10125,7 +10125,7 @@ func (c *Connection) UpdateNomenclatureGroupV2(ctx context.Context, request Nome
 
 // CreateNomenclatureProductV2 sends POST /api/nomenclature/v2/product/create using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) CreateNomenclatureProductV2(ctx context.Context, request NomenclatureV2ProductCreateJSONRequestBody, timeoutSeconds *int) (*NomenclatureProductCreateResponse, error) {
+func (c *Connection) CreateNomenclatureProductV2(ctx context.Context, request NomenclatureV2ProductCreateRequest, timeoutSeconds *int) (*NomenclatureProductCreateResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -10146,7 +10146,7 @@ func (c *Connection) CreateNomenclatureProductV2(ctx context.Context, request No
 
 // DeleteNomenclatureProductV2 sends POST /api/nomenclature/v2/product/delete using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) DeleteNomenclatureProductV2(ctx context.Context, request NomenclatureV2ProductDeleteJSONRequestBody, timeoutSeconds *int) (*NomenclatureProductDeleteResponse, error) {
+func (c *Connection) DeleteNomenclatureProductV2(ctx context.Context, request NomenclatureV2ProductDeleteRequest, timeoutSeconds *int) (*NomenclatureProductDeleteResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -10167,7 +10167,7 @@ func (c *Connection) DeleteNomenclatureProductV2(ctx context.Context, request No
 
 // ListNomenclatureProductsV2 sends POST /api/nomenclature/v2/product/list using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) ListNomenclatureProductsV2(ctx context.Context, request NomenclatureV2ProductListJSONRequestBody, timeoutSeconds *int) (*NomenclatureProductListResponse, error) {
+func (c *Connection) ListNomenclatureProductsV2(ctx context.Context, request NomenclatureV2ProductListRequest, timeoutSeconds *int) (*NomenclatureProductListResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -10188,7 +10188,7 @@ func (c *Connection) ListNomenclatureProductsV2(ctx context.Context, request Nom
 
 // RestoreNomenclatureProductV2 sends POST /api/nomenclature/v2/product/restore using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) RestoreNomenclatureProductV2(ctx context.Context, request NomenclatureV2ProductRestoreJSONRequestBody, timeoutSeconds *int) (*NomenclatureProductUndeleteResponse, error) {
+func (c *Connection) RestoreNomenclatureProductV2(ctx context.Context, request NomenclatureV2ProductRestoreRequest, timeoutSeconds *int) (*NomenclatureProductUndeleteResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -10209,7 +10209,7 @@ func (c *Connection) RestoreNomenclatureProductV2(ctx context.Context, request N
 
 // UpdateNomenclatureProductV2 sends POST /api/nomenclature/v2/product/update using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) UpdateNomenclatureProductV2(ctx context.Context, request NomenclatureV2ProductUpdateJSONRequestBody, timeoutSeconds *int) (*NomenclatureProductUpdateResponse, error) {
+func (c *Connection) UpdateNomenclatureProductV2(ctx context.Context, request NomenclatureV2ProductUpdateRequest, timeoutSeconds *int) (*NomenclatureProductUpdateResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -10230,7 +10230,7 @@ func (c *Connection) UpdateNomenclatureProductV2(ctx context.Context, request No
 
 // UpdateNomenclatureProductBarcodesV2 sends POST /api/nomenclature/v2/product/update_barcodes using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) UpdateNomenclatureProductBarcodesV2(ctx context.Context, request NomenclatureV2ProductUpdateBarcodesJSONRequestBody, timeoutSeconds *int) (*NomenclatureProductUpdateBarcodesResponse, error) {
+func (c *Connection) UpdateNomenclatureProductBarcodesV2(ctx context.Context, request NomenclatureV2ProductUpdateBarcodesRequest, timeoutSeconds *int) (*NomenclatureProductUpdateBarcodesResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -10251,7 +10251,7 @@ func (c *Connection) UpdateNomenclatureProductBarcodesV2(ctx context.Context, re
 
 // CreateNomenclatureAssemblyChartV3 sends POST /api/nomenclature/v3/assembly-chart/create using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) CreateNomenclatureAssemblyChartV3(ctx context.Context, request NomenclatureV3AssemblyChartCreateJSONRequestBody, timeoutSeconds *int) (*AssemblyChartCommonResponseV3, error) {
+func (c *Connection) CreateNomenclatureAssemblyChartV3(ctx context.Context, request NomenclatureV3AssemblyChartCreateRequest, timeoutSeconds *int) (*AssemblyChartCommonResponseV3, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -10272,7 +10272,7 @@ func (c *Connection) CreateNomenclatureAssemblyChartV3(ctx context.Context, requ
 
 // DeleteNomenclatureAssemblyChartV3 sends POST /api/nomenclature/v3/assembly-chart/delete using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) DeleteNomenclatureAssemblyChartV3(ctx context.Context, request NomenclatureV3AssemblyChartDeleteJSONRequestBody, timeoutSeconds *int) (*AssemblyChartCommonResponseV3, error) {
+func (c *Connection) DeleteNomenclatureAssemblyChartV3(ctx context.Context, request NomenclatureV3AssemblyChartDeleteRequest, timeoutSeconds *int) (*AssemblyChartCommonResponseV3, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -10293,7 +10293,7 @@ func (c *Connection) DeleteNomenclatureAssemblyChartV3(ctx context.Context, requ
 
 // GetNomenclatureAssemblyChartV3 sends POST /api/nomenclature/v3/assembly-chart/get using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) GetNomenclatureAssemblyChartV3(ctx context.Context, request NomenclatureV3AssemblyChartGetJSONRequestBody, timeoutSeconds *int) (*AssemblyChartResponseV3, error) {
+func (c *Connection) GetNomenclatureAssemblyChartV3(ctx context.Context, request NomenclatureV3AssemblyChartGetRequest, timeoutSeconds *int) (*AssemblyChartResponseV3, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -10314,7 +10314,7 @@ func (c *Connection) GetNomenclatureAssemblyChartV3(ctx context.Context, request
 
 // ListNomenclatureAssemblyChartsV3 sends POST /api/nomenclature/v3/assembly-chart/list using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) ListNomenclatureAssemblyChartsV3(ctx context.Context, request NomenclatureV3AssemblyChartListJSONRequestBody, timeoutSeconds *int) (*AssemblyChartListResponseV3, error) {
+func (c *Connection) ListNomenclatureAssemblyChartsV3(ctx context.Context, request NomenclatureV3AssemblyChartListRequest, timeoutSeconds *int) (*AssemblyChartListResponseV3, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -10335,7 +10335,7 @@ func (c *Connection) ListNomenclatureAssemblyChartsV3(ctx context.Context, reque
 
 // GetNomenclatureAssemblyChartResolveV3 sends POST /api/nomenclature/v3/assembly-chart/resolve using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) GetNomenclatureAssemblyChartResolveV3(ctx context.Context, request NomenclatureV3AssemblyChartResolveJSONRequestBody, timeoutSeconds *int) (*ResolveResponseV3, error) {
+func (c *Connection) GetNomenclatureAssemblyChartResolveV3(ctx context.Context, request NomenclatureV3AssemblyChartResolveRequest, timeoutSeconds *int) (*ResolveResponseV3, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -10356,7 +10356,7 @@ func (c *Connection) GetNomenclatureAssemblyChartResolveV3(ctx context.Context, 
 
 // UpdateNomenclatureAssemblyChartV3 sends POST /api/nomenclature/v3/assembly-chart/update using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) UpdateNomenclatureAssemblyChartV3(ctx context.Context, request NomenclatureV3AssemblyChartUpdateJSONRequestBody, timeoutSeconds *int) (*AssemblyChartCommonResponseV3, error) {
+func (c *Connection) UpdateNomenclatureAssemblyChartV3(ctx context.Context, request NomenclatureV3AssemblyChartUpdateRequest, timeoutSeconds *int) (*AssemblyChartCommonResponseV3, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -10377,7 +10377,7 @@ func (c *Connection) UpdateNomenclatureAssemblyChartV3(ctx context.Context, requ
 
 // ListPlatformEventsV1 sends POST /api/platform/v1/events/list using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) ListPlatformEventsV1(ctx context.Context, request PlatformV1EventsListJSONRequestBody, timeoutSeconds *int) (*EventListResponse, error) {
+func (c *Connection) ListPlatformEventsV1(ctx context.Context, request PlatformV1EventsListRequest, timeoutSeconds *int) (*EventListResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -10398,7 +10398,7 @@ func (c *Connection) ListPlatformEventsV1(ctx context.Context, request PlatformV
 
 // ListPlatformEventsMetadatasV1 sends POST /api/platform/v1/events/metadata/list using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) ListPlatformEventsMetadatasV1(ctx context.Context, request PlatformV1EventsMetadataListJSONRequestBody, timeoutSeconds *int) (*EventMetadataListResponse, error) {
+func (c *Connection) ListPlatformEventsMetadatasV1(ctx context.Context, request PlatformV1EventsMetadataListRequest, timeoutSeconds *int) (*EventMetadataListResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -10418,7 +10418,7 @@ func (c *Connection) ListPlatformEventsMetadatasV1(ctx context.Context, request 
 }
 
 // CreatePurchasingOrdersV1 sends POST /api/purchasing/v1/orders/create using the authenticated connection.
-func (c *Connection) CreatePurchasingOrdersV1(ctx context.Context, request PurchasingV1OrdersCreateJSONRequestBody) (*InternalOrdersCreateOrderResponse, error) {
+func (c *Connection) CreatePurchasingOrdersV1(ctx context.Context, request PurchasingV1OrdersCreateRequest) (*OrdersCreateOrderResponse, error) {
 	resp, err := c.PurchasingV1OrdersCreateWithResponse(ctx, request)
 	if err != nil {
 		return nil, err
@@ -10434,7 +10434,7 @@ func (c *Connection) CreatePurchasingOrdersV1(ctx context.Context, request Purch
 }
 
 // GetPurchasingOrdersV1 sends POST /api/purchasing/v1/orders/get using the authenticated connection.
-func (c *Connection) GetPurchasingOrdersV1(ctx context.Context, request PurchasingV1OrdersGetJSONRequestBody) (*Order, error) {
+func (c *Connection) GetPurchasingOrdersV1(ctx context.Context, request PurchasingV1OrdersGetRequest) (*Order, error) {
 	resp, err := c.PurchasingV1OrdersGetWithResponse(ctx, request)
 	if err != nil {
 		return nil, err
@@ -10450,7 +10450,7 @@ func (c *Connection) GetPurchasingOrdersV1(ctx context.Context, request Purchasi
 }
 
 // ListPurchasingOrdersV1 sends POST /api/purchasing/v1/orders/list using the authenticated connection.
-func (c *Connection) ListPurchasingOrdersV1(ctx context.Context, request PurchasingV1OrdersListJSONRequestBody) (*InternalOrdersOrderListResponse, error) {
+func (c *Connection) ListPurchasingOrdersV1(ctx context.Context, request PurchasingV1OrdersListRequest) (*OrdersOrderListResponse, error) {
 	resp, err := c.PurchasingV1OrdersListWithResponse(ctx, request)
 	if err != nil {
 		return nil, err
@@ -10466,7 +10466,7 @@ func (c *Connection) ListPurchasingOrdersV1(ctx context.Context, request Purchas
 }
 
 // AddPurchasingOrdersProductsV1 sends POST /api/purchasing/v1/orders/products/add using the authenticated connection.
-func (c *Connection) AddPurchasingOrdersProductsV1(ctx context.Context, request PurchasingV1OrdersProductsAddJSONRequestBody) (*InternalOrdersCreateOrderResponse, error) {
+func (c *Connection) AddPurchasingOrdersProductsV1(ctx context.Context, request PurchasingV1OrdersProductsAddRequest) (*OrdersCreateOrderResponse, error) {
 	resp, err := c.PurchasingV1OrdersProductsAddWithResponse(ctx, request)
 	if err != nil {
 		return nil, err
@@ -10482,7 +10482,7 @@ func (c *Connection) AddPurchasingOrdersProductsV1(ctx context.Context, request 
 }
 
 // SelectPurchasingOrdersSupplierV1 sends POST /api/purchasing/v1/orders/supplier/select using the authenticated connection.
-func (c *Connection) SelectPurchasingOrdersSupplierV1(ctx context.Context, request PurchasingV1OrdersSupplierSelectJSONRequestBody) (*InternalOrdersCreateOrderResponse, error) {
+func (c *Connection) SelectPurchasingOrdersSupplierV1(ctx context.Context, request PurchasingV1OrdersSupplierSelectRequest) (*OrdersCreateOrderResponse, error) {
 	resp, err := c.PurchasingV1OrdersSupplierSelectWithResponse(ctx, request)
 	if err != nil {
 		return nil, err
@@ -10498,7 +10498,7 @@ func (c *Connection) SelectPurchasingOrdersSupplierV1(ctx context.Context, reque
 }
 
 // GetPurchasingOrdersTaskStatusV1 sends POST /api/purchasing/v1/orders/task_status using the authenticated connection.
-func (c *Connection) GetPurchasingOrdersTaskStatusV1(ctx context.Context, request PurchasingV1OrdersTaskStatusJSONRequestBody) (*InternalOrdersTaskStatusResponse, error) {
+func (c *Connection) GetPurchasingOrdersTaskStatusV1(ctx context.Context, request PurchasingV1OrdersTaskStatusRequest) (*OrdersTaskStatusResponse, error) {
 	resp, err := c.PurchasingV1OrdersTaskStatusWithResponse(ctx, request)
 	if err != nil {
 		return nil, err
@@ -10514,7 +10514,7 @@ func (c *Connection) GetPurchasingOrdersTaskStatusV1(ctx context.Context, reques
 }
 
 // SelectPurchasingOrdersUnitsV1 sends POST /api/purchasing/v1/orders/units/select using the authenticated connection.
-func (c *Connection) SelectPurchasingOrdersUnitsV1(ctx context.Context, request PurchasingV1OrdersUnitsSelectJSONRequestBody) (*InternalOrdersCreateOrderResponse, error) {
+func (c *Connection) SelectPurchasingOrdersUnitsV1(ctx context.Context, request PurchasingV1OrdersUnitsSelectRequest) (*OrdersCreateOrderResponse, error) {
 	resp, err := c.PurchasingV1OrdersUnitsSelectWithResponse(ctx, request)
 	if err != nil {
 		return nil, err
@@ -10530,7 +10530,7 @@ func (c *Connection) SelectPurchasingOrdersUnitsV1(ctx context.Context, request 
 }
 
 // ActivatePurchasingWorkflowsV1 sends POST /api/purchasing/v1/workflows/activate using the authenticated connection.
-func (c *Connection) ActivatePurchasingWorkflowsV1(ctx context.Context, request PurchasingV1WorkflowsActivateJSONRequestBody) (*InternalWorkflowWorkflowStatusToggleResponse, error) {
+func (c *Connection) ActivatePurchasingWorkflowsV1(ctx context.Context, request PurchasingV1WorkflowsActivateRequest) (*WorkflowWorkflowStatusToggleResponse, error) {
 	resp, err := c.PurchasingV1WorkflowsActivateWithResponse(ctx, request)
 	if err != nil {
 		return nil, err
@@ -10546,7 +10546,7 @@ func (c *Connection) ActivatePurchasingWorkflowsV1(ctx context.Context, request 
 }
 
 // DeactivatePurchasingWorkflowsV1 sends POST /api/purchasing/v1/workflows/deactivate using the authenticated connection.
-func (c *Connection) DeactivatePurchasingWorkflowsV1(ctx context.Context, request PurchasingV1WorkflowsDeactivateJSONRequestBody) (*InternalWorkflowWorkflowStatusToggleResponse, error) {
+func (c *Connection) DeactivatePurchasingWorkflowsV1(ctx context.Context, request PurchasingV1WorkflowsDeactivateRequest) (*WorkflowWorkflowStatusToggleResponse, error) {
 	resp, err := c.PurchasingV1WorkflowsDeactivateWithResponse(ctx, request)
 	if err != nil {
 		return nil, err
@@ -10562,7 +10562,7 @@ func (c *Connection) DeactivatePurchasingWorkflowsV1(ctx context.Context, reques
 }
 
 // GetPurchasingWorkflowsV1 sends POST /api/purchasing/v1/workflows/get using the authenticated connection.
-func (c *Connection) GetPurchasingWorkflowsV1(ctx context.Context, request PurchasingV1WorkflowsGetJSONRequestBody) (*Workflow, error) {
+func (c *Connection) GetPurchasingWorkflowsV1(ctx context.Context, request PurchasingV1WorkflowsGetRequest) (*Workflow, error) {
 	resp, err := c.PurchasingV1WorkflowsGetWithResponse(ctx, request)
 	if err != nil {
 		return nil, err
@@ -10578,7 +10578,7 @@ func (c *Connection) GetPurchasingWorkflowsV1(ctx context.Context, request Purch
 }
 
 // ListPurchasingWorkflowsV1 sends POST /api/purchasing/v1/workflows/list using the authenticated connection.
-func (c *Connection) ListPurchasingWorkflowsV1(ctx context.Context, request PurchasingV1WorkflowsListJSONRequestBody) (*InternalWorkflowWorkflowListResponse, error) {
+func (c *Connection) ListPurchasingWorkflowsV1(ctx context.Context, request PurchasingV1WorkflowsListRequest) (*WorkflowWorkflowListResponse, error) {
 	resp, err := c.PurchasingV1WorkflowsListWithResponse(ctx, request)
 	if err != nil {
 		return nil, err
@@ -10595,7 +10595,7 @@ func (c *Connection) ListPurchasingWorkflowsV1(ctx context.Context, request Purc
 
 // ListReportingIncomePlansV1 sends POST /api/reporting/v1/income-plan/list using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) ListReportingIncomePlansV1(ctx context.Context, request ReportingV1IncomePlanListJSONRequestBody, timeoutSeconds *int) (*GetIncomePlanResponse, error) {
+func (c *Connection) ListReportingIncomePlansV1(ctx context.Context, request ReportingV1IncomePlanListRequest, timeoutSeconds *int) (*GetIncomePlanResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -10616,7 +10616,7 @@ func (c *Connection) ListReportingIncomePlansV1(ctx context.Context, request Rep
 
 // GetReportingOLAPColumnsV1 sends POST /api/reporting/v1/olap/columns/get using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) GetReportingOLAPColumnsV1(ctx context.Context, request ReportingV1OlapColumnsGetJSONRequestBody, timeoutSeconds *int) (*[]OlapColumn, error) {
+func (c *Connection) GetReportingOLAPColumnsV1(ctx context.Context, request ReportingV1OlapColumnsGetRequest, timeoutSeconds *int) (*[]OlapColumn, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -10637,7 +10637,7 @@ func (c *Connection) GetReportingOLAPColumnsV1(ctx context.Context, request Repo
 
 // GetReportingOLAPV1 sends POST /api/reporting/v1/olap/get using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) GetReportingOLAPV1(ctx context.Context, request ReportingV1OlapGetJSONRequestBody, timeoutSeconds *int) (*GetOlapReportResponse, error) {
+func (c *Connection) GetReportingOLAPV1(ctx context.Context, request ReportingV1OlapGetRequest, timeoutSeconds *int) (*GetOlapReportResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -10658,7 +10658,7 @@ func (c *Connection) GetReportingOLAPV1(ctx context.Context, request ReportingV1
 
 // GetReportingOLAPPresetsV1 sends POST /api/reporting/v1/olap/presets/get using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) GetReportingOLAPPresetsV1(ctx context.Context, request ReportingV1OlapPresetsGetJSONRequestBody, timeoutSeconds *int) (*GetOlapReportResponse, error) {
+func (c *Connection) GetReportingOLAPPresetsV1(ctx context.Context, request ReportingV1OlapPresetsGetRequest, timeoutSeconds *int) (*GetOlapReportResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -10679,7 +10679,7 @@ func (c *Connection) GetReportingOLAPPresetsV1(ctx context.Context, request Repo
 
 // ListReportingOLAPPresetsV1 sends POST /api/reporting/v1/olap/presets/list using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) ListReportingOLAPPresetsV1(ctx context.Context, request ReportingV1OlapPresetsListJSONRequestBody, timeoutSeconds *int) (*[]OlapPreset, error) {
+func (c *Connection) ListReportingOLAPPresetsV1(ctx context.Context, request ReportingV1OlapPresetsListRequest, timeoutSeconds *int) (*[]OlapPreset, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -10700,7 +10700,7 @@ func (c *Connection) ListReportingOLAPPresetsV1(ctx context.Context, request Rep
 
 // ListTerminalsCashRegistersV1 sends POST /api/terminals/v1/cash-registers/list using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) ListTerminalsCashRegistersV1(ctx context.Context, request TerminalsV1CashRegistersListJSONRequestBody, timeoutSeconds *int) (*CashRegisterListResponse, error) {
+func (c *Connection) ListTerminalsCashRegistersV1(ctx context.Context, request TerminalsV1CashRegistersListRequest, timeoutSeconds *int) (*CashRegisterListResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
@@ -10721,7 +10721,7 @@ func (c *Connection) ListTerminalsCashRegistersV1(ctx context.Context, request T
 
 // ListTerminalsTerminalsV1 sends POST /api/terminals/v1/terminals/list using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) ListTerminalsTerminalsV1(ctx context.Context, request TerminalsV1TerminalsListJSONRequestBody, timeoutSeconds *int) (*TerminalListResponse, error) {
+func (c *Connection) ListTerminalsTerminalsV1(ctx context.Context, request TerminalsV1TerminalsListRequest, timeoutSeconds *int) (*TerminalListResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err

@@ -6,7 +6,7 @@
 
 ## internal-document-assembly-chart-v2-saverequest
 
-OpenAPI `internal_document_assembly_chart_v2.SaveRequest`. Go [`InternalDocumentAssemblyChartV2SaveRequest`](../../api.gen.go#L23577).
+OpenAPI `internal_document_assembly_chart_v2.SaveRequest`. Go [`AssemblyChartV2SaveRequest`](../../models.gen.go#L9).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |

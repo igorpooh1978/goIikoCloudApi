@@ -6,7 +6,7 @@
 
 ## internal-attendance-attendancecreaterequest
 
-OpenAPI `internal_attendance.AttendanceCreateRequest`. Go [`InternalAttendanceAttendanceCreateRequest`](../../api.gen.go#L23250).
+OpenAPI `internal_attendance.AttendanceCreateRequest`. Go [`AttendanceAttendanceCreateRequest`](../../models.gen.go#L18).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -27,11 +27,11 @@ OpenAPI `internal_attendance.AttendanceCreateRequest`. Go [`InternalAttendanceAt
 
 ## internal-attendance-attendancecreateresponse
 
-OpenAPI `internal_attendance.AttendanceCreateResponse`. Go [`InternalAttendanceAttendanceCreateResponse`](../../api.gen.go#L23283).
+OpenAPI `internal_attendance.AttendanceCreateResponse`. Go [`AttendanceAttendanceCreateResponse`](../../models.gen.go#L21).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
-| `attendance` | Подробности приведены в описании схемы OpenAPI. | `allOf` ([`InternalAttendanceAttendanceResponse`](models-internal-attendance.md#internal-attendance-attendanceresponse)) | необязательное | — |
+| `attendance` | Подробности приведены в описании схемы OpenAPI. | `allOf` ([`AttendanceAttendanceResponse`](models-internal-attendance.md#internal-attendance-attendanceresponse)) | необязательное | — |
 
 Используется в операциях
 
@@ -39,7 +39,7 @@ OpenAPI `internal_attendance.AttendanceCreateResponse`. Go [`InternalAttendanceA
 
 ## internal-attendance-attendancedeleterequest
 
-OpenAPI `internal_attendance.AttendanceDeleteRequest`. Go [`InternalAttendanceAttendanceDeleteRequest`](../../api.gen.go#L23289).
+OpenAPI `internal_attendance.AttendanceDeleteRequest`. Go [`AttendanceAttendanceDeleteRequest`](../../models.gen.go#L24).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -52,7 +52,7 @@ OpenAPI `internal_attendance.AttendanceDeleteRequest`. Go [`InternalAttendanceAt
 
 ## internal-attendance-attendancedeleteresponse
 
-OpenAPI `internal_attendance.AttendanceDeleteResponse`. Go [`InternalAttendanceAttendanceDeleteResponse`](../../api.gen.go#L23298).
+OpenAPI `internal_attendance.AttendanceDeleteResponse`. Go [`AttendanceAttendanceDeleteResponse`](../../models.gen.go#L27).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -64,7 +64,7 @@ OpenAPI `internal_attendance.AttendanceDeleteResponse`. Go [`InternalAttendanceA
 
 ## internal-attendance-attendancelistrequest
 
-OpenAPI `internal_attendance.AttendanceListRequest`. Go [`InternalAttendanceAttendanceListRequest`](../../api.gen.go#L23304).
+OpenAPI `internal_attendance.AttendanceListRequest`. Go [`AttendanceAttendanceListRequest`](../../models.gen.go#L30).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -84,11 +84,11 @@ OpenAPI `internal_attendance.AttendanceListRequest`. Go [`InternalAttendanceAtte
 
 ## internal-attendance-attendancelistresponse
 
-OpenAPI `internal_attendance.AttendanceListResponse`. Go [`InternalAttendanceAttendanceListResponse`](../../api.gen.go#L23334).
+OpenAPI `internal_attendance.AttendanceListResponse`. Go [`AttendanceAttendanceListResponse`](../../models.gen.go#L33).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
-| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`InternalAttendanceAttendanceResponse`](models-internal-attendance.md#internal-attendance-attendanceresponse) | необязательное | — |
+| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`AttendanceAttendanceResponse`](models-internal-attendance.md#internal-attendance-attendanceresponse) | необязательное | — |
 | `limit` | Верхняя граница числа элементов в одной странице выдачи. | `integer` | необязательное | — |
 | `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
 | `totalCount` | Общее число записей, удовлетворяющих запросу, до разбиения на страницы. | `integer` | необязательное | — |
@@ -99,7 +99,7 @@ OpenAPI `internal_attendance.AttendanceListResponse`. Go [`InternalAttendanceAtt
 
 ## internal-attendance-attendanceresponse
 
-OpenAPI `internal_attendance.AttendanceResponse`. Go [`InternalAttendanceAttendanceResponse`](../../api.gen.go#L23349).
+OpenAPI `internal_attendance.AttendanceResponse`. Go [`AttendanceAttendanceResponse`](../../models.gen.go#L36).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -115,7 +115,7 @@ OpenAPI `internal_attendance.AttendanceResponse`. Go [`InternalAttendanceAttenda
 | `modifiedByUserId` | Идентификатор — изменение / `by` / пользователь. | `string` | необязательное | — |
 | `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | необязательное | — |
 | `organizationName` | Название — организация. | `string` | необязательное | — |
-| `paymentDetails` | Данные — оплата / `details`. | `allOf` ([`InternalAttendancePaymentDetails`](models-internal-attendance.md#internal-attendance-paymentdetails)) | необязательное | — |
+| `paymentDetails` | Данные — оплата / `details`. | `allOf` ([`AttendancePaymentDetails`](models-internal-attendance.md#internal-attendance-paymentdetails)) | необязательное | — |
 | `personalEndAt` | Подробности приведены в описании схемы OpenAPI. | `string` | необязательное | — |
 | `personalStartAt` | Данные — `personal` / начало / `at`. | `string` | необязательное | — |
 | `roleId` | Идентификатор — роль. | `string` (`uuid`) | необязательное | — |
@@ -124,7 +124,7 @@ OpenAPI `internal_attendance.AttendanceResponse`. Go [`InternalAttendanceAttenda
 
 ## internal-attendance-attendancetypeitem
 
-OpenAPI `internal_attendance.AttendanceTypeItem`. Go [`InternalAttendanceAttendanceTypeItem`](../../api.gen.go#L23406).
+OpenAPI `internal_attendance.AttendanceTypeItem`. Go [`AttendanceAttendanceTypeItem`](../../models.gen.go#L39).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -138,11 +138,11 @@ OpenAPI `internal_attendance.AttendanceTypeItem`. Go [`InternalAttendanceAttenda
 
 ## internal-attendance-attendancetypelistresponse
 
-OpenAPI `internal_attendance.AttendanceTypeListResponse`. Go [`InternalAttendanceAttendanceTypeListResponse`](../../api.gen.go#L23430).
+OpenAPI `internal_attendance.AttendanceTypeListResponse`. Go [`AttendanceAttendanceTypeListResponse`](../../models.gen.go#L42).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
-| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`InternalAttendanceAttendanceTypeItem`](models-internal-attendance.md#internal-attendance-attendancetypeitem) | необязательное | — |
+| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`AttendanceAttendanceTypeItem`](models-internal-attendance.md#internal-attendance-attendancetypeitem) | необязательное | — |
 | `limit` | Верхняя граница числа элементов в одной странице выдачи. | `integer` | необязательное | — |
 | `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
 | `totalCount` | Общее число записей, удовлетворяющих запросу, до разбиения на страницы. | `integer` | необязательное | — |
@@ -153,11 +153,11 @@ OpenAPI `internal_attendance.AttendanceTypeListResponse`. Go [`InternalAttendanc
 
 ## internal-attendance-attendanceupdateresponse
 
-OpenAPI `internal_attendance.AttendanceUpdateResponse`. Go [`InternalAttendanceAttendanceUpdateResponse`](../../api.gen.go#L23445).
+OpenAPI `internal_attendance.AttendanceUpdateResponse`. Go [`AttendanceAttendanceUpdateResponse`](../../models.gen.go#L45).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
-| `attendance` | Подробности приведены в описании схемы OpenAPI. | `allOf` ([`InternalAttendanceAttendanceResponse`](models-internal-attendance.md#internal-attendance-attendanceresponse)) | необязательное | — |
+| `attendance` | Подробности приведены в описании схемы OpenAPI. | `allOf` ([`AttendanceAttendanceResponse`](models-internal-attendance.md#internal-attendance-attendanceresponse)) | необязательное | — |
 
 Используется в операциях
 
@@ -165,7 +165,7 @@ OpenAPI `internal_attendance.AttendanceUpdateResponse`. Go [`InternalAttendanceA
 
 ## internal-attendance-availabilityitem
 
-OpenAPI `internal_attendance.AvailabilityItem`. Go [`InternalAttendanceAvailabilityItem`](../../api.gen.go#L23451).
+OpenAPI `internal_attendance.AvailabilityItem`. Go [`AttendanceAvailabilityItem`](../../models.gen.go#L48).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -177,7 +177,7 @@ OpenAPI `internal_attendance.AvailabilityItem`. Go [`InternalAttendanceAvailabil
 
 ## internal-attendance-availabilitylistrequest
 
-OpenAPI `internal_attendance.AvailabilityListRequest`. Go [`InternalAttendanceAvailabilityListRequest`](../../api.gen.go#L23469).
+OpenAPI `internal_attendance.AvailabilityListRequest`. Go [`AttendanceAvailabilityListRequest`](../../models.gen.go#L51).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -194,11 +194,11 @@ OpenAPI `internal_attendance.AvailabilityListRequest`. Go [`InternalAttendanceAv
 
 ## internal-attendance-availabilitylistresponse
 
-OpenAPI `internal_attendance.AvailabilityListResponse`. Go [`InternalAttendanceAvailabilityListResponse`](../../api.gen.go#L23490).
+OpenAPI `internal_attendance.AvailabilityListResponse`. Go [`AttendanceAvailabilityListResponse`](../../models.gen.go#L54).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
-| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`InternalAttendanceAvailabilityItem`](models-internal-attendance.md#internal-attendance-availabilityitem) | необязательное | — |
+| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`AttendanceAvailabilityItem`](models-internal-attendance.md#internal-attendance-availabilityitem) | необязательное | — |
 | `totalCount` | Общее число записей, удовлетворяющих запросу, до разбиения на страницы. | `integer` | необязательное | — |
 
 Используется в операциях
@@ -207,7 +207,7 @@ OpenAPI `internal_attendance.AvailabilityListResponse`. Go [`InternalAttendanceA
 
 ## internal-attendance-paymentdetails
 
-OpenAPI `internal_attendance.PaymentDetails`. Go [`InternalAttendancePaymentDetails`](../../api.gen.go#L23499).
+OpenAPI `internal_attendance.PaymentDetails`. Go [`AttendancePaymentDetails`](../../models.gen.go#L57).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |

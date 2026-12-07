@@ -6,7 +6,7 @@
 
 ## iikotransport-publicapi-contracts-address-citiesrequest
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Address.CitiesRequest`. Go [`IikoTransportPublicApiContractsAddressCitiesRequest`](../../api.gen.go#L15863).
+OpenAPI `iikoTransport.PublicApi.Contracts.Address.CitiesRequest`. Go [`ContractsAddressCitiesRequest`](../../models.gen.go#L66).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -19,11 +19,11 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Address.CitiesRequest`. Go [`IikoTran
 
 ## iikotransport-publicapi-contracts-address-citiesresponse
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Address.CitiesResponse`. Go [`IikoTransportPublicApiContractsAddressCitiesResponse`](../../api.gen.go#L15872).
+OpenAPI `iikoTransport.PublicApi.Contracts.Address.CitiesResponse`. Go [`ContractsAddressCitiesResponse`](../../models.gen.go#L69).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
-| `cities` | Подробности приведены в описании схемы OpenAPI. | массив [`IikoTransportPublicApiContractsCommonRmsItemsResponseWrapper1IikoTransportPublicApiContractsAddressCityIikoTransportPublicApiContractsVersion9952CultureNeutralPublicKeyTokenNull`](models-common.md#iikotransport-publicapi-contracts-common-rmsitemsresponsewrapper-1-iikotransport-publicapi-contracts-address-city-iikotransport-publicapi-contracts-version-9-9-5-2-culture-neutral-publickeytoken-null) | обязательное | — |
+| `cities` | Подробности приведены в описании схемы OpenAPI. | массив [`ContractsAddressCityItems`](models-common.md#iikotransport-publicapi-contracts-common-rmsitemsresponsewrapper-1-iikotransport-publicapi-contracts-address-city-iikotransport-publicapi-contracts-version-9-9-5-2-culture-neutral-publickeytoken-null) | обязательное | — |
 | `correlationId` | Идентификатор вызова для диагностики и обращения в поддержку. | `string` (`uuid`) | обязательное | — |
 
 Используется в операциях
@@ -32,7 +32,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Address.CitiesResponse`. Go [`IikoTra
 
 ## iikotransport-publicapi-contracts-address-city
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Address.City`. Go [`IikoTransportPublicApiContractsAddressCity`](../../api.gen.go#L15881).
+OpenAPI `iikoTransport.PublicApi.Contracts.Address.City`. Go [`ContractsAddressCity`](../../models.gen.go#L72).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -45,7 +45,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Address.City`. Go [`IikoTransportPubl
 
 ## iikotransport-publicapi-contracts-address-region
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Address.Region`. Go [`IikoTransportPublicApiContractsAddressRegion`](../../api.gen.go#L15902).
+OpenAPI `iikoTransport.PublicApi.Contracts.Address.Region`. Go [`ContractsAddressRegion`](../../models.gen.go#L81).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -56,7 +56,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Address.Region`. Go [`IikoTransportPu
 
 ## iikotransport-publicapi-contracts-address-regionsrequest
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Address.RegionsRequest`. Go [`IikoTransportPublicApiContractsAddressRegionsRequest`](../../api.gen.go#L15917).
+OpenAPI `iikoTransport.PublicApi.Contracts.Address.RegionsRequest`. Go [`ContractsAddressRegionsRequest`](../../models.gen.go#L87).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -68,12 +68,12 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Address.RegionsRequest`. Go [`IikoTra
 
 ## iikotransport-publicapi-contracts-address-regionsresponse
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Address.RegionsResponse`. Go [`IikoTransportPublicApiContractsAddressRegionsResponse`](../../api.gen.go#L15923).
+OpenAPI `iikoTransport.PublicApi.Contracts.Address.RegionsResponse`. Go [`ContractsAddressRegionsResponse`](../../models.gen.go#L90).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
 | `correlationId` | Идентификатор вызова для диагностики и обращения в поддержку. | `string` (`uuid`) | обязательное | — |
-| `regions` | Подробности приведены в описании схемы OpenAPI. | массив [`IikoTransportPublicApiContractsCommonRmsItemsResponseWrapper1IikoTransportPublicApiContractsAddressRegionIikoTransportPublicApiContractsVersion9952CultureNeutralPublicKeyTokenNull`](models-common.md#iikotransport-publicapi-contracts-common-rmsitemsresponsewrapper-1-iikotransport-publicapi-contracts-address-region-iikotransport-publicapi-contracts-version-9-9-5-2-culture-neutral-publickeytoken-null) | обязательное | — |
+| `regions` | Подробности приведены в описании схемы OpenAPI. | массив [`ContractsAddressRegionItems`](models-common.md#iikotransport-publicapi-contracts-common-rmsitemsresponsewrapper-1-iikotransport-publicapi-contracts-address-region-iikotransport-publicapi-contracts-version-9-9-5-2-culture-neutral-publickeytoken-null) | обязательное | — |
 
 Используется в операциях
 
@@ -81,7 +81,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Address.RegionsResponse`. Go [`IikoTr
 
 ## iikotransport-publicapi-contracts-address-street
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Address.Street`. Go [`IikoTransportPublicApiContractsAddressStreet`](../../api.gen.go#L15932).
+OpenAPI `iikoTransport.PublicApi.Contracts.Address.Street`. Go [`ContractsAddressStreet`](../../models.gen.go#L93).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -93,7 +93,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Address.Street`. Go [`IikoTransportPu
 
 ## iikotransport-publicapi-contracts-address-streetbyid
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Address.StreetById`. Go [`IikoTransportPublicApiContractsAddressStreetById`](../../api.gen.go#L15950).
+OpenAPI `iikoTransport.PublicApi.Contracts.Address.StreetById`. Go [`ContractsAddressStreetById`](../../models.gen.go#L96).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -105,7 +105,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Address.StreetById`. Go [`IikoTranspo
 
 ## iikotransport-publicapi-contracts-address-streetsbycityrequest
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Address.StreetsByCityRequest`. Go [`IikoTransportPublicApiContractsAddressStreetsByCityRequest`](../../api.gen.go#L15968).
+OpenAPI `iikoTransport.PublicApi.Contracts.Address.StreetsByCityRequest`. Go [`ContractsAddressStreetsByCityRequest`](../../models.gen.go#L99).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -119,7 +119,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Address.StreetsByCityRequest`. Go [`I
 
 ## iikotransport-publicapi-contracts-address-streetsbyidrequest
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Address.StreetsByIdRequest`. Go [`IikoTransportPublicApiContractsAddressStreetsByIdRequest`](../../api.gen.go#L15980).
+OpenAPI `iikoTransport.PublicApi.Contracts.Address.StreetsByIdRequest`. Go [`ContractsAddressStreetsByIdRequest`](../../models.gen.go#L102).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -133,12 +133,12 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Address.StreetsByIdRequest`. Go [`Iik
 
 ## iikotransport-publicapi-contracts-address-streetsbyidresponse
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Address.StreetsByIdResponse`. Go [`IikoTransportPublicApiContractsAddressStreetsByIdResponse`](../../api.gen.go#L15992).
+OpenAPI `iikoTransport.PublicApi.Contracts.Address.StreetsByIdResponse`. Go [`ContractsAddressStreetsByIdResponse`](../../models.gen.go#L105).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
 | `correlationId` | Идентификатор вызова для диагностики и обращения в поддержку. | `string` (`uuid`) | необязательное | — |
-| `streets` | Подробности приведены в описании схемы OpenAPI. | массив [`IikoTransportPublicApiContractsAddressStreetById`](models-address.md#iikotransport-publicapi-contracts-address-streetbyid) | необязательное | — |
+| `streets` | Подробности приведены в описании схемы OpenAPI. | массив [`ContractsAddressStreetById`](models-address.md#iikotransport-publicapi-contracts-address-streetbyid) | необязательное | — |
 
 Используется в операциях
 
@@ -146,12 +146,12 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Address.StreetsByIdResponse`. Go [`Ii
 
 ## iikotransport-publicapi-contracts-address-streetsresponse
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Address.StreetsResponse`. Go [`IikoTransportPublicApiContractsAddressStreetsResponse`](../../api.gen.go#L16001).
+OpenAPI `iikoTransport.PublicApi.Contracts.Address.StreetsResponse`. Go [`ContractsAddressStreetsResponse`](../../models.gen.go#L108).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
 | `correlationId` | Идентификатор вызова для диагностики и обращения в поддержку. | `string` (`uuid`) | обязательное | — |
-| `streets` | Подробности приведены в описании схемы OpenAPI. | массив [`IikoTransportPublicApiContractsAddressStreet`](models-address.md#iikotransport-publicapi-contracts-address-street) | обязательное | — |
+| `streets` | Подробности приведены в описании схемы OpenAPI. | массив [`ContractsAddressStreet`](models-address.md#iikotransport-publicapi-contracts-address-street) | обязательное | — |
 
 Используется в операциях
 

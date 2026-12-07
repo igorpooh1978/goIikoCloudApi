@@ -6,7 +6,7 @@
 
 ## iikotransport-publicapi-contracts-errors-errorcode
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Errors.ErrorCode`. Go [`IikoTransportPublicApiContractsErrorsErrorCode`](../../api.gen.go#L19629).
+OpenAPI `iikoTransport.PublicApi.Contracts.Errors.ErrorCode`. Go [`ContractsErrorsErrorCode`](../../models.gen.go#L783).
 
 Тип JSON — `string`.
 
@@ -14,19 +14,19 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Errors.ErrorCode`. Go [`IikoTransport
 
 ## iikotransport-publicapi-contracts-errors-errorinfo
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Errors.ErrorInfo`. Go [`IikoTransportPublicApiContractsErrorsErrorInfo`](../../api.gen.go#L19632).
+OpenAPI `iikoTransport.PublicApi.Contracts.Errors.ErrorInfo`. Go [`ContractsErrorsErrorInfo`](../../models.gen.go#L786).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
 | `additionalData` | Данные — дополнительные данные / данные. | произвольный JSON | необязательное, допускает `null` | — |
-| `code` | Код записи в соответствующем справочнике. Для ошибок назначение указано в модели ошибки. | `allOf` ([`IikoTransportPublicApiContractsErrorsErrorCode`](models-errors.md#iikotransport-publicapi-contracts-errors-errorcode)) | обязательное | — |
+| `code` | Код записи в соответствующем справочнике. Для ошибок назначение указано в модели ошибки. | `allOf` ([`ContractsErrorsErrorCode`](models-errors.md#iikotransport-publicapi-contracts-errors-errorcode)) | обязательное | — |
 | `description` | Текстовое описание записи. | `string` | необязательное, допускает `null` | — |
 | `errorReason` | Причина, по которой не завершилась обработка команды. | `string` | необязательное, допускает `null` | — |
 | `message` | Текст, которым iiko поясняет результат операции. | `string` | необязательное, допускает `null` | — |
 
 ## iikotransport-publicapi-contracts-errors-errorresponse
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Errors.ErrorResponse`. Go [`IikoTransportPublicApiContractsErrorsErrorResponse`](../../api.gen.go#L19651).
+OpenAPI `iikoTransport.PublicApi.Contracts.Errors.ErrorResponse`. Go [`ContractsErrorsErrorResponse`](../../models.gen.go#L789).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |

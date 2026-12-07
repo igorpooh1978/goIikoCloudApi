@@ -21,7 +21,7 @@ OpenAPI `AmountUnitListRequest`. Go [`AmountUnitListRequest`](../../api.gen.go#L
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
-| `filters` | Условия, по которым отбираются записи. | массив [`InternalEntitiesAmountUnitFilter`](models-internal-entities-amount-unit.md#internal-entities-amount-unit-filter) | необязательное | — |
+| `filters` | Условия, по которым отбираются записи. | массив [`EntitiesAmountUnitFilter`](models-internal-entities-amount-unit.md#internal-entities-amount-unit-filter) | необязательное | — |
 | `limit` | Верхняя граница числа элементов в одной странице выдачи. Допустимые значения от 1 до 1000. | `integer` | необязательное | — |
 | `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
 

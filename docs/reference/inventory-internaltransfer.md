@@ -8,19 +8,19 @@
 
 | HTTP | Метод Connection | Request | Response | Успех | Ошибки по OpenAPI |
 | --- | --- | --- | --- | --- | --- |
-| <a name="index-cancelinventoryinternaltransferv1"></a> `POST /api/inventory/v1/internal_transfer/cancel` | [`CancelInventoryInternalTransferV1`](#cancelinventoryinternaltransferv1) · deprecated | [`InventoryV1InternalTransferCancelJSONRequestBody`](models-get.md#getbyidrequest) | [`*InternalTransferSaveResponse`](models-internaltransfer.md#internaltransfersaveresponse) | [200](#cancelinventoryinternaltransferv1-http-200) — Поля `documentId`, `documentNumber`, `message` | [400](#cancelinventoryinternaltransferv1-http-400), [401](#cancelinventoryinternaltransferv1-http-401), [405](#cancelinventoryinternaltransferv1-http-405), [429](#cancelinventoryinternaltransferv1-http-429), [500](#cancelinventoryinternaltransferv1-http-500) |
-| <a name="index-createinventoryinternaltransferv1"></a> `POST /api/inventory/v1/internal_transfer/create` | [`CreateInventoryInternalTransferV1`](#createinventoryinternaltransferv1) · deprecated | [`InventoryV1InternalTransferCreateJSONRequestBody`](models-internaltransfer.md#internaltransfercreaterequest) | [`*InternalTransferSaveResponse`](models-internaltransfer.md#internaltransfersaveresponse) | [201](#createinventoryinternaltransferv1-http-201) — Объект создан, поля `documentId`, `documentNumber`, `message` | [400](#createinventoryinternaltransferv1-http-400), [401](#createinventoryinternaltransferv1-http-401), [405](#createinventoryinternaltransferv1-http-405), [429](#createinventoryinternaltransferv1-http-429), [500](#createinventoryinternaltransferv1-http-500) |
-| <a name="index-getinventoryinternaltransferv1"></a> `POST /api/inventory/v1/internal_transfer/get` | [`GetInventoryInternalTransferV1`](#getinventoryinternaltransferv1) · deprecated | [`InventoryV1InternalTransferGetJSONRequestBody`](models-get.md#getbyidrequest) | [`*InternalTransferGetResponse`](models-internaltransfer.md#internaltransfergetresponse) | [200](#getinventoryinternaltransferv1-http-200) — Поля `comment`, `conception`, `date` и ещё 12 | [400](#getinventoryinternaltransferv1-http-400), [401](#getinventoryinternaltransferv1-http-401), [403](#getinventoryinternaltransferv1-http-403), [405](#getinventoryinternaltransferv1-http-405), [429](#getinventoryinternaltransferv1-http-429), [500](#getinventoryinternaltransferv1-http-500), [502](#getinventoryinternaltransferv1-http-502) |
-| <a name="index-listinventoryinternaltransfersv1"></a> `POST /api/inventory/v1/internal_transfer/list` | [`ListInventoryInternalTransfersV1`](#listinventoryinternaltransfersv1) · deprecated | [`InventoryV1InternalTransferListJSONRequestBody`](models-list.md#listrequest) | [`*[]InternalTransferListItem`](models-internaltransfer.md#internaltransferlistitem) | [200](#listinventoryinternaltransfersv1-http-200) — Массив элементов `InternalTransferListItem` | [400](#listinventoryinternaltransfersv1-http-400), [401](#listinventoryinternaltransfersv1-http-401), [405](#listinventoryinternaltransfersv1-http-405), [429](#listinventoryinternaltransfersv1-http-429), [500](#listinventoryinternaltransfersv1-http-500) |
-| <a name="index-postinventoryinternaltransferv1"></a> `POST /api/inventory/v1/internal_transfer/post` | [`PostInventoryInternalTransferV1`](#postinventoryinternaltransferv1) | [`InventoryV1InternalTransferPostJSONRequestBody`](models-get.md#getbyidrequest) | [`*InternalTransferSaveResponse`](models-internaltransfer.md#internaltransfersaveresponse) | [200](#postinventoryinternaltransferv1-http-200) — Поля `documentId`, `documentNumber`, `message` | [400](#postinventoryinternaltransferv1-http-400), [401](#postinventoryinternaltransferv1-http-401), [405](#postinventoryinternaltransferv1-http-405), [429](#postinventoryinternaltransferv1-http-429), [500](#postinventoryinternaltransferv1-http-500) |
-| <a name="index-unpostinventoryinternaltransferv1"></a> `POST /api/inventory/v1/internal_transfer/unpost` | [`UnpostInventoryInternalTransferV1`](#unpostinventoryinternaltransferv1) | [`InventoryV1InternalTransferUnpostJSONRequestBody`](models-get.md#getbyidrequest) | [`*InternalTransferSaveResponse`](models-internaltransfer.md#internaltransfersaveresponse) | [200](#unpostinventoryinternaltransferv1-http-200) — Поля `documentId`, `documentNumber`, `message` | [400](#unpostinventoryinternaltransferv1-http-400), [401](#unpostinventoryinternaltransferv1-http-401), [405](#unpostinventoryinternaltransferv1-http-405), [429](#unpostinventoryinternaltransferv1-http-429), [500](#unpostinventoryinternaltransferv1-http-500) |
-| <a name="index-updateinventoryinternaltransferv1"></a> `POST /api/inventory/v1/internal_transfer/update` | [`UpdateInventoryInternalTransferV1`](#updateinventoryinternaltransferv1) · deprecated | [`InventoryV1InternalTransferUpdateJSONRequestBody`](models-internaltransfer.md#internaltransferupdaterequest) | [`*InternalTransferSaveResponse`](models-internaltransfer.md#internaltransfersaveresponse) | [200](#updateinventoryinternaltransferv1-http-200) — Поля `documentId`, `documentNumber`, `message` | [400](#updateinventoryinternaltransferv1-http-400), [401](#updateinventoryinternaltransferv1-http-401), [405](#updateinventoryinternaltransferv1-http-405), [409](#updateinventoryinternaltransferv1-http-409), [429](#updateinventoryinternaltransferv1-http-429), [500](#updateinventoryinternaltransferv1-http-500) |
-| <a name="index-createinventoryinternaltransferv2"></a> `POST /api/inventory/v2/internal_transfer/create` | [`CreateInventoryInternalTransferV2`](#createinventoryinternaltransferv2) | [`InventoryV2InternalTransferCreateJSONRequestBody`](models-internaltransfer.md#internaltransfercreaterequestv2) | [`*InternalTransferSaveResponse`](models-internaltransfer.md#internaltransfersaveresponse) | [201](#createinventoryinternaltransferv2-http-201) — Объект создан, поля `documentId`, `documentNumber`, `message` | [400](#createinventoryinternaltransferv2-http-400), [401](#createinventoryinternaltransferv2-http-401), [429](#createinventoryinternaltransferv2-http-429), [500](#createinventoryinternaltransferv2-http-500) |
-| <a name="index-deleteinventoryinternaltransferv2"></a> `POST /api/inventory/v2/internal_transfer/delete` | [`DeleteInventoryInternalTransferV2`](#deleteinventoryinternaltransferv2) | [`InventoryV2InternalTransferDeleteJSONRequestBody`](models-get.md#getbyidrequest) | [`*InternalTransferSaveResponse`](models-internaltransfer.md#internaltransfersaveresponse) | [200](#deleteinventoryinternaltransferv2-http-200) — Поля `documentId`, `documentNumber`, `message` | [400](#deleteinventoryinternaltransferv2-http-400), [401](#deleteinventoryinternaltransferv2-http-401), [405](#deleteinventoryinternaltransferv2-http-405), [429](#deleteinventoryinternaltransferv2-http-429), [500](#deleteinventoryinternaltransferv2-http-500) |
-| <a name="index-getinventoryinternaltransferv2"></a> `POST /api/inventory/v2/internal_transfer/get` | [`GetInventoryInternalTransferV2`](#getinventoryinternaltransferv2) | [`InventoryV2InternalTransferGetJSONRequestBody`](models-get.md#getbyidrequest) | [`*InternalTransferGetResponseV2`](models-internaltransfer.md#internaltransfergetresponsev2) | [200](#getinventoryinternaltransferv2-http-200) — Поля `comment`, `conception`, `date` и ещё 12 | [400](#getinventoryinternaltransferv2-http-400), [401](#getinventoryinternaltransferv2-http-401), [404](#getinventoryinternaltransferv2-http-404), [429](#getinventoryinternaltransferv2-http-429), [500](#getinventoryinternaltransferv2-http-500) |
-| <a name="index-listinventoryinternaltransfersv2"></a> `POST /api/inventory/v2/internal_transfer/list` | [`ListInventoryInternalTransfersV2`](#listinventoryinternaltransfersv2) | [`InventoryV2InternalTransferListJSONRequestBody`](models-list.md#listrequest) | [`*[]InternalTransferListItemV2`](models-internaltransfer.md#internaltransferlistitemv2) | [200](#listinventoryinternaltransfersv2-http-200) — Массив элементов `InternalTransferListItemV2` | [400](#listinventoryinternaltransfersv2-http-400), [429](#listinventoryinternaltransfersv2-http-429), [500](#listinventoryinternaltransfersv2-http-500) |
-| <a name="index-restoreinventoryinternaltransferv2"></a> `POST /api/inventory/v2/internal_transfer/restore` | [`RestoreInventoryInternalTransferV2`](#restoreinventoryinternaltransferv2) | [`InventoryV2InternalTransferRestoreJSONRequestBody`](models-get.md#getbyidrequest) | [`*InternalTransferSaveResponse`](models-internaltransfer.md#internaltransfersaveresponse) | [200](#restoreinventoryinternaltransferv2-http-200) — Поля `documentId`, `documentNumber`, `message` | [400](#restoreinventoryinternaltransferv2-http-400), [401](#restoreinventoryinternaltransferv2-http-401), [405](#restoreinventoryinternaltransferv2-http-405), [429](#restoreinventoryinternaltransferv2-http-429), [500](#restoreinventoryinternaltransferv2-http-500) |
-| <a name="index-updateinventoryinternaltransferv2"></a> `POST /api/inventory/v2/internal_transfer/update` | [`UpdateInventoryInternalTransferV2`](#updateinventoryinternaltransferv2) | [`InventoryV2InternalTransferUpdateJSONRequestBody`](models-internaltransfer.md#internaltransferupdaterequestv2) | [`*InternalTransferSaveResponse`](models-internaltransfer.md#internaltransfersaveresponse) | [200](#updateinventoryinternaltransferv2-http-200) — Поля `documentId`, `documentNumber`, `message` | [400](#updateinventoryinternaltransferv2-http-400), [401](#updateinventoryinternaltransferv2-http-401), [409](#updateinventoryinternaltransferv2-http-409), [429](#updateinventoryinternaltransferv2-http-429), [500](#updateinventoryinternaltransferv2-http-500) |
+| <a name="index-cancelinventoryinternaltransferv1"></a> `POST /api/inventory/v1/internal_transfer/cancel` | [`CancelInventoryInternalTransferV1`](#cancelinventoryinternaltransferv1) · deprecated | [`InventoryV1InternalTransferCancelRequest`](models-get.md#getbyidrequest) | [`*TransferSaveResponse`](models-internaltransfer.md#internaltransfersaveresponse) | [200](#cancelinventoryinternaltransferv1-http-200) — Поля `documentId`, `documentNumber`, `message` | [400](#cancelinventoryinternaltransferv1-http-400), [401](#cancelinventoryinternaltransferv1-http-401), [405](#cancelinventoryinternaltransferv1-http-405), [429](#cancelinventoryinternaltransferv1-http-429), [500](#cancelinventoryinternaltransferv1-http-500) |
+| <a name="index-createinventoryinternaltransferv1"></a> `POST /api/inventory/v1/internal_transfer/create` | [`CreateInventoryInternalTransferV1`](#createinventoryinternaltransferv1) · deprecated | [`InventoryV1InternalTransferCreateRequest`](models-internaltransfer.md#internaltransfercreaterequest) | [`*TransferSaveResponse`](models-internaltransfer.md#internaltransfersaveresponse) | [201](#createinventoryinternaltransferv1-http-201) — Объект создан, поля `documentId`, `documentNumber`, `message` | [400](#createinventoryinternaltransferv1-http-400), [401](#createinventoryinternaltransferv1-http-401), [405](#createinventoryinternaltransferv1-http-405), [429](#createinventoryinternaltransferv1-http-429), [500](#createinventoryinternaltransferv1-http-500) |
+| <a name="index-getinventoryinternaltransferv1"></a> `POST /api/inventory/v1/internal_transfer/get` | [`GetInventoryInternalTransferV1`](#getinventoryinternaltransferv1) · deprecated | [`InventoryV1InternalTransferGetRequest`](models-get.md#getbyidrequest) | [`*TransferGetResponse`](models-internaltransfer.md#internaltransfergetresponse) | [200](#getinventoryinternaltransferv1-http-200) — Поля `comment`, `conception`, `date` и ещё 12 | [400](#getinventoryinternaltransferv1-http-400), [401](#getinventoryinternaltransferv1-http-401), [403](#getinventoryinternaltransferv1-http-403), [405](#getinventoryinternaltransferv1-http-405), [429](#getinventoryinternaltransferv1-http-429), [500](#getinventoryinternaltransferv1-http-500), [502](#getinventoryinternaltransferv1-http-502) |
+| <a name="index-listinventoryinternaltransfersv1"></a> `POST /api/inventory/v1/internal_transfer/list` | [`ListInventoryInternalTransfersV1`](#listinventoryinternaltransfersv1) · deprecated | [`InventoryV1InternalTransferListRequest`](models-list.md#listrequest) | [`*[]TransferListItem`](models-internaltransfer.md#internaltransferlistitem) | [200](#listinventoryinternaltransfersv1-http-200) — Массив элементов `TransferListItem` | [400](#listinventoryinternaltransfersv1-http-400), [401](#listinventoryinternaltransfersv1-http-401), [405](#listinventoryinternaltransfersv1-http-405), [429](#listinventoryinternaltransfersv1-http-429), [500](#listinventoryinternaltransfersv1-http-500) |
+| <a name="index-postinventoryinternaltransferv1"></a> `POST /api/inventory/v1/internal_transfer/post` | [`PostInventoryInternalTransferV1`](#postinventoryinternaltransferv1) | [`InventoryV1InternalTransferPostRequest`](models-get.md#getbyidrequest) | [`*TransferSaveResponse`](models-internaltransfer.md#internaltransfersaveresponse) | [200](#postinventoryinternaltransferv1-http-200) — Поля `documentId`, `documentNumber`, `message` | [400](#postinventoryinternaltransferv1-http-400), [401](#postinventoryinternaltransferv1-http-401), [405](#postinventoryinternaltransferv1-http-405), [429](#postinventoryinternaltransferv1-http-429), [500](#postinventoryinternaltransferv1-http-500) |
+| <a name="index-unpostinventoryinternaltransferv1"></a> `POST /api/inventory/v1/internal_transfer/unpost` | [`UnpostInventoryInternalTransferV1`](#unpostinventoryinternaltransferv1) | [`InventoryV1InternalTransferUnpostRequest`](models-get.md#getbyidrequest) | [`*TransferSaveResponse`](models-internaltransfer.md#internaltransfersaveresponse) | [200](#unpostinventoryinternaltransferv1-http-200) — Поля `documentId`, `documentNumber`, `message` | [400](#unpostinventoryinternaltransferv1-http-400), [401](#unpostinventoryinternaltransferv1-http-401), [405](#unpostinventoryinternaltransferv1-http-405), [429](#unpostinventoryinternaltransferv1-http-429), [500](#unpostinventoryinternaltransferv1-http-500) |
+| <a name="index-updateinventoryinternaltransferv1"></a> `POST /api/inventory/v1/internal_transfer/update` | [`UpdateInventoryInternalTransferV1`](#updateinventoryinternaltransferv1) · deprecated | [`InventoryV1InternalTransferUpdateRequest`](models-internaltransfer.md#internaltransferupdaterequest) | [`*TransferSaveResponse`](models-internaltransfer.md#internaltransfersaveresponse) | [200](#updateinventoryinternaltransferv1-http-200) — Поля `documentId`, `documentNumber`, `message` | [400](#updateinventoryinternaltransferv1-http-400), [401](#updateinventoryinternaltransferv1-http-401), [405](#updateinventoryinternaltransferv1-http-405), [409](#updateinventoryinternaltransferv1-http-409), [429](#updateinventoryinternaltransferv1-http-429), [500](#updateinventoryinternaltransferv1-http-500) |
+| <a name="index-createinventoryinternaltransferv2"></a> `POST /api/inventory/v2/internal_transfer/create` | [`CreateInventoryInternalTransferV2`](#createinventoryinternaltransferv2) | [`InventoryV2InternalTransferCreateRequest`](models-internaltransfer.md#internaltransfercreaterequestv2) | [`*TransferSaveResponse`](models-internaltransfer.md#internaltransfersaveresponse) | [201](#createinventoryinternaltransferv2-http-201) — Объект создан, поля `documentId`, `documentNumber`, `message` | [400](#createinventoryinternaltransferv2-http-400), [401](#createinventoryinternaltransferv2-http-401), [429](#createinventoryinternaltransferv2-http-429), [500](#createinventoryinternaltransferv2-http-500) |
+| <a name="index-deleteinventoryinternaltransferv2"></a> `POST /api/inventory/v2/internal_transfer/delete` | [`DeleteInventoryInternalTransferV2`](#deleteinventoryinternaltransferv2) | [`InventoryV2InternalTransferDeleteRequest`](models-get.md#getbyidrequest) | [`*TransferSaveResponse`](models-internaltransfer.md#internaltransfersaveresponse) | [200](#deleteinventoryinternaltransferv2-http-200) — Поля `documentId`, `documentNumber`, `message` | [400](#deleteinventoryinternaltransferv2-http-400), [401](#deleteinventoryinternaltransferv2-http-401), [405](#deleteinventoryinternaltransferv2-http-405), [429](#deleteinventoryinternaltransferv2-http-429), [500](#deleteinventoryinternaltransferv2-http-500) |
+| <a name="index-getinventoryinternaltransferv2"></a> `POST /api/inventory/v2/internal_transfer/get` | [`GetInventoryInternalTransferV2`](#getinventoryinternaltransferv2) | [`InventoryV2InternalTransferGetRequest`](models-get.md#getbyidrequest) | [`*TransferGetResponseV2`](models-internaltransfer.md#internaltransfergetresponsev2) | [200](#getinventoryinternaltransferv2-http-200) — Поля `comment`, `conception`, `date` и ещё 12 | [400](#getinventoryinternaltransferv2-http-400), [401](#getinventoryinternaltransferv2-http-401), [404](#getinventoryinternaltransferv2-http-404), [429](#getinventoryinternaltransferv2-http-429), [500](#getinventoryinternaltransferv2-http-500) |
+| <a name="index-listinventoryinternaltransfersv2"></a> `POST /api/inventory/v2/internal_transfer/list` | [`ListInventoryInternalTransfersV2`](#listinventoryinternaltransfersv2) | [`InventoryV2InternalTransferListRequest`](models-list.md#listrequest) | [`*[]TransferListItemV2`](models-internaltransfer.md#internaltransferlistitemv2) | [200](#listinventoryinternaltransfersv2-http-200) — Массив элементов `TransferListItemV2` | [400](#listinventoryinternaltransfersv2-http-400), [429](#listinventoryinternaltransfersv2-http-429), [500](#listinventoryinternaltransfersv2-http-500) |
+| <a name="index-restoreinventoryinternaltransferv2"></a> `POST /api/inventory/v2/internal_transfer/restore` | [`RestoreInventoryInternalTransferV2`](#restoreinventoryinternaltransferv2) | [`InventoryV2InternalTransferRestoreRequest`](models-get.md#getbyidrequest) | [`*TransferSaveResponse`](models-internaltransfer.md#internaltransfersaveresponse) | [200](#restoreinventoryinternaltransferv2-http-200) — Поля `documentId`, `documentNumber`, `message` | [400](#restoreinventoryinternaltransferv2-http-400), [401](#restoreinventoryinternaltransferv2-http-401), [405](#restoreinventoryinternaltransferv2-http-405), [429](#restoreinventoryinternaltransferv2-http-429), [500](#restoreinventoryinternaltransferv2-http-500) |
+| <a name="index-updateinventoryinternaltransferv2"></a> `POST /api/inventory/v2/internal_transfer/update` | [`UpdateInventoryInternalTransferV2`](#updateinventoryinternaltransferv2) | [`InventoryV2InternalTransferUpdateRequest`](models-internaltransfer.md#internaltransferupdaterequestv2) | [`*TransferSaveResponse`](models-internaltransfer.md#internaltransfersaveresponse) | [200](#updateinventoryinternaltransferv2-http-200) — Поля `documentId`, `documentNumber`, `message` | [400](#updateinventoryinternaltransferv2-http-400), [401](#updateinventoryinternaltransferv2-http-401), [409](#updateinventoryinternaltransferv2-http-409), [429](#updateinventoryinternaltransferv2-http-429), [500](#updateinventoryinternaltransferv2-http-500) |
 
 ## CancelInventoryInternalTransferV1
 
@@ -33,7 +33,7 @@
 iiko пометила операцию как устаревшую.
 
 ```go
-CancelInventoryInternalTransferV1(ctx context.Context, request InventoryV1InternalTransferCancelJSONRequestBody, timeoutSeconds *int) (*InternalTransferSaveResponse, error)
+CancelInventoryInternalTransferV1(ctx context.Context, request InventoryV1InternalTransferCancelRequest, timeoutSeconds *int) (*TransferSaveResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -44,7 +44,7 @@ CancelInventoryInternalTransferV1(ctx context.Context, request InventoryV1Intern
 
 ### Тело запроса
 
-Тип аргумента `request` — [`InventoryV1InternalTransferCancelJSONRequestBody`](../../api.gen.go#L29055).
+Тип аргумента `request` — [`InventoryV1InternalTransferCancelRequest`](../../models.gen.go#L2235).
 
 OpenAPI требует JSON-тело.
 
@@ -70,7 +70,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.InventoryV1InternalTransferCancelJSONRequestBody
+var request iikocloud.InventoryV1InternalTransferCancelRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -85,7 +85,7 @@ if err != nil {
 
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| [200 OK](#cancelinventoryinternaltransferv1-http-200) | Поля `documentId`, `documentNumber`, `message` | [`InternalTransferSaveResponse`](models-internaltransfer.md#internaltransfersaveresponse) | [`*InternalTransferSaveResponse`](../../api.gen.go#L7527) |
+| [200 OK](#cancelinventoryinternaltransferv1-http-200) | Поля `documentId`, `documentNumber`, `message` | [`TransferSaveResponse`](models-internaltransfer.md#internaltransfersaveresponse) | [`*TransferSaveResponse`](../../models.gen.go#L3093) |
 | [400 Bad Request](../errors.md#http-400) | <a name="cancelinventoryinternaltransferv1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="cancelinventoryinternaltransferv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [405 Method Not Allowed](../errors.md#http-405) | <a name="cancelinventoryinternaltransferv1-http-405"></a> HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
@@ -124,7 +124,7 @@ if err != nil {
 iiko пометила операцию как устаревшую.
 
 ```go
-CreateInventoryInternalTransferV1(ctx context.Context, request InventoryV1InternalTransferCreateJSONRequestBody, timeoutSeconds *int) (*InternalTransferSaveResponse, error)
+CreateInventoryInternalTransferV1(ctx context.Context, request InventoryV1InternalTransferCreateRequest, timeoutSeconds *int) (*TransferSaveResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -135,11 +135,11 @@ CreateInventoryInternalTransferV1(ctx context.Context, request InventoryV1Intern
 
 ### Тело запроса
 
-Тип аргумента `request` — [`InventoryV1InternalTransferCreateJSONRequestBody`](../../api.gen.go#L29060).
+Тип аргумента `request` — [`InventoryV1InternalTransferCreateRequest`](../../models.gen.go#L2238).
 
 OpenAPI требует JSON-тело.
 
-Модель JSON — [`InternalTransferCreateRequest`](models-internaltransfer.md#internaltransfercreaterequest).
+Модель JSON — [`TransferCreateRequest`](models-internaltransfer.md#internaltransfercreaterequest).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -149,7 +149,7 @@ OpenAPI требует JSON-тело.
 | `documentId` | Идентификатор документа. Для изменения существующего документа используйте ID из чтения этого типа документа. | `string` | необязательное | — |
 | `isAutomatic` | Признак автоматического формирования записи или выполнения действия. | `boolean` | необязательное | — |
 | `isEditable` | Указывает, разрешено ли редактирование записи. | `boolean` | необязательное | — |
-| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`InternalTransferCreateItem`](models-internaltransfer.md#internaltransfercreateitem) | обязательное | — |
+| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`TransferCreateItem`](models-internaltransfer.md#internaltransfercreateitem) | обязательное | — |
 | `number` | Номер записи или документа. | `string` | необязательное | — |
 | `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` | обязательное | — |
 | `storeFrom` | Склад-источник перемещения. | `string` | обязательное | — |
@@ -178,7 +178,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.InventoryV1InternalTransferCreateJSONRequestBody
+var request iikocloud.InventoryV1InternalTransferCreateRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -193,7 +193,7 @@ if err != nil {
 
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| [201 Created](#createinventoryinternaltransferv1-http-201) | Объект создан, поля `documentId`, `documentNumber`, `message` | [`InternalTransferSaveResponse`](models-internaltransfer.md#internaltransfersaveresponse) | [`*InternalTransferSaveResponse`](../../api.gen.go#L7527) |
+| [201 Created](#createinventoryinternaltransferv1-http-201) | Объект создан, поля `documentId`, `documentNumber`, `message` | [`TransferSaveResponse`](models-internaltransfer.md#internaltransfersaveresponse) | [`*TransferSaveResponse`](../../models.gen.go#L3093) |
 | [400 Bad Request](../errors.md#http-400) | <a name="createinventoryinternaltransferv1-http-400"></a> Данные не прошли проверку, тело отсутствует или JSON не разобран. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="createinventoryinternaltransferv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [405 Method Not Allowed](../errors.md#http-405) | <a name="createinventoryinternaltransferv1-http-405"></a> HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
@@ -232,7 +232,7 @@ if err != nil {
 iiko пометила операцию как устаревшую.
 
 ```go
-GetInventoryInternalTransferV1(ctx context.Context, request InventoryV1InternalTransferGetJSONRequestBody, timeoutSeconds *int) (*InternalTransferGetResponse, error)
+GetInventoryInternalTransferV1(ctx context.Context, request InventoryV1InternalTransferGetRequest, timeoutSeconds *int) (*TransferGetResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -243,7 +243,7 @@ GetInventoryInternalTransferV1(ctx context.Context, request InventoryV1InternalT
 
 ### Тело запроса
 
-Тип аргумента `request` — [`InventoryV1InternalTransferGetJSONRequestBody`](../../api.gen.go#L29065).
+Тип аргумента `request` — [`InventoryV1InternalTransferGetRequest`](../../models.gen.go#L2241).
 
 OpenAPI требует JSON-тело.
 
@@ -269,7 +269,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.InventoryV1InternalTransferGetJSONRequestBody
+var request iikocloud.InventoryV1InternalTransferGetRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -284,7 +284,7 @@ if err != nil {
 
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| [200 OK](#getinventoryinternaltransferv1-http-200) | Поля `comment`, `conception`, `date` и ещё 12 | [`InternalTransferGetResponse`](models-internaltransfer.md#internaltransfergetresponse) | [`*InternalTransferGetResponse`](../../api.gen.go#L7311) |
+| [200 OK](#getinventoryinternaltransferv1-http-200) | Поля `comment`, `conception`, `date` и ещё 12 | [`TransferGetResponse`](models-internaltransfer.md#internaltransfergetresponse) | [`*TransferGetResponse`](../../models.gen.go#L3081) |
 | [400 Bad Request](../errors.md#http-400) | <a name="getinventoryinternaltransferv1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="getinventoryinternaltransferv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [403 Forbidden](../errors.md#http-403) | <a name="getinventoryinternaltransferv1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
@@ -310,7 +310,7 @@ if err != nil {
 | `documentId` | Идентификатор документа. Для изменения существующего документа используйте ID из чтения этого типа документа. | `string` | необязательное | — |
 | `isAutomatic` | Признак автоматического формирования записи или выполнения действия. | `boolean` | необязательное | — |
 | `isEditable` | Указывает, разрешено ли редактирование записи. | `boolean` | необязательное | — |
-| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`InternalTransferGetItem`](models-internaltransfer.md#internaltransfergetitem) | необязательное | — |
+| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`TransferGetItem`](models-internaltransfer.md#internaltransfergetitem) | необязательное | — |
 | `number` | Номер записи или документа. | `string` | необязательное | — |
 | `revision` | Версия записи для выгрузки изменений и синхронизации. | `integer` | необязательное | — |
 | `status` | Состояние записи в её жизненном цикле. Допустимые значения задаёт модель статуса. | `string` | необязательное | — |
@@ -340,7 +340,7 @@ if err != nil {
 iiko пометила операцию как устаревшую.
 
 ```go
-ListInventoryInternalTransfersV1(ctx context.Context, request InventoryV1InternalTransferListJSONRequestBody, timeoutSeconds *int) (*[]InternalTransferListItem, error)
+ListInventoryInternalTransfersV1(ctx context.Context, request InventoryV1InternalTransferListRequest, timeoutSeconds *int) (*[]TransferListItem, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -351,7 +351,7 @@ ListInventoryInternalTransfersV1(ctx context.Context, request InventoryV1Interna
 
 ### Тело запроса
 
-Тип аргумента `request` — [`InventoryV1InternalTransferListJSONRequestBody`](../../api.gen.go#L29070).
+Тип аргумента `request` — [`InventoryV1InternalTransferListRequest`](../../models.gen.go#L2244).
 
 OpenAPI требует JSON-тело.
 
@@ -382,7 +382,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.InventoryV1InternalTransferListJSONRequestBody
+var request iikocloud.InventoryV1InternalTransferListRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -397,7 +397,7 @@ if err != nil {
 
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| [200 OK](#listinventoryinternaltransfersv1-http-200) | Массив элементов `InternalTransferListItem` | массив [`InternalTransferListItem`](models-internaltransfer.md#internaltransferlistitem) | `*[]InternalTransferListItem` |
+| [200 OK](#listinventoryinternaltransfersv1-http-200) | Массив элементов `TransferListItem` | массив [`TransferListItem`](models-internaltransfer.md#internaltransferlistitem) | `*[]TransferListItem` |
 | [400 Bad Request](../errors.md#http-400) | <a name="listinventoryinternaltransfersv1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="listinventoryinternaltransfersv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [405 Method Not Allowed](../errors.md#http-405) | <a name="listinventoryinternaltransfersv1-http-405"></a> HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
@@ -409,7 +409,7 @@ if err != nil {
 
 #### ListInventoryInternalTransfersV1 HTTP 200
 
-Массив элементов `InternalTransferListItem`.
+Массив элементов `TransferListItem`.
 
 Пример структуры JSON. Значения демонстрационные.
 
@@ -432,7 +432,7 @@ if err != nil {
 Проводит данные ресурса `internal_transfer` в группе «Inventory.InternalTransfer».
 
 ```go
-PostInventoryInternalTransferV1(ctx context.Context, request InventoryV1InternalTransferPostJSONRequestBody, timeoutSeconds *int) (*InternalTransferSaveResponse, error)
+PostInventoryInternalTransferV1(ctx context.Context, request InventoryV1InternalTransferPostRequest, timeoutSeconds *int) (*TransferSaveResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -443,7 +443,7 @@ PostInventoryInternalTransferV1(ctx context.Context, request InventoryV1Internal
 
 ### Тело запроса
 
-Тип аргумента `request` — [`InventoryV1InternalTransferPostJSONRequestBody`](../../api.gen.go#L29073).
+Тип аргумента `request` — [`InventoryV1InternalTransferPostRequest`](../../models.gen.go#L2247).
 
 OpenAPI требует JSON-тело.
 
@@ -469,7 +469,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.InventoryV1InternalTransferPostJSONRequestBody
+var request iikocloud.InventoryV1InternalTransferPostRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -484,7 +484,7 @@ if err != nil {
 
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| [200 OK](#postinventoryinternaltransferv1-http-200) | Поля `documentId`, `documentNumber`, `message` | [`InternalTransferSaveResponse`](models-internaltransfer.md#internaltransfersaveresponse) | [`*InternalTransferSaveResponse`](../../api.gen.go#L7527) |
+| [200 OK](#postinventoryinternaltransferv1-http-200) | Поля `documentId`, `documentNumber`, `message` | [`TransferSaveResponse`](models-internaltransfer.md#internaltransfersaveresponse) | [`*TransferSaveResponse`](../../models.gen.go#L3093) |
 | [400 Bad Request](../errors.md#http-400) | <a name="postinventoryinternaltransferv1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="postinventoryinternaltransferv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [405 Method Not Allowed](../errors.md#http-405) | <a name="postinventoryinternaltransferv1-http-405"></a> HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
@@ -521,7 +521,7 @@ if err != nil {
 Отменяет проведение данные ресурса `internal_transfer` в группе «Inventory.InternalTransfer».
 
 ```go
-UnpostInventoryInternalTransferV1(ctx context.Context, request InventoryV1InternalTransferUnpostJSONRequestBody, timeoutSeconds *int) (*InternalTransferSaveResponse, error)
+UnpostInventoryInternalTransferV1(ctx context.Context, request InventoryV1InternalTransferUnpostRequest, timeoutSeconds *int) (*TransferSaveResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -532,7 +532,7 @@ UnpostInventoryInternalTransferV1(ctx context.Context, request InventoryV1Intern
 
 ### Тело запроса
 
-Тип аргумента `request` — [`InventoryV1InternalTransferUnpostJSONRequestBody`](../../api.gen.go#L29076).
+Тип аргумента `request` — [`InventoryV1InternalTransferUnpostRequest`](../../models.gen.go#L2250).
 
 OpenAPI требует JSON-тело.
 
@@ -558,7 +558,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.InventoryV1InternalTransferUnpostJSONRequestBody
+var request iikocloud.InventoryV1InternalTransferUnpostRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -573,7 +573,7 @@ if err != nil {
 
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| [200 OK](#unpostinventoryinternaltransferv1-http-200) | Поля `documentId`, `documentNumber`, `message` | [`InternalTransferSaveResponse`](models-internaltransfer.md#internaltransfersaveresponse) | [`*InternalTransferSaveResponse`](../../api.gen.go#L7527) |
+| [200 OK](#unpostinventoryinternaltransferv1-http-200) | Поля `documentId`, `documentNumber`, `message` | [`TransferSaveResponse`](models-internaltransfer.md#internaltransfersaveresponse) | [`*TransferSaveResponse`](../../models.gen.go#L3093) |
 | [400 Bad Request](../errors.md#http-400) | <a name="unpostinventoryinternaltransferv1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="unpostinventoryinternaltransferv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [405 Method Not Allowed](../errors.md#http-405) | <a name="unpostinventoryinternaltransferv1-http-405"></a> HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
@@ -612,7 +612,7 @@ if err != nil {
 iiko пометила операцию как устаревшую.
 
 ```go
-UpdateInventoryInternalTransferV1(ctx context.Context, request InventoryV1InternalTransferUpdateJSONRequestBody, timeoutSeconds *int) (*InternalTransferSaveResponse, error)
+UpdateInventoryInternalTransferV1(ctx context.Context, request InventoryV1InternalTransferUpdateRequest, timeoutSeconds *int) (*TransferSaveResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -623,11 +623,11 @@ UpdateInventoryInternalTransferV1(ctx context.Context, request InventoryV1Intern
 
 ### Тело запроса
 
-Тип аргумента `request` — [`InventoryV1InternalTransferUpdateJSONRequestBody`](../../api.gen.go#L29081).
+Тип аргумента `request` — [`InventoryV1InternalTransferUpdateRequest`](../../models.gen.go#L2253).
 
 OpenAPI требует JSON-тело.
 
-Модель JSON — [`InternalTransferUpdateRequest`](models-internaltransfer.md#internaltransferupdaterequest).
+Модель JSON — [`TransferUpdateRequest`](models-internaltransfer.md#internaltransferupdaterequest).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -637,7 +637,7 @@ OpenAPI требует JSON-тело.
 | `documentId` | Идентификатор документа. Для изменения существующего документа используйте ID из чтения этого типа документа. | `string` | обязательное | — |
 | `isAutomatic` | Признак автоматического формирования записи или выполнения действия. | `boolean` | необязательное | — |
 | `isEditable` | Указывает, разрешено ли редактирование записи. | `boolean` | необязательное | — |
-| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`InternalTransferCreateItem`](models-internaltransfer.md#internaltransfercreateitem) | обязательное | — |
+| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`TransferCreateItem`](models-internaltransfer.md#internaltransfercreateitem) | обязательное | — |
 | `number` | Номер записи или документа. | `string` | обязательное | — |
 | `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` | обязательное | — |
 | `storeFrom` | Склад-источник перемещения. | `string` | обязательное | — |
@@ -668,7 +668,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.InventoryV1InternalTransferUpdateJSONRequestBody
+var request iikocloud.InventoryV1InternalTransferUpdateRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -683,7 +683,7 @@ if err != nil {
 
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| [200 OK](#updateinventoryinternaltransferv1-http-200) | Поля `documentId`, `documentNumber`, `message` | [`InternalTransferSaveResponse`](models-internaltransfer.md#internaltransfersaveresponse) | [`*InternalTransferSaveResponse`](../../api.gen.go#L7527) |
+| [200 OK](#updateinventoryinternaltransferv1-http-200) | Поля `documentId`, `documentNumber`, `message` | [`TransferSaveResponse`](models-internaltransfer.md#internaltransfersaveresponse) | [`*TransferSaveResponse`](../../models.gen.go#L3093) |
 | [400 Bad Request](../errors.md#http-400) | <a name="updateinventoryinternaltransferv1-http-400"></a> Ошибка валидации, отсутствие или неверный формат JSON либо документ не найден. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="updateinventoryinternaltransferv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [405 Method Not Allowed](../errors.md#http-405) | <a name="updateinventoryinternaltransferv1-http-405"></a> HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
@@ -721,7 +721,7 @@ if err != nil {
 Создаёт данные ресурса `internal_transfer` в группе «Inventory.InternalTransfer».
 
 ```go
-CreateInventoryInternalTransferV2(ctx context.Context, request InventoryV2InternalTransferCreateJSONRequestBody, timeoutSeconds *int) (*InternalTransferSaveResponse, error)
+CreateInventoryInternalTransferV2(ctx context.Context, request InventoryV2InternalTransferCreateRequest, timeoutSeconds *int) (*TransferSaveResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -732,11 +732,11 @@ CreateInventoryInternalTransferV2(ctx context.Context, request InventoryV2Intern
 
 ### Тело запроса
 
-Тип аргумента `request` — [`InventoryV2InternalTransferCreateJSONRequestBody`](../../api.gen.go#L29389).
+Тип аргумента `request` — [`InventoryV2InternalTransferCreateRequest`](../../models.gen.go#L2517).
 
 OpenAPI требует JSON-тело.
 
-Модель JSON — [`InternalTransferCreateRequestV2`](models-internaltransfer.md#internaltransfercreaterequestv2).
+Модель JSON — [`TransferCreateRequestV2`](models-internaltransfer.md#internaltransfercreaterequestv2).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -746,7 +746,7 @@ OpenAPI требует JSON-тело.
 | `documentId` | Идентификатор документа. Для изменения существующего документа используйте ID из чтения этого типа документа. | `string` | необязательное | — |
 | `isAutomatic` | Признак автоматического формирования записи или выполнения действия. | `boolean` | необязательное | — |
 | `isEditable` | Указывает, разрешено ли редактирование записи. | `boolean` | необязательное | — |
-| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`InternalTransferCreateItem`](models-internaltransfer.md#internaltransfercreateitem) | обязательное | — |
+| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`TransferCreateItem`](models-internaltransfer.md#internaltransfercreateitem) | обязательное | — |
 | `number` | Номер записи или документа. | `string` | необязательное | — |
 | `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` | обязательное | — |
 | `storageFrom` | Склад, с которого списывается или перемещается товар. | `string` | обязательное | — |
@@ -775,7 +775,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.InventoryV2InternalTransferCreateJSONRequestBody
+var request iikocloud.InventoryV2InternalTransferCreateRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -790,7 +790,7 @@ if err != nil {
 
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| [201 Created](#createinventoryinternaltransferv2-http-201) | Объект создан, поля `documentId`, `documentNumber`, `message` | [`InternalTransferSaveResponse`](models-internaltransfer.md#internaltransfersaveresponse) | [`*InternalTransferSaveResponse`](../../api.gen.go#L7527) |
+| [201 Created](#createinventoryinternaltransferv2-http-201) | Объект создан, поля `documentId`, `documentNumber`, `message` | [`TransferSaveResponse`](models-internaltransfer.md#internaltransfersaveresponse) | [`*TransferSaveResponse`](../../models.gen.go#L3093) |
 | [400 Bad Request](../errors.md#http-400) | <a name="createinventoryinternaltransferv2-http-400"></a> Данные не прошли проверку, тело отсутствует или JSON не разобран. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="createinventoryinternaltransferv2-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [429 Too Many Requests](../errors.md#http-429) | <a name="createinventoryinternaltransferv2-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
@@ -826,7 +826,7 @@ if err != nil {
 Удаляет данные ресурса `internal_transfer` в группе «Inventory.InternalTransfer».
 
 ```go
-DeleteInventoryInternalTransferV2(ctx context.Context, request InventoryV2InternalTransferDeleteJSONRequestBody, timeoutSeconds *int) (*InternalTransferSaveResponse, error)
+DeleteInventoryInternalTransferV2(ctx context.Context, request InventoryV2InternalTransferDeleteRequest, timeoutSeconds *int) (*TransferSaveResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -837,7 +837,7 @@ DeleteInventoryInternalTransferV2(ctx context.Context, request InventoryV2Intern
 
 ### Тело запроса
 
-Тип аргумента `request` — [`InventoryV2InternalTransferDeleteJSONRequestBody`](../../api.gen.go#L29392).
+Тип аргумента `request` — [`InventoryV2InternalTransferDeleteRequest`](../../models.gen.go#L2520).
 
 OpenAPI требует JSON-тело.
 
@@ -863,7 +863,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.InventoryV2InternalTransferDeleteJSONRequestBody
+var request iikocloud.InventoryV2InternalTransferDeleteRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -878,7 +878,7 @@ if err != nil {
 
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| [200 OK](#deleteinventoryinternaltransferv2-http-200) | Поля `documentId`, `documentNumber`, `message` | [`InternalTransferSaveResponse`](models-internaltransfer.md#internaltransfersaveresponse) | [`*InternalTransferSaveResponse`](../../api.gen.go#L7527) |
+| [200 OK](#deleteinventoryinternaltransferv2-http-200) | Поля `documentId`, `documentNumber`, `message` | [`TransferSaveResponse`](models-internaltransfer.md#internaltransfersaveresponse) | [`*TransferSaveResponse`](../../models.gen.go#L3093) |
 | [400 Bad Request](../errors.md#http-400) | <a name="deleteinventoryinternaltransferv2-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="deleteinventoryinternaltransferv2-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [405 Method Not Allowed](../errors.md#http-405) | <a name="deleteinventoryinternaltransferv2-http-405"></a> HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
@@ -915,7 +915,7 @@ if err != nil {
 Читает данные ресурса `internal_transfer` в группе «Inventory.InternalTransfer».
 
 ```go
-GetInventoryInternalTransferV2(ctx context.Context, request InventoryV2InternalTransferGetJSONRequestBody, timeoutSeconds *int) (*InternalTransferGetResponseV2, error)
+GetInventoryInternalTransferV2(ctx context.Context, request InventoryV2InternalTransferGetRequest, timeoutSeconds *int) (*TransferGetResponseV2, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -926,7 +926,7 @@ GetInventoryInternalTransferV2(ctx context.Context, request InventoryV2InternalT
 
 ### Тело запроса
 
-Тип аргумента `request` — [`InventoryV2InternalTransferGetJSONRequestBody`](../../api.gen.go#L29395).
+Тип аргумента `request` — [`InventoryV2InternalTransferGetRequest`](../../models.gen.go#L2523).
 
 OpenAPI требует JSON-тело.
 
@@ -952,7 +952,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.InventoryV2InternalTransferGetJSONRequestBody
+var request iikocloud.InventoryV2InternalTransferGetRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -967,7 +967,7 @@ if err != nil {
 
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| [200 OK](#getinventoryinternaltransferv2-http-200) | Поля `comment`, `conception`, `date` и ещё 12 | [`InternalTransferGetResponseV2`](models-internaltransfer.md#internaltransfergetresponsev2) | [`*InternalTransferGetResponseV2`](../../api.gen.go#L7362) |
+| [200 OK](#getinventoryinternaltransferv2-http-200) | Поля `comment`, `conception`, `date` и ещё 12 | [`TransferGetResponseV2`](models-internaltransfer.md#internaltransfergetresponsev2) | [`*TransferGetResponseV2`](../../models.gen.go#L3084) |
 | [400 Bad Request](../errors.md#http-400) | <a name="getinventoryinternaltransferv2-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="getinventoryinternaltransferv2-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [404 Not Found](../errors.md#http-404) | <a name="getinventoryinternaltransferv2-http-404"></a> Не найдена сущность «документ». Проверьте идентификатор и организацию. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
@@ -991,7 +991,7 @@ if err != nil {
 | `documentId` | Идентификатор документа. Для изменения существующего документа используйте ID из чтения этого типа документа. | `string` | необязательное | — |
 | `isAutomatic` | Признак автоматического формирования записи или выполнения действия. | `boolean` | необязательное | — |
 | `isEditable` | Указывает, разрешено ли редактирование записи. | `boolean` | необязательное | — |
-| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`InternalTransferGetItem`](models-internaltransfer.md#internaltransfergetitem) | необязательное | — |
+| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`TransferGetItem`](models-internaltransfer.md#internaltransfergetitem) | необязательное | — |
 | `number` | Номер записи или документа. | `string` | необязательное | — |
 | `revision` | Версия записи для выгрузки изменений и синхронизации. | `integer` | необязательное | — |
 | `status` | Состояние записи в её жизненном цикле. Допустимые значения задаёт модель статуса. | `string` | необязательное | — |
@@ -1019,7 +1019,7 @@ if err != nil {
 Получает список данные ресурса `internal_transfer` в группе «Inventory.InternalTransfer».
 
 ```go
-ListInventoryInternalTransfersV2(ctx context.Context, request InventoryV2InternalTransferListJSONRequestBody, timeoutSeconds *int) (*[]InternalTransferListItemV2, error)
+ListInventoryInternalTransfersV2(ctx context.Context, request InventoryV2InternalTransferListRequest, timeoutSeconds *int) (*[]TransferListItemV2, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -1030,7 +1030,7 @@ ListInventoryInternalTransfersV2(ctx context.Context, request InventoryV2Interna
 
 ### Тело запроса
 
-Тип аргумента `request` — [`InventoryV2InternalTransferListJSONRequestBody`](../../api.gen.go#L29398).
+Тип аргумента `request` — [`InventoryV2InternalTransferListRequest`](../../models.gen.go#L2526).
 
 OpenAPI требует JSON-тело.
 
@@ -1061,7 +1061,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.InventoryV2InternalTransferListJSONRequestBody
+var request iikocloud.InventoryV2InternalTransferListRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -1076,7 +1076,7 @@ if err != nil {
 
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| [200 OK](#listinventoryinternaltransfersv2-http-200) | Массив элементов `InternalTransferListItemV2` | массив [`InternalTransferListItemV2`](models-internaltransfer.md#internaltransferlistitemv2) | `*[]InternalTransferListItemV2` |
+| [200 OK](#listinventoryinternaltransfersv2-http-200) | Массив элементов `TransferListItemV2` | массив [`TransferListItemV2`](models-internaltransfer.md#internaltransferlistitemv2) | `*[]TransferListItemV2` |
 | [400 Bad Request](../errors.md#http-400) | <a name="listinventoryinternaltransfersv2-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [429 Too Many Requests](../errors.md#http-429) | <a name="listinventoryinternaltransfersv2-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [500 Internal Server Error](../errors.md#http-500) | <a name="listinventoryinternaltransfersv2-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
@@ -1086,7 +1086,7 @@ if err != nil {
 
 #### ListInventoryInternalTransfersV2 HTTP 200
 
-Массив элементов `InternalTransferListItemV2`.
+Массив элементов `TransferListItemV2`.
 
 Пример структуры JSON. Значения демонстрационные.
 
@@ -1109,7 +1109,7 @@ if err != nil {
 Восстанавливает данные ресурса `internal_transfer` в группе «Inventory.InternalTransfer».
 
 ```go
-RestoreInventoryInternalTransferV2(ctx context.Context, request InventoryV2InternalTransferRestoreJSONRequestBody, timeoutSeconds *int) (*InternalTransferSaveResponse, error)
+RestoreInventoryInternalTransferV2(ctx context.Context, request InventoryV2InternalTransferRestoreRequest, timeoutSeconds *int) (*TransferSaveResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -1120,7 +1120,7 @@ RestoreInventoryInternalTransferV2(ctx context.Context, request InventoryV2Inter
 
 ### Тело запроса
 
-Тип аргумента `request` — [`InventoryV2InternalTransferRestoreJSONRequestBody`](../../api.gen.go#L29401).
+Тип аргумента `request` — [`InventoryV2InternalTransferRestoreRequest`](../../models.gen.go#L2529).
 
 OpenAPI требует JSON-тело.
 
@@ -1146,7 +1146,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.InventoryV2InternalTransferRestoreJSONRequestBody
+var request iikocloud.InventoryV2InternalTransferRestoreRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -1161,7 +1161,7 @@ if err != nil {
 
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| [200 OK](#restoreinventoryinternaltransferv2-http-200) | Поля `documentId`, `documentNumber`, `message` | [`InternalTransferSaveResponse`](models-internaltransfer.md#internaltransfersaveresponse) | [`*InternalTransferSaveResponse`](../../api.gen.go#L7527) |
+| [200 OK](#restoreinventoryinternaltransferv2-http-200) | Поля `documentId`, `documentNumber`, `message` | [`TransferSaveResponse`](models-internaltransfer.md#internaltransfersaveresponse) | [`*TransferSaveResponse`](../../models.gen.go#L3093) |
 | [400 Bad Request](../errors.md#http-400) | <a name="restoreinventoryinternaltransferv2-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="restoreinventoryinternaltransferv2-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [405 Method Not Allowed](../errors.md#http-405) | <a name="restoreinventoryinternaltransferv2-http-405"></a> HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
@@ -1198,7 +1198,7 @@ if err != nil {
 Обновляет данные ресурса `internal_transfer` в группе «Inventory.InternalTransfer».
 
 ```go
-UpdateInventoryInternalTransferV2(ctx context.Context, request InventoryV2InternalTransferUpdateJSONRequestBody, timeoutSeconds *int) (*InternalTransferSaveResponse, error)
+UpdateInventoryInternalTransferV2(ctx context.Context, request InventoryV2InternalTransferUpdateRequest, timeoutSeconds *int) (*TransferSaveResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -1209,11 +1209,11 @@ UpdateInventoryInternalTransferV2(ctx context.Context, request InventoryV2Intern
 
 ### Тело запроса
 
-Тип аргумента `request` — [`InventoryV2InternalTransferUpdateJSONRequestBody`](../../api.gen.go#L29404).
+Тип аргумента `request` — [`InventoryV2InternalTransferUpdateRequest`](../../models.gen.go#L2532).
 
 OpenAPI требует JSON-тело.
 
-Модель JSON — [`InternalTransferUpdateRequestV2`](models-internaltransfer.md#internaltransferupdaterequestv2).
+Модель JSON — [`TransferUpdateRequestV2`](models-internaltransfer.md#internaltransferupdaterequestv2).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -1223,7 +1223,7 @@ OpenAPI требует JSON-тело.
 | `documentId` | Идентификатор документа. Для изменения существующего документа используйте ID из чтения этого типа документа. | `string` | обязательное | — |
 | `isAutomatic` | Признак автоматического формирования записи или выполнения действия. | `boolean` | необязательное | — |
 | `isEditable` | Указывает, разрешено ли редактирование записи. | `boolean` | необязательное | — |
-| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`InternalTransferCreateItem`](models-internaltransfer.md#internaltransfercreateitem) | обязательное | — |
+| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`TransferCreateItem`](models-internaltransfer.md#internaltransfercreateitem) | обязательное | — |
 | `number` | Номер записи или документа. | `string` | обязательное | — |
 | `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` | обязательное | — |
 | `storageFrom` | Склад, с которого списывается или перемещается товар. | `string` | обязательное | — |
@@ -1254,7 +1254,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.InventoryV2InternalTransferUpdateJSONRequestBody
+var request iikocloud.InventoryV2InternalTransferUpdateRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -1269,7 +1269,7 @@ if err != nil {
 
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| [200 OK](#updateinventoryinternaltransferv2-http-200) | Поля `documentId`, `documentNumber`, `message` | [`InternalTransferSaveResponse`](models-internaltransfer.md#internaltransfersaveresponse) | [`*InternalTransferSaveResponse`](../../api.gen.go#L7527) |
+| [200 OK](#updateinventoryinternaltransferv2-http-200) | Поля `documentId`, `documentNumber`, `message` | [`TransferSaveResponse`](models-internaltransfer.md#internaltransfersaveresponse) | [`*TransferSaveResponse`](../../models.gen.go#L3093) |
 | [400 Bad Request](../errors.md#http-400) | <a name="updateinventoryinternaltransferv2-http-400"></a> Ошибка валидации, отсутствие или неверный формат JSON либо документ не найден. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="updateinventoryinternaltransferv2-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [409 Conflict](../errors.md#http-409) | <a name="updateinventoryinternaltransferv2-http-409"></a> Документ вышел из состояния черновика NEW. Редактирование возможно в состоянии черновика. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |

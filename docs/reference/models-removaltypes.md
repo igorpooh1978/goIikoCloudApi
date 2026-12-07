@@ -6,7 +6,7 @@
 
 ## iikotransport-publicapi-contracts-removaltypes-removaltype
 
-OpenAPI `iikoTransport.PublicApi.Contracts.RemovalTypes.RemovalType`. Go [`IikoTransportPublicApiContractsRemovalTypesRemovalType`](../../api.gen.go#L21763).
+OpenAPI `iikoTransport.PublicApi.Contracts.RemovalTypes.RemovalType`. Go [`ContractsRemovalTypesRemovalType`](../../models.gen.go#L1170).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -22,7 +22,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.RemovalTypes.RemovalType`. Go [`IikoT
 
 ## iikotransport-publicapi-contracts-removaltypes-removaltypesrequest
 
-OpenAPI `iikoTransport.PublicApi.Contracts.RemovalTypes.RemovalTypesRequest`. Go [`IikoTransportPublicApiContractsRemovalTypesRemovalTypesRequest`](../../api.gen.go#L21793).
+OpenAPI `iikoTransport.PublicApi.Contracts.RemovalTypes.RemovalTypesRequest`. Go [`ContractsRemovalTypesRemovalTypesRequest`](../../models.gen.go#L1173).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -34,12 +34,12 @@ OpenAPI `iikoTransport.PublicApi.Contracts.RemovalTypes.RemovalTypesRequest`. Go
 
 ## iikotransport-publicapi-contracts-removaltypes-removaltypesresponse
 
-OpenAPI `iikoTransport.PublicApi.Contracts.RemovalTypes.RemovalTypesResponse`. Go [`IikoTransportPublicApiContractsRemovalTypesRemovalTypesResponse`](../../api.gen.go#L21799).
+OpenAPI `iikoTransport.PublicApi.Contracts.RemovalTypes.RemovalTypesResponse`. Go [`ContractsRemovalTypesRemovalTypesResponse`](../../models.gen.go#L1176).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
 | `correlationId` | Идентификатор вызова для диагностики и обращения в поддержку. | `string` (`uuid`) | обязательное | — |
-| `removalTypes` | Подробности приведены в описании схемы OpenAPI. | массив [`IikoTransportPublicApiContractsRemovalTypesRemovalType`](models-removaltypes.md#iikotransport-publicapi-contracts-removaltypes-removaltype) | обязательное | — |
+| `removalTypes` | Подробности приведены в описании схемы OpenAPI. | массив [`ContractsRemovalTypesRemovalType`](models-removaltypes.md#iikotransport-publicapi-contracts-removaltypes-removaltype) | обязательное | — |
 
 Используется в операциях
 

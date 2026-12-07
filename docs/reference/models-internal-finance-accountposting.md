@@ -6,7 +6,7 @@
 
 ## internal-finance-accountposting-accountpostinglistrequest
 
-OpenAPI `internal_finance_accountposting.AccountPostingListRequest`. Go [`InternalFinanceAccountpostingAccountPostingListRequest`](../../api.gen.go#L24234).
+OpenAPI `internal_finance_accountposting.AccountPostingListRequest`. Go [`FinanceAccountpostingAccountPostingListRequest`](../../models.gen.go#L1590).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -22,7 +22,7 @@ OpenAPI `internal_finance_accountposting.AccountPostingListRequest`. Go [`Intern
 
 ## internal-finance-accountposting-accountpostinglistresponse
 
-OpenAPI `internal_finance_accountposting.AccountPostingListResponse`. Go [`InternalFinanceAccountpostingAccountPostingListResponse`](../../api.gen.go#L24252).
+OpenAPI `internal_finance_accountposting.AccountPostingListResponse`. Go [`FinanceAccountpostingAccountPostingListResponse`](../../models.gen.go#L1593).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -30,7 +30,7 @@ OpenAPI `internal_finance_accountposting.AccountPostingListResponse`. Go [`Inter
 | `canEdit` | Подробности приведены в описании схемы OpenAPI. | `boolean` | необязательное | — |
 | `openingBalanceAmount` | Данные — `opening` / остаток или баланс / количество. | `number` | необязательное | — |
 | `periodChangeAmount` | Данные — период / изменение / количество. | `number` | необязательное | — |
-| `postings` | Подробности приведены в описании схемы OpenAPI. | массив [`InternalFinanceAccountpostingPosting`](models-internal-finance-accountposting.md#internal-finance-accountposting-posting) | необязательное | — |
+| `postings` | Подробности приведены в описании схемы OpenAPI. | массив [`FinanceAccountpostingPosting`](models-internal-finance-accountposting.md#internal-finance-accountposting-posting) | необязательное | — |
 
 Используется в операциях
 
@@ -38,7 +38,7 @@ OpenAPI `internal_finance_accountposting.AccountPostingListResponse`. Go [`Inter
 
 ## internal-finance-accountposting-posting
 
-OpenAPI `internal_finance_accountposting.Posting`. Go [`InternalFinanceAccountpostingPosting`](../../api.gen.go#L24270).
+OpenAPI `internal_finance_accountposting.Posting`. Go [`FinanceAccountpostingPosting`](../../models.gen.go#L1596).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |

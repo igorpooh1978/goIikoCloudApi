@@ -8,7 +8,7 @@
 
 | HTTP | Метод Connection | Request | Response | Успех | Ошибки по OpenAPI |
 | --- | --- | --- | --- | --- | --- |
-| <a name="index-listlicensesv2"></a> `POST /api/licenses/v2/list` | [`ListLicensesV2`](#listlicensesv2) | [`*LicensesV2ListJSONRequestBody`](models-licensing.md#iikotransport-publicapi-contracts-licensing-getlicenselistrequest) | [`*IikoTransportPublicApiContractsLicensingGetLicenseListResponse`](models-licensing.md#iikotransport-publicapi-contracts-licensing-getlicenselistresponse) | [200](#listlicensesv2-http-200) — Список в `organizationLicenses` | [400](#listlicensesv2-http-400), [401](#listlicensesv2-http-401), [408](#listlicensesv2-http-408), [500](#listlicensesv2-http-500) |
+| <a name="index-listlicensesv2"></a> `POST /api/licenses/v2/list` | [`ListLicensesV2`](#listlicensesv2) | [`*LicensesV2ListRequest`](models-licensing.md#iikotransport-publicapi-contracts-licensing-getlicenselistrequest) | [`*ContractsLicensingGetLicenseListResponse`](models-licensing.md#iikotransport-publicapi-contracts-licensing-getlicenselistresponse) | [200](#listlicensesv2-http-200) — Список в `organizationLicenses` | [400](#listlicensesv2-http-400), [401](#listlicensesv2-http-401), [408](#listlicensesv2-http-408), [500](#listlicensesv2-http-500) |
 
 ## ListLicensesV2
 
@@ -19,7 +19,7 @@
 Получает список данные ресурса `licenses` в группе «Licenses».
 
 ```go
-ListLicensesV2(ctx context.Context, request *LicensesV2ListJSONRequestBody, timeoutSeconds *int) (*IikoTransportPublicApiContractsLicensingGetLicenseListResponse, error)
+ListLicensesV2(ctx context.Context, request *LicensesV2ListRequest, timeoutSeconds *int) (*ContractsLicensingGetLicenseListResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -30,11 +30,11 @@ ListLicensesV2(ctx context.Context, request *LicensesV2ListJSONRequestBody, time
 
 ### Тело запроса
 
-Тип аргумента `request` — [`*LicensesV2ListJSONRequestBody`](../../api.gen.go#L29551).
+Тип аргумента `request` — [`*LicensesV2ListRequest`](../../models.gen.go#L2679).
 
 При `nil` SDK отправляет запрос без тела. Обязательные поля в таблице относятся к переданному JSON.
 
-Модель JSON — [`IikoTransportPublicApiContractsLicensingGetLicenseListRequest`](models-licensing.md#iikotransport-publicapi-contracts-licensing-getlicenselistrequest).
+Модель JSON — [`ContractsLicensingGetLicenseListRequest`](models-licensing.md#iikotransport-publicapi-contracts-licensing-getlicenselistrequest).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -55,7 +55,7 @@ ListLicensesV2(ctx context.Context, request *LicensesV2ListJSONRequestBody, time
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.LicensesV2ListJSONRequestBody
+var request iikocloud.LicensesV2ListRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -70,11 +70,11 @@ if err != nil {
 
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| [200 OK](#listlicensesv2-http-200) | Список в `organizationLicenses` | [`IikoTransportPublicApiContractsLicensingGetLicenseListResponse`](models-licensing.md#iikotransport-publicapi-contracts-licensing-getlicenselistresponse) | [`*IikoTransportPublicApiContractsLicensingGetLicenseListResponse`](../../api.gen.go#L20039) |
-| [400 Bad Request](../errors.md#http-400) | <a name="listlicensesv2-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="listlicensesv2-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [408 Request Timeout](../errors.md#http-408) | <a name="listlicensesv2-http-408"></a> Истекло время, отведённое на обработку запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="listlicensesv2-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#listlicensesv2-http-200) | Список в `organizationLicenses` | [`ContractsLicensingGetLicenseListResponse`](models-licensing.md#iikotransport-publicapi-contracts-licensing-getlicenselistresponse) | [`*ContractsLicensingGetLicenseListResponse`](../../models.gen.go#L879) |
+| [400 Bad Request](../errors.md#http-400) | <a name="listlicensesv2-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="listlicensesv2-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [408 Request Timeout](../errors.md#http-408) | <a name="listlicensesv2-http-408"></a> Истекло время, отведённое на обработку запроса. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="listlicensesv2-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
@@ -86,7 +86,7 @@ if err != nil {
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
 | `correlationId` | Идентификатор вызова для диагностики и обращения в поддержку. | `string` (`uuid`) | обязательное | — |
-| `organizationLicenses` | Список — организация / `licenses`. | массив [`IikoTransportPublicApiContractsLicensingOrganizationLicenseInfo`](models-licensing.md#iikotransport-publicapi-contracts-licensing-organizationlicenseinfo) | обязательное | — |
+| `organizationLicenses` | Список — организация / `licenses`. | массив [`ContractsLicensingOrganizationLicenseInfo`](models-licensing.md#iikotransport-publicapi-contracts-licensing-organizationlicenseinfo) | обязательное | — |
 
 Пример структуры JSON. Значения демонстрационные.
 

@@ -6,7 +6,7 @@
 
 ## iikotransport-publicapi-contracts-auth-getaccesstokenrequest
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Auth.GetAccessTokenRequest`. Go [`IikoTransportPublicApiContractsAuthGetAccessTokenRequest`](../../api.gen.go#L16013).
+OpenAPI `iikoTransport.PublicApi.Contracts.Auth.GetAccessTokenRequest`. Go [`ContractsAuthGetAccessTokenRequest`](../../models.gen.go#L111).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -14,7 +14,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Auth.GetAccessTokenRequest`. Go [`Iik
 
 ## iikotransport-publicapi-contracts-auth-getaccesstokenresponse
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Auth.GetAccessTokenResponse`. Go [`IikoTransportPublicApiContractsAuthGetAccessTokenResponse`](../../api.gen.go#L16019).
+OpenAPI `iikoTransport.PublicApi.Contracts.Auth.GetAccessTokenResponse`. Go [`ContractsAuthGetAccessTokenResponse`](../../models.gen.go#L114).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -23,7 +23,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Auth.GetAccessTokenResponse`. Go [`Ii
 
 ## iikotransport-publicapi-contracts-auth-getaccesstokenv2request
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Auth.GetAccessTokenV2Request`. Go [`IikoTransportPublicApiContractsAuthGetAccessTokenV2Request`](../../api.gen.go#L16028).
+OpenAPI `iikoTransport.PublicApi.Contracts.Auth.GetAccessTokenV2Request`. Go [`ContractsAuthGetAccessTokenV2Request`](../../models.gen.go#L117).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -37,7 +37,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Auth.GetAccessTokenV2Request`. Go [`I
 
 ## iikotransport-publicapi-contracts-auth-getaccesstokenv2response
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Auth.GetAccessTokenV2Response`. Go [`IikoTransportPublicApiContractsAuthGetAccessTokenV2Response`](../../api.gen.go#L16040).
+OpenAPI `iikoTransport.PublicApi.Contracts.Auth.GetAccessTokenV2Response`. Go [`ContractsAuthGetAccessTokenV2Response`](../../models.gen.go#L120).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |

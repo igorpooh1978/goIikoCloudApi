@@ -21,7 +21,7 @@ OpenAPI `AlcoholClassListRequest`. Go [`AlcoholClassListRequest`](../../api.gen.
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
-| `filters` | Условия, по которым отбираются записи. | массив [`InternalEntitiesAlcoholClassFilter`](models-internal-entities-alcohol-class.md#internal-entities-alcohol-class-filter) | необязательное | — |
+| `filters` | Условия, по которым отбираются записи. | массив [`EntitiesAlcoholClassFilter`](models-internal-entities-alcohol-class.md#internal-entities-alcohol-class-filter) | необязательное | — |
 | `limit` | Верхняя граница числа элементов в одной странице выдачи. Допустимые значения от 1 до 1000. | `integer` | необязательное | — |
 | `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
 

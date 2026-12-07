@@ -8,16 +8,16 @@
 
 | HTTP | Метод Connection | Request | Response | Успех | Ошибки по OpenAPI |
 | --- | --- | --- | --- | --- | --- |
-| <a name="index-createnomenclaturegroupv1"></a> `POST /api/nomenclature/v1/group/create` | [`CreateNomenclatureGroupV1`](#createnomenclaturegroupv1) · deprecated | [`NomenclatureV1GroupCreateJSONRequestBody`](models-nomenclature.md#nomenclaturegroupcreaterequest) | [`*NomenclatureGroupCreateResponse`](models-nomenclature.md#nomenclaturegroupcreateresponse) | [201](#createnomenclaturegroupv1-http-201) — Объект создан, поля `groupId`, `message` | [400](#createnomenclaturegroupv1-http-400), [401](#createnomenclaturegroupv1-http-401), [403](#createnomenclaturegroupv1-http-403), [429](#createnomenclaturegroupv1-http-429), [500](#createnomenclaturegroupv1-http-500), [502](#createnomenclaturegroupv1-http-502) |
-| <a name="index-deletenomenclaturegroupv1"></a> `POST /api/nomenclature/v1/group/delete` | [`DeleteNomenclatureGroupV1`](#deletenomenclaturegroupv1) · deprecated | [`NomenclatureV1GroupDeleteJSONRequestBody`](models-nomenclature.md#nomenclaturegroupdeleterequest) | [`*NomenclatureGroupDeleteResponse`](models-nomenclature.md#nomenclaturegroupdeleteresponse) | [200](#deletenomenclaturegroupv1-http-200) — Поля `message` | [400](#deletenomenclaturegroupv1-http-400), [401](#deletenomenclaturegroupv1-http-401), [403](#deletenomenclaturegroupv1-http-403), [429](#deletenomenclaturegroupv1-http-429), [500](#deletenomenclaturegroupv1-http-500), [502](#deletenomenclaturegroupv1-http-502) |
-| <a name="index-listnomenclaturegroupsv1"></a> `POST /api/nomenclature/v1/group/list` | [`ListNomenclatureGroupsV1`](#listnomenclaturegroupsv1) · deprecated | [`NomenclatureV1GroupListJSONRequestBody`](models-nomenclature.md#nomenclaturegrouplistrequest) | [`*NomenclatureGroupListResponse`](models-nomenclature.md#nomenclaturegrouplistresponse) | [200](#listnomenclaturegroupsv1-http-200) — Список в `groups` | [400](#listnomenclaturegroupsv1-http-400), [401](#listnomenclaturegroupsv1-http-401), [403](#listnomenclaturegroupsv1-http-403), [429](#listnomenclaturegroupsv1-http-429), [500](#listnomenclaturegroupsv1-http-500) |
-| <a name="index-restorenomenclaturegroupv1"></a> `POST /api/nomenclature/v1/group/restore` | [`RestoreNomenclatureGroupV1`](#restorenomenclaturegroupv1) · deprecated | [`NomenclatureV1GroupRestoreJSONRequestBody`](models-nomenclature.md#nomenclaturegroupundeleterequest) | [`*NomenclatureGroupUndeleteResponse`](models-nomenclature.md#nomenclaturegroupundeleteresponse) | [200](#restorenomenclaturegroupv1-http-200) — Поля `message` | [400](#restorenomenclaturegroupv1-http-400), [401](#restorenomenclaturegroupv1-http-401), [403](#restorenomenclaturegroupv1-http-403), [429](#restorenomenclaturegroupv1-http-429), [500](#restorenomenclaturegroupv1-http-500), [502](#restorenomenclaturegroupv1-http-502) |
-| <a name="index-updatenomenclaturegroupv1"></a> `POST /api/nomenclature/v1/group/update` | [`UpdateNomenclatureGroupV1`](#updatenomenclaturegroupv1) · deprecated | [`NomenclatureV1GroupUpdateJSONRequestBody`](models-nomenclature.md#nomenclaturegroupupdaterequest) | [`*NomenclatureGroupUpdateResponse`](models-nomenclature.md#nomenclaturegroupupdateresponse) | [200](#updatenomenclaturegroupv1-http-200) — Поля `groupId`, `message` | [400](#updatenomenclaturegroupv1-http-400), [401](#updatenomenclaturegroupv1-http-401), [403](#updatenomenclaturegroupv1-http-403), [429](#updatenomenclaturegroupv1-http-429), [500](#updatenomenclaturegroupv1-http-500), [502](#updatenomenclaturegroupv1-http-502) |
-| <a name="index-createnomenclaturegroupv2"></a> `POST /api/nomenclature/v2/group/create` | [`CreateNomenclatureGroupV2`](#createnomenclaturegroupv2) | [`NomenclatureV2GroupCreateJSONRequestBody`](models-nomenclature.md#nomenclaturegroupcreaterequest) | [`*NomenclatureGroupCreateResponse`](models-nomenclature.md#nomenclaturegroupcreateresponse) | [201](#createnomenclaturegroupv2-http-201) — Объект создан, поля `groupId`, `message` | [400](#createnomenclaturegroupv2-http-400), [401](#createnomenclaturegroupv2-http-401), [403](#createnomenclaturegroupv2-http-403), [429](#createnomenclaturegroupv2-http-429), [500](#createnomenclaturegroupv2-http-500), [502](#createnomenclaturegroupv2-http-502) |
-| <a name="index-deletenomenclaturegroupv2"></a> `POST /api/nomenclature/v2/group/delete` | [`DeleteNomenclatureGroupV2`](#deletenomenclaturegroupv2) | [`NomenclatureV2GroupDeleteJSONRequestBody`](models-nomenclature.md#nomenclaturegroupdeleterequest) | [`*NomenclatureGroupDeleteResponse`](models-nomenclature.md#nomenclaturegroupdeleteresponse) | [200](#deletenomenclaturegroupv2-http-200) — Поля `message` | [400](#deletenomenclaturegroupv2-http-400), [401](#deletenomenclaturegroupv2-http-401), [403](#deletenomenclaturegroupv2-http-403), [429](#deletenomenclaturegroupv2-http-429), [500](#deletenomenclaturegroupv2-http-500), [502](#deletenomenclaturegroupv2-http-502) |
-| <a name="index-listnomenclaturegroupsv2"></a> `POST /api/nomenclature/v2/group/list` | [`ListNomenclatureGroupsV2`](#listnomenclaturegroupsv2) | [`NomenclatureV2GroupListJSONRequestBody`](models-nomenclature.md#nomenclaturegrouplistrequest) | [`*NomenclatureGroupListResponse`](models-nomenclature.md#nomenclaturegrouplistresponse) | [200](#listnomenclaturegroupsv2-http-200) — Список в `groups` | [400](#listnomenclaturegroupsv2-http-400), [401](#listnomenclaturegroupsv2-http-401), [403](#listnomenclaturegroupsv2-http-403), [429](#listnomenclaturegroupsv2-http-429), [500](#listnomenclaturegroupsv2-http-500) |
-| <a name="index-restorenomenclaturegroupv2"></a> `POST /api/nomenclature/v2/group/restore` | [`RestoreNomenclatureGroupV2`](#restorenomenclaturegroupv2) | [`NomenclatureV2GroupRestoreJSONRequestBody`](models-nomenclature.md#nomenclaturegroupundeleterequest) | [`*NomenclatureGroupUndeleteResponse`](models-nomenclature.md#nomenclaturegroupundeleteresponse) | [200](#restorenomenclaturegroupv2-http-200) — Поля `message` | [400](#restorenomenclaturegroupv2-http-400), [401](#restorenomenclaturegroupv2-http-401), [403](#restorenomenclaturegroupv2-http-403), [429](#restorenomenclaturegroupv2-http-429), [500](#restorenomenclaturegroupv2-http-500), [502](#restorenomenclaturegroupv2-http-502) |
-| <a name="index-updatenomenclaturegroupv2"></a> `POST /api/nomenclature/v2/group/update` | [`UpdateNomenclatureGroupV2`](#updatenomenclaturegroupv2) | [`NomenclatureV2GroupUpdateJSONRequestBody`](models-nomenclature.md#nomenclaturegroupupdaterequest) | [`*NomenclatureGroupUpdateResponse`](models-nomenclature.md#nomenclaturegroupupdateresponse) | [200](#updatenomenclaturegroupv2-http-200) — Поля `groupId`, `message` | [400](#updatenomenclaturegroupv2-http-400), [401](#updatenomenclaturegroupv2-http-401), [403](#updatenomenclaturegroupv2-http-403), [429](#updatenomenclaturegroupv2-http-429), [500](#updatenomenclaturegroupv2-http-500), [502](#updatenomenclaturegroupv2-http-502) |
+| <a name="index-createnomenclaturegroupv1"></a> `POST /api/nomenclature/v1/group/create` | [`CreateNomenclatureGroupV1`](#createnomenclaturegroupv1) · deprecated | [`NomenclatureV1GroupCreateRequest`](models-nomenclature.md#nomenclaturegroupcreaterequest) | [`*NomenclatureGroupCreateResponse`](models-nomenclature.md#nomenclaturegroupcreateresponse) | [201](#createnomenclaturegroupv1-http-201) — Объект создан, поля `groupId`, `message` | [400](#createnomenclaturegroupv1-http-400), [401](#createnomenclaturegroupv1-http-401), [403](#createnomenclaturegroupv1-http-403), [429](#createnomenclaturegroupv1-http-429), [500](#createnomenclaturegroupv1-http-500), [502](#createnomenclaturegroupv1-http-502) |
+| <a name="index-deletenomenclaturegroupv1"></a> `POST /api/nomenclature/v1/group/delete` | [`DeleteNomenclatureGroupV1`](#deletenomenclaturegroupv1) · deprecated | [`NomenclatureV1GroupDeleteRequest`](models-nomenclature.md#nomenclaturegroupdeleterequest) | [`*NomenclatureGroupDeleteResponse`](models-nomenclature.md#nomenclaturegroupdeleteresponse) | [200](#deletenomenclaturegroupv1-http-200) — Поля `message` | [400](#deletenomenclaturegroupv1-http-400), [401](#deletenomenclaturegroupv1-http-401), [403](#deletenomenclaturegroupv1-http-403), [429](#deletenomenclaturegroupv1-http-429), [500](#deletenomenclaturegroupv1-http-500), [502](#deletenomenclaturegroupv1-http-502) |
+| <a name="index-listnomenclaturegroupsv1"></a> `POST /api/nomenclature/v1/group/list` | [`ListNomenclatureGroupsV1`](#listnomenclaturegroupsv1) · deprecated | [`NomenclatureV1GroupListRequest`](models-nomenclature.md#nomenclaturegrouplistrequest) | [`*NomenclatureGroupListResponse`](models-nomenclature.md#nomenclaturegrouplistresponse) | [200](#listnomenclaturegroupsv1-http-200) — Список в `groups` | [400](#listnomenclaturegroupsv1-http-400), [401](#listnomenclaturegroupsv1-http-401), [403](#listnomenclaturegroupsv1-http-403), [429](#listnomenclaturegroupsv1-http-429), [500](#listnomenclaturegroupsv1-http-500) |
+| <a name="index-restorenomenclaturegroupv1"></a> `POST /api/nomenclature/v1/group/restore` | [`RestoreNomenclatureGroupV1`](#restorenomenclaturegroupv1) · deprecated | [`NomenclatureV1GroupRestoreRequest`](models-nomenclature.md#nomenclaturegroupundeleterequest) | [`*NomenclatureGroupUndeleteResponse`](models-nomenclature.md#nomenclaturegroupundeleteresponse) | [200](#restorenomenclaturegroupv1-http-200) — Поля `message` | [400](#restorenomenclaturegroupv1-http-400), [401](#restorenomenclaturegroupv1-http-401), [403](#restorenomenclaturegroupv1-http-403), [429](#restorenomenclaturegroupv1-http-429), [500](#restorenomenclaturegroupv1-http-500), [502](#restorenomenclaturegroupv1-http-502) |
+| <a name="index-updatenomenclaturegroupv1"></a> `POST /api/nomenclature/v1/group/update` | [`UpdateNomenclatureGroupV1`](#updatenomenclaturegroupv1) · deprecated | [`NomenclatureV1GroupUpdateRequest`](models-nomenclature.md#nomenclaturegroupupdaterequest) | [`*NomenclatureGroupUpdateResponse`](models-nomenclature.md#nomenclaturegroupupdateresponse) | [200](#updatenomenclaturegroupv1-http-200) — Поля `groupId`, `message` | [400](#updatenomenclaturegroupv1-http-400), [401](#updatenomenclaturegroupv1-http-401), [403](#updatenomenclaturegroupv1-http-403), [429](#updatenomenclaturegroupv1-http-429), [500](#updatenomenclaturegroupv1-http-500), [502](#updatenomenclaturegroupv1-http-502) |
+| <a name="index-createnomenclaturegroupv2"></a> `POST /api/nomenclature/v2/group/create` | [`CreateNomenclatureGroupV2`](#createnomenclaturegroupv2) | [`NomenclatureV2GroupCreateRequest`](models-nomenclature.md#nomenclaturegroupcreaterequest) | [`*NomenclatureGroupCreateResponse`](models-nomenclature.md#nomenclaturegroupcreateresponse) | [201](#createnomenclaturegroupv2-http-201) — Объект создан, поля `groupId`, `message` | [400](#createnomenclaturegroupv2-http-400), [401](#createnomenclaturegroupv2-http-401), [403](#createnomenclaturegroupv2-http-403), [429](#createnomenclaturegroupv2-http-429), [500](#createnomenclaturegroupv2-http-500), [502](#createnomenclaturegroupv2-http-502) |
+| <a name="index-deletenomenclaturegroupv2"></a> `POST /api/nomenclature/v2/group/delete` | [`DeleteNomenclatureGroupV2`](#deletenomenclaturegroupv2) | [`NomenclatureV2GroupDeleteRequest`](models-nomenclature.md#nomenclaturegroupdeleterequest) | [`*NomenclatureGroupDeleteResponse`](models-nomenclature.md#nomenclaturegroupdeleteresponse) | [200](#deletenomenclaturegroupv2-http-200) — Поля `message` | [400](#deletenomenclaturegroupv2-http-400), [401](#deletenomenclaturegroupv2-http-401), [403](#deletenomenclaturegroupv2-http-403), [429](#deletenomenclaturegroupv2-http-429), [500](#deletenomenclaturegroupv2-http-500), [502](#deletenomenclaturegroupv2-http-502) |
+| <a name="index-listnomenclaturegroupsv2"></a> `POST /api/nomenclature/v2/group/list` | [`ListNomenclatureGroupsV2`](#listnomenclaturegroupsv2) | [`NomenclatureV2GroupListRequest`](models-nomenclature.md#nomenclaturegrouplistrequest) | [`*NomenclatureGroupListResponse`](models-nomenclature.md#nomenclaturegrouplistresponse) | [200](#listnomenclaturegroupsv2-http-200) — Список в `groups` | [400](#listnomenclaturegroupsv2-http-400), [401](#listnomenclaturegroupsv2-http-401), [403](#listnomenclaturegroupsv2-http-403), [429](#listnomenclaturegroupsv2-http-429), [500](#listnomenclaturegroupsv2-http-500) |
+| <a name="index-restorenomenclaturegroupv2"></a> `POST /api/nomenclature/v2/group/restore` | [`RestoreNomenclatureGroupV2`](#restorenomenclaturegroupv2) | [`NomenclatureV2GroupRestoreRequest`](models-nomenclature.md#nomenclaturegroupundeleterequest) | [`*NomenclatureGroupUndeleteResponse`](models-nomenclature.md#nomenclaturegroupundeleteresponse) | [200](#restorenomenclaturegroupv2-http-200) — Поля `message` | [400](#restorenomenclaturegroupv2-http-400), [401](#restorenomenclaturegroupv2-http-401), [403](#restorenomenclaturegroupv2-http-403), [429](#restorenomenclaturegroupv2-http-429), [500](#restorenomenclaturegroupv2-http-500), [502](#restorenomenclaturegroupv2-http-502) |
+| <a name="index-updatenomenclaturegroupv2"></a> `POST /api/nomenclature/v2/group/update` | [`UpdateNomenclatureGroupV2`](#updatenomenclaturegroupv2) | [`NomenclatureV2GroupUpdateRequest`](models-nomenclature.md#nomenclaturegroupupdaterequest) | [`*NomenclatureGroupUpdateResponse`](models-nomenclature.md#nomenclaturegroupupdateresponse) | [200](#updatenomenclaturegroupv2-http-200) — Поля `groupId`, `message` | [400](#updatenomenclaturegroupv2-http-400), [401](#updatenomenclaturegroupv2-http-401), [403](#updatenomenclaturegroupv2-http-403), [429](#updatenomenclaturegroupv2-http-429), [500](#updatenomenclaturegroupv2-http-500), [502](#updatenomenclaturegroupv2-http-502) |
 
 ## CreateNomenclatureGroupV1
 
@@ -30,7 +30,7 @@
 iiko пометила операцию как устаревшую.
 
 ```go
-CreateNomenclatureGroupV1(ctx context.Context, request NomenclatureV1GroupCreateJSONRequestBody, timeoutSeconds *int) (*NomenclatureGroupCreateResponse, error)
+CreateNomenclatureGroupV1(ctx context.Context, request NomenclatureV1GroupCreateRequest, timeoutSeconds *int) (*NomenclatureGroupCreateResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -41,7 +41,7 @@ CreateNomenclatureGroupV1(ctx context.Context, request NomenclatureV1GroupCreate
 
 ### Тело запроса
 
-Тип аргумента `request` — [`NomenclatureV1GroupCreateJSONRequestBody`](../../api.gen.go#L29617).
+Тип аргумента `request` — [`NomenclatureV1GroupCreateRequest`](../../models.gen.go#L2745).
 
 OpenAPI требует JSON-тело.
 
@@ -88,7 +88,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.NomenclatureV1GroupCreateJSONRequestBody
+var request iikocloud.NomenclatureV1GroupCreateRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -142,7 +142,7 @@ if err != nil {
 iiko пометила операцию как устаревшую.
 
 ```go
-DeleteNomenclatureGroupV1(ctx context.Context, request NomenclatureV1GroupDeleteJSONRequestBody, timeoutSeconds *int) (*NomenclatureGroupDeleteResponse, error)
+DeleteNomenclatureGroupV1(ctx context.Context, request NomenclatureV1GroupDeleteRequest, timeoutSeconds *int) (*NomenclatureGroupDeleteResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -153,7 +153,7 @@ DeleteNomenclatureGroupV1(ctx context.Context, request NomenclatureV1GroupDelete
 
 ### Тело запроса
 
-Тип аргумента `request` — [`NomenclatureV1GroupDeleteJSONRequestBody`](../../api.gen.go#L29622).
+Тип аргумента `request` — [`NomenclatureV1GroupDeleteRequest`](../../models.gen.go#L2748).
 
 OpenAPI требует JSON-тело.
 
@@ -178,7 +178,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.NomenclatureV1GroupDeleteJSONRequestBody
+var request iikocloud.NomenclatureV1GroupDeleteRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -231,7 +231,7 @@ if err != nil {
 iiko пометила операцию как устаревшую.
 
 ```go
-ListNomenclatureGroupsV1(ctx context.Context, request NomenclatureV1GroupListJSONRequestBody, timeoutSeconds *int) (*NomenclatureGroupListResponse, error)
+ListNomenclatureGroupsV1(ctx context.Context, request NomenclatureV1GroupListRequest, timeoutSeconds *int) (*NomenclatureGroupListResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -242,7 +242,7 @@ ListNomenclatureGroupsV1(ctx context.Context, request NomenclatureV1GroupListJSO
 
 ### Тело запроса
 
-Тип аргумента `request` — [`NomenclatureV1GroupListJSONRequestBody`](../../api.gen.go#L29627).
+Тип аргумента `request` — [`NomenclatureV1GroupListRequest`](../../models.gen.go#L2751).
 
 OpenAPI требует JSON-тело.
 
@@ -250,7 +250,7 @@ OpenAPI требует JSON-тело.
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
-| `filters` | Условия, по которым отбираются записи. | массив [`InternalDocumentNomenclatureGroupV2Filter`](models-internal-document-nomenclature-group-v2.md#internal-document-nomenclature-group-v2-filter) | обязательное | — |
+| `filters` | Условия, по которым отбираются записи. | массив [`NomenclatureGroupV2Filter`](models-internal-document-nomenclature-group-v2.md#internal-document-nomenclature-group-v2-filter) | обязательное | — |
 | `limit` | Верхняя граница числа элементов в одной странице выдачи. Допустимые значения от 1 до 1000. | `integer` | обязательное | — |
 | `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | обязательное | — |
 
@@ -271,7 +271,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.NomenclatureV1GroupListJSONRequestBody
+var request iikocloud.NomenclatureV1GroupListRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -321,7 +321,7 @@ if err != nil {
 iiko пометила операцию как устаревшую.
 
 ```go
-RestoreNomenclatureGroupV1(ctx context.Context, request NomenclatureV1GroupRestoreJSONRequestBody, timeoutSeconds *int) (*NomenclatureGroupUndeleteResponse, error)
+RestoreNomenclatureGroupV1(ctx context.Context, request NomenclatureV1GroupRestoreRequest, timeoutSeconds *int) (*NomenclatureGroupUndeleteResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -332,7 +332,7 @@ RestoreNomenclatureGroupV1(ctx context.Context, request NomenclatureV1GroupResto
 
 ### Тело запроса
 
-Тип аргумента `request` — [`NomenclatureV1GroupRestoreJSONRequestBody`](../../api.gen.go#L29632).
+Тип аргумента `request` — [`NomenclatureV1GroupRestoreRequest`](../../models.gen.go#L2754).
 
 OpenAPI требует JSON-тело.
 
@@ -358,7 +358,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.NomenclatureV1GroupRestoreJSONRequestBody
+var request iikocloud.NomenclatureV1GroupRestoreRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -411,7 +411,7 @@ if err != nil {
 iiko пометила операцию как устаревшую.
 
 ```go
-UpdateNomenclatureGroupV1(ctx context.Context, request NomenclatureV1GroupUpdateJSONRequestBody, timeoutSeconds *int) (*NomenclatureGroupUpdateResponse, error)
+UpdateNomenclatureGroupV1(ctx context.Context, request NomenclatureV1GroupUpdateRequest, timeoutSeconds *int) (*NomenclatureGroupUpdateResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -422,7 +422,7 @@ UpdateNomenclatureGroupV1(ctx context.Context, request NomenclatureV1GroupUpdate
 
 ### Тело запроса
 
-Тип аргумента `request` — [`NomenclatureV1GroupUpdateJSONRequestBody`](../../api.gen.go#L29637).
+Тип аргумента `request` — [`NomenclatureV1GroupUpdateRequest`](../../models.gen.go#L2757).
 
 OpenAPI требует JSON-тело.
 
@@ -469,7 +469,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.NomenclatureV1GroupUpdateJSONRequestBody
+var request iikocloud.NomenclatureV1GroupUpdateRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -521,7 +521,7 @@ if err != nil {
 Создаёт данные ресурса `group` в группе «Nomenclature.NomenclatureGroup».
 
 ```go
-CreateNomenclatureGroupV2(ctx context.Context, request NomenclatureV2GroupCreateJSONRequestBody, timeoutSeconds *int) (*NomenclatureGroupCreateResponse, error)
+CreateNomenclatureGroupV2(ctx context.Context, request NomenclatureV2GroupCreateRequest, timeoutSeconds *int) (*NomenclatureGroupCreateResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -532,7 +532,7 @@ CreateNomenclatureGroupV2(ctx context.Context, request NomenclatureV2GroupCreate
 
 ### Тело запроса
 
-Тип аргумента `request` — [`NomenclatureV2GroupCreateJSONRequestBody`](../../api.gen.go#L29742).
+Тип аргумента `request` — [`NomenclatureV2GroupCreateRequest`](../../models.gen.go#L2850).
 
 OpenAPI требует JSON-тело.
 
@@ -579,7 +579,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.NomenclatureV2GroupCreateJSONRequestBody
+var request iikocloud.NomenclatureV2GroupCreateRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -631,7 +631,7 @@ if err != nil {
 Удаляет данные ресурса `group` в группе «Nomenclature.NomenclatureGroup».
 
 ```go
-DeleteNomenclatureGroupV2(ctx context.Context, request NomenclatureV2GroupDeleteJSONRequestBody, timeoutSeconds *int) (*NomenclatureGroupDeleteResponse, error)
+DeleteNomenclatureGroupV2(ctx context.Context, request NomenclatureV2GroupDeleteRequest, timeoutSeconds *int) (*NomenclatureGroupDeleteResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -642,7 +642,7 @@ DeleteNomenclatureGroupV2(ctx context.Context, request NomenclatureV2GroupDelete
 
 ### Тело запроса
 
-Тип аргумента `request` — [`NomenclatureV2GroupDeleteJSONRequestBody`](../../api.gen.go#L29745).
+Тип аргумента `request` — [`NomenclatureV2GroupDeleteRequest`](../../models.gen.go#L2853).
 
 OpenAPI требует JSON-тело.
 
@@ -667,7 +667,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.NomenclatureV2GroupDeleteJSONRequestBody
+var request iikocloud.NomenclatureV2GroupDeleteRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -718,7 +718,7 @@ if err != nil {
 Получает список данные ресурса `group` в группе «Nomenclature.NomenclatureGroup».
 
 ```go
-ListNomenclatureGroupsV2(ctx context.Context, request NomenclatureV2GroupListJSONRequestBody, timeoutSeconds *int) (*NomenclatureGroupListResponse, error)
+ListNomenclatureGroupsV2(ctx context.Context, request NomenclatureV2GroupListRequest, timeoutSeconds *int) (*NomenclatureGroupListResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -729,7 +729,7 @@ ListNomenclatureGroupsV2(ctx context.Context, request NomenclatureV2GroupListJSO
 
 ### Тело запроса
 
-Тип аргумента `request` — [`NomenclatureV2GroupListJSONRequestBody`](../../api.gen.go#L29748).
+Тип аргумента `request` — [`NomenclatureV2GroupListRequest`](../../models.gen.go#L2856).
 
 OpenAPI требует JSON-тело.
 
@@ -737,7 +737,7 @@ OpenAPI требует JSON-тело.
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
-| `filters` | Условия, по которым отбираются записи. | массив [`InternalDocumentNomenclatureGroupV2Filter`](models-internal-document-nomenclature-group-v2.md#internal-document-nomenclature-group-v2-filter) | обязательное | — |
+| `filters` | Условия, по которым отбираются записи. | массив [`NomenclatureGroupV2Filter`](models-internal-document-nomenclature-group-v2.md#internal-document-nomenclature-group-v2-filter) | обязательное | — |
 | `limit` | Верхняя граница числа элементов в одной странице выдачи. Допустимые значения от 1 до 1000. | `integer` | обязательное | — |
 | `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | обязательное | — |
 
@@ -758,7 +758,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.NomenclatureV2GroupListJSONRequestBody
+var request iikocloud.NomenclatureV2GroupListRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -806,7 +806,7 @@ if err != nil {
 Восстанавливает данные ресурса `group` в группе «Nomenclature.NomenclatureGroup».
 
 ```go
-RestoreNomenclatureGroupV2(ctx context.Context, request NomenclatureV2GroupRestoreJSONRequestBody, timeoutSeconds *int) (*NomenclatureGroupUndeleteResponse, error)
+RestoreNomenclatureGroupV2(ctx context.Context, request NomenclatureV2GroupRestoreRequest, timeoutSeconds *int) (*NomenclatureGroupUndeleteResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -817,7 +817,7 @@ RestoreNomenclatureGroupV2(ctx context.Context, request NomenclatureV2GroupResto
 
 ### Тело запроса
 
-Тип аргумента `request` — [`NomenclatureV2GroupRestoreJSONRequestBody`](../../api.gen.go#L29751).
+Тип аргумента `request` — [`NomenclatureV2GroupRestoreRequest`](../../models.gen.go#L2859).
 
 OpenAPI требует JSON-тело.
 
@@ -843,7 +843,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.NomenclatureV2GroupRestoreJSONRequestBody
+var request iikocloud.NomenclatureV2GroupRestoreRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -894,7 +894,7 @@ if err != nil {
 Обновляет данные ресурса `group` в группе «Nomenclature.NomenclatureGroup».
 
 ```go
-UpdateNomenclatureGroupV2(ctx context.Context, request NomenclatureV2GroupUpdateJSONRequestBody, timeoutSeconds *int) (*NomenclatureGroupUpdateResponse, error)
+UpdateNomenclatureGroupV2(ctx context.Context, request NomenclatureV2GroupUpdateRequest, timeoutSeconds *int) (*NomenclatureGroupUpdateResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -905,7 +905,7 @@ UpdateNomenclatureGroupV2(ctx context.Context, request NomenclatureV2GroupUpdate
 
 ### Тело запроса
 
-Тип аргумента `request` — [`NomenclatureV2GroupUpdateJSONRequestBody`](../../api.gen.go#L29754).
+Тип аргумента `request` — [`NomenclatureV2GroupUpdateRequest`](../../models.gen.go#L2862).
 
 OpenAPI требует JSON-тело.
 
@@ -952,7 +952,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.NomenclatureV2GroupUpdateJSONRequestBody
+var request iikocloud.NomenclatureV2GroupUpdateRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }

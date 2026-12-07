@@ -6,24 +6,24 @@
 
 ## iikotransport-publicapi-contracts-tipstypes-tipstype
 
-OpenAPI `iikoTransport.PublicApi.Contracts.TipsTypes.TipsType`. Go [`IikoTransportPublicApiContractsTipsTypesTipsType`](../../api.gen.go#L23013).
+OpenAPI `iikoTransport.PublicApi.Contracts.TipsTypes.TipsType`. Go [`ContractsTipsTypesTipsType`](../../models.gen.go#L1398).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
 | `id` | Идентификатор этой записи в iikoCloud. См. [GetTipsTypesV1](dictionaries.md#gettipstypesv1). | `string` (`uuid`) | обязательное | — |
 | `name` | Отображаемое наименование записи. | `string` | обязательное | — |
-| `orderServiceTypes` | Список — заказ / `service` / `types`. | массив [`IikoTransportPublicApiContractsOrderTypesOrderServiceType`](models-ordertypes.md#iikotransport-publicapi-contracts-ordertypes-orderservicetype) | обязательное | — |
+| `orderServiceTypes` | Список — заказ / `service` / `types`. | массив [`ContractsOrderTypesOrderServiceType`](models-ordertypes.md#iikotransport-publicapi-contracts-ordertypes-orderservicetype) | обязательное | — |
 | `organizationIds` | Организации, по которым запрашиваются данные. См. [GetOrganizations](organizations.md#getorganizations). | массив `string` (`uuid`) | обязательное | — |
 | `paymentTypesIds` | Список идентификаторов — оплата / `types`. | массив `string` (`uuid`) | обязательное | — |
 
 ## iikotransport-publicapi-contracts-tipstypes-tipstypesresponse
 
-OpenAPI `iikoTransport.PublicApi.Contracts.TipsTypes.TipsTypesResponse`. Go [`IikoTransportPublicApiContractsTipsTypesTipsTypesResponse`](../../api.gen.go#L23031).
+OpenAPI `iikoTransport.PublicApi.Contracts.TipsTypes.TipsTypesResponse`. Go [`ContractsTipsTypesTipsTypesResponse`](../../models.gen.go#L1401).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
 | `correlationId` | Идентификатор вызова для диагностики и обращения в поддержку. | `string` (`uuid`) | обязательное | — |
-| `tipsTypes` | Подробности приведены в описании схемы OpenAPI. | массив [`IikoTransportPublicApiContractsTipsTypesTipsType`](models-tipstypes.md#iikotransport-publicapi-contracts-tipstypes-tipstype) | обязательное | — |
+| `tipsTypes` | Подробности приведены в описании схемы OpenAPI. | массив [`ContractsTipsTypesTipsType`](models-tipstypes.md#iikotransport-publicapi-contracts-tipstypes-tipstype) | обязательное | — |
 
 Используется в операциях
 

@@ -6,7 +6,7 @@
 
 ## internal-document-nomenclature-group-v2-filter
 
-OpenAPI `internal_document_nomenclature_group_v2.Filter`. Go [`InternalDocumentNomenclatureGroupV2Filter`](../../api.gen.go#L23727).
+OpenAPI `internal_document_nomenclature_group_v2.Filter`. Go [`NomenclatureGroupV2Filter`](../../models.gen.go#L2688).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |

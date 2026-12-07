@@ -6,14 +6,14 @@
 
 ## iikotransport-publicapi-contracts-orders-common-addorderpaymentsrequest
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Orders.Common.AddOrderPaymentsRequest`. Go [`IikoTransportPublicApiContractsOrdersCommonAddOrderPaymentsRequest`](../../api.gen.go#L21370).
+OpenAPI `iikoTransport.PublicApi.Contracts.Orders.Common.AddOrderPaymentsRequest`. Go [`ContractsOrdersCommonAddOrderPaymentsRequest`](../../models.gen.go#L1098).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
 | `orderId` | Идентификатор заказа в iikoCloud. | `string` (`uuid`) | обязательное | — |
 | `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | обязательное | — |
-| `payments` | Оплаты, относящиеся к заказу или документу. | массив [`IikoTransportPublicApiContractsDeliveriesRequestCreateOrderPayment`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-request-createorder-payment) | обязательное | — |
-| `tips` | Чаевые, относящиеся к заказу или оплате. | массив [`IikoTransportPublicApiContractsDeliveriesRequestCreateOrderTipsPayment`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-request-createorder-tipspayment) | необязательное, допускает `null` | — |
+| `payments` | Оплаты, относящиеся к заказу или документу. | массив [`ContractsDeliveriesRequestCreateOrderPayment`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-request-createorder-payment) | обязательное | — |
+| `tips` | Чаевые, относящиеся к заказу или оплате. | массив [`ContractsDeliveriesRequestCreateOrderTipsPayment`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-request-createorder-tipspayment) | необязательное, допускает `null` | — |
 
 Используется в операциях
 
@@ -22,7 +22,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Orders.Common.AddOrderPaymentsRequest
 
 ## iikotransport-publicapi-contracts-orders-common-createordersettings
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Orders.Common.CreateOrderSettings`. Go [`IikoTransportPublicApiContractsOrdersCommonCreateOrderSettings`](../../api.gen.go#L21385).
+OpenAPI `iikoTransport.PublicApi.Contracts.Orders.Common.CreateOrderSettings`. Go [`ContractsOrdersCommonCreateOrderSettings`](../../models.gen.go#L1101).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -31,7 +31,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Orders.Common.CreateOrderSettings`. G
 
 ## iikotransport-publicapi-contracts-orders-common-createordersettingsbase
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Orders.Common.CreateOrderSettingsBase`. Go [`IikoTransportPublicApiContractsOrdersCommonCreateOrderSettingsBase`](../../api.gen.go#L21394).
+OpenAPI `iikoTransport.PublicApi.Contracts.Orders.Common.CreateOrderSettingsBase`. Go [`ContractsOrdersCommonCreateOrderSettingsBase`](../../models.gen.go#L1104).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -40,7 +40,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Orders.Common.CreateOrderSettingsBase
 
 ## iikotransport-publicapi-contracts-orders-common-orderstatus
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Orders.Common.OrderStatus`. Go [`IikoTransportPublicApiContractsOrdersCommonOrderStatus`](../../api.gen.go#L21403).
+OpenAPI `iikoTransport.PublicApi.Contracts.Orders.Common.OrderStatus`. Go [`ContractsOrdersCommonOrderStatus`](../../models.gen.go#L1107).
 
 Тип JSON — `string`.
 

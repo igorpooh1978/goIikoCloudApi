@@ -8,19 +8,19 @@
 
 | HTTP | Метод Connection | Request | Response | Успех | Ошибки по OpenAPI |
 | --- | --- | --- | --- | --- | --- |
-| <a name="index-cancelinventorydisassembledocumentv1"></a> `POST /api/inventory/v1/disassemble_document/cancel` | [`CancelInventoryDisassembleDocumentV1`](#cancelinventorydisassembledocumentv1) · deprecated | [`InventoryV1DisassembleDocumentCancelJSONRequestBody`](models-get.md#getbyidrequest) | [`*DisassembleDocumentSaveResponse`](models-disassemble.md#disassembledocumentsaveresponse) | [200](#cancelinventorydisassembledocumentv1-http-200) — Поля `documentId`, `documentNumber`, `message` | [400](#cancelinventorydisassembledocumentv1-http-400), [401](#cancelinventorydisassembledocumentv1-http-401), [405](#cancelinventorydisassembledocumentv1-http-405), [429](#cancelinventorydisassembledocumentv1-http-429), [500](#cancelinventorydisassembledocumentv1-http-500) |
-| <a name="index-createinventorydisassembledocumentv1"></a> `POST /api/inventory/v1/disassemble_document/create` | [`CreateInventoryDisassembleDocumentV1`](#createinventorydisassembledocumentv1) · deprecated | [`InventoryV1DisassembleDocumentCreateJSONRequestBody`](models-disassemble.md#disassembledocumentcreaterequest) | [`*DisassembleDocumentSaveResponse`](models-disassemble.md#disassembledocumentsaveresponse) | [201](#createinventorydisassembledocumentv1-http-201) — Объект создан, поля `documentId`, `documentNumber`, `message` | [400](#createinventorydisassembledocumentv1-http-400), [401](#createinventorydisassembledocumentv1-http-401), [403](#createinventorydisassembledocumentv1-http-403), [429](#createinventorydisassembledocumentv1-http-429), [500](#createinventorydisassembledocumentv1-http-500), [502](#createinventorydisassembledocumentv1-http-502) |
-| <a name="index-getinventorydisassembledocumentv1"></a> `POST /api/inventory/v1/disassemble_document/get` | [`GetInventoryDisassembleDocumentV1`](#getinventorydisassembledocumentv1) · deprecated | [`InventoryV1DisassembleDocumentGetJSONRequestBody`](models-get.md#getbyidrequest) | [`*DisassembleDocumentGetResponse`](models-disassemble.md#disassembledocumentgetresponse) | [200](#getinventorydisassembledocumentv1-http-200) — Поля `amount`, `amountUnit`, `comment` и ещё 13 | [400](#getinventorydisassembledocumentv1-http-400), [401](#getinventorydisassembledocumentv1-http-401), [403](#getinventorydisassembledocumentv1-http-403), [404](#getinventorydisassembledocumentv1-http-404), [429](#getinventorydisassembledocumentv1-http-429), [500](#getinventorydisassembledocumentv1-http-500), [502](#getinventorydisassembledocumentv1-http-502) |
-| <a name="index-listinventorydisassembledocumentsv1"></a> `POST /api/inventory/v1/disassemble_document/list` | [`ListInventoryDisassembleDocumentsV1`](#listinventorydisassembledocumentsv1) · deprecated | [`InventoryV1DisassembleDocumentListJSONRequestBody`](models-list.md#listrequest) | [`*[]DisassembleDocumentListItem`](models-disassemble.md#disassembledocumentlistitem) | [200](#listinventorydisassembledocumentsv1-http-200) — Массив элементов `DisassembleDocumentListItem` | [400](#listinventorydisassembledocumentsv1-http-400) |
-| <a name="index-postinventorydisassembledocumentv1"></a> `POST /api/inventory/v1/disassemble_document/post` | [`PostInventoryDisassembleDocumentV1`](#postinventorydisassembledocumentv1) | [`InventoryV1DisassembleDocumentPostJSONRequestBody`](models-get.md#getbyidrequest) | [`*DisassembleDocumentSaveResponse`](models-disassemble.md#disassembledocumentsaveresponse) | [200](#postinventorydisassembledocumentv1-http-200) — Поля `documentId`, `documentNumber`, `message` | [400](#postinventorydisassembledocumentv1-http-400), [401](#postinventorydisassembledocumentv1-http-401), [405](#postinventorydisassembledocumentv1-http-405), [429](#postinventorydisassembledocumentv1-http-429), [500](#postinventorydisassembledocumentv1-http-500) |
-| <a name="index-unpostinventorydisassembledocumentv1"></a> `POST /api/inventory/v1/disassemble_document/unpost` | [`UnpostInventoryDisassembleDocumentV1`](#unpostinventorydisassembledocumentv1) | [`InventoryV1DisassembleDocumentUnpostJSONRequestBody`](models-get.md#getbyidrequest) | [`*DisassembleDocumentSaveResponse`](models-disassemble.md#disassembledocumentsaveresponse) | [200](#unpostinventorydisassembledocumentv1-http-200) — Поля `documentId`, `documentNumber`, `message` | [400](#unpostinventorydisassembledocumentv1-http-400), [401](#unpostinventorydisassembledocumentv1-http-401), [405](#unpostinventorydisassembledocumentv1-http-405), [429](#unpostinventorydisassembledocumentv1-http-429), [500](#unpostinventorydisassembledocumentv1-http-500) |
-| <a name="index-updateinventorydisassembledocumentv1"></a> `POST /api/inventory/v1/disassemble_document/update` | [`UpdateInventoryDisassembleDocumentV1`](#updateinventorydisassembledocumentv1) · deprecated | [`InventoryV1DisassembleDocumentUpdateJSONRequestBody`](models-disassemble.md#disassembledocumentupdaterequest) | [`*DisassembleDocumentSaveResponse`](models-disassemble.md#disassembledocumentsaveresponse) | [200](#updateinventorydisassembledocumentv1-http-200) — Поля `documentId`, `documentNumber`, `message` | [400](#updateinventorydisassembledocumentv1-http-400), [401](#updateinventorydisassembledocumentv1-http-401), [403](#updateinventorydisassembledocumentv1-http-403), [409](#updateinventorydisassembledocumentv1-http-409), [429](#updateinventorydisassembledocumentv1-http-429), [500](#updateinventorydisassembledocumentv1-http-500), [502](#updateinventorydisassembledocumentv1-http-502) |
-| <a name="index-createinventorydisassembledocumentv2"></a> `POST /api/inventory/v2/disassemble_document/create` | [`CreateInventoryDisassembleDocumentV2`](#createinventorydisassembledocumentv2) | [`InventoryV2DisassembleDocumentCreateJSONRequestBody`](models-disassemble.md#disassembledocumentcreaterequestv2) | [`*DisassembleDocumentSaveResponse`](models-disassemble.md#disassembledocumentsaveresponse) | [201](#createinventorydisassembledocumentv2-http-201) — Объект создан, поля `documentId`, `documentNumber`, `message` | [400](#createinventorydisassembledocumentv2-http-400), [401](#createinventorydisassembledocumentv2-http-401), [429](#createinventorydisassembledocumentv2-http-429), [500](#createinventorydisassembledocumentv2-http-500) |
-| <a name="index-deleteinventorydisassembledocumentv2"></a> `POST /api/inventory/v2/disassemble_document/delete` | [`DeleteInventoryDisassembleDocumentV2`](#deleteinventorydisassembledocumentv2) | [`InventoryV2DisassembleDocumentDeleteJSONRequestBody`](models-get.md#getbyidrequest) | [`*DisassembleDocumentSaveResponse`](models-disassemble.md#disassembledocumentsaveresponse) | [200](#deleteinventorydisassembledocumentv2-http-200) — Поля `documentId`, `documentNumber`, `message` | [400](#deleteinventorydisassembledocumentv2-http-400), [401](#deleteinventorydisassembledocumentv2-http-401), [405](#deleteinventorydisassembledocumentv2-http-405), [429](#deleteinventorydisassembledocumentv2-http-429), [500](#deleteinventorydisassembledocumentv2-http-500) |
-| <a name="index-getinventorydisassembledocumentv2"></a> `POST /api/inventory/v2/disassemble_document/get` | [`GetInventoryDisassembleDocumentV2`](#getinventorydisassembledocumentv2) | [`InventoryV2DisassembleDocumentGetJSONRequestBody`](models-get.md#getbyidrequest) | [`*DisassembleDocumentGetResponseV2`](models-disassemble.md#disassembledocumentgetresponsev2) | [200](#getinventorydisassembledocumentv2-http-200) — Поля `amount`, `amountUnit`, `comment` и ещё 13 | [400](#getinventorydisassembledocumentv2-http-400), [401](#getinventorydisassembledocumentv2-http-401), [404](#getinventorydisassembledocumentv2-http-404), [429](#getinventorydisassembledocumentv2-http-429), [500](#getinventorydisassembledocumentv2-http-500) |
-| <a name="index-listinventorydisassembledocumentsv2"></a> `POST /api/inventory/v2/disassemble_document/list` | [`ListInventoryDisassembleDocumentsV2`](#listinventorydisassembledocumentsv2) | [`InventoryV2DisassembleDocumentListJSONRequestBody`](models-list.md#listrequest) | [`*[]DisassembleDocumentListItemV2`](models-disassemble.md#disassembledocumentlistitemv2) | [200](#listinventorydisassembledocumentsv2-http-200) — Массив элементов `DisassembleDocumentListItemV2` | [400](#listinventorydisassembledocumentsv2-http-400), [429](#listinventorydisassembledocumentsv2-http-429), [500](#listinventorydisassembledocumentsv2-http-500) |
-| <a name="index-restoreinventorydisassembledocumentv2"></a> `POST /api/inventory/v2/disassemble_document/restore` | [`RestoreInventoryDisassembleDocumentV2`](#restoreinventorydisassembledocumentv2) | [`InventoryV2DisassembleDocumentRestoreJSONRequestBody`](models-get.md#getbyidrequest) | [`*DisassembleDocumentSaveResponse`](models-disassemble.md#disassembledocumentsaveresponse) | [200](#restoreinventorydisassembledocumentv2-http-200) — Поля `documentId`, `documentNumber`, `message` | [400](#restoreinventorydisassembledocumentv2-http-400), [401](#restoreinventorydisassembledocumentv2-http-401), [405](#restoreinventorydisassembledocumentv2-http-405), [429](#restoreinventorydisassembledocumentv2-http-429), [500](#restoreinventorydisassembledocumentv2-http-500) |
-| <a name="index-updateinventorydisassembledocumentv2"></a> `POST /api/inventory/v2/disassemble_document/update` | [`UpdateInventoryDisassembleDocumentV2`](#updateinventorydisassembledocumentv2) | [`InventoryV2DisassembleDocumentUpdateJSONRequestBody`](models-disassemble.md#disassembledocumentupdaterequestv2) | [`*DisassembleDocumentSaveResponse`](models-disassemble.md#disassembledocumentsaveresponse) | [200](#updateinventorydisassembledocumentv2-http-200) — Поля `documentId`, `documentNumber`, `message` | [400](#updateinventorydisassembledocumentv2-http-400), [401](#updateinventorydisassembledocumentv2-http-401), [409](#updateinventorydisassembledocumentv2-http-409), [429](#updateinventorydisassembledocumentv2-http-429), [500](#updateinventorydisassembledocumentv2-http-500) |
+| <a name="index-cancelinventorydisassembledocumentv1"></a> `POST /api/inventory/v1/disassemble_document/cancel` | [`CancelInventoryDisassembleDocumentV1`](#cancelinventorydisassembledocumentv1) · deprecated | [`InventoryV1DisassembleDocumentCancelRequest`](models-get.md#getbyidrequest) | [`*DisassembleDocumentSaveResponse`](models-disassemble.md#disassembledocumentsaveresponse) | [200](#cancelinventorydisassembledocumentv1-http-200) — Поля `documentId`, `documentNumber`, `message` | [400](#cancelinventorydisassembledocumentv1-http-400), [401](#cancelinventorydisassembledocumentv1-http-401), [405](#cancelinventorydisassembledocumentv1-http-405), [429](#cancelinventorydisassembledocumentv1-http-429), [500](#cancelinventorydisassembledocumentv1-http-500) |
+| <a name="index-createinventorydisassembledocumentv1"></a> `POST /api/inventory/v1/disassemble_document/create` | [`CreateInventoryDisassembleDocumentV1`](#createinventorydisassembledocumentv1) · deprecated | [`InventoryV1DisassembleDocumentCreateRequest`](models-disassemble.md#disassembledocumentcreaterequest) | [`*DisassembleDocumentSaveResponse`](models-disassemble.md#disassembledocumentsaveresponse) | [201](#createinventorydisassembledocumentv1-http-201) — Объект создан, поля `documentId`, `documentNumber`, `message` | [400](#createinventorydisassembledocumentv1-http-400), [401](#createinventorydisassembledocumentv1-http-401), [403](#createinventorydisassembledocumentv1-http-403), [429](#createinventorydisassembledocumentv1-http-429), [500](#createinventorydisassembledocumentv1-http-500), [502](#createinventorydisassembledocumentv1-http-502) |
+| <a name="index-getinventorydisassembledocumentv1"></a> `POST /api/inventory/v1/disassemble_document/get` | [`GetInventoryDisassembleDocumentV1`](#getinventorydisassembledocumentv1) · deprecated | [`InventoryV1DisassembleDocumentGetRequest`](models-get.md#getbyidrequest) | [`*DisassembleDocumentGetResponse`](models-disassemble.md#disassembledocumentgetresponse) | [200](#getinventorydisassembledocumentv1-http-200) — Поля `amount`, `amountUnit`, `comment` и ещё 13 | [400](#getinventorydisassembledocumentv1-http-400), [401](#getinventorydisassembledocumentv1-http-401), [403](#getinventorydisassembledocumentv1-http-403), [404](#getinventorydisassembledocumentv1-http-404), [429](#getinventorydisassembledocumentv1-http-429), [500](#getinventorydisassembledocumentv1-http-500), [502](#getinventorydisassembledocumentv1-http-502) |
+| <a name="index-listinventorydisassembledocumentsv1"></a> `POST /api/inventory/v1/disassemble_document/list` | [`ListInventoryDisassembleDocumentsV1`](#listinventorydisassembledocumentsv1) · deprecated | [`InventoryV1DisassembleDocumentListRequest`](models-list.md#listrequest) | [`*[]DisassembleDocumentListItem`](models-disassemble.md#disassembledocumentlistitem) | [200](#listinventorydisassembledocumentsv1-http-200) — Массив элементов `DisassembleDocumentListItem` | [400](#listinventorydisassembledocumentsv1-http-400) |
+| <a name="index-postinventorydisassembledocumentv1"></a> `POST /api/inventory/v1/disassemble_document/post` | [`PostInventoryDisassembleDocumentV1`](#postinventorydisassembledocumentv1) | [`InventoryV1DisassembleDocumentPostRequest`](models-get.md#getbyidrequest) | [`*DisassembleDocumentSaveResponse`](models-disassemble.md#disassembledocumentsaveresponse) | [200](#postinventorydisassembledocumentv1-http-200) — Поля `documentId`, `documentNumber`, `message` | [400](#postinventorydisassembledocumentv1-http-400), [401](#postinventorydisassembledocumentv1-http-401), [405](#postinventorydisassembledocumentv1-http-405), [429](#postinventorydisassembledocumentv1-http-429), [500](#postinventorydisassembledocumentv1-http-500) |
+| <a name="index-unpostinventorydisassembledocumentv1"></a> `POST /api/inventory/v1/disassemble_document/unpost` | [`UnpostInventoryDisassembleDocumentV1`](#unpostinventorydisassembledocumentv1) | [`InventoryV1DisassembleDocumentUnpostRequest`](models-get.md#getbyidrequest) | [`*DisassembleDocumentSaveResponse`](models-disassemble.md#disassembledocumentsaveresponse) | [200](#unpostinventorydisassembledocumentv1-http-200) — Поля `documentId`, `documentNumber`, `message` | [400](#unpostinventorydisassembledocumentv1-http-400), [401](#unpostinventorydisassembledocumentv1-http-401), [405](#unpostinventorydisassembledocumentv1-http-405), [429](#unpostinventorydisassembledocumentv1-http-429), [500](#unpostinventorydisassembledocumentv1-http-500) |
+| <a name="index-updateinventorydisassembledocumentv1"></a> `POST /api/inventory/v1/disassemble_document/update` | [`UpdateInventoryDisassembleDocumentV1`](#updateinventorydisassembledocumentv1) · deprecated | [`InventoryV1DisassembleDocumentUpdateRequest`](models-disassemble.md#disassembledocumentupdaterequest) | [`*DisassembleDocumentSaveResponse`](models-disassemble.md#disassembledocumentsaveresponse) | [200](#updateinventorydisassembledocumentv1-http-200) — Поля `documentId`, `documentNumber`, `message` | [400](#updateinventorydisassembledocumentv1-http-400), [401](#updateinventorydisassembledocumentv1-http-401), [403](#updateinventorydisassembledocumentv1-http-403), [409](#updateinventorydisassembledocumentv1-http-409), [429](#updateinventorydisassembledocumentv1-http-429), [500](#updateinventorydisassembledocumentv1-http-500), [502](#updateinventorydisassembledocumentv1-http-502) |
+| <a name="index-createinventorydisassembledocumentv2"></a> `POST /api/inventory/v2/disassemble_document/create` | [`CreateInventoryDisassembleDocumentV2`](#createinventorydisassembledocumentv2) | [`InventoryV2DisassembleDocumentCreateRequest`](models-disassemble.md#disassembledocumentcreaterequestv2) | [`*DisassembleDocumentSaveResponse`](models-disassemble.md#disassembledocumentsaveresponse) | [201](#createinventorydisassembledocumentv2-http-201) — Объект создан, поля `documentId`, `documentNumber`, `message` | [400](#createinventorydisassembledocumentv2-http-400), [401](#createinventorydisassembledocumentv2-http-401), [429](#createinventorydisassembledocumentv2-http-429), [500](#createinventorydisassembledocumentv2-http-500) |
+| <a name="index-deleteinventorydisassembledocumentv2"></a> `POST /api/inventory/v2/disassemble_document/delete` | [`DeleteInventoryDisassembleDocumentV2`](#deleteinventorydisassembledocumentv2) | [`InventoryV2DisassembleDocumentDeleteRequest`](models-get.md#getbyidrequest) | [`*DisassembleDocumentSaveResponse`](models-disassemble.md#disassembledocumentsaveresponse) | [200](#deleteinventorydisassembledocumentv2-http-200) — Поля `documentId`, `documentNumber`, `message` | [400](#deleteinventorydisassembledocumentv2-http-400), [401](#deleteinventorydisassembledocumentv2-http-401), [405](#deleteinventorydisassembledocumentv2-http-405), [429](#deleteinventorydisassembledocumentv2-http-429), [500](#deleteinventorydisassembledocumentv2-http-500) |
+| <a name="index-getinventorydisassembledocumentv2"></a> `POST /api/inventory/v2/disassemble_document/get` | [`GetInventoryDisassembleDocumentV2`](#getinventorydisassembledocumentv2) | [`InventoryV2DisassembleDocumentGetRequest`](models-get.md#getbyidrequest) | [`*DisassembleDocumentGetResponseV2`](models-disassemble.md#disassembledocumentgetresponsev2) | [200](#getinventorydisassembledocumentv2-http-200) — Поля `amount`, `amountUnit`, `comment` и ещё 13 | [400](#getinventorydisassembledocumentv2-http-400), [401](#getinventorydisassembledocumentv2-http-401), [404](#getinventorydisassembledocumentv2-http-404), [429](#getinventorydisassembledocumentv2-http-429), [500](#getinventorydisassembledocumentv2-http-500) |
+| <a name="index-listinventorydisassembledocumentsv2"></a> `POST /api/inventory/v2/disassemble_document/list` | [`ListInventoryDisassembleDocumentsV2`](#listinventorydisassembledocumentsv2) | [`InventoryV2DisassembleDocumentListRequest`](models-list.md#listrequest) | [`*[]DisassembleDocumentListItemV2`](models-disassemble.md#disassembledocumentlistitemv2) | [200](#listinventorydisassembledocumentsv2-http-200) — Массив элементов `DisassembleDocumentListItemV2` | [400](#listinventorydisassembledocumentsv2-http-400), [429](#listinventorydisassembledocumentsv2-http-429), [500](#listinventorydisassembledocumentsv2-http-500) |
+| <a name="index-restoreinventorydisassembledocumentv2"></a> `POST /api/inventory/v2/disassemble_document/restore` | [`RestoreInventoryDisassembleDocumentV2`](#restoreinventorydisassembledocumentv2) | [`InventoryV2DisassembleDocumentRestoreRequest`](models-get.md#getbyidrequest) | [`*DisassembleDocumentSaveResponse`](models-disassemble.md#disassembledocumentsaveresponse) | [200](#restoreinventorydisassembledocumentv2-http-200) — Поля `documentId`, `documentNumber`, `message` | [400](#restoreinventorydisassembledocumentv2-http-400), [401](#restoreinventorydisassembledocumentv2-http-401), [405](#restoreinventorydisassembledocumentv2-http-405), [429](#restoreinventorydisassembledocumentv2-http-429), [500](#restoreinventorydisassembledocumentv2-http-500) |
+| <a name="index-updateinventorydisassembledocumentv2"></a> `POST /api/inventory/v2/disassemble_document/update` | [`UpdateInventoryDisassembleDocumentV2`](#updateinventorydisassembledocumentv2) | [`InventoryV2DisassembleDocumentUpdateRequest`](models-disassemble.md#disassembledocumentupdaterequestv2) | [`*DisassembleDocumentSaveResponse`](models-disassemble.md#disassembledocumentsaveresponse) | [200](#updateinventorydisassembledocumentv2-http-200) — Поля `documentId`, `documentNumber`, `message` | [400](#updateinventorydisassembledocumentv2-http-400), [401](#updateinventorydisassembledocumentv2-http-401), [409](#updateinventorydisassembledocumentv2-http-409), [429](#updateinventorydisassembledocumentv2-http-429), [500](#updateinventorydisassembledocumentv2-http-500) |
 
 ## CancelInventoryDisassembleDocumentV1
 
@@ -33,7 +33,7 @@
 iiko пометила операцию как устаревшую.
 
 ```go
-CancelInventoryDisassembleDocumentV1(ctx context.Context, request InventoryV1DisassembleDocumentCancelJSONRequestBody, timeoutSeconds *int) (*DisassembleDocumentSaveResponse, error)
+CancelInventoryDisassembleDocumentV1(ctx context.Context, request InventoryV1DisassembleDocumentCancelRequest, timeoutSeconds *int) (*DisassembleDocumentSaveResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -44,7 +44,7 @@ CancelInventoryDisassembleDocumentV1(ctx context.Context, request InventoryV1Dis
 
 ### Тело запроса
 
-Тип аргумента `request` — [`InventoryV1DisassembleDocumentCancelJSONRequestBody`](../../api.gen.go#L28935).
+Тип аргумента `request` — [`InventoryV1DisassembleDocumentCancelRequest`](../../models.gen.go#L2133).
 
 OpenAPI требует JSON-тело.
 
@@ -70,7 +70,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.InventoryV1DisassembleDocumentCancelJSONRequestBody
+var request iikocloud.InventoryV1DisassembleDocumentCancelRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -124,7 +124,7 @@ if err != nil {
 iiko пометила операцию как устаревшую.
 
 ```go
-CreateInventoryDisassembleDocumentV1(ctx context.Context, request InventoryV1DisassembleDocumentCreateJSONRequestBody, timeoutSeconds *int) (*DisassembleDocumentSaveResponse, error)
+CreateInventoryDisassembleDocumentV1(ctx context.Context, request InventoryV1DisassembleDocumentCreateRequest, timeoutSeconds *int) (*DisassembleDocumentSaveResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -135,7 +135,7 @@ CreateInventoryDisassembleDocumentV1(ctx context.Context, request InventoryV1Dis
 
 ### Тело запроса
 
-Тип аргумента `request` — [`InventoryV1DisassembleDocumentCreateJSONRequestBody`](../../api.gen.go#L28940).
+Тип аргумента `request` — [`InventoryV1DisassembleDocumentCreateRequest`](../../models.gen.go#L2136).
 
 OpenAPI требует JSON-тело.
 
@@ -182,7 +182,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.InventoryV1DisassembleDocumentCreateJSONRequestBody
+var request iikocloud.InventoryV1DisassembleDocumentCreateRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -237,7 +237,7 @@ if err != nil {
 iiko пометила операцию как устаревшую.
 
 ```go
-GetInventoryDisassembleDocumentV1(ctx context.Context, request InventoryV1DisassembleDocumentGetJSONRequestBody, timeoutSeconds *int) (*DisassembleDocumentGetResponse, error)
+GetInventoryDisassembleDocumentV1(ctx context.Context, request InventoryV1DisassembleDocumentGetRequest, timeoutSeconds *int) (*DisassembleDocumentGetResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -248,7 +248,7 @@ GetInventoryDisassembleDocumentV1(ctx context.Context, request InventoryV1Disass
 
 ### Тело запроса
 
-Тип аргумента `request` — [`InventoryV1DisassembleDocumentGetJSONRequestBody`](../../api.gen.go#L28945).
+Тип аргумента `request` — [`InventoryV1DisassembleDocumentGetRequest`](../../models.gen.go#L2139).
 
 OpenAPI требует JSON-тело.
 
@@ -274,7 +274,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.InventoryV1DisassembleDocumentGetJSONRequestBody
+var request iikocloud.InventoryV1DisassembleDocumentGetRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -346,7 +346,7 @@ if err != nil {
 iiko пометила операцию как устаревшую.
 
 ```go
-ListInventoryDisassembleDocumentsV1(ctx context.Context, request InventoryV1DisassembleDocumentListJSONRequestBody, timeoutSeconds *int) (*[]DisassembleDocumentListItem, error)
+ListInventoryDisassembleDocumentsV1(ctx context.Context, request InventoryV1DisassembleDocumentListRequest, timeoutSeconds *int) (*[]DisassembleDocumentListItem, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -357,7 +357,7 @@ ListInventoryDisassembleDocumentsV1(ctx context.Context, request InventoryV1Disa
 
 ### Тело запроса
 
-Тип аргумента `request` — [`InventoryV1DisassembleDocumentListJSONRequestBody`](../../api.gen.go#L28950).
+Тип аргумента `request` — [`InventoryV1DisassembleDocumentListRequest`](../../models.gen.go#L2142).
 
 OpenAPI требует JSON-тело.
 
@@ -388,7 +388,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.InventoryV1DisassembleDocumentListJSONRequestBody
+var request iikocloud.InventoryV1DisassembleDocumentListRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -434,7 +434,7 @@ if err != nil {
 Проводит данные ресурса `disassemble_document` в группе «Inventory.DisassembleDocument».
 
 ```go
-PostInventoryDisassembleDocumentV1(ctx context.Context, request InventoryV1DisassembleDocumentPostJSONRequestBody, timeoutSeconds *int) (*DisassembleDocumentSaveResponse, error)
+PostInventoryDisassembleDocumentV1(ctx context.Context, request InventoryV1DisassembleDocumentPostRequest, timeoutSeconds *int) (*DisassembleDocumentSaveResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -445,7 +445,7 @@ PostInventoryDisassembleDocumentV1(ctx context.Context, request InventoryV1Disas
 
 ### Тело запроса
 
-Тип аргумента `request` — [`InventoryV1DisassembleDocumentPostJSONRequestBody`](../../api.gen.go#L28953).
+Тип аргумента `request` — [`InventoryV1DisassembleDocumentPostRequest`](../../models.gen.go#L2145).
 
 OpenAPI требует JSON-тело.
 
@@ -471,7 +471,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.InventoryV1DisassembleDocumentPostJSONRequestBody
+var request iikocloud.InventoryV1DisassembleDocumentPostRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -523,7 +523,7 @@ if err != nil {
 Отменяет проведение данные ресурса `disassemble_document` в группе «Inventory.DisassembleDocument».
 
 ```go
-UnpostInventoryDisassembleDocumentV1(ctx context.Context, request InventoryV1DisassembleDocumentUnpostJSONRequestBody, timeoutSeconds *int) (*DisassembleDocumentSaveResponse, error)
+UnpostInventoryDisassembleDocumentV1(ctx context.Context, request InventoryV1DisassembleDocumentUnpostRequest, timeoutSeconds *int) (*DisassembleDocumentSaveResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -534,7 +534,7 @@ UnpostInventoryDisassembleDocumentV1(ctx context.Context, request InventoryV1Dis
 
 ### Тело запроса
 
-Тип аргумента `request` — [`InventoryV1DisassembleDocumentUnpostJSONRequestBody`](../../api.gen.go#L28956).
+Тип аргумента `request` — [`InventoryV1DisassembleDocumentUnpostRequest`](../../models.gen.go#L2148).
 
 OpenAPI требует JSON-тело.
 
@@ -560,7 +560,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.InventoryV1DisassembleDocumentUnpostJSONRequestBody
+var request iikocloud.InventoryV1DisassembleDocumentUnpostRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -614,7 +614,7 @@ if err != nil {
 iiko пометила операцию как устаревшую.
 
 ```go
-UpdateInventoryDisassembleDocumentV1(ctx context.Context, request InventoryV1DisassembleDocumentUpdateJSONRequestBody, timeoutSeconds *int) (*DisassembleDocumentSaveResponse, error)
+UpdateInventoryDisassembleDocumentV1(ctx context.Context, request InventoryV1DisassembleDocumentUpdateRequest, timeoutSeconds *int) (*DisassembleDocumentSaveResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -625,7 +625,7 @@ UpdateInventoryDisassembleDocumentV1(ctx context.Context, request InventoryV1Dis
 
 ### Тело запроса
 
-Тип аргумента `request` — [`InventoryV1DisassembleDocumentUpdateJSONRequestBody`](../../api.gen.go#L28961).
+Тип аргумента `request` — [`InventoryV1DisassembleDocumentUpdateRequest`](../../models.gen.go#L2151).
 
 OpenAPI требует JSON-тело.
 
@@ -674,7 +674,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.InventoryV1DisassembleDocumentUpdateJSONRequestBody
+var request iikocloud.InventoryV1DisassembleDocumentUpdateRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -728,7 +728,7 @@ if err != nil {
 Создаёт данные ресурса `disassemble_document` в группе «Inventory.DisassembleDocument».
 
 ```go
-CreateInventoryDisassembleDocumentV2(ctx context.Context, request InventoryV2DisassembleDocumentCreateJSONRequestBody, timeoutSeconds *int) (*DisassembleDocumentSaveResponse, error)
+CreateInventoryDisassembleDocumentV2(ctx context.Context, request InventoryV2DisassembleDocumentCreateRequest, timeoutSeconds *int) (*DisassembleDocumentSaveResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -739,7 +739,7 @@ CreateInventoryDisassembleDocumentV2(ctx context.Context, request InventoryV2Dis
 
 ### Тело запроса
 
-Тип аргумента `request` — [`InventoryV2DisassembleDocumentCreateJSONRequestBody`](../../api.gen.go#L29293).
+Тип аргумента `request` — [`InventoryV2DisassembleDocumentCreateRequest`](../../models.gen.go#L2421).
 
 OpenAPI требует JSON-тело.
 
@@ -786,7 +786,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.InventoryV2DisassembleDocumentCreateJSONRequestBody
+var request iikocloud.InventoryV2DisassembleDocumentCreateRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -837,7 +837,7 @@ if err != nil {
 Удаляет данные ресурса `disassemble_document` в группе «Inventory.DisassembleDocument».
 
 ```go
-DeleteInventoryDisassembleDocumentV2(ctx context.Context, request InventoryV2DisassembleDocumentDeleteJSONRequestBody, timeoutSeconds *int) (*DisassembleDocumentSaveResponse, error)
+DeleteInventoryDisassembleDocumentV2(ctx context.Context, request InventoryV2DisassembleDocumentDeleteRequest, timeoutSeconds *int) (*DisassembleDocumentSaveResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -848,7 +848,7 @@ DeleteInventoryDisassembleDocumentV2(ctx context.Context, request InventoryV2Dis
 
 ### Тело запроса
 
-Тип аргумента `request` — [`InventoryV2DisassembleDocumentDeleteJSONRequestBody`](../../api.gen.go#L29296).
+Тип аргумента `request` — [`InventoryV2DisassembleDocumentDeleteRequest`](../../models.gen.go#L2424).
 
 OpenAPI требует JSON-тело.
 
@@ -874,7 +874,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.InventoryV2DisassembleDocumentDeleteJSONRequestBody
+var request iikocloud.InventoryV2DisassembleDocumentDeleteRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -926,7 +926,7 @@ if err != nil {
 Читает данные ресурса `disassemble_document` в группе «Inventory.DisassembleDocument».
 
 ```go
-GetInventoryDisassembleDocumentV2(ctx context.Context, request InventoryV2DisassembleDocumentGetJSONRequestBody, timeoutSeconds *int) (*DisassembleDocumentGetResponseV2, error)
+GetInventoryDisassembleDocumentV2(ctx context.Context, request InventoryV2DisassembleDocumentGetRequest, timeoutSeconds *int) (*DisassembleDocumentGetResponseV2, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -937,7 +937,7 @@ GetInventoryDisassembleDocumentV2(ctx context.Context, request InventoryV2Disass
 
 ### Тело запроса
 
-Тип аргумента `request` — [`InventoryV2DisassembleDocumentGetJSONRequestBody`](../../api.gen.go#L29299).
+Тип аргумента `request` — [`InventoryV2DisassembleDocumentGetRequest`](../../models.gen.go#L2427).
 
 OpenAPI требует JSON-тело.
 
@@ -963,7 +963,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.InventoryV2DisassembleDocumentGetJSONRequestBody
+var request iikocloud.InventoryV2DisassembleDocumentGetRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -1031,7 +1031,7 @@ if err != nil {
 Получает список данные ресурса `disassemble_document` в группе «Inventory.DisassembleDocument».
 
 ```go
-ListInventoryDisassembleDocumentsV2(ctx context.Context, request InventoryV2DisassembleDocumentListJSONRequestBody, timeoutSeconds *int) (*[]DisassembleDocumentListItemV2, error)
+ListInventoryDisassembleDocumentsV2(ctx context.Context, request InventoryV2DisassembleDocumentListRequest, timeoutSeconds *int) (*[]DisassembleDocumentListItemV2, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -1042,7 +1042,7 @@ ListInventoryDisassembleDocumentsV2(ctx context.Context, request InventoryV2Disa
 
 ### Тело запроса
 
-Тип аргумента `request` — [`InventoryV2DisassembleDocumentListJSONRequestBody`](../../api.gen.go#L29302).
+Тип аргумента `request` — [`InventoryV2DisassembleDocumentListRequest`](../../models.gen.go#L2430).
 
 OpenAPI требует JSON-тело.
 
@@ -1073,7 +1073,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.InventoryV2DisassembleDocumentListJSONRequestBody
+var request iikocloud.InventoryV2DisassembleDocumentListRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -1121,7 +1121,7 @@ if err != nil {
 Восстанавливает данные ресурса `disassemble_document` в группе «Inventory.DisassembleDocument».
 
 ```go
-RestoreInventoryDisassembleDocumentV2(ctx context.Context, request InventoryV2DisassembleDocumentRestoreJSONRequestBody, timeoutSeconds *int) (*DisassembleDocumentSaveResponse, error)
+RestoreInventoryDisassembleDocumentV2(ctx context.Context, request InventoryV2DisassembleDocumentRestoreRequest, timeoutSeconds *int) (*DisassembleDocumentSaveResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -1132,7 +1132,7 @@ RestoreInventoryDisassembleDocumentV2(ctx context.Context, request InventoryV2Di
 
 ### Тело запроса
 
-Тип аргумента `request` — [`InventoryV2DisassembleDocumentRestoreJSONRequestBody`](../../api.gen.go#L29305).
+Тип аргумента `request` — [`InventoryV2DisassembleDocumentRestoreRequest`](../../models.gen.go#L2433).
 
 OpenAPI требует JSON-тело.
 
@@ -1158,7 +1158,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.InventoryV2DisassembleDocumentRestoreJSONRequestBody
+var request iikocloud.InventoryV2DisassembleDocumentRestoreRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -1210,7 +1210,7 @@ if err != nil {
 Обновляет данные ресурса `disassemble_document` в группе «Inventory.DisassembleDocument».
 
 ```go
-UpdateInventoryDisassembleDocumentV2(ctx context.Context, request InventoryV2DisassembleDocumentUpdateJSONRequestBody, timeoutSeconds *int) (*DisassembleDocumentSaveResponse, error)
+UpdateInventoryDisassembleDocumentV2(ctx context.Context, request InventoryV2DisassembleDocumentUpdateRequest, timeoutSeconds *int) (*DisassembleDocumentSaveResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -1221,7 +1221,7 @@ UpdateInventoryDisassembleDocumentV2(ctx context.Context, request InventoryV2Dis
 
 ### Тело запроса
 
-Тип аргумента `request` — [`InventoryV2DisassembleDocumentUpdateJSONRequestBody`](../../api.gen.go#L29308).
+Тип аргумента `request` — [`InventoryV2DisassembleDocumentUpdateRequest`](../../models.gen.go#L2436).
 
 OpenAPI требует JSON-тело.
 
@@ -1270,7 +1270,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.InventoryV2DisassembleDocumentUpdateJSONRequestBody
+var request iikocloud.InventoryV2DisassembleDocumentUpdateRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }

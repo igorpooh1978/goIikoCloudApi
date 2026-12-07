@@ -8,7 +8,7 @@
 
 | HTTP | Метод Connection | Request | Response | Успех | Ошибки по OpenAPI |
 | --- | --- | --- | --- | --- | --- |
-| <a name="index-listfinanceaccountpostingsv1"></a> `POST /api/finance/v1/account-posting/list` | [`ListFinanceAccountPostingsV1`](#listfinanceaccountpostingsv1) | [`FinanceV1AccountPostingListJSONRequestBody`](models-internal-finance-accountposting.md#internal-finance-accountposting-accountpostinglistrequest) | [`*InternalFinanceAccountpostingAccountPostingListResponse`](models-internal-finance-accountposting.md#internal-finance-accountposting-accountpostinglistresponse) | [200](#listfinanceaccountpostingsv1-http-200) — Поля `accountId`, `canEdit`, `openingBalanceAmount` и ещё 2 | [400](#listfinanceaccountpostingsv1-http-400), [401](#listfinanceaccountpostingsv1-http-401), [403](#listfinanceaccountpostingsv1-http-403), [404](#listfinanceaccountpostingsv1-http-404), [429](#listfinanceaccountpostingsv1-http-429), [500](#listfinanceaccountpostingsv1-http-500), [502](#listfinanceaccountpostingsv1-http-502) |
+| <a name="index-listfinanceaccountpostingsv1"></a> `POST /api/finance/v1/account-posting/list` | [`ListFinanceAccountPostingsV1`](#listfinanceaccountpostingsv1) | [`FinanceV1AccountPostingListRequest`](models-internal-finance-accountposting.md#internal-finance-accountposting-accountpostinglistrequest) | [`*FinanceAccountpostingAccountPostingListResponse`](models-internal-finance-accountposting.md#internal-finance-accountposting-accountpostinglistresponse) | [200](#listfinanceaccountpostingsv1-http-200) — Поля `accountId`, `canEdit`, `openingBalanceAmount` и ещё 2 | [400](#listfinanceaccountpostingsv1-http-400), [401](#listfinanceaccountpostingsv1-http-401), [403](#listfinanceaccountpostingsv1-http-403), [404](#listfinanceaccountpostingsv1-http-404), [429](#listfinanceaccountpostingsv1-http-429), [500](#listfinanceaccountpostingsv1-http-500), [502](#listfinanceaccountpostingsv1-http-502) |
 
 ## ListFinanceAccountPostingsV1
 
@@ -19,7 +19,7 @@
 Получает список данные ресурса `account-posting` в группе «Finance.AccountPosting».
 
 ```go
-ListFinanceAccountPostingsV1(ctx context.Context, request FinanceV1AccountPostingListJSONRequestBody, timeoutSeconds *int) (*InternalFinanceAccountpostingAccountPostingListResponse, error)
+ListFinanceAccountPostingsV1(ctx context.Context, request FinanceV1AccountPostingListRequest, timeoutSeconds *int) (*FinanceAccountpostingAccountPostingListResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -30,11 +30,11 @@ ListFinanceAccountPostingsV1(ctx context.Context, request FinanceV1AccountPostin
 
 ### Тело запроса
 
-Тип аргумента `request` — [`FinanceV1AccountPostingListJSONRequestBody`](../../api.gen.go#L28790).
+Тип аргумента `request` — [`FinanceV1AccountPostingListRequest`](../../models.gen.go#L1698).
 
 OpenAPI требует JSON-тело.
 
-Модель JSON — [`InternalFinanceAccountpostingAccountPostingListRequest`](models-internal-finance-accountposting.md#internal-finance-accountposting-accountpostinglistrequest).
+Модель JSON — [`FinanceAccountpostingAccountPostingListRequest`](models-internal-finance-accountposting.md#internal-finance-accountposting-accountpostinglistrequest).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -59,7 +59,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.FinanceV1AccountPostingListJSONRequestBody
+var request iikocloud.FinanceV1AccountPostingListRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -74,7 +74,7 @@ if err != nil {
 
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| [200 OK](#listfinanceaccountpostingsv1-http-200) | Поля `accountId`, `canEdit`, `openingBalanceAmount` и ещё 2 | [`InternalFinanceAccountpostingAccountPostingListResponse`](models-internal-finance-accountposting.md#internal-finance-accountposting-accountpostinglistresponse) | [`*InternalFinanceAccountpostingAccountPostingListResponse`](../../api.gen.go#L24252) |
+| [200 OK](#listfinanceaccountpostingsv1-http-200) | Поля `accountId`, `canEdit`, `openingBalanceAmount` и ещё 2 | [`FinanceAccountpostingAccountPostingListResponse`](models-internal-finance-accountposting.md#internal-finance-accountposting-accountpostinglistresponse) | [`*FinanceAccountpostingAccountPostingListResponse`](../../models.gen.go#L1593) |
 | [400 Bad Request](../errors.md#http-400) | <a name="listfinanceaccountpostingsv1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="listfinanceaccountpostingsv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [403 Forbidden](../errors.md#http-403) | <a name="listfinanceaccountpostingsv1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
@@ -96,7 +96,7 @@ if err != nil {
 | `canEdit` | Подробности приведены в описании схемы OpenAPI. | `boolean` | необязательное | — |
 | `openingBalanceAmount` | Данные — `opening` / остаток или баланс / количество. | `number` | необязательное | — |
 | `periodChangeAmount` | Данные — период / изменение / количество. | `number` | необязательное | — |
-| `postings` | Подробности приведены в описании схемы OpenAPI. | массив [`InternalFinanceAccountpostingPosting`](models-internal-finance-accountposting.md#internal-finance-accountposting-posting) | необязательное | — |
+| `postings` | Подробности приведены в описании схемы OpenAPI. | массив [`FinanceAccountpostingPosting`](models-internal-finance-accountposting.md#internal-finance-accountposting-posting) | необязательное | — |
 
 Пример структуры JSON. Значения демонстрационные.
 

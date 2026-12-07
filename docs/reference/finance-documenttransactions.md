@@ -8,7 +8,7 @@
 
 | HTTP | Метод Connection | Request | Response | Успех | Ошибки по OpenAPI |
 | --- | --- | --- | --- | --- | --- |
-| <a name="index-listfinancedocumenttransactionsv1"></a> `POST /api/finance/v1/document_transactions/list` | [`ListFinanceDocumentTransactionsV1`](#listfinancedocumenttransactionsv1) | [`FinanceV1DocumentTransactionsListJSONRequestBody`](models-document.md#documenttransactionslistrequest) | [`*[]DocumentTransactionItem`](models-document.md#documenttransactionitem) | [200](#listfinancedocumenttransactionsv1-http-200) — Массив элементов `DocumentTransactionItem` | — |
+| <a name="index-listfinancedocumenttransactionsv1"></a> `POST /api/finance/v1/document_transactions/list` | [`ListFinanceDocumentTransactionsV1`](#listfinancedocumenttransactionsv1) | [`FinanceV1DocumentTransactionsListRequest`](models-document.md#documenttransactionslistrequest) | [`*[]DocumentTransactionItem`](models-document.md#documenttransactionitem) | [200](#listfinancedocumenttransactionsv1-http-200) — Массив элементов `DocumentTransactionItem` | — |
 
 ## ListFinanceDocumentTransactionsV1
 
@@ -19,7 +19,7 @@
 Получает список данные ресурса `document_transactions` в группе «Finance.DocumentTransactions».
 
 ```go
-ListFinanceDocumentTransactionsV1(ctx context.Context, request FinanceV1DocumentTransactionsListJSONRequestBody, timeoutSeconds *int) (*[]DocumentTransactionItem, error)
+ListFinanceDocumentTransactionsV1(ctx context.Context, request FinanceV1DocumentTransactionsListRequest, timeoutSeconds *int) (*[]DocumentTransactionItem, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -30,7 +30,7 @@ ListFinanceDocumentTransactionsV1(ctx context.Context, request FinanceV1Document
 
 ### Тело запроса
 
-Тип аргумента `request` — [`FinanceV1DocumentTransactionsListJSONRequestBody`](../../api.gen.go#L28841).
+Тип аргумента `request` — [`FinanceV1DocumentTransactionsListRequest`](../../models.gen.go#L1737).
 
 OpenAPI требует JSON-тело.
 
@@ -55,7 +55,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.FinanceV1DocumentTransactionsListJSONRequestBody
+var request iikocloud.FinanceV1DocumentTransactionsListRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }

@@ -8,9 +8,9 @@
 
 | HTTP | Метод Connection | Request | Response | Успех | Ошибки по OpenAPI |
 | --- | --- | --- | --- | --- | --- |
-| <a name="index-getterminalgroupsv1"></a> `POST /api/1/terminal_groups` | [`GetTerminalGroupsV1`](#getterminalgroupsv1) | [`*V1TerminalGroupsJSONRequestBody`](models-terminals.md#iikotransport-publicapi-contracts-terminals-terminalgroupsrequest) | [`*IikoTransportPublicApiContractsTerminalsTerminalGroupsResponse`](models-terminals.md#iikotransport-publicapi-contracts-terminals-terminalgroupsresponse) | [200](#getterminalgroupsv1-http-200) — Поля `terminalGroups`, `terminalGroupsInSleep` | [400](#getterminalgroupsv1-http-400), [401](#getterminalgroupsv1-http-401), [408](#getterminalgroupsv1-http-408), [500](#getterminalgroupsv1-http-500) |
-| <a name="index-awaketerminalgroupsv1"></a> `POST /api/1/terminal_groups/awake` | [`AwakeTerminalGroupsV1`](#awaketerminalgroupsv1) | [`*V1TerminalGroupsAwakeJSONRequestBody`](models-terminals.md#iikotransport-publicapi-contracts-terminals-awaketerminalgroupsrequest) | [`*IikoTransportPublicApiContractsTerminalsAwakeTerminalGroupsResponse`](models-terminals.md#iikotransport-publicapi-contracts-terminals-awaketerminalgroupsresponse) | [200](#awaketerminalgroupsv1-http-200) — Поля `failedProcessed`, `successfullyProcessed` | [400](#awaketerminalgroupsv1-http-400), [401](#awaketerminalgroupsv1-http-401), [408](#awaketerminalgroupsv1-http-408), [500](#awaketerminalgroupsv1-http-500) |
-| <a name="index-getterminalgroupsisalivev1"></a> `POST /api/1/terminal_groups/is_alive` | [`GetTerminalGroupsIsAliveV1`](#getterminalgroupsisalivev1) | [`*V1TerminalGroupsIsAliveJSONRequestBody`](models-terminals.md#iikotransport-publicapi-contracts-terminals-terminalgroupsisaliverequest) | [`*IikoTransportPublicApiContractsTerminalsTerminalGroupsIsAliveResponse`](models-terminals.md#iikotransport-publicapi-contracts-terminals-terminalgroupsisaliveresponse) | [200](#getterminalgroupsisalivev1-http-200) — Список в `isAliveStatus` | [400](#getterminalgroupsisalivev1-http-400), [401](#getterminalgroupsisalivev1-http-401), [408](#getterminalgroupsisalivev1-http-408), [500](#getterminalgroupsisalivev1-http-500) |
+| <a name="index-getterminalgroupsv1"></a> `POST /api/1/terminal_groups` | [`GetTerminalGroupsV1`](#getterminalgroupsv1) | [`*V1TerminalGroupsRequest`](models-terminals.md#iikotransport-publicapi-contracts-terminals-terminalgroupsrequest) | [`*ContractsTerminalsTerminalGroupsResponse`](models-terminals.md#iikotransport-publicapi-contracts-terminals-terminalgroupsresponse) | [200](#getterminalgroupsv1-http-200) — Поля `terminalGroups`, `terminalGroupsInSleep` | [400](#getterminalgroupsv1-http-400), [401](#getterminalgroupsv1-http-401), [408](#getterminalgroupsv1-http-408), [500](#getterminalgroupsv1-http-500) |
+| <a name="index-awaketerminalgroupsv1"></a> `POST /api/1/terminal_groups/awake` | [`AwakeTerminalGroupsV1`](#awaketerminalgroupsv1) | [`*V1TerminalGroupsAwakeRequest`](models-terminals.md#iikotransport-publicapi-contracts-terminals-awaketerminalgroupsrequest) | [`*ContractsTerminalsAwakeTerminalGroupsResponse`](models-terminals.md#iikotransport-publicapi-contracts-terminals-awaketerminalgroupsresponse) | [200](#awaketerminalgroupsv1-http-200) — Поля `failedProcessed`, `successfullyProcessed` | [400](#awaketerminalgroupsv1-http-400), [401](#awaketerminalgroupsv1-http-401), [408](#awaketerminalgroupsv1-http-408), [500](#awaketerminalgroupsv1-http-500) |
+| <a name="index-getterminalgroupsisalivev1"></a> `POST /api/1/terminal_groups/is_alive` | [`GetTerminalGroupsIsAliveV1`](#getterminalgroupsisalivev1) | [`*V1TerminalGroupsIsAliveRequest`](models-terminals.md#iikotransport-publicapi-contracts-terminals-terminalgroupsisaliverequest) | [`*ContractsTerminalsTerminalGroupsIsAliveResponse`](models-terminals.md#iikotransport-publicapi-contracts-terminals-terminalgroupsisaliveresponse) | [200](#getterminalgroupsisalivev1-http-200) — Список в `isAliveStatus` | [400](#getterminalgroupsisalivev1-http-400), [401](#getterminalgroupsisalivev1-http-401), [408](#getterminalgroupsisalivev1-http-408), [500](#getterminalgroupsisalivev1-http-500) |
 
 ## GetTerminalGroupsV1
 
@@ -21,7 +21,7 @@
 Получает данные для `terminal_groups` в группе «Terminal groups».
 
 ```go
-GetTerminalGroupsV1(ctx context.Context, request *V1TerminalGroupsJSONRequestBody, timeoutSeconds *int) (*IikoTransportPublicApiContractsTerminalsTerminalGroupsResponse, error)
+GetTerminalGroupsV1(ctx context.Context, request *V1TerminalGroupsRequest, timeoutSeconds *int) (*ContractsTerminalsTerminalGroupsResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -32,11 +32,11 @@ GetTerminalGroupsV1(ctx context.Context, request *V1TerminalGroupsJSONRequestBod
 
 ### Тело запроса
 
-Тип аргумента `request` — [`*V1TerminalGroupsJSONRequestBody`](../../api.gen.go#L28692).
+Тип аргумента `request` — [`*V1TerminalGroupsRequest`](../../models.gen.go#L3468).
 
 При `nil` SDK отправляет запрос без тела. Обязательные поля в таблице относятся к переданному JSON.
 
-Модель JSON — [`IikoTransportPublicApiContractsTerminalsTerminalGroupsRequest`](models-terminals.md#iikotransport-publicapi-contracts-terminals-terminalgroupsrequest).
+Модель JSON — [`ContractsTerminalsTerminalGroupsRequest`](models-terminals.md#iikotransport-publicapi-contracts-terminals-terminalgroupsrequest).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -59,7 +59,7 @@ GetTerminalGroupsV1(ctx context.Context, request *V1TerminalGroupsJSONRequestBod
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.V1TerminalGroupsJSONRequestBody
+var request iikocloud.V1TerminalGroupsRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -74,11 +74,11 @@ if err != nil {
 
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| [200 OK](#getterminalgroupsv1-http-200) | Поля `terminalGroups`, `terminalGroupsInSleep` | [`IikoTransportPublicApiContractsTerminalsTerminalGroupsResponse`](models-terminals.md#iikotransport-publicapi-contracts-terminals-terminalgroupsresponse) | [`*IikoTransportPublicApiContractsTerminalsTerminalGroupsResponse`](../../api.gen.go#L23001) |
-| [400 Bad Request](../errors.md#http-400) | <a name="getterminalgroupsv1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="getterminalgroupsv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [408 Request Timeout](../errors.md#http-408) | <a name="getterminalgroupsv1-http-408"></a> Истекло время, отведённое на обработку запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="getterminalgroupsv1-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#getterminalgroupsv1-http-200) | Поля `terminalGroups`, `terminalGroupsInSleep` | [`ContractsTerminalsTerminalGroupsResponse`](models-terminals.md#iikotransport-publicapi-contracts-terminals-terminalgroupsresponse) | [`*ContractsTerminalsTerminalGroupsResponse`](../../models.gen.go#L1395) |
+| [400 Bad Request](../errors.md#http-400) | <a name="getterminalgroupsv1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="getterminalgroupsv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [408 Request Timeout](../errors.md#http-408) | <a name="getterminalgroupsv1-http-408"></a> Истекло время, отведённое на обработку запроса. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="getterminalgroupsv1-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
@@ -90,8 +90,8 @@ if err != nil {
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
 | `correlationId` | Идентификатор вызова для диагностики и обращения в поддержку. | `string` (`uuid`) | обязательное | — |
-| `terminalGroups` | Список — терминал / `groups`. | массив [`IikoTransportPublicApiContractsCommonRmsItemsResponseWrapper1IikoTransportPublicApiContractsTerminalsTerminalGroupIikoTransportPublicApiContractsVersion9952CultureNeutralPublicKeyTokenNull`](models-common.md#iikotransport-publicapi-contracts-common-rmsitemsresponsewrapper-1-iikotransport-publicapi-contracts-terminals-terminalgroup-iikotransport-publicapi-contracts-version-9-9-5-2-culture-neutral-publickeytoken-null) | обязательное | — |
-| `terminalGroupsInSleep` | Список — терминал / `groups` / `in` / `sleep`. См. [AwakeTerminalGroupsV1](terminal-groups.md#awaketerminalgroupsv1). | массив [`IikoTransportPublicApiContractsCommonRmsItemsResponseWrapper1IikoTransportPublicApiContractsTerminalsTerminalGroupIikoTransportPublicApiContractsVersion9952CultureNeutralPublicKeyTokenNull`](models-common.md#iikotransport-publicapi-contracts-common-rmsitemsresponsewrapper-1-iikotransport-publicapi-contracts-terminals-terminalgroup-iikotransport-publicapi-contracts-version-9-9-5-2-culture-neutral-publickeytoken-null) | обязательное | — |
+| `terminalGroups` | Список — терминал / `groups`. | массив [`ContractsTerminalsTerminalGroupItems`](models-common.md#iikotransport-publicapi-contracts-common-rmsitemsresponsewrapper-1-iikotransport-publicapi-contracts-terminals-terminalgroup-iikotransport-publicapi-contracts-version-9-9-5-2-culture-neutral-publickeytoken-null) | обязательное | — |
+| `terminalGroupsInSleep` | Список — терминал / `groups` / `in` / `sleep`. См. [AwakeTerminalGroupsV1](terminal-groups.md#awaketerminalgroupsv1). | массив [`ContractsTerminalsTerminalGroupItems`](models-common.md#iikotransport-publicapi-contracts-common-rmsitemsresponsewrapper-1-iikotransport-publicapi-contracts-terminals-terminalgroup-iikotransport-publicapi-contracts-version-9-9-5-2-culture-neutral-publickeytoken-null) | обязательное | — |
 
 Пример структуры JSON. Значения демонстрационные.
 
@@ -138,7 +138,7 @@ if err != nil {
 Запрашивает активацию данные ресурса `terminal_groups` в группе «Terminal groups».
 
 ```go
-AwakeTerminalGroupsV1(ctx context.Context, request *V1TerminalGroupsAwakeJSONRequestBody, timeoutSeconds *int) (*IikoTransportPublicApiContractsTerminalsAwakeTerminalGroupsResponse, error)
+AwakeTerminalGroupsV1(ctx context.Context, request *V1TerminalGroupsAwakeRequest, timeoutSeconds *int) (*ContractsTerminalsAwakeTerminalGroupsResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -149,11 +149,11 @@ AwakeTerminalGroupsV1(ctx context.Context, request *V1TerminalGroupsAwakeJSONReq
 
 ### Тело запроса
 
-Тип аргумента `request` — [`*V1TerminalGroupsAwakeJSONRequestBody`](../../api.gen.go#L28695).
+Тип аргумента `request` — [`*V1TerminalGroupsAwakeRequest`](../../models.gen.go#L3462).
 
 При `nil` SDK отправляет запрос без тела. Обязательные поля в таблице относятся к переданному JSON.
 
-Модель JSON — [`IikoTransportPublicApiContractsTerminalsAwakeTerminalGroupsRequest`](models-terminals.md#iikotransport-publicapi-contracts-terminals-awaketerminalgroupsrequest).
+Модель JSON — [`ContractsTerminalsAwakeTerminalGroupsRequest`](models-terminals.md#iikotransport-publicapi-contracts-terminals-awaketerminalgroupsrequest).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -178,7 +178,7 @@ AwakeTerminalGroupsV1(ctx context.Context, request *V1TerminalGroupsAwakeJSONReq
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.V1TerminalGroupsAwakeJSONRequestBody
+var request iikocloud.V1TerminalGroupsAwakeRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -193,11 +193,11 @@ if err != nil {
 
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| [200 OK](#awaketerminalgroupsv1-http-200) | Поля `failedProcessed`, `successfullyProcessed` | [`IikoTransportPublicApiContractsTerminalsAwakeTerminalGroupsResponse`](models-terminals.md#iikotransport-publicapi-contracts-terminals-awaketerminalgroupsresponse) | [`*IikoTransportPublicApiContractsTerminalsAwakeTerminalGroupsResponse`](../../api.gen.go#L22915) |
-| [400 Bad Request](../errors.md#http-400) | <a name="awaketerminalgroupsv1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="awaketerminalgroupsv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [408 Request Timeout](../errors.md#http-408) | <a name="awaketerminalgroupsv1-http-408"></a> Истекло время, отведённое на обработку запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="awaketerminalgroupsv1-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#awaketerminalgroupsv1-http-200) | Поля `failedProcessed`, `successfullyProcessed` | [`ContractsTerminalsAwakeTerminalGroupsResponse`](models-terminals.md#iikotransport-publicapi-contracts-terminals-awaketerminalgroupsresponse) | [`*ContractsTerminalsAwakeTerminalGroupsResponse`](../../models.gen.go#L1371) |
+| [400 Bad Request](../errors.md#http-400) | <a name="awaketerminalgroupsv1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="awaketerminalgroupsv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [408 Request Timeout](../errors.md#http-408) | <a name="awaketerminalgroupsv1-http-408"></a> Истекло время, отведённое на обработку запроса. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="awaketerminalgroupsv1-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
@@ -226,7 +226,7 @@ if err != nil {
 Получает данные для `terminal_groups/is_alive` в группе «Terminal groups».
 
 ```go
-GetTerminalGroupsIsAliveV1(ctx context.Context, request *V1TerminalGroupsIsAliveJSONRequestBody, timeoutSeconds *int) (*IikoTransportPublicApiContractsTerminalsTerminalGroupsIsAliveResponse, error)
+GetTerminalGroupsIsAliveV1(ctx context.Context, request *V1TerminalGroupsIsAliveRequest, timeoutSeconds *int) (*ContractsTerminalsTerminalGroupsIsAliveResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -237,11 +237,11 @@ GetTerminalGroupsIsAliveV1(ctx context.Context, request *V1TerminalGroupsIsAlive
 
 ### Тело запроса
 
-Тип аргумента `request` — [`*V1TerminalGroupsIsAliveJSONRequestBody`](../../api.gen.go#L28698).
+Тип аргумента `request` — [`*V1TerminalGroupsIsAliveRequest`](../../models.gen.go#L3465).
 
 При `nil` SDK отправляет запрос без тела. Обязательные поля в таблице относятся к переданному JSON.
 
-Модель JSON — [`IikoTransportPublicApiContractsTerminalsTerminalGroupsIsAliveRequest`](models-terminals.md#iikotransport-publicapi-contracts-terminals-terminalgroupsisaliverequest).
+Модель JSON — [`ContractsTerminalsTerminalGroupsIsAliveRequest`](models-terminals.md#iikotransport-publicapi-contracts-terminals-terminalgroupsisaliverequest).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -267,7 +267,7 @@ GetTerminalGroupsIsAliveV1(ctx context.Context, request *V1TerminalGroupsIsAlive
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.V1TerminalGroupsIsAliveJSONRequestBody
+var request iikocloud.V1TerminalGroupsIsAliveRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -282,11 +282,11 @@ if err != nil {
 
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| [200 OK](#getterminalgroupsisalivev1-http-200) | Список в `isAliveStatus` | [`IikoTransportPublicApiContractsTerminalsTerminalGroupsIsAliveResponse`](models-terminals.md#iikotransport-publicapi-contracts-terminals-terminalgroupsisaliveresponse) | [`*IikoTransportPublicApiContractsTerminalsTerminalGroupsIsAliveResponse`](../../api.gen.go#L22980) |
-| [400 Bad Request](../errors.md#http-400) | <a name="getterminalgroupsisalivev1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="getterminalgroupsisalivev1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [408 Request Timeout](../errors.md#http-408) | <a name="getterminalgroupsisalivev1-http-408"></a> Истекло время, отведённое на обработку запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="getterminalgroupsisalivev1-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#getterminalgroupsisalivev1-http-200) | Список в `isAliveStatus` | [`ContractsTerminalsTerminalGroupsIsAliveResponse`](models-terminals.md#iikotransport-publicapi-contracts-terminals-terminalgroupsisaliveresponse) | [`*ContractsTerminalsTerminalGroupsIsAliveResponse`](../../models.gen.go#L1389) |
+| [400 Bad Request](../errors.md#http-400) | <a name="getterminalgroupsisalivev1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="getterminalgroupsisalivev1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [408 Request Timeout](../errors.md#http-408) | <a name="getterminalgroupsisalivev1-http-408"></a> Истекло время, отведённое на обработку запроса. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="getterminalgroupsisalivev1-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
@@ -298,7 +298,7 @@ if err != nil {
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
 | `correlationId` | Идентификатор вызова для диагностики и обращения в поддержку. | `string` (`uuid`) | обязательное | — |
-| `isAliveStatus` | Признак — `alive` / статус. | массив [`IikoTransportPublicApiContractsTerminalsTerminalGroupAliveInfo`](models-terminals.md#iikotransport-publicapi-contracts-terminals-terminalgroupaliveinfo) | обязательное | — |
+| `isAliveStatus` | Признак — `alive` / статус. | массив [`ContractsTerminalsTerminalGroupAliveInfo`](models-terminals.md#iikotransport-publicapi-contracts-terminals-terminalgroupaliveinfo) | обязательное | — |
 
 Пример структуры JSON. Значения демонстрационные.
 

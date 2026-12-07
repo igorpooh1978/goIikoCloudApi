@@ -6,7 +6,7 @@
 
 ## iikotransport-publicapi-contracts-organizations-addressformattype
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Organizations.AddressFormatType`. Go [`IikoTransportPublicApiContractsOrganizationsAddressFormatType`](../../api.gen.go#L21406).
+OpenAPI `iikoTransport.PublicApi.Contracts.Organizations.AddressFormatType`. Go [`ContractsOrganizationsAddressFormatType`](../../models.gen.go#L1110).
 
 Тип JSON — `string`.
 
@@ -14,7 +14,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Organizations.AddressFormatType`. Go 
 
 ## iikotransport-publicapi-contracts-organizations-deliveryorderpaymentsettings
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Organizations.DeliveryOrderPaymentSettings`. Go [`IikoTransportPublicApiContractsOrganizationsDeliveryOrderPaymentSettings`](../../api.gen.go#L21409).
+OpenAPI `iikoTransport.PublicApi.Contracts.Organizations.DeliveryOrderPaymentSettings`. Go [`ContractsOrganizationsDeliveryOrderPaymentSettings`](../../models.gen.go#L1113).
 
 Тип JSON — `string`.
 
@@ -22,7 +22,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Organizations.DeliveryOrderPaymentSet
 
 ## iikotransport-publicapi-contracts-organizations-deliverysettingsservicetype
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Organizations.DeliverySettingsServiceType`. Go [`IikoTransportPublicApiContractsOrganizationsDeliverySettingsServiceType`](../../api.gen.go#L21412).
+OpenAPI `iikoTransport.PublicApi.Contracts.Organizations.DeliverySettingsServiceType`. Go [`ContractsOrganizationsDeliverySettingsServiceType`](../../models.gen.go#L1116).
 
 Тип JSON — `string`.
 
@@ -30,12 +30,12 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Organizations.DeliverySettingsService
 
 ## iikotransport-publicapi-contracts-organizations-extendedorganizationinfo
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Organizations.ExtendedOrganizationInfo`. Go [`IikoTransportPublicApiContractsOrganizationsExtendedOrganizationInfo`](../../api.gen.go#L21415).
+OpenAPI `iikoTransport.PublicApi.Contracts.Organizations.ExtendedOrganizationInfo`. Go [`ContractsOrganizationsExtendedOrganizationInfo`](../../models.gen.go#L1119).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
-| `addressFormatType` | Вид — адрес / `format`. | `allOf` ([`IikoTransportPublicApiContractsOrganizationsAddressFormatType`](models-organizations.md#iikotransport-publicapi-contracts-organizations-addressformattype)) | обязательное | — |
-| `addressLookup` | Список — адрес / `lookup`. | массив [`IikoTransportPublicApiContractsAddressHintsAddressHintsServiceType`](models-addresshints.md#iikotransport-publicapi-contracts-addresshints-addresshintsservicetype) | обязательное | — |
+| `addressFormatType` | Вид — адрес / `format`. | `allOf` ([`ContractsOrganizationsAddressFormatType`](models-organizations.md#iikotransport-publicapi-contracts-organizations-addressformattype)) | обязательное | — |
+| `addressLookup` | Список — адрес / `lookup`. | массив [`ContractsAddressHintsAddressHintsServiceType`](models-addresshints.md#iikotransport-publicapi-contracts-addresshints-addresshintsservicetype) | обязательное | — |
 | `code` | Код записи в соответствующем справочнике. Для ошибок назначение указано в модели ошибки. | `string` | необязательное, допускает `null` | — |
 | `confirmAllowedIntervalInMinutes` | Подробности приведены в описании схемы OpenAPI. | `integer` (`int32`) | обязательное, допускает `null` | — |
 | `country` | Подробности приведены в описании схемы OpenAPI. | `string` | обязательное, допускает `null` | — |
@@ -45,9 +45,9 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Organizations.ExtendedOrganizationInf
 | `defaultCallCenterPaymentTypeId` | Идентификатор — значение по умолчанию / `call` / `center` / оплата / вид. | `string` (`uuid`) | обязательное, допускает `null` | — |
 | `defaultDeliveryCityId` | Идентификатор — значение по умолчанию / доставка / город. | `string` (`uuid`) | обязательное, допускает `null` | — |
 | `deliveryCityIds` | Список идентификаторов — доставка / город. | массив `string` (`uuid`) | обязательное, допускает `null` | — |
-| `deliveryOrderPaymentSettings` | Данные — доставка / заказ / оплата / настройки. | `allOf` ([`IikoTransportPublicApiContractsOrganizationsDeliveryOrderPaymentSettings`](models-organizations.md#iikotransport-publicapi-contracts-organizations-deliveryorderpaymentsettings)) | необязательное, допускает `null` | — |
-| `deliveryServiceType` | Вид — доставка / `service`. | `allOf` ([`IikoTransportPublicApiContractsOrganizationsDeliverySettingsServiceType`](models-organizations.md#iikotransport-publicapi-contracts-organizations-deliverysettingsservicetype)) | обязательное, допускает `null` | — |
-| `externalData` | Внешние данные, привязанные к записи интеграцией. | массив [`IikoTransportPublicApiContractsCommonExternalData`](models-common.md#iikotransport-publicapi-contracts-common-externaldata) | необязательное, допускает `null` | — |
+| `deliveryOrderPaymentSettings` | Данные — доставка / заказ / оплата / настройки. | `allOf` ([`ContractsOrganizationsDeliveryOrderPaymentSettings`](models-organizations.md#iikotransport-publicapi-contracts-organizations-deliveryorderpaymentsettings)) | необязательное, допускает `null` | — |
+| `deliveryServiceType` | Вид — доставка / `service`. | `allOf` ([`ContractsOrganizationsDeliverySettingsServiceType`](models-organizations.md#iikotransport-publicapi-contracts-organizations-deliverysettingsservicetype)) | обязательное, допускает `null` | — |
+| `externalData` | Внешние данные, привязанные к записи интеграцией. | массив [`ContractsCommonExternalData`](models-common.md#iikotransport-publicapi-contracts-common-externaldata) | необязательное, допускает `null` | — |
 | `id` | Идентификатор этой записи в iikoCloud. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | обязательное | — |
 | `inn` | Подробности приведены в описании схемы OpenAPI. | `string` | обязательное, допускает `null` | — |
 | `isAnonymousGuestsAllowed` | Подробности приведены в описании схемы OpenAPI. | `boolean` | необязательное | — |
@@ -65,7 +65,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Organizations.ExtendedOrganizationInf
 
 ## iikotransport-publicapi-contracts-organizations-getorganizationsrequest
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Organizations.GetOrganizationsRequest`. Go [`IikoTransportPublicApiContractsOrganizationsGetOrganizationsRequest`](../../api.gen.go#L21502).
+OpenAPI `iikoTransport.PublicApi.Contracts.Organizations.GetOrganizationsRequest`. Go [`ContractsOrganizationsGetOrganizationsRequest`](../../models.gen.go#L1122).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -81,12 +81,12 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Organizations.GetOrganizationsRequest
 
 ## iikotransport-publicapi-contracts-organizations-getorganizationsresponse
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Organizations.GetOrganizationsResponse`. Go [`IikoTransportPublicApiContractsOrganizationsGetOrganizationsResponse`](../../api.gen.go#L21517).
+OpenAPI `iikoTransport.PublicApi.Contracts.Organizations.GetOrganizationsResponse`. Go [`ContractsOrganizationsGetOrganizationsResponse`](../../models.gen.go#L1125).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
 | `correlationId` | Идентификатор вызова для диагностики и обращения в поддержку. | `string` (`uuid`) | обязательное | — |
-| `organizations` | Организации, попавшие в ответ с учётом прав API-ключа и параметров запроса. См. [GetOrganizations](organizations.md#getorganizations). | массив [`IikoTransportPublicApiContractsOrganizationsOrganizationInfo`](models-organizations.md#iikotransport-publicapi-contracts-organizations-organizationinfo) | обязательное | — |
+| `organizations` | Организации, попавшие в ответ с учётом прав API-ключа и параметров запроса. См. [GetOrganizations](organizations.md#getorganizations). | массив [`ContractsOrganizationsOrganizationInfo`](models-organizations.md#iikotransport-publicapi-contracts-organizations-organizationinfo) | обязательное | — |
 
 Используется в операциях
 
@@ -95,12 +95,12 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Organizations.GetOrganizationsRespons
 
 ## iikotransport-publicapi-contracts-organizations-getsimpleorganizationsresponse
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Organizations.GetSimpleOrganizationsResponse`. Go [`IikoTransportPublicApiContractsOrganizationsGetSimpleOrganizationsResponse`](../../api.gen.go#L21526).
+OpenAPI `iikoTransport.PublicApi.Contracts.Organizations.GetSimpleOrganizationsResponse`. Go [`ContractsOrganizationsGetSimpleOrganizationsResponse`](../../models.gen.go#L1128).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
 | `correlationId` | Идентификатор вызова для диагностики и обращения в поддержку. | `string` (`uuid`) | обязательное | — |
-| `organizations` | Организации, попавшие в ответ с учётом прав API-ключа и параметров запроса. См. [GetOrganizations](organizations.md#getorganizations). | массив [`IikoTransportPublicApiContractsOrganizationsSimpleOrganizationInfo`](models-organizations.md#iikotransport-publicapi-contracts-organizations-simpleorganizationinfo) | обязательное | — |
+| `organizations` | Организации, попавшие в ответ с учётом прав API-ключа и параметров запроса. См. [GetOrganizations](organizations.md#getorganizations). | массив [`ContractsOrganizationsSimpleOrganizationInfo`](models-organizations.md#iikotransport-publicapi-contracts-organizations-simpleorganizationinfo) | обязательное | — |
 
 Используется в операциях
 
@@ -108,24 +108,24 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Organizations.GetSimpleOrganizationsR
 
 ## iikotransport-publicapi-contracts-organizations-organizationinfo
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Organizations.OrganizationInfo`. Go [`IikoTransportPublicApiContractsOrganizationsOrganizationInfo`](../../api.gen.go#L21535).
+OpenAPI `iikoTransport.PublicApi.Contracts.Organizations.OrganizationInfo`. Go [`ContractsOrganizationsOrganizationInfo`](../../models.gen.go#L1131).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
 | `code` | Код записи в соответствующем справочнике. Для ошибок назначение указано в модели ошибки. | `string` | необязательное, допускает `null` | — |
-| `externalData` | Внешние данные, привязанные к записи интеграцией. | массив [`IikoTransportPublicApiContractsCommonExternalData`](models-common.md#iikotransport-publicapi-contracts-common-externaldata) | необязательное, допускает `null` | — |
+| `externalData` | Внешние данные, привязанные к записи интеграцией. | массив [`ContractsCommonExternalData`](models-common.md#iikotransport-publicapi-contracts-common-externaldata) | необязательное, допускает `null` | — |
 | `id` | Идентификатор этой записи в iikoCloud. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | обязательное | — |
 | `name` | Отображаемое наименование записи. | `string` | обязательное, допускает `null` | — |
 | `responseType` | Вид — `response`. | `string` | обязательное | — |
 
 ## iikotransport-publicapi-contracts-organizations-organizationsettings
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Organizations.OrganizationSettings`. Go [`IikoTransportPublicApiContractsOrganizationsOrganizationSettings`](../../api.gen.go#L21553).
+OpenAPI `iikoTransport.PublicApi.Contracts.Organizations.OrganizationSettings`. Go [`ContractsOrganizationsOrganizationSettings`](../../models.gen.go#L1134).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
-| `addressFormatType` | Вид — адрес / `format`. | `allOf` ([`IikoTransportPublicApiContractsOrganizationsAddressFormatType`](models-organizations.md#iikotransport-publicapi-contracts-organizations-addressformattype)) | необязательное, допускает `null` | — |
-| `addressLookup` | Список — адрес / `lookup`. | массив [`IikoTransportPublicApiContractsAddressHintsAddressHintsServiceType`](models-addresshints.md#iikotransport-publicapi-contracts-addresshints-addresshintsservicetype) | необязательное, допускает `null` | — |
+| `addressFormatType` | Вид — адрес / `format`. | `allOf` ([`ContractsOrganizationsAddressFormatType`](models-organizations.md#iikotransport-publicapi-contracts-organizations-addressformattype)) | необязательное, допускает `null` | — |
+| `addressLookup` | Список — адрес / `lookup`. | массив [`ContractsAddressHintsAddressHintsServiceType`](models-addresshints.md#iikotransport-publicapi-contracts-addresshints-addresshintsservicetype) | необязательное, допускает `null` | — |
 | `confirmAllowedIntervalInMinutes` | Подробности приведены в описании схемы OpenAPI. | `integer` (`int32`) | необязательное, допускает `null` | — |
 | `country` | Подробности приведены в описании схемы OpenAPI. | `string` | необязательное, допускает `null` | — |
 | `countryPhoneCode` | Код — `country` / телефон. | `string` | необязательное, допускает `null` | — |
@@ -133,9 +133,9 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Organizations.OrganizationSettings`. 
 | `defaultCallCenterPaymentTypeId` | Идентификатор — значение по умолчанию / `call` / `center` / оплата / вид. | `string` (`uuid`) | необязательное, допускает `null` | — |
 | `defaultDeliveryCityId` | Идентификатор — значение по умолчанию / доставка / город. | `string` (`uuid`) | необязательное, допускает `null` | — |
 | `deliveryCityIds` | Список идентификаторов — доставка / город. | массив `string` (`uuid`) | необязательное, допускает `null` | — |
-| `deliveryOrderPaymentSettings` | Данные — доставка / заказ / оплата / настройки. | `allOf` ([`IikoTransportPublicApiContractsOrganizationsDeliveryOrderPaymentSettings`](models-organizations.md#iikotransport-publicapi-contracts-organizations-deliveryorderpaymentsettings)) | необязательное, допускает `null` | — |
-| `deliveryServiceType` | Вид — доставка / `service`. | `allOf` ([`IikoTransportPublicApiContractsOrganizationsDeliverySettingsServiceType`](models-organizations.md#iikotransport-publicapi-contracts-organizations-deliverysettingsservicetype)) | необязательное, допускает `null` | — |
-| `externalData` | Внешние данные, привязанные к записи интеграцией. | массив [`IikoTransportPublicApiContractsCommonExternalData`](models-common.md#iikotransport-publicapi-contracts-common-externaldata) | необязательное, допускает `null` | — |
+| `deliveryOrderPaymentSettings` | Данные — доставка / заказ / оплата / настройки. | `allOf` ([`ContractsOrganizationsDeliveryOrderPaymentSettings`](models-organizations.md#iikotransport-publicapi-contracts-organizations-deliveryorderpaymentsettings)) | необязательное, допускает `null` | — |
+| `deliveryServiceType` | Вид — доставка / `service`. | `allOf` ([`ContractsOrganizationsDeliverySettingsServiceType`](models-organizations.md#iikotransport-publicapi-contracts-organizations-deliverysettingsservicetype)) | необязательное, допускает `null` | — |
+| `externalData` | Внешние данные, привязанные к записи интеграцией. | массив [`ContractsCommonExternalData`](models-common.md#iikotransport-publicapi-contracts-common-externaldata) | необязательное, допускает `null` | — |
 | `id` | Идентификатор этой записи в iikoCloud. | `string` (`uuid`) | обязательное | — |
 | `isAnonymousGuestsAllowed` | Подробности приведены в описании схемы OpenAPI. | `boolean` | необязательное, допускает `null` | — |
 | `isConfirmationEnabled` | Признак — `confirmation` / включение. | `boolean` | необязательное, допускает `null` | — |
@@ -153,7 +153,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Organizations.OrganizationSettings`. 
 
 ## iikotransport-publicapi-contracts-organizations-organizationsettingsparameters
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Organizations.OrganizationSettingsParameters`. Go [`IikoTransportPublicApiContractsOrganizationsOrganizationSettingsParameters`](../../api.gen.go#L21634).
+OpenAPI `iikoTransport.PublicApi.Contracts.Organizations.OrganizationSettingsParameters`. Go [`ContractsOrganizationsOrganizationSettingsParameters`](../../models.gen.go#L1137).
 
 Тип JSON — `string`.
 
@@ -161,13 +161,13 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Organizations.OrganizationSettingsPar
 
 ## iikotransport-publicapi-contracts-organizations-organizationssettingsrequest
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Organizations.OrganizationsSettingsRequest`. Go [`IikoTransportPublicApiContractsOrganizationsOrganizationsSettingsRequest`](../../api.gen.go#L21637).
+OpenAPI `iikoTransport.PublicApi.Contracts.Organizations.OrganizationsSettingsRequest`. Go [`ContractsOrganizationsOrganizationsSettingsRequest`](../../models.gen.go#L1140).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
 | `includeDisabled` | Добавляет в выборку отключённые записи. | `boolean` | необязательное | — |
 | `organizationIds` | Организации, для которых нужны настройки. Если список пропущен, учитываются организации текущего API-ключа. См. [GetOrganizations](organizations.md#getorganizations). | массив `string` (`uuid`) | необязательное, допускает `null` | — |
-| `parameters` | Список групп настроек, которые требуется включить в ответ. | массив [`IikoTransportPublicApiContractsOrganizationsOrganizationSettingsParameters`](models-organizations.md#iikotransport-publicapi-contracts-organizations-organizationsettingsparameters) | необязательное | — |
+| `parameters` | Список групп настроек, которые требуется включить в ответ. | массив [`ContractsOrganizationsOrganizationSettingsParameters`](models-organizations.md#iikotransport-publicapi-contracts-organizations-organizationsettingsparameters) | необязательное | — |
 | `returnExternalData` | Ключи внешних данных, которые нужно включить в ответ. | массив `string` | необязательное, допускает `null` | — |
 
 Используется в операциях
@@ -176,12 +176,12 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Organizations.OrganizationsSettingsRe
 
 ## iikotransport-publicapi-contracts-organizations-organizationssettingsresponse
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Organizations.OrganizationsSettingsResponse`. Go [`IikoTransportPublicApiContractsOrganizationsOrganizationsSettingsResponse`](../../api.gen.go#L21652).
+OpenAPI `iikoTransport.PublicApi.Contracts.Organizations.OrganizationsSettingsResponse`. Go [`ContractsOrganizationsOrganizationsSettingsResponse`](../../models.gen.go#L1143).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
 | `correlationId` | Идентификатор вызова для диагностики и обращения в поддержку. | `string` (`uuid`) | обязательное | — |
-| `organizations` | Настройки организаций, выбранных по API-ключу и фильтрам запроса. | массив [`IikoTransportPublicApiContractsOrganizationsOrganizationSettings`](models-organizations.md#iikotransport-publicapi-contracts-organizations-organizationsettings) | обязательное | — |
+| `organizations` | Настройки организаций, выбранных по API-ключу и фильтрам запроса. | массив [`ContractsOrganizationsOrganizationSettings`](models-organizations.md#iikotransport-publicapi-contracts-organizations-organizationsettings) | обязательное | — |
 
 Используется в операциях
 
@@ -189,12 +189,12 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Organizations.OrganizationsSettingsRe
 
 ## iikotransport-publicapi-contracts-organizations-simpleorganizationinfo
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Organizations.SimpleOrganizationInfo`. Go [`IikoTransportPublicApiContractsOrganizationsSimpleOrganizationInfo`](../../api.gen.go#L21661).
+OpenAPI `iikoTransport.PublicApi.Contracts.Organizations.SimpleOrganizationInfo`. Go [`ContractsOrganizationsSimpleOrganizationInfo`](../../models.gen.go#L1146).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
 | `code` | Код записи в соответствующем справочнике. Для ошибок назначение указано в модели ошибки. | `string` | необязательное, допускает `null` | — |
-| `externalData` | Внешние данные, привязанные к записи интеграцией. | массив [`IikoTransportPublicApiContractsCommonExternalData`](models-common.md#iikotransport-publicapi-contracts-common-externaldata) | необязательное, допускает `null` | — |
+| `externalData` | Внешние данные, привязанные к записи интеграцией. | массив [`ContractsCommonExternalData`](models-common.md#iikotransport-publicapi-contracts-common-externaldata) | необязательное, допускает `null` | — |
 | `id` | Идентификатор этой записи в iikoCloud. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | обязательное | — |
 | `name` | Отображаемое наименование записи. | `string` | обязательное, допускает `null` | — |
 | `responseType` | Вид — `response`. | `string` | обязательное | — |

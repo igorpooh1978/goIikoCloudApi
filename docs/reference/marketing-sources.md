@@ -8,7 +8,7 @@
 
 | HTTP | Метод Connection | Request | Response | Успех | Ошибки по OpenAPI |
 | --- | --- | --- | --- | --- | --- |
-| <a name="index-getmarketingsourcesv1"></a> `POST /api/1/marketing_sources` | [`GetMarketingSourcesV1`](#getmarketingsourcesv1) | [`*V1MarketingSourcesJSONRequestBody`](models-marketingsources.md#iikotransport-publicapi-contracts-marketingsources-marketingsourcesrequest) | [`*IikoTransportPublicApiContractsMarketingSourcesMarketingSourcesResponse`](models-marketingsources.md#iikotransport-publicapi-contracts-marketingsources-marketingsourcesresponse) | [200](#getmarketingsourcesv1-http-200) — Список в `marketingSources` | [400](#getmarketingsourcesv1-http-400), [401](#getmarketingsourcesv1-http-401), [408](#getmarketingsourcesv1-http-408), [500](#getmarketingsourcesv1-http-500) |
+| <a name="index-getmarketingsourcesv1"></a> `POST /api/1/marketing_sources` | [`GetMarketingSourcesV1`](#getmarketingsourcesv1) | [`*V1MarketingSourcesRequest`](models-marketingsources.md#iikotransport-publicapi-contracts-marketingsources-marketingsourcesrequest) | [`*ContractsMarketingSourcesMarketingSourcesResponse`](models-marketingsources.md#iikotransport-publicapi-contracts-marketingsources-marketingsourcesresponse) | [200](#getmarketingsourcesv1-http-200) — Список в `marketingSources` | [400](#getmarketingsourcesv1-http-400), [401](#getmarketingsourcesv1-http-401), [408](#getmarketingsourcesv1-http-408), [500](#getmarketingsourcesv1-http-500) |
 
 ## GetMarketingSourcesV1
 
@@ -19,7 +19,7 @@
 Получает данные для `marketing_sources` в группе «Marketing sources».
 
 ```go
-GetMarketingSourcesV1(ctx context.Context, request *V1MarketingSourcesJSONRequestBody, timeoutSeconds *int) (*IikoTransportPublicApiContractsMarketingSourcesMarketingSourcesResponse, error)
+GetMarketingSourcesV1(ctx context.Context, request *V1MarketingSourcesRequest, timeoutSeconds *int) (*ContractsMarketingSourcesMarketingSourcesResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -30,11 +30,11 @@ GetMarketingSourcesV1(ctx context.Context, request *V1MarketingSourcesJSONReques
 
 ### Тело запроса
 
-Тип аргумента `request` — [`*V1MarketingSourcesJSONRequestBody`](../../api.gen.go#L28575).
+Тип аргумента `request` — [`*V1MarketingSourcesRequest`](../../models.gen.go#L3345).
 
 При `nil` SDK отправляет запрос без тела. Обязательные поля в таблице относятся к переданному JSON.
 
-Модель JSON — [`IikoTransportPublicApiContractsMarketingSourcesMarketingSourcesRequest`](models-marketingsources.md#iikotransport-publicapi-contracts-marketingsources-marketingsourcesrequest).
+Модель JSON — [`ContractsMarketingSourcesMarketingSourcesRequest`](models-marketingsources.md#iikotransport-publicapi-contracts-marketingsources-marketingsourcesrequest).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -55,7 +55,7 @@ GetMarketingSourcesV1(ctx context.Context, request *V1MarketingSourcesJSONReques
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.V1MarketingSourcesJSONRequestBody
+var request iikocloud.V1MarketingSourcesRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -70,11 +70,11 @@ if err != nil {
 
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| [200 OK](#getmarketingsourcesv1-http-200) | Список в `marketingSources` | [`IikoTransportPublicApiContractsMarketingSourcesMarketingSourcesResponse`](models-marketingsources.md#iikotransport-publicapi-contracts-marketingsources-marketingsourcesresponse) | [`*IikoTransportPublicApiContractsMarketingSourcesMarketingSourcesResponse`](../../api.gen.go#L20105) |
-| [400 Bad Request](../errors.md#http-400) | <a name="getmarketingsourcesv1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="getmarketingsourcesv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [408 Request Timeout](../errors.md#http-408) | <a name="getmarketingsourcesv1-http-408"></a> Истекло время, отведённое на обработку запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="getmarketingsourcesv1-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#getmarketingsourcesv1-http-200) | Список в `marketingSources` | [`ContractsMarketingSourcesMarketingSourcesResponse`](models-marketingsources.md#iikotransport-publicapi-contracts-marketingsources-marketingsourcesresponse) | [`*ContractsMarketingSourcesMarketingSourcesResponse`](../../models.gen.go#L894) |
+| [400 Bad Request](../errors.md#http-400) | <a name="getmarketingsourcesv1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="getmarketingsourcesv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [408 Request Timeout](../errors.md#http-408) | <a name="getmarketingsourcesv1-http-408"></a> Истекло время, отведённое на обработку запроса. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="getmarketingsourcesv1-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
@@ -86,7 +86,7 @@ if err != nil {
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
 | `correlationId` | Идентификатор вызова для диагностики и обращения в поддержку. | `string` (`uuid`) | обязательное | — |
-| `marketingSources` | Подробности приведены в описании схемы OpenAPI. | массив [`IikoTransportPublicApiContractsMarketingSourcesMarketingSource`](models-marketingsources.md#iikotransport-publicapi-contracts-marketingsources-marketingsource) | обязательное | — |
+| `marketingSources` | Подробности приведены в описании схемы OpenAPI. | массив [`ContractsMarketingSourcesMarketingSource`](models-marketingsources.md#iikotransport-publicapi-contracts-marketingsources-marketingsource) | обязательное | — |
 
 Пример структуры JSON. Значения демонстрационные.
 

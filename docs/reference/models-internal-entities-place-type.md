@@ -6,7 +6,7 @@
 
 ## internal-entities-place-type-filter
 
-OpenAPI `internal_entities_place_type.Filter`. Go [`InternalEntitiesPlaceTypeFilter`](../../api.gen.go#L24159).
+OpenAPI `internal_entities_place_type.Filter`. Go [`EntitiesPlaceTypeFilter`](../../models.gen.go#L1575).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |

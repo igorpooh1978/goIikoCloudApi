@@ -8,21 +8,21 @@
 
 | HTTP | Метод Connection | Request | Response | Успех | Ошибки по OpenAPI |
 | --- | --- | --- | --- | --- | --- |
-| <a name="index-cancelinventorytransformationdocumentv1"></a> `POST /api/inventory/v1/transformation_document/cancel` | [`CancelInventoryTransformationDocumentV1`](#cancelinventorytransformationdocumentv1) · deprecated | [`InventoryV1TransformationDocumentCancelJSONRequestBody`](models-get.md#getbyidrequest) | [`*TransformationDocumentSaveResponse`](models-transformation.md#transformationdocumentsaveresponse) | [200](#cancelinventorytransformationdocumentv1-http-200) — Поля `documentId`, `documentNumber`, `message` | [400](#cancelinventorytransformationdocumentv1-http-400), [401](#cancelinventorytransformationdocumentv1-http-401), [405](#cancelinventorytransformationdocumentv1-http-405), [429](#cancelinventorytransformationdocumentv1-http-429), [500](#cancelinventorytransformationdocumentv1-http-500) |
-| <a name="index-createinventorytransformationdocumentv1"></a> `POST /api/inventory/v1/transformation_document/create` | [`CreateInventoryTransformationDocumentV1`](#createinventorytransformationdocumentv1) · deprecated | [`InventoryV1TransformationDocumentCreateJSONRequestBody`](models-transformation.md#transformationdocumentcreaterequest) | [`*TransformationDocumentSaveResponse`](models-transformation.md#transformationdocumentsaveresponse) | [201](#createinventorytransformationdocumentv1-http-201) — Объект создан, поля `documentId`, `documentNumber`, `message` | [400](#createinventorytransformationdocumentv1-http-400), [401](#createinventorytransformationdocumentv1-http-401), [405](#createinventorytransformationdocumentv1-http-405), [429](#createinventorytransformationdocumentv1-http-429), [500](#createinventorytransformationdocumentv1-http-500) |
-| <a name="index-getinventorytransformationdocumentv1"></a> `POST /api/inventory/v1/transformation_document/get` | [`GetInventoryTransformationDocumentV1`](#getinventorytransformationdocumentv1) · deprecated | [`InventoryV1TransformationDocumentGetJSONRequestBody`](models-get.md#getbyidrequest) | [`*TransformationDocumentGetResponse`](models-transformation.md#transformationdocumentgetresponse) | [200](#getinventorytransformationdocumentv1-http-200) — Поля `amount`, `amountUnit`, `assemblyChartWriteoff` и ещё 16 | [400](#getinventorytransformationdocumentv1-http-400), [401](#getinventorytransformationdocumentv1-http-401), [405](#getinventorytransformationdocumentv1-http-405), [429](#getinventorytransformationdocumentv1-http-429), [500](#getinventorytransformationdocumentv1-http-500) |
-| <a name="index-listinventorytransformationdocumentsv1"></a> `POST /api/inventory/v1/transformation_document/list` | [`ListInventoryTransformationDocumentsV1`](#listinventorytransformationdocumentsv1) · deprecated | [`InventoryV1TransformationDocumentListJSONRequestBody`](models-list.md#listrequest) | [`*[]TransformationDocumentListItem`](models-transformation.md#transformationdocumentlistitem) | [200](#listinventorytransformationdocumentsv1-http-200) — Массив элементов `TransformationDocumentListItem` | [400](#listinventorytransformationdocumentsv1-http-400), [401](#listinventorytransformationdocumentsv1-http-401), [405](#listinventorytransformationdocumentsv1-http-405), [429](#listinventorytransformationdocumentsv1-http-429), [500](#listinventorytransformationdocumentsv1-http-500) |
-| <a name="index-postinventorytransformationdocumentv1"></a> `POST /api/inventory/v1/transformation_document/post` | [`PostInventoryTransformationDocumentV1`](#postinventorytransformationdocumentv1) · deprecated | [`InventoryV1TransformationDocumentPostJSONRequestBody`](models-get.md#getbyidrequest) | [`*TransformationDocumentSaveResponse`](models-transformation.md#transformationdocumentsaveresponse) | [200](#postinventorytransformationdocumentv1-http-200) — Поля `documentId`, `documentNumber`, `message` | [400](#postinventorytransformationdocumentv1-http-400), [401](#postinventorytransformationdocumentv1-http-401), [405](#postinventorytransformationdocumentv1-http-405), [429](#postinventorytransformationdocumentv1-http-429), [500](#postinventorytransformationdocumentv1-http-500) |
-| <a name="index-unpostinventorytransformationdocumentv1"></a> `POST /api/inventory/v1/transformation_document/unpost` | [`UnpostInventoryTransformationDocumentV1`](#unpostinventorytransformationdocumentv1) · deprecated | [`InventoryV1TransformationDocumentUnpostJSONRequestBody`](models-get.md#getbyidrequest) | [`*TransformationDocumentSaveResponse`](models-transformation.md#transformationdocumentsaveresponse) | [200](#unpostinventorytransformationdocumentv1-http-200) — Поля `documentId`, `documentNumber`, `message` | [400](#unpostinventorytransformationdocumentv1-http-400), [401](#unpostinventorytransformationdocumentv1-http-401), [405](#unpostinventorytransformationdocumentv1-http-405), [429](#unpostinventorytransformationdocumentv1-http-429), [500](#unpostinventorytransformationdocumentv1-http-500) |
-| <a name="index-updateinventorytransformationdocumentv1"></a> `POST /api/inventory/v1/transformation_document/update` | [`UpdateInventoryTransformationDocumentV1`](#updateinventorytransformationdocumentv1) · deprecated | [`InventoryV1TransformationDocumentUpdateJSONRequestBody`](models-transformation.md#transformationdocumentupdaterequest) | [`*TransformationDocumentSaveResponse`](models-transformation.md#transformationdocumentsaveresponse) | [200](#updateinventorytransformationdocumentv1-http-200) — Поля `documentId`, `documentNumber`, `message` | [400](#updateinventorytransformationdocumentv1-http-400), [401](#updateinventorytransformationdocumentv1-http-401), [405](#updateinventorytransformationdocumentv1-http-405), [409](#updateinventorytransformationdocumentv1-http-409), [429](#updateinventorytransformationdocumentv1-http-429), [500](#updateinventorytransformationdocumentv1-http-500) |
-| <a name="index-createinventorytransformationdocumentv2"></a> `POST /api/inventory/v2/transformation_document/create` | [`CreateInventoryTransformationDocumentV2`](#createinventorytransformationdocumentv2) | [`InventoryV2TransformationDocumentCreateJSONRequestBody`](models-substitution.md#substitutionrecordcreaterequest) | [`*SubstitutionRecordSaveResponse`](models-substitution.md#substitutionrecordsaveresponse) | [201](#createinventorytransformationdocumentv2-http-201) — Объект создан, поля `documentId`, `documentNumber`, `message` | [400](#createinventorytransformationdocumentv2-http-400), [401](#createinventorytransformationdocumentv2-http-401), [405](#createinventorytransformationdocumentv2-http-405), [429](#createinventorytransformationdocumentv2-http-429), [500](#createinventorytransformationdocumentv2-http-500) |
-| <a name="index-deleteinventorytransformationdocumentv2"></a> `POST /api/inventory/v2/transformation_document/delete` | [`DeleteInventoryTransformationDocumentV2`](#deleteinventorytransformationdocumentv2) | [`InventoryV2TransformationDocumentDeleteJSONRequestBody`](models-get.md#getbyidrequest) | [`*SubstitutionRecordSaveResponse`](models-substitution.md#substitutionrecordsaveresponse) | [200](#deleteinventorytransformationdocumentv2-http-200) — Поля `documentId`, `documentNumber`, `message` | [400](#deleteinventorytransformationdocumentv2-http-400), [401](#deleteinventorytransformationdocumentv2-http-401), [405](#deleteinventorytransformationdocumentv2-http-405), [429](#deleteinventorytransformationdocumentv2-http-429), [500](#deleteinventorytransformationdocumentv2-http-500) |
-| <a name="index-getinventorytransformationdocumentv2"></a> `POST /api/inventory/v2/transformation_document/get` | [`GetInventoryTransformationDocumentV2`](#getinventorytransformationdocumentv2) | [`InventoryV2TransformationDocumentGetJSONRequestBody`](models-get.md#getbyidrequest) | [`*SubstitutionRecordGetResponse`](models-substitution.md#substitutionrecordgetresponse) | [200](#getinventorytransformationdocumentv2-http-200) — Поля `amount`, `amountUnit`, `assemblyChartWriteoff` и ещё 16 | [400](#getinventorytransformationdocumentv2-http-400), [401](#getinventorytransformationdocumentv2-http-401), [405](#getinventorytransformationdocumentv2-http-405), [429](#getinventorytransformationdocumentv2-http-429), [500](#getinventorytransformationdocumentv2-http-500) |
-| <a name="index-listinventorytransformationdocumentsv2"></a> `POST /api/inventory/v2/transformation_document/list` | [`ListInventoryTransformationDocumentsV2`](#listinventorytransformationdocumentsv2) | [`InventoryV2TransformationDocumentListJSONRequestBody`](models-list.md#listrequest) | [`*[]SubstitutionRecordListItem`](models-substitution.md#substitutionrecordlistitem) | [200](#listinventorytransformationdocumentsv2-http-200) — Массив элементов `SubstitutionRecordListItem` | [400](#listinventorytransformationdocumentsv2-http-400), [401](#listinventorytransformationdocumentsv2-http-401), [405](#listinventorytransformationdocumentsv2-http-405), [429](#listinventorytransformationdocumentsv2-http-429), [500](#listinventorytransformationdocumentsv2-http-500) |
-| <a name="index-postinventorytransformationdocumentv2"></a> `POST /api/inventory/v2/transformation_document/post` | [`PostInventoryTransformationDocumentV2`](#postinventorytransformationdocumentv2) | [`InventoryV2TransformationDocumentPostJSONRequestBody`](models-get.md#getbyidrequest) | [`*SubstitutionRecordSaveResponse`](models-substitution.md#substitutionrecordsaveresponse) | [200](#postinventorytransformationdocumentv2-http-200) — Поля `documentId`, `documentNumber`, `message` | [400](#postinventorytransformationdocumentv2-http-400), [401](#postinventorytransformationdocumentv2-http-401), [405](#postinventorytransformationdocumentv2-http-405), [429](#postinventorytransformationdocumentv2-http-429), [500](#postinventorytransformationdocumentv2-http-500) |
-| <a name="index-restoreinventorytransformationdocumentv2"></a> `POST /api/inventory/v2/transformation_document/restore` | [`RestoreInventoryTransformationDocumentV2`](#restoreinventorytransformationdocumentv2) | [`InventoryV2TransformationDocumentRestoreJSONRequestBody`](models-get.md#getbyidrequest) | [`*SubstitutionRecordSaveResponse`](models-substitution.md#substitutionrecordsaveresponse) | [200](#restoreinventorytransformationdocumentv2-http-200) — Поля `documentId`, `documentNumber`, `message` | [400](#restoreinventorytransformationdocumentv2-http-400), [401](#restoreinventorytransformationdocumentv2-http-401), [405](#restoreinventorytransformationdocumentv2-http-405), [429](#restoreinventorytransformationdocumentv2-http-429), [500](#restoreinventorytransformationdocumentv2-http-500) |
-| <a name="index-unpostinventorytransformationdocumentv2"></a> `POST /api/inventory/v2/transformation_document/unpost` | [`UnpostInventoryTransformationDocumentV2`](#unpostinventorytransformationdocumentv2) | [`InventoryV2TransformationDocumentUnpostJSONRequestBody`](models-get.md#getbyidrequest) | [`*SubstitutionRecordSaveResponse`](models-substitution.md#substitutionrecordsaveresponse) | [200](#unpostinventorytransformationdocumentv2-http-200) — Поля `documentId`, `documentNumber`, `message` | [400](#unpostinventorytransformationdocumentv2-http-400), [401](#unpostinventorytransformationdocumentv2-http-401), [405](#unpostinventorytransformationdocumentv2-http-405), [429](#unpostinventorytransformationdocumentv2-http-429), [500](#unpostinventorytransformationdocumentv2-http-500) |
-| <a name="index-updateinventorytransformationdocumentv2"></a> `POST /api/inventory/v2/transformation_document/update` | [`UpdateInventoryTransformationDocumentV2`](#updateinventorytransformationdocumentv2) | [`InventoryV2TransformationDocumentUpdateJSONRequestBody`](models-substitution.md#substitutionrecordupdaterequest) | [`*SubstitutionRecordSaveResponse`](models-substitution.md#substitutionrecordsaveresponse) | [200](#updateinventorytransformationdocumentv2-http-200) — Поля `documentId`, `documentNumber`, `message` | [400](#updateinventorytransformationdocumentv2-http-400), [401](#updateinventorytransformationdocumentv2-http-401), [405](#updateinventorytransformationdocumentv2-http-405), [409](#updateinventorytransformationdocumentv2-http-409), [429](#updateinventorytransformationdocumentv2-http-429), [500](#updateinventorytransformationdocumentv2-http-500) |
+| <a name="index-cancelinventorytransformationdocumentv1"></a> `POST /api/inventory/v1/transformation_document/cancel` | [`CancelInventoryTransformationDocumentV1`](#cancelinventorytransformationdocumentv1) · deprecated | [`InventoryV1TransformationDocumentCancelRequest`](models-get.md#getbyidrequest) | [`*TransformationDocumentSaveResponse`](models-transformation.md#transformationdocumentsaveresponse) | [200](#cancelinventorytransformationdocumentv1-http-200) — Поля `documentId`, `documentNumber`, `message` | [400](#cancelinventorytransformationdocumentv1-http-400), [401](#cancelinventorytransformationdocumentv1-http-401), [405](#cancelinventorytransformationdocumentv1-http-405), [429](#cancelinventorytransformationdocumentv1-http-429), [500](#cancelinventorytransformationdocumentv1-http-500) |
+| <a name="index-createinventorytransformationdocumentv1"></a> `POST /api/inventory/v1/transformation_document/create` | [`CreateInventoryTransformationDocumentV1`](#createinventorytransformationdocumentv1) · deprecated | [`InventoryV1TransformationDocumentCreateRequest`](models-transformation.md#transformationdocumentcreaterequest) | [`*TransformationDocumentSaveResponse`](models-transformation.md#transformationdocumentsaveresponse) | [201](#createinventorytransformationdocumentv1-http-201) — Объект создан, поля `documentId`, `documentNumber`, `message` | [400](#createinventorytransformationdocumentv1-http-400), [401](#createinventorytransformationdocumentv1-http-401), [405](#createinventorytransformationdocumentv1-http-405), [429](#createinventorytransformationdocumentv1-http-429), [500](#createinventorytransformationdocumentv1-http-500) |
+| <a name="index-getinventorytransformationdocumentv1"></a> `POST /api/inventory/v1/transformation_document/get` | [`GetInventoryTransformationDocumentV1`](#getinventorytransformationdocumentv1) · deprecated | [`InventoryV1TransformationDocumentGetRequest`](models-get.md#getbyidrequest) | [`*TransformationDocumentGetResponse`](models-transformation.md#transformationdocumentgetresponse) | [200](#getinventorytransformationdocumentv1-http-200) — Поля `amount`, `amountUnit`, `assemblyChartWriteoff` и ещё 16 | [400](#getinventorytransformationdocumentv1-http-400), [401](#getinventorytransformationdocumentv1-http-401), [405](#getinventorytransformationdocumentv1-http-405), [429](#getinventorytransformationdocumentv1-http-429), [500](#getinventorytransformationdocumentv1-http-500) |
+| <a name="index-listinventorytransformationdocumentsv1"></a> `POST /api/inventory/v1/transformation_document/list` | [`ListInventoryTransformationDocumentsV1`](#listinventorytransformationdocumentsv1) · deprecated | [`InventoryV1TransformationDocumentListRequest`](models-list.md#listrequest) | [`*[]TransformationDocumentListItem`](models-transformation.md#transformationdocumentlistitem) | [200](#listinventorytransformationdocumentsv1-http-200) — Массив элементов `TransformationDocumentListItem` | [400](#listinventorytransformationdocumentsv1-http-400), [401](#listinventorytransformationdocumentsv1-http-401), [405](#listinventorytransformationdocumentsv1-http-405), [429](#listinventorytransformationdocumentsv1-http-429), [500](#listinventorytransformationdocumentsv1-http-500) |
+| <a name="index-postinventorytransformationdocumentv1"></a> `POST /api/inventory/v1/transformation_document/post` | [`PostInventoryTransformationDocumentV1`](#postinventorytransformationdocumentv1) · deprecated | [`InventoryV1TransformationDocumentPostRequest`](models-get.md#getbyidrequest) | [`*TransformationDocumentSaveResponse`](models-transformation.md#transformationdocumentsaveresponse) | [200](#postinventorytransformationdocumentv1-http-200) — Поля `documentId`, `documentNumber`, `message` | [400](#postinventorytransformationdocumentv1-http-400), [401](#postinventorytransformationdocumentv1-http-401), [405](#postinventorytransformationdocumentv1-http-405), [429](#postinventorytransformationdocumentv1-http-429), [500](#postinventorytransformationdocumentv1-http-500) |
+| <a name="index-unpostinventorytransformationdocumentv1"></a> `POST /api/inventory/v1/transformation_document/unpost` | [`UnpostInventoryTransformationDocumentV1`](#unpostinventorytransformationdocumentv1) · deprecated | [`InventoryV1TransformationDocumentUnpostRequest`](models-get.md#getbyidrequest) | [`*TransformationDocumentSaveResponse`](models-transformation.md#transformationdocumentsaveresponse) | [200](#unpostinventorytransformationdocumentv1-http-200) — Поля `documentId`, `documentNumber`, `message` | [400](#unpostinventorytransformationdocumentv1-http-400), [401](#unpostinventorytransformationdocumentv1-http-401), [405](#unpostinventorytransformationdocumentv1-http-405), [429](#unpostinventorytransformationdocumentv1-http-429), [500](#unpostinventorytransformationdocumentv1-http-500) |
+| <a name="index-updateinventorytransformationdocumentv1"></a> `POST /api/inventory/v1/transformation_document/update` | [`UpdateInventoryTransformationDocumentV1`](#updateinventorytransformationdocumentv1) · deprecated | [`InventoryV1TransformationDocumentUpdateRequest`](models-transformation.md#transformationdocumentupdaterequest) | [`*TransformationDocumentSaveResponse`](models-transformation.md#transformationdocumentsaveresponse) | [200](#updateinventorytransformationdocumentv1-http-200) — Поля `documentId`, `documentNumber`, `message` | [400](#updateinventorytransformationdocumentv1-http-400), [401](#updateinventorytransformationdocumentv1-http-401), [405](#updateinventorytransformationdocumentv1-http-405), [409](#updateinventorytransformationdocumentv1-http-409), [429](#updateinventorytransformationdocumentv1-http-429), [500](#updateinventorytransformationdocumentv1-http-500) |
+| <a name="index-createinventorytransformationdocumentv2"></a> `POST /api/inventory/v2/transformation_document/create` | [`CreateInventoryTransformationDocumentV2`](#createinventorytransformationdocumentv2) | [`InventoryV2TransformationDocumentCreateRequest`](models-substitution.md#substitutionrecordcreaterequest) | [`*SubstitutionRecordSaveResponse`](models-substitution.md#substitutionrecordsaveresponse) | [201](#createinventorytransformationdocumentv2-http-201) — Объект создан, поля `documentId`, `documentNumber`, `message` | [400](#createinventorytransformationdocumentv2-http-400), [401](#createinventorytransformationdocumentv2-http-401), [405](#createinventorytransformationdocumentv2-http-405), [429](#createinventorytransformationdocumentv2-http-429), [500](#createinventorytransformationdocumentv2-http-500) |
+| <a name="index-deleteinventorytransformationdocumentv2"></a> `POST /api/inventory/v2/transformation_document/delete` | [`DeleteInventoryTransformationDocumentV2`](#deleteinventorytransformationdocumentv2) | [`InventoryV2TransformationDocumentDeleteRequest`](models-get.md#getbyidrequest) | [`*SubstitutionRecordSaveResponse`](models-substitution.md#substitutionrecordsaveresponse) | [200](#deleteinventorytransformationdocumentv2-http-200) — Поля `documentId`, `documentNumber`, `message` | [400](#deleteinventorytransformationdocumentv2-http-400), [401](#deleteinventorytransformationdocumentv2-http-401), [405](#deleteinventorytransformationdocumentv2-http-405), [429](#deleteinventorytransformationdocumentv2-http-429), [500](#deleteinventorytransformationdocumentv2-http-500) |
+| <a name="index-getinventorytransformationdocumentv2"></a> `POST /api/inventory/v2/transformation_document/get` | [`GetInventoryTransformationDocumentV2`](#getinventorytransformationdocumentv2) | [`InventoryV2TransformationDocumentGetRequest`](models-get.md#getbyidrequest) | [`*SubstitutionRecordGetResponse`](models-substitution.md#substitutionrecordgetresponse) | [200](#getinventorytransformationdocumentv2-http-200) — Поля `amount`, `amountUnit`, `assemblyChartWriteoff` и ещё 16 | [400](#getinventorytransformationdocumentv2-http-400), [401](#getinventorytransformationdocumentv2-http-401), [405](#getinventorytransformationdocumentv2-http-405), [429](#getinventorytransformationdocumentv2-http-429), [500](#getinventorytransformationdocumentv2-http-500) |
+| <a name="index-listinventorytransformationdocumentsv2"></a> `POST /api/inventory/v2/transformation_document/list` | [`ListInventoryTransformationDocumentsV2`](#listinventorytransformationdocumentsv2) | [`InventoryV2TransformationDocumentListRequest`](models-list.md#listrequest) | [`*[]SubstitutionRecordListItem`](models-substitution.md#substitutionrecordlistitem) | [200](#listinventorytransformationdocumentsv2-http-200) — Массив элементов `SubstitutionRecordListItem` | [400](#listinventorytransformationdocumentsv2-http-400), [401](#listinventorytransformationdocumentsv2-http-401), [405](#listinventorytransformationdocumentsv2-http-405), [429](#listinventorytransformationdocumentsv2-http-429), [500](#listinventorytransformationdocumentsv2-http-500) |
+| <a name="index-postinventorytransformationdocumentv2"></a> `POST /api/inventory/v2/transformation_document/post` | [`PostInventoryTransformationDocumentV2`](#postinventorytransformationdocumentv2) | [`InventoryV2TransformationDocumentPostRequest`](models-get.md#getbyidrequest) | [`*SubstitutionRecordSaveResponse`](models-substitution.md#substitutionrecordsaveresponse) | [200](#postinventorytransformationdocumentv2-http-200) — Поля `documentId`, `documentNumber`, `message` | [400](#postinventorytransformationdocumentv2-http-400), [401](#postinventorytransformationdocumentv2-http-401), [405](#postinventorytransformationdocumentv2-http-405), [429](#postinventorytransformationdocumentv2-http-429), [500](#postinventorytransformationdocumentv2-http-500) |
+| <a name="index-restoreinventorytransformationdocumentv2"></a> `POST /api/inventory/v2/transformation_document/restore` | [`RestoreInventoryTransformationDocumentV2`](#restoreinventorytransformationdocumentv2) | [`InventoryV2TransformationDocumentRestoreRequest`](models-get.md#getbyidrequest) | [`*SubstitutionRecordSaveResponse`](models-substitution.md#substitutionrecordsaveresponse) | [200](#restoreinventorytransformationdocumentv2-http-200) — Поля `documentId`, `documentNumber`, `message` | [400](#restoreinventorytransformationdocumentv2-http-400), [401](#restoreinventorytransformationdocumentv2-http-401), [405](#restoreinventorytransformationdocumentv2-http-405), [429](#restoreinventorytransformationdocumentv2-http-429), [500](#restoreinventorytransformationdocumentv2-http-500) |
+| <a name="index-unpostinventorytransformationdocumentv2"></a> `POST /api/inventory/v2/transformation_document/unpost` | [`UnpostInventoryTransformationDocumentV2`](#unpostinventorytransformationdocumentv2) | [`InventoryV2TransformationDocumentUnpostRequest`](models-get.md#getbyidrequest) | [`*SubstitutionRecordSaveResponse`](models-substitution.md#substitutionrecordsaveresponse) | [200](#unpostinventorytransformationdocumentv2-http-200) — Поля `documentId`, `documentNumber`, `message` | [400](#unpostinventorytransformationdocumentv2-http-400), [401](#unpostinventorytransformationdocumentv2-http-401), [405](#unpostinventorytransformationdocumentv2-http-405), [429](#unpostinventorytransformationdocumentv2-http-429), [500](#unpostinventorytransformationdocumentv2-http-500) |
+| <a name="index-updateinventorytransformationdocumentv2"></a> `POST /api/inventory/v2/transformation_document/update` | [`UpdateInventoryTransformationDocumentV2`](#updateinventorytransformationdocumentv2) | [`InventoryV2TransformationDocumentUpdateRequest`](models-substitution.md#substitutionrecordupdaterequest) | [`*SubstitutionRecordSaveResponse`](models-substitution.md#substitutionrecordsaveresponse) | [200](#updateinventorytransformationdocumentv2-http-200) — Поля `documentId`, `documentNumber`, `message` | [400](#updateinventorytransformationdocumentv2-http-400), [401](#updateinventorytransformationdocumentv2-http-401), [405](#updateinventorytransformationdocumentv2-http-405), [409](#updateinventorytransformationdocumentv2-http-409), [429](#updateinventorytransformationdocumentv2-http-429), [500](#updateinventorytransformationdocumentv2-http-500) |
 
 ## CancelInventoryTransformationDocumentV1
 
@@ -35,7 +35,7 @@
 iiko пометила операцию как устаревшую.
 
 ```go
-CancelInventoryTransformationDocumentV1(ctx context.Context, request InventoryV1TransformationDocumentCancelJSONRequestBody, timeoutSeconds *int) (*TransformationDocumentSaveResponse, error)
+CancelInventoryTransformationDocumentV1(ctx context.Context, request InventoryV1TransformationDocumentCancelRequest, timeoutSeconds *int) (*TransformationDocumentSaveResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -46,7 +46,7 @@ CancelInventoryTransformationDocumentV1(ctx context.Context, request InventoryV1
 
 ### Тело запроса
 
-Тип аргумента `request` — [`InventoryV1TransformationDocumentCancelJSONRequestBody`](../../api.gen.go#L29226).
+Тип аргумента `request` — [`InventoryV1TransformationDocumentCancelRequest`](../../models.gen.go#L2376).
 
 OpenAPI требует JSON-тело.
 
@@ -72,7 +72,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.InventoryV1TransformationDocumentCancelJSONRequestBody
+var request iikocloud.InventoryV1TransformationDocumentCancelRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -126,7 +126,7 @@ if err != nil {
 iiko пометила операцию как устаревшую.
 
 ```go
-CreateInventoryTransformationDocumentV1(ctx context.Context, request InventoryV1TransformationDocumentCreateJSONRequestBody, timeoutSeconds *int) (*TransformationDocumentSaveResponse, error)
+CreateInventoryTransformationDocumentV1(ctx context.Context, request InventoryV1TransformationDocumentCreateRequest, timeoutSeconds *int) (*TransformationDocumentSaveResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -137,7 +137,7 @@ CreateInventoryTransformationDocumentV1(ctx context.Context, request InventoryV1
 
 ### Тело запроса
 
-Тип аргумента `request` — [`InventoryV1TransformationDocumentCreateJSONRequestBody`](../../api.gen.go#L29231).
+Тип аргумента `request` — [`InventoryV1TransformationDocumentCreateRequest`](../../models.gen.go#L2379).
 
 OpenAPI требует JSON-тело.
 
@@ -187,7 +187,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.InventoryV1TransformationDocumentCreateJSONRequestBody
+var request iikocloud.InventoryV1TransformationDocumentCreateRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -241,7 +241,7 @@ if err != nil {
 iiko пометила операцию как устаревшую.
 
 ```go
-GetInventoryTransformationDocumentV1(ctx context.Context, request InventoryV1TransformationDocumentGetJSONRequestBody, timeoutSeconds *int) (*TransformationDocumentGetResponse, error)
+GetInventoryTransformationDocumentV1(ctx context.Context, request InventoryV1TransformationDocumentGetRequest, timeoutSeconds *int) (*TransformationDocumentGetResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -252,7 +252,7 @@ GetInventoryTransformationDocumentV1(ctx context.Context, request InventoryV1Tra
 
 ### Тело запроса
 
-Тип аргумента `request` — [`InventoryV1TransformationDocumentGetJSONRequestBody`](../../api.gen.go#L29236).
+Тип аргумента `request` — [`InventoryV1TransformationDocumentGetRequest`](../../models.gen.go#L2382).
 
 OpenAPI требует JSON-тело.
 
@@ -278,7 +278,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.InventoryV1TransformationDocumentGetJSONRequestBody
+var request iikocloud.InventoryV1TransformationDocumentGetRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -351,7 +351,7 @@ if err != nil {
 iiko пометила операцию как устаревшую.
 
 ```go
-ListInventoryTransformationDocumentsV1(ctx context.Context, request InventoryV1TransformationDocumentListJSONRequestBody, timeoutSeconds *int) (*[]TransformationDocumentListItem, error)
+ListInventoryTransformationDocumentsV1(ctx context.Context, request InventoryV1TransformationDocumentListRequest, timeoutSeconds *int) (*[]TransformationDocumentListItem, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -362,7 +362,7 @@ ListInventoryTransformationDocumentsV1(ctx context.Context, request InventoryV1T
 
 ### Тело запроса
 
-Тип аргумента `request` — [`InventoryV1TransformationDocumentListJSONRequestBody`](../../api.gen.go#L29241).
+Тип аргумента `request` — [`InventoryV1TransformationDocumentListRequest`](../../models.gen.go#L2385).
 
 OpenAPI требует JSON-тело.
 
@@ -393,7 +393,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.InventoryV1TransformationDocumentListJSONRequestBody
+var request iikocloud.InventoryV1TransformationDocumentListRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -445,7 +445,7 @@ if err != nil {
 iiko пометила операцию как устаревшую.
 
 ```go
-PostInventoryTransformationDocumentV1(ctx context.Context, request InventoryV1TransformationDocumentPostJSONRequestBody, timeoutSeconds *int) (*TransformationDocumentSaveResponse, error)
+PostInventoryTransformationDocumentV1(ctx context.Context, request InventoryV1TransformationDocumentPostRequest, timeoutSeconds *int) (*TransformationDocumentSaveResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -456,7 +456,7 @@ PostInventoryTransformationDocumentV1(ctx context.Context, request InventoryV1Tr
 
 ### Тело запроса
 
-Тип аргумента `request` — [`InventoryV1TransformationDocumentPostJSONRequestBody`](../../api.gen.go#L29246).
+Тип аргумента `request` — [`InventoryV1TransformationDocumentPostRequest`](../../models.gen.go#L2388).
 
 OpenAPI требует JSON-тело.
 
@@ -482,7 +482,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.InventoryV1TransformationDocumentPostJSONRequestBody
+var request iikocloud.InventoryV1TransformationDocumentPostRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -536,7 +536,7 @@ if err != nil {
 iiko пометила операцию как устаревшую.
 
 ```go
-UnpostInventoryTransformationDocumentV1(ctx context.Context, request InventoryV1TransformationDocumentUnpostJSONRequestBody, timeoutSeconds *int) (*TransformationDocumentSaveResponse, error)
+UnpostInventoryTransformationDocumentV1(ctx context.Context, request InventoryV1TransformationDocumentUnpostRequest, timeoutSeconds *int) (*TransformationDocumentSaveResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -547,7 +547,7 @@ UnpostInventoryTransformationDocumentV1(ctx context.Context, request InventoryV1
 
 ### Тело запроса
 
-Тип аргумента `request` — [`InventoryV1TransformationDocumentUnpostJSONRequestBody`](../../api.gen.go#L29251).
+Тип аргумента `request` — [`InventoryV1TransformationDocumentUnpostRequest`](../../models.gen.go#L2391).
 
 OpenAPI требует JSON-тело.
 
@@ -573,7 +573,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.InventoryV1TransformationDocumentUnpostJSONRequestBody
+var request iikocloud.InventoryV1TransformationDocumentUnpostRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -627,7 +627,7 @@ if err != nil {
 iiko пометила операцию как устаревшую.
 
 ```go
-UpdateInventoryTransformationDocumentV1(ctx context.Context, request InventoryV1TransformationDocumentUpdateJSONRequestBody, timeoutSeconds *int) (*TransformationDocumentSaveResponse, error)
+UpdateInventoryTransformationDocumentV1(ctx context.Context, request InventoryV1TransformationDocumentUpdateRequest, timeoutSeconds *int) (*TransformationDocumentSaveResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -638,7 +638,7 @@ UpdateInventoryTransformationDocumentV1(ctx context.Context, request InventoryV1
 
 ### Тело запроса
 
-Тип аргумента `request` — [`InventoryV1TransformationDocumentUpdateJSONRequestBody`](../../api.gen.go#L29256).
+Тип аргумента `request` — [`InventoryV1TransformationDocumentUpdateRequest`](../../models.gen.go#L2394).
 
 OpenAPI требует JSON-тело.
 
@@ -690,7 +690,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.InventoryV1TransformationDocumentUpdateJSONRequestBody
+var request iikocloud.InventoryV1TransformationDocumentUpdateRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -743,7 +743,7 @@ if err != nil {
 Создаёт данные ресурса `transformation_document` в группе «Inventory.TransformationDocument».
 
 ```go
-CreateInventoryTransformationDocumentV2(ctx context.Context, request InventoryV2TransformationDocumentCreateJSONRequestBody, timeoutSeconds *int) (*SubstitutionRecordSaveResponse, error)
+CreateInventoryTransformationDocumentV2(ctx context.Context, request InventoryV2TransformationDocumentCreateRequest, timeoutSeconds *int) (*SubstitutionRecordSaveResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -754,7 +754,7 @@ CreateInventoryTransformationDocumentV2(ctx context.Context, request InventoryV2
 
 ### Тело запроса
 
-Тип аргумента `request` — [`InventoryV2TransformationDocumentCreateJSONRequestBody`](../../api.gen.go#L29509).
+Тип аргумента `request` — [`InventoryV2TransformationDocumentCreateRequest`](../../models.gen.go#L2637).
 
 OpenAPI требует JSON-тело.
 
@@ -804,7 +804,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.InventoryV2TransformationDocumentCreateJSONRequestBody
+var request iikocloud.InventoryV2TransformationDocumentCreateRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -856,7 +856,7 @@ if err != nil {
 Удаляет данные ресурса `transformation_document` в группе «Inventory.TransformationDocument».
 
 ```go
-DeleteInventoryTransformationDocumentV2(ctx context.Context, request InventoryV2TransformationDocumentDeleteJSONRequestBody, timeoutSeconds *int) (*SubstitutionRecordSaveResponse, error)
+DeleteInventoryTransformationDocumentV2(ctx context.Context, request InventoryV2TransformationDocumentDeleteRequest, timeoutSeconds *int) (*SubstitutionRecordSaveResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -867,7 +867,7 @@ DeleteInventoryTransformationDocumentV2(ctx context.Context, request InventoryV2
 
 ### Тело запроса
 
-Тип аргумента `request` — [`InventoryV2TransformationDocumentDeleteJSONRequestBody`](../../api.gen.go#L29512).
+Тип аргумента `request` — [`InventoryV2TransformationDocumentDeleteRequest`](../../models.gen.go#L2640).
 
 OpenAPI требует JSON-тело.
 
@@ -893,7 +893,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.InventoryV2TransformationDocumentDeleteJSONRequestBody
+var request iikocloud.InventoryV2TransformationDocumentDeleteRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -945,7 +945,7 @@ if err != nil {
 Читает данные ресурса `transformation_document` в группе «Inventory.TransformationDocument».
 
 ```go
-GetInventoryTransformationDocumentV2(ctx context.Context, request InventoryV2TransformationDocumentGetJSONRequestBody, timeoutSeconds *int) (*SubstitutionRecordGetResponse, error)
+GetInventoryTransformationDocumentV2(ctx context.Context, request InventoryV2TransformationDocumentGetRequest, timeoutSeconds *int) (*SubstitutionRecordGetResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -956,7 +956,7 @@ GetInventoryTransformationDocumentV2(ctx context.Context, request InventoryV2Tra
 
 ### Тело запроса
 
-Тип аргумента `request` — [`InventoryV2TransformationDocumentGetJSONRequestBody`](../../api.gen.go#L29515).
+Тип аргумента `request` — [`InventoryV2TransformationDocumentGetRequest`](../../models.gen.go#L2643).
 
 OpenAPI требует JSON-тело.
 
@@ -982,7 +982,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.InventoryV2TransformationDocumentGetJSONRequestBody
+var request iikocloud.InventoryV2TransformationDocumentGetRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -1053,7 +1053,7 @@ if err != nil {
 Получает список данные ресурса `transformation_document` в группе «Inventory.TransformationDocument».
 
 ```go
-ListInventoryTransformationDocumentsV2(ctx context.Context, request InventoryV2TransformationDocumentListJSONRequestBody, timeoutSeconds *int) (*[]SubstitutionRecordListItem, error)
+ListInventoryTransformationDocumentsV2(ctx context.Context, request InventoryV2TransformationDocumentListRequest, timeoutSeconds *int) (*[]SubstitutionRecordListItem, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -1064,7 +1064,7 @@ ListInventoryTransformationDocumentsV2(ctx context.Context, request InventoryV2T
 
 ### Тело запроса
 
-Тип аргумента `request` — [`InventoryV2TransformationDocumentListJSONRequestBody`](../../api.gen.go#L29518).
+Тип аргумента `request` — [`InventoryV2TransformationDocumentListRequest`](../../models.gen.go#L2646).
 
 OpenAPI требует JSON-тело.
 
@@ -1095,7 +1095,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.InventoryV2TransformationDocumentListJSONRequestBody
+var request iikocloud.InventoryV2TransformationDocumentListRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -1145,7 +1145,7 @@ if err != nil {
 Проводит данные ресурса `transformation_document` в группе «Inventory.TransformationDocument».
 
 ```go
-PostInventoryTransformationDocumentV2(ctx context.Context, request InventoryV2TransformationDocumentPostJSONRequestBody, timeoutSeconds *int) (*SubstitutionRecordSaveResponse, error)
+PostInventoryTransformationDocumentV2(ctx context.Context, request InventoryV2TransformationDocumentPostRequest, timeoutSeconds *int) (*SubstitutionRecordSaveResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -1156,7 +1156,7 @@ PostInventoryTransformationDocumentV2(ctx context.Context, request InventoryV2Tr
 
 ### Тело запроса
 
-Тип аргумента `request` — [`InventoryV2TransformationDocumentPostJSONRequestBody`](../../api.gen.go#L29521).
+Тип аргумента `request` — [`InventoryV2TransformationDocumentPostRequest`](../../models.gen.go#L2649).
 
 OpenAPI требует JSON-тело.
 
@@ -1182,7 +1182,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.InventoryV2TransformationDocumentPostJSONRequestBody
+var request iikocloud.InventoryV2TransformationDocumentPostRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -1234,7 +1234,7 @@ if err != nil {
 Восстанавливает данные ресурса `transformation_document` в группе «Inventory.TransformationDocument».
 
 ```go
-RestoreInventoryTransformationDocumentV2(ctx context.Context, request InventoryV2TransformationDocumentRestoreJSONRequestBody, timeoutSeconds *int) (*SubstitutionRecordSaveResponse, error)
+RestoreInventoryTransformationDocumentV2(ctx context.Context, request InventoryV2TransformationDocumentRestoreRequest, timeoutSeconds *int) (*SubstitutionRecordSaveResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -1245,7 +1245,7 @@ RestoreInventoryTransformationDocumentV2(ctx context.Context, request InventoryV
 
 ### Тело запроса
 
-Тип аргумента `request` — [`InventoryV2TransformationDocumentRestoreJSONRequestBody`](../../api.gen.go#L29524).
+Тип аргумента `request` — [`InventoryV2TransformationDocumentRestoreRequest`](../../models.gen.go#L2652).
 
 OpenAPI требует JSON-тело.
 
@@ -1271,7 +1271,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.InventoryV2TransformationDocumentRestoreJSONRequestBody
+var request iikocloud.InventoryV2TransformationDocumentRestoreRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -1323,7 +1323,7 @@ if err != nil {
 Отменяет проведение данные ресурса `transformation_document` в группе «Inventory.TransformationDocument».
 
 ```go
-UnpostInventoryTransformationDocumentV2(ctx context.Context, request InventoryV2TransformationDocumentUnpostJSONRequestBody, timeoutSeconds *int) (*SubstitutionRecordSaveResponse, error)
+UnpostInventoryTransformationDocumentV2(ctx context.Context, request InventoryV2TransformationDocumentUnpostRequest, timeoutSeconds *int) (*SubstitutionRecordSaveResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -1334,7 +1334,7 @@ UnpostInventoryTransformationDocumentV2(ctx context.Context, request InventoryV2
 
 ### Тело запроса
 
-Тип аргумента `request` — [`InventoryV2TransformationDocumentUnpostJSONRequestBody`](../../api.gen.go#L29527).
+Тип аргумента `request` — [`InventoryV2TransformationDocumentUnpostRequest`](../../models.gen.go#L2655).
 
 OpenAPI требует JSON-тело.
 
@@ -1360,7 +1360,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.InventoryV2TransformationDocumentUnpostJSONRequestBody
+var request iikocloud.InventoryV2TransformationDocumentUnpostRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -1412,7 +1412,7 @@ if err != nil {
 Обновляет данные ресурса `transformation_document` в группе «Inventory.TransformationDocument».
 
 ```go
-UpdateInventoryTransformationDocumentV2(ctx context.Context, request InventoryV2TransformationDocumentUpdateJSONRequestBody, timeoutSeconds *int) (*SubstitutionRecordSaveResponse, error)
+UpdateInventoryTransformationDocumentV2(ctx context.Context, request InventoryV2TransformationDocumentUpdateRequest, timeoutSeconds *int) (*SubstitutionRecordSaveResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -1423,7 +1423,7 @@ UpdateInventoryTransformationDocumentV2(ctx context.Context, request InventoryV2
 
 ### Тело запроса
 
-Тип аргумента `request` — [`InventoryV2TransformationDocumentUpdateJSONRequestBody`](../../api.gen.go#L29530).
+Тип аргумента `request` — [`InventoryV2TransformationDocumentUpdateRequest`](../../models.gen.go#L2658).
 
 OpenAPI требует JSON-тело.
 
@@ -1475,7 +1475,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.InventoryV2TransformationDocumentUpdateJSONRequestBody
+var request iikocloud.InventoryV2TransformationDocumentUpdateRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }

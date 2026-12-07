@@ -8,21 +8,21 @@
 
 | HTTP | Метод Connection | Request | Response | Успех | Ошибки по OpenAPI |
 | --- | --- | --- | --- | --- | --- |
-| <a name="index-cancelinventoryincominginventoryv1"></a> `POST /api/inventory/v1/incoming_inventory/cancel` | [`CancelInventoryIncomingInventoryV1`](#cancelinventoryincominginventoryv1) · deprecated | [`InventoryV1IncomingInventoryCancelJSONRequestBody`](models-get.md#getbyidrequest) | [`*IncomingInventorySaveResponse`](models-incoming.md#incominginventorysaveresponse) | [200](#cancelinventoryincominginventoryv1-http-200) — Поля `documentId`, `documentNumber`, `message` | [400](#cancelinventoryincominginventoryv1-http-400), [401](#cancelinventoryincominginventoryv1-http-401), [405](#cancelinventoryincominginventoryv1-http-405), [429](#cancelinventoryincominginventoryv1-http-429), [500](#cancelinventoryincominginventoryv1-http-500) |
-| <a name="index-createinventoryincominginventoryv1"></a> `POST /api/inventory/v1/incoming_inventory/create` | [`CreateInventoryIncomingInventoryV1`](#createinventoryincominginventoryv1) | [`InventoryV1IncomingInventoryCreateJSONRequestBody`](models-incoming.md#incominginventorycreaterequest) | [`*IncomingInventorySaveResponse`](models-incoming.md#incominginventorysaveresponse) | [201](#createinventoryincominginventoryv1-http-201) — Объект создан, поля `documentId`, `documentNumber`, `message` | [400](#createinventoryincominginventoryv1-http-400), [401](#createinventoryincominginventoryv1-http-401), [405](#createinventoryincominginventoryv1-http-405), [429](#createinventoryincominginventoryv1-http-429), [500](#createinventoryincominginventoryv1-http-500) |
-| <a name="index-getinventoryincominginventoryv1"></a> `POST /api/inventory/v1/incoming_inventory/get` | [`GetInventoryIncomingInventoryV1`](#getinventoryincominginventoryv1) | [`InventoryV1IncomingInventoryGetJSONRequestBody`](models-get.md#getbyidrequest) | [`*IncomingInventoryGetResponse`](models-incoming.md#incominginventorygetresponse) | [200](#getinventoryincominginventoryv1-http-200) — Поля `accountShortage`, `accountSurplus`, `comment` и ещё 16 | [400](#getinventoryincominginventoryv1-http-400), [401](#getinventoryincominginventoryv1-http-401), [405](#getinventoryincominginventoryv1-http-405), [429](#getinventoryincominginventoryv1-http-429), [500](#getinventoryincominginventoryv1-http-500) |
-| <a name="index-listinventoryincominginventoriesv1"></a> `POST /api/inventory/v1/incoming_inventory/list` | [`ListInventoryIncomingInventoriesV1`](#listinventoryincominginventoriesv1) · deprecated | [`InventoryV1IncomingInventoryListJSONRequestBody`](models-list.md#listrequest) | [`*[]IncomingInventoryListItem`](models-incoming.md#incominginventorylistitem) | [200](#listinventoryincominginventoriesv1-http-200) — Массив элементов `IncomingInventoryListItem` | [400](#listinventoryincominginventoriesv1-http-400), [401](#listinventoryincominginventoriesv1-http-401), [405](#listinventoryincominginventoriesv1-http-405), [429](#listinventoryincominginventoriesv1-http-429), [500](#listinventoryincominginventoriesv1-http-500) |
-| <a name="index-postinventoryincominginventoryv1"></a> `POST /api/inventory/v1/incoming_inventory/post` | [`PostInventoryIncomingInventoryV1`](#postinventoryincominginventoryv1) | [`InventoryV1IncomingInventoryPostJSONRequestBody`](models-get.md#getbyidrequest) | [`*IncomingInventorySaveResponse`](models-incoming.md#incominginventorysaveresponse) | [200](#postinventoryincominginventoryv1-http-200) — Поля `documentId`, `documentNumber`, `message` | [400](#postinventoryincominginventoryv1-http-400), [401](#postinventoryincominginventoryv1-http-401), [405](#postinventoryincominginventoryv1-http-405), [429](#postinventoryincominginventoryv1-http-429), [500](#postinventoryincominginventoryv1-http-500) |
-| <a name="index-unpostinventoryincominginventoryv1"></a> `POST /api/inventory/v1/incoming_inventory/unpost` | [`UnpostInventoryIncomingInventoryV1`](#unpostinventoryincominginventoryv1) | [`InventoryV1IncomingInventoryUnpostJSONRequestBody`](models-get.md#getbyidrequest) | [`*IncomingInventorySaveResponse`](models-incoming.md#incominginventorysaveresponse) | [200](#unpostinventoryincominginventoryv1-http-200) — Поля `documentId`, `documentNumber`, `message` | [400](#unpostinventoryincominginventoryv1-http-400), [401](#unpostinventoryincominginventoryv1-http-401), [405](#unpostinventoryincominginventoryv1-http-405), [429](#unpostinventoryincominginventoryv1-http-429), [500](#unpostinventoryincominginventoryv1-http-500) |
-| <a name="index-updateinventoryincominginventoryv1"></a> `POST /api/inventory/v1/incoming_inventory/update` | [`UpdateInventoryIncomingInventoryV1`](#updateinventoryincominginventoryv1) | [`InventoryV1IncomingInventoryUpdateJSONRequestBody`](models-incoming.md#incominginventoryupdaterequest) | [`*IncomingInventorySaveResponse`](models-incoming.md#incominginventorysaveresponse) | [200](#updateinventoryincominginventoryv1-http-200) — Поля `documentId`, `documentNumber`, `message` | [400](#updateinventoryincominginventoryv1-http-400), [401](#updateinventoryincominginventoryv1-http-401), [405](#updateinventoryincominginventoryv1-http-405), [409](#updateinventoryincominginventoryv1-http-409), [429](#updateinventoryincominginventoryv1-http-429), [500](#updateinventoryincominginventoryv1-http-500) |
-| <a name="index-createinventoryincominginventoryv2"></a> `POST /api/inventory/v2/incoming_inventory/create` | [`CreateInventoryIncomingInventoryV2`](#createinventoryincominginventoryv2) | [`InventoryV2IncomingInventoryCreateJSONRequestBody`](models-incoming.md#incominginventorycreaterequest) | [`*IncomingInventorySaveResponse`](models-incoming.md#incominginventorysaveresponse) | [201](#createinventoryincominginventoryv2-http-201) — Объект создан, поля `documentId`, `documentNumber`, `message` | [400](#createinventoryincominginventoryv2-http-400), [401](#createinventoryincominginventoryv2-http-401), [405](#createinventoryincominginventoryv2-http-405), [429](#createinventoryincominginventoryv2-http-429), [500](#createinventoryincominginventoryv2-http-500) |
-| <a name="index-deleteinventoryincominginventoryv2"></a> `POST /api/inventory/v2/incoming_inventory/delete` | [`DeleteInventoryIncomingInventoryV2`](#deleteinventoryincominginventoryv2) | [`InventoryV2IncomingInventoryDeleteJSONRequestBody`](models-get.md#getbyidrequest) | [`*IncomingInventorySaveResponse`](models-incoming.md#incominginventorysaveresponse) | [200](#deleteinventoryincominginventoryv2-http-200) — Поля `documentId`, `documentNumber`, `message` | [400](#deleteinventoryincominginventoryv2-http-400), [401](#deleteinventoryincominginventoryv2-http-401), [405](#deleteinventoryincominginventoryv2-http-405), [429](#deleteinventoryincominginventoryv2-http-429), [500](#deleteinventoryincominginventoryv2-http-500) |
-| <a name="index-getinventoryincominginventoryv2"></a> `POST /api/inventory/v2/incoming_inventory/get` | [`GetInventoryIncomingInventoryV2`](#getinventoryincominginventoryv2) | [`InventoryV2IncomingInventoryGetJSONRequestBody`](models-get.md#getbyidrequest) | [`*IncomingInventoryGetResponse`](models-incoming.md#incominginventorygetresponse) | [200](#getinventoryincominginventoryv2-http-200) — Поля `accountShortage`, `accountSurplus`, `comment` и ещё 16 | [400](#getinventoryincominginventoryv2-http-400), [401](#getinventoryincominginventoryv2-http-401), [405](#getinventoryincominginventoryv2-http-405), [429](#getinventoryincominginventoryv2-http-429), [500](#getinventoryincominginventoryv2-http-500) |
-| <a name="index-listinventoryincominginventoriesv2"></a> `POST /api/inventory/v2/incoming_inventory/list` | [`ListInventoryIncomingInventoriesV2`](#listinventoryincominginventoriesv2) | [`InventoryV2IncomingInventoryListJSONRequestBody`](models-list.md#listrequest) | [`*[]IncomingInventoryListItemV2`](models-incoming.md#incominginventorylistitemv2) | [200](#listinventoryincominginventoriesv2-http-200) — Массив элементов `IncomingInventoryListItemV2` | [400](#listinventoryincominginventoriesv2-http-400), [401](#listinventoryincominginventoriesv2-http-401), [429](#listinventoryincominginventoriesv2-http-429), [500](#listinventoryincominginventoriesv2-http-500) |
-| <a name="index-postinventoryincominginventoryv2"></a> `POST /api/inventory/v2/incoming_inventory/post` | [`PostInventoryIncomingInventoryV2`](#postinventoryincominginventoryv2) | [`InventoryV2IncomingInventoryPostJSONRequestBody`](models-get.md#getbyidrequest) | [`*IncomingInventorySaveResponse`](models-incoming.md#incominginventorysaveresponse) | [200](#postinventoryincominginventoryv2-http-200) — Поля `documentId`, `documentNumber`, `message` | [400](#postinventoryincominginventoryv2-http-400), [401](#postinventoryincominginventoryv2-http-401), [405](#postinventoryincominginventoryv2-http-405), [429](#postinventoryincominginventoryv2-http-429), [500](#postinventoryincominginventoryv2-http-500) |
-| <a name="index-restoreinventoryincominginventoryv2"></a> `POST /api/inventory/v2/incoming_inventory/restore` | [`RestoreInventoryIncomingInventoryV2`](#restoreinventoryincominginventoryv2) | [`InventoryV2IncomingInventoryRestoreJSONRequestBody`](models-get.md#getbyidrequest) | [`*IncomingInventorySaveResponse`](models-incoming.md#incominginventorysaveresponse) | [200](#restoreinventoryincominginventoryv2-http-200) — Поля `documentId`, `documentNumber`, `message` | [400](#restoreinventoryincominginventoryv2-http-400), [401](#restoreinventoryincominginventoryv2-http-401), [405](#restoreinventoryincominginventoryv2-http-405), [429](#restoreinventoryincominginventoryv2-http-429), [500](#restoreinventoryincominginventoryv2-http-500) |
-| <a name="index-unpostinventoryincominginventoryv2"></a> `POST /api/inventory/v2/incoming_inventory/unpost` | [`UnpostInventoryIncomingInventoryV2`](#unpostinventoryincominginventoryv2) | [`InventoryV2IncomingInventoryUnpostJSONRequestBody`](models-get.md#getbyidrequest) | [`*IncomingInventorySaveResponse`](models-incoming.md#incominginventorysaveresponse) | [200](#unpostinventoryincominginventoryv2-http-200) — Поля `documentId`, `documentNumber`, `message` | [400](#unpostinventoryincominginventoryv2-http-400), [401](#unpostinventoryincominginventoryv2-http-401), [405](#unpostinventoryincominginventoryv2-http-405), [429](#unpostinventoryincominginventoryv2-http-429), [500](#unpostinventoryincominginventoryv2-http-500) |
-| <a name="index-updateinventoryincominginventoryv2"></a> `POST /api/inventory/v2/incoming_inventory/update` | [`UpdateInventoryIncomingInventoryV2`](#updateinventoryincominginventoryv2) | [`InventoryV2IncomingInventoryUpdateJSONRequestBody`](models-incoming.md#incominginventoryupdaterequest) | [`*IncomingInventorySaveResponse`](models-incoming.md#incominginventorysaveresponse) | [200](#updateinventoryincominginventoryv2-http-200) — Поля `documentId`, `documentNumber`, `message` | [400](#updateinventoryincominginventoryv2-http-400), [401](#updateinventoryincominginventoryv2-http-401), [405](#updateinventoryincominginventoryv2-http-405), [409](#updateinventoryincominginventoryv2-http-409), [429](#updateinventoryincominginventoryv2-http-429), [500](#updateinventoryincominginventoryv2-http-500) |
+| <a name="index-cancelinventoryincominginventoryv1"></a> `POST /api/inventory/v1/incoming_inventory/cancel` | [`CancelInventoryIncomingInventoryV1`](#cancelinventoryincominginventoryv1) · deprecated | [`InventoryV1IncomingInventoryCancelRequest`](models-get.md#getbyidrequest) | [`*IncomingInventorySaveResponse`](models-incoming.md#incominginventorysaveresponse) | [200](#cancelinventoryincominginventoryv1-http-200) — Поля `documentId`, `documentNumber`, `message` | [400](#cancelinventoryincominginventoryv1-http-400), [401](#cancelinventoryincominginventoryv1-http-401), [405](#cancelinventoryincominginventoryv1-http-405), [429](#cancelinventoryincominginventoryv1-http-429), [500](#cancelinventoryincominginventoryv1-http-500) |
+| <a name="index-createinventoryincominginventoryv1"></a> `POST /api/inventory/v1/incoming_inventory/create` | [`CreateInventoryIncomingInventoryV1`](#createinventoryincominginventoryv1) | [`InventoryV1IncomingInventoryCreateRequest`](models-incoming.md#incominginventorycreaterequest) | [`*IncomingInventorySaveResponse`](models-incoming.md#incominginventorysaveresponse) | [201](#createinventoryincominginventoryv1-http-201) — Объект создан, поля `documentId`, `documentNumber`, `message` | [400](#createinventoryincominginventoryv1-http-400), [401](#createinventoryincominginventoryv1-http-401), [405](#createinventoryincominginventoryv1-http-405), [429](#createinventoryincominginventoryv1-http-429), [500](#createinventoryincominginventoryv1-http-500) |
+| <a name="index-getinventoryincominginventoryv1"></a> `POST /api/inventory/v1/incoming_inventory/get` | [`GetInventoryIncomingInventoryV1`](#getinventoryincominginventoryv1) | [`InventoryV1IncomingInventoryGetRequest`](models-get.md#getbyidrequest) | [`*IncomingInventoryGetResponse`](models-incoming.md#incominginventorygetresponse) | [200](#getinventoryincominginventoryv1-http-200) — Поля `accountShortage`, `accountSurplus`, `comment` и ещё 16 | [400](#getinventoryincominginventoryv1-http-400), [401](#getinventoryincominginventoryv1-http-401), [405](#getinventoryincominginventoryv1-http-405), [429](#getinventoryincominginventoryv1-http-429), [500](#getinventoryincominginventoryv1-http-500) |
+| <a name="index-listinventoryincominginventoriesv1"></a> `POST /api/inventory/v1/incoming_inventory/list` | [`ListInventoryIncomingInventoriesV1`](#listinventoryincominginventoriesv1) · deprecated | [`InventoryV1IncomingInventoryListRequest`](models-list.md#listrequest) | [`*[]IncomingInventoryListItem`](models-incoming.md#incominginventorylistitem) | [200](#listinventoryincominginventoriesv1-http-200) — Массив элементов `IncomingInventoryListItem` | [400](#listinventoryincominginventoriesv1-http-400), [401](#listinventoryincominginventoriesv1-http-401), [405](#listinventoryincominginventoriesv1-http-405), [429](#listinventoryincominginventoriesv1-http-429), [500](#listinventoryincominginventoriesv1-http-500) |
+| <a name="index-postinventoryincominginventoryv1"></a> `POST /api/inventory/v1/incoming_inventory/post` | [`PostInventoryIncomingInventoryV1`](#postinventoryincominginventoryv1) | [`InventoryV1IncomingInventoryPostRequest`](models-get.md#getbyidrequest) | [`*IncomingInventorySaveResponse`](models-incoming.md#incominginventorysaveresponse) | [200](#postinventoryincominginventoryv1-http-200) — Поля `documentId`, `documentNumber`, `message` | [400](#postinventoryincominginventoryv1-http-400), [401](#postinventoryincominginventoryv1-http-401), [405](#postinventoryincominginventoryv1-http-405), [429](#postinventoryincominginventoryv1-http-429), [500](#postinventoryincominginventoryv1-http-500) |
+| <a name="index-unpostinventoryincominginventoryv1"></a> `POST /api/inventory/v1/incoming_inventory/unpost` | [`UnpostInventoryIncomingInventoryV1`](#unpostinventoryincominginventoryv1) | [`InventoryV1IncomingInventoryUnpostRequest`](models-get.md#getbyidrequest) | [`*IncomingInventorySaveResponse`](models-incoming.md#incominginventorysaveresponse) | [200](#unpostinventoryincominginventoryv1-http-200) — Поля `documentId`, `documentNumber`, `message` | [400](#unpostinventoryincominginventoryv1-http-400), [401](#unpostinventoryincominginventoryv1-http-401), [405](#unpostinventoryincominginventoryv1-http-405), [429](#unpostinventoryincominginventoryv1-http-429), [500](#unpostinventoryincominginventoryv1-http-500) |
+| <a name="index-updateinventoryincominginventoryv1"></a> `POST /api/inventory/v1/incoming_inventory/update` | [`UpdateInventoryIncomingInventoryV1`](#updateinventoryincominginventoryv1) | [`InventoryV1IncomingInventoryUpdateRequest`](models-incoming.md#incominginventoryupdaterequest) | [`*IncomingInventorySaveResponse`](models-incoming.md#incominginventorysaveresponse) | [200](#updateinventoryincominginventoryv1-http-200) — Поля `documentId`, `documentNumber`, `message` | [400](#updateinventoryincominginventoryv1-http-400), [401](#updateinventoryincominginventoryv1-http-401), [405](#updateinventoryincominginventoryv1-http-405), [409](#updateinventoryincominginventoryv1-http-409), [429](#updateinventoryincominginventoryv1-http-429), [500](#updateinventoryincominginventoryv1-http-500) |
+| <a name="index-createinventoryincominginventoryv2"></a> `POST /api/inventory/v2/incoming_inventory/create` | [`CreateInventoryIncomingInventoryV2`](#createinventoryincominginventoryv2) | [`InventoryV2IncomingInventoryCreateRequest`](models-incoming.md#incominginventorycreaterequest) | [`*IncomingInventorySaveResponse`](models-incoming.md#incominginventorysaveresponse) | [201](#createinventoryincominginventoryv2-http-201) — Объект создан, поля `documentId`, `documentNumber`, `message` | [400](#createinventoryincominginventoryv2-http-400), [401](#createinventoryincominginventoryv2-http-401), [405](#createinventoryincominginventoryv2-http-405), [429](#createinventoryincominginventoryv2-http-429), [500](#createinventoryincominginventoryv2-http-500) |
+| <a name="index-deleteinventoryincominginventoryv2"></a> `POST /api/inventory/v2/incoming_inventory/delete` | [`DeleteInventoryIncomingInventoryV2`](#deleteinventoryincominginventoryv2) | [`InventoryV2IncomingInventoryDeleteRequest`](models-get.md#getbyidrequest) | [`*IncomingInventorySaveResponse`](models-incoming.md#incominginventorysaveresponse) | [200](#deleteinventoryincominginventoryv2-http-200) — Поля `documentId`, `documentNumber`, `message` | [400](#deleteinventoryincominginventoryv2-http-400), [401](#deleteinventoryincominginventoryv2-http-401), [405](#deleteinventoryincominginventoryv2-http-405), [429](#deleteinventoryincominginventoryv2-http-429), [500](#deleteinventoryincominginventoryv2-http-500) |
+| <a name="index-getinventoryincominginventoryv2"></a> `POST /api/inventory/v2/incoming_inventory/get` | [`GetInventoryIncomingInventoryV2`](#getinventoryincominginventoryv2) | [`InventoryV2IncomingInventoryGetRequest`](models-get.md#getbyidrequest) | [`*IncomingInventoryGetResponse`](models-incoming.md#incominginventorygetresponse) | [200](#getinventoryincominginventoryv2-http-200) — Поля `accountShortage`, `accountSurplus`, `comment` и ещё 16 | [400](#getinventoryincominginventoryv2-http-400), [401](#getinventoryincominginventoryv2-http-401), [405](#getinventoryincominginventoryv2-http-405), [429](#getinventoryincominginventoryv2-http-429), [500](#getinventoryincominginventoryv2-http-500) |
+| <a name="index-listinventoryincominginventoriesv2"></a> `POST /api/inventory/v2/incoming_inventory/list` | [`ListInventoryIncomingInventoriesV2`](#listinventoryincominginventoriesv2) | [`InventoryV2IncomingInventoryListRequest`](models-list.md#listrequest) | [`*[]IncomingInventoryListItemV2`](models-incoming.md#incominginventorylistitemv2) | [200](#listinventoryincominginventoriesv2-http-200) — Массив элементов `IncomingInventoryListItemV2` | [400](#listinventoryincominginventoriesv2-http-400), [401](#listinventoryincominginventoriesv2-http-401), [429](#listinventoryincominginventoriesv2-http-429), [500](#listinventoryincominginventoriesv2-http-500) |
+| <a name="index-postinventoryincominginventoryv2"></a> `POST /api/inventory/v2/incoming_inventory/post` | [`PostInventoryIncomingInventoryV2`](#postinventoryincominginventoryv2) | [`InventoryV2IncomingInventoryPostRequest`](models-get.md#getbyidrequest) | [`*IncomingInventorySaveResponse`](models-incoming.md#incominginventorysaveresponse) | [200](#postinventoryincominginventoryv2-http-200) — Поля `documentId`, `documentNumber`, `message` | [400](#postinventoryincominginventoryv2-http-400), [401](#postinventoryincominginventoryv2-http-401), [405](#postinventoryincominginventoryv2-http-405), [429](#postinventoryincominginventoryv2-http-429), [500](#postinventoryincominginventoryv2-http-500) |
+| <a name="index-restoreinventoryincominginventoryv2"></a> `POST /api/inventory/v2/incoming_inventory/restore` | [`RestoreInventoryIncomingInventoryV2`](#restoreinventoryincominginventoryv2) | [`InventoryV2IncomingInventoryRestoreRequest`](models-get.md#getbyidrequest) | [`*IncomingInventorySaveResponse`](models-incoming.md#incominginventorysaveresponse) | [200](#restoreinventoryincominginventoryv2-http-200) — Поля `documentId`, `documentNumber`, `message` | [400](#restoreinventoryincominginventoryv2-http-400), [401](#restoreinventoryincominginventoryv2-http-401), [405](#restoreinventoryincominginventoryv2-http-405), [429](#restoreinventoryincominginventoryv2-http-429), [500](#restoreinventoryincominginventoryv2-http-500) |
+| <a name="index-unpostinventoryincominginventoryv2"></a> `POST /api/inventory/v2/incoming_inventory/unpost` | [`UnpostInventoryIncomingInventoryV2`](#unpostinventoryincominginventoryv2) | [`InventoryV2IncomingInventoryUnpostRequest`](models-get.md#getbyidrequest) | [`*IncomingInventorySaveResponse`](models-incoming.md#incominginventorysaveresponse) | [200](#unpostinventoryincominginventoryv2-http-200) — Поля `documentId`, `documentNumber`, `message` | [400](#unpostinventoryincominginventoryv2-http-400), [401](#unpostinventoryincominginventoryv2-http-401), [405](#unpostinventoryincominginventoryv2-http-405), [429](#unpostinventoryincominginventoryv2-http-429), [500](#unpostinventoryincominginventoryv2-http-500) |
+| <a name="index-updateinventoryincominginventoryv2"></a> `POST /api/inventory/v2/incoming_inventory/update` | [`UpdateInventoryIncomingInventoryV2`](#updateinventoryincominginventoryv2) | [`InventoryV2IncomingInventoryUpdateRequest`](models-incoming.md#incominginventoryupdaterequest) | [`*IncomingInventorySaveResponse`](models-incoming.md#incominginventorysaveresponse) | [200](#updateinventoryincominginventoryv2-http-200) — Поля `documentId`, `documentNumber`, `message` | [400](#updateinventoryincominginventoryv2-http-400), [401](#updateinventoryincominginventoryv2-http-401), [405](#updateinventoryincominginventoryv2-http-405), [409](#updateinventoryincominginventoryv2-http-409), [429](#updateinventoryincominginventoryv2-http-429), [500](#updateinventoryincominginventoryv2-http-500) |
 
 ## CancelInventoryIncomingInventoryV1
 
@@ -35,7 +35,7 @@
 iiko пометила операцию как устаревшую.
 
 ```go
-CancelInventoryIncomingInventoryV1(ctx context.Context, request InventoryV1IncomingInventoryCancelJSONRequestBody, timeoutSeconds *int) (*IncomingInventorySaveResponse, error)
+CancelInventoryIncomingInventoryV1(ctx context.Context, request InventoryV1IncomingInventoryCancelRequest, timeoutSeconds *int) (*IncomingInventorySaveResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -46,7 +46,7 @@ CancelInventoryIncomingInventoryV1(ctx context.Context, request InventoryV1Incom
 
 ### Тело запроса
 
-Тип аргумента `request` — [`InventoryV1IncomingInventoryCancelJSONRequestBody`](../../api.gen.go#L28966).
+Тип аргумента `request` — [`InventoryV1IncomingInventoryCancelRequest`](../../models.gen.go#L2154).
 
 OpenAPI требует JSON-тело.
 
@@ -72,7 +72,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.InventoryV1IncomingInventoryCancelJSONRequestBody
+var request iikocloud.InventoryV1IncomingInventoryCancelRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -124,7 +124,7 @@ if err != nil {
 Создаёт данные ресурса `incoming_inventory` в группе «Inventory.IncomingInventory».
 
 ```go
-CreateInventoryIncomingInventoryV1(ctx context.Context, request InventoryV1IncomingInventoryCreateJSONRequestBody, timeoutSeconds *int) (*IncomingInventorySaveResponse, error)
+CreateInventoryIncomingInventoryV1(ctx context.Context, request InventoryV1IncomingInventoryCreateRequest, timeoutSeconds *int) (*IncomingInventorySaveResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -135,7 +135,7 @@ CreateInventoryIncomingInventoryV1(ctx context.Context, request InventoryV1Incom
 
 ### Тело запроса
 
-Тип аргумента `request` — [`InventoryV1IncomingInventoryCreateJSONRequestBody`](../../api.gen.go#L28969).
+Тип аргумента `request` — [`InventoryV1IncomingInventoryCreateRequest`](../../models.gen.go#L2157).
 
 OpenAPI требует JSON-тело.
 
@@ -186,7 +186,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.InventoryV1IncomingInventoryCreateJSONRequestBody
+var request iikocloud.InventoryV1IncomingInventoryCreateRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -238,7 +238,7 @@ if err != nil {
 Читает данные ресурса `incoming_inventory` в группе «Inventory.IncomingInventory».
 
 ```go
-GetInventoryIncomingInventoryV1(ctx context.Context, request InventoryV1IncomingInventoryGetJSONRequestBody, timeoutSeconds *int) (*IncomingInventoryGetResponse, error)
+GetInventoryIncomingInventoryV1(ctx context.Context, request InventoryV1IncomingInventoryGetRequest, timeoutSeconds *int) (*IncomingInventoryGetResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -249,7 +249,7 @@ GetInventoryIncomingInventoryV1(ctx context.Context, request InventoryV1Incoming
 
 ### Тело запроса
 
-Тип аргумента `request` — [`InventoryV1IncomingInventoryGetJSONRequestBody`](../../api.gen.go#L28972).
+Тип аргумента `request` — [`InventoryV1IncomingInventoryGetRequest`](../../models.gen.go#L2160).
 
 OpenAPI требует JSON-тело.
 
@@ -275,7 +275,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.InventoryV1IncomingInventoryGetJSONRequestBody
+var request iikocloud.InventoryV1IncomingInventoryGetRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -348,7 +348,7 @@ if err != nil {
 iiko пометила операцию как устаревшую.
 
 ```go
-ListInventoryIncomingInventoriesV1(ctx context.Context, request InventoryV1IncomingInventoryListJSONRequestBody, timeoutSeconds *int) (*[]IncomingInventoryListItem, error)
+ListInventoryIncomingInventoriesV1(ctx context.Context, request InventoryV1IncomingInventoryListRequest, timeoutSeconds *int) (*[]IncomingInventoryListItem, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -359,7 +359,7 @@ ListInventoryIncomingInventoriesV1(ctx context.Context, request InventoryV1Incom
 
 ### Тело запроса
 
-Тип аргумента `request` — [`InventoryV1IncomingInventoryListJSONRequestBody`](../../api.gen.go#L28977).
+Тип аргумента `request` — [`InventoryV1IncomingInventoryListRequest`](../../models.gen.go#L2163).
 
 OpenAPI требует JSON-тело.
 
@@ -390,7 +390,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.InventoryV1IncomingInventoryListJSONRequestBody
+var request iikocloud.InventoryV1IncomingInventoryListRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -440,7 +440,7 @@ if err != nil {
 Проводит данные ресурса `incoming_inventory` в группе «Inventory.IncomingInventory».
 
 ```go
-PostInventoryIncomingInventoryV1(ctx context.Context, request InventoryV1IncomingInventoryPostJSONRequestBody, timeoutSeconds *int) (*IncomingInventorySaveResponse, error)
+PostInventoryIncomingInventoryV1(ctx context.Context, request InventoryV1IncomingInventoryPostRequest, timeoutSeconds *int) (*IncomingInventorySaveResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -451,7 +451,7 @@ PostInventoryIncomingInventoryV1(ctx context.Context, request InventoryV1Incomin
 
 ### Тело запроса
 
-Тип аргумента `request` — [`InventoryV1IncomingInventoryPostJSONRequestBody`](../../api.gen.go#L28980).
+Тип аргумента `request` — [`InventoryV1IncomingInventoryPostRequest`](../../models.gen.go#L2166).
 
 OpenAPI требует JSON-тело.
 
@@ -477,7 +477,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.InventoryV1IncomingInventoryPostJSONRequestBody
+var request iikocloud.InventoryV1IncomingInventoryPostRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -529,7 +529,7 @@ if err != nil {
 Отменяет проведение данные ресурса `incoming_inventory` в группе «Inventory.IncomingInventory».
 
 ```go
-UnpostInventoryIncomingInventoryV1(ctx context.Context, request InventoryV1IncomingInventoryUnpostJSONRequestBody, timeoutSeconds *int) (*IncomingInventorySaveResponse, error)
+UnpostInventoryIncomingInventoryV1(ctx context.Context, request InventoryV1IncomingInventoryUnpostRequest, timeoutSeconds *int) (*IncomingInventorySaveResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -540,7 +540,7 @@ UnpostInventoryIncomingInventoryV1(ctx context.Context, request InventoryV1Incom
 
 ### Тело запроса
 
-Тип аргумента `request` — [`InventoryV1IncomingInventoryUnpostJSONRequestBody`](../../api.gen.go#L28983).
+Тип аргумента `request` — [`InventoryV1IncomingInventoryUnpostRequest`](../../models.gen.go#L2169).
 
 OpenAPI требует JSON-тело.
 
@@ -566,7 +566,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.InventoryV1IncomingInventoryUnpostJSONRequestBody
+var request iikocloud.InventoryV1IncomingInventoryUnpostRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -618,7 +618,7 @@ if err != nil {
 Обновляет данные ресурса `incoming_inventory` в группе «Inventory.IncomingInventory».
 
 ```go
-UpdateInventoryIncomingInventoryV1(ctx context.Context, request InventoryV1IncomingInventoryUpdateJSONRequestBody, timeoutSeconds *int) (*IncomingInventorySaveResponse, error)
+UpdateInventoryIncomingInventoryV1(ctx context.Context, request InventoryV1IncomingInventoryUpdateRequest, timeoutSeconds *int) (*IncomingInventorySaveResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -629,7 +629,7 @@ UpdateInventoryIncomingInventoryV1(ctx context.Context, request InventoryV1Incom
 
 ### Тело запроса
 
-Тип аргумента `request` — [`InventoryV1IncomingInventoryUpdateJSONRequestBody`](../../api.gen.go#L28986).
+Тип аргумента `request` — [`InventoryV1IncomingInventoryUpdateRequest`](../../models.gen.go#L2172).
 
 OpenAPI требует JSON-тело.
 
@@ -682,7 +682,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.InventoryV1IncomingInventoryUpdateJSONRequestBody
+var request iikocloud.InventoryV1IncomingInventoryUpdateRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -735,7 +735,7 @@ if err != nil {
 Создаёт данные ресурса `incoming_inventory` в группе «Inventory.IncomingInventory».
 
 ```go
-CreateInventoryIncomingInventoryV2(ctx context.Context, request InventoryV2IncomingInventoryCreateJSONRequestBody, timeoutSeconds *int) (*IncomingInventorySaveResponse, error)
+CreateInventoryIncomingInventoryV2(ctx context.Context, request InventoryV2IncomingInventoryCreateRequest, timeoutSeconds *int) (*IncomingInventorySaveResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -746,7 +746,7 @@ CreateInventoryIncomingInventoryV2(ctx context.Context, request InventoryV2Incom
 
 ### Тело запроса
 
-Тип аргумента `request` — [`InventoryV2IncomingInventoryCreateJSONRequestBody`](../../api.gen.go#L29311).
+Тип аргумента `request` — [`InventoryV2IncomingInventoryCreateRequest`](../../models.gen.go#L2439).
 
 OpenAPI требует JSON-тело.
 
@@ -797,7 +797,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.InventoryV2IncomingInventoryCreateJSONRequestBody
+var request iikocloud.InventoryV2IncomingInventoryCreateRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -849,7 +849,7 @@ if err != nil {
 Удаляет данные ресурса `incoming_inventory` в группе «Inventory.IncomingInventory».
 
 ```go
-DeleteInventoryIncomingInventoryV2(ctx context.Context, request InventoryV2IncomingInventoryDeleteJSONRequestBody, timeoutSeconds *int) (*IncomingInventorySaveResponse, error)
+DeleteInventoryIncomingInventoryV2(ctx context.Context, request InventoryV2IncomingInventoryDeleteRequest, timeoutSeconds *int) (*IncomingInventorySaveResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -860,7 +860,7 @@ DeleteInventoryIncomingInventoryV2(ctx context.Context, request InventoryV2Incom
 
 ### Тело запроса
 
-Тип аргумента `request` — [`InventoryV2IncomingInventoryDeleteJSONRequestBody`](../../api.gen.go#L29314).
+Тип аргумента `request` — [`InventoryV2IncomingInventoryDeleteRequest`](../../models.gen.go#L2442).
 
 OpenAPI требует JSON-тело.
 
@@ -886,7 +886,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.InventoryV2IncomingInventoryDeleteJSONRequestBody
+var request iikocloud.InventoryV2IncomingInventoryDeleteRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -938,7 +938,7 @@ if err != nil {
 Читает данные ресурса `incoming_inventory` в группе «Inventory.IncomingInventory».
 
 ```go
-GetInventoryIncomingInventoryV2(ctx context.Context, request InventoryV2IncomingInventoryGetJSONRequestBody, timeoutSeconds *int) (*IncomingInventoryGetResponse, error)
+GetInventoryIncomingInventoryV2(ctx context.Context, request InventoryV2IncomingInventoryGetRequest, timeoutSeconds *int) (*IncomingInventoryGetResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -949,7 +949,7 @@ GetInventoryIncomingInventoryV2(ctx context.Context, request InventoryV2Incoming
 
 ### Тело запроса
 
-Тип аргумента `request` — [`InventoryV2IncomingInventoryGetJSONRequestBody`](../../api.gen.go#L29317).
+Тип аргумента `request` — [`InventoryV2IncomingInventoryGetRequest`](../../models.gen.go#L2445).
 
 OpenAPI требует JSON-тело.
 
@@ -975,7 +975,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.InventoryV2IncomingInventoryGetJSONRequestBody
+var request iikocloud.InventoryV2IncomingInventoryGetRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -1046,7 +1046,7 @@ if err != nil {
 Получает список данные ресурса `incoming_inventory` в группе «Inventory.IncomingInventory».
 
 ```go
-ListInventoryIncomingInventoriesV2(ctx context.Context, request InventoryV2IncomingInventoryListJSONRequestBody, timeoutSeconds *int) (*[]IncomingInventoryListItemV2, error)
+ListInventoryIncomingInventoriesV2(ctx context.Context, request InventoryV2IncomingInventoryListRequest, timeoutSeconds *int) (*[]IncomingInventoryListItemV2, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -1057,7 +1057,7 @@ ListInventoryIncomingInventoriesV2(ctx context.Context, request InventoryV2Incom
 
 ### Тело запроса
 
-Тип аргумента `request` — [`InventoryV2IncomingInventoryListJSONRequestBody`](../../api.gen.go#L29320).
+Тип аргумента `request` — [`InventoryV2IncomingInventoryListRequest`](../../models.gen.go#L2448).
 
 OpenAPI требует JSON-тело.
 
@@ -1088,7 +1088,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.InventoryV2IncomingInventoryListJSONRequestBody
+var request iikocloud.InventoryV2IncomingInventoryListRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -1137,7 +1137,7 @@ if err != nil {
 Проводит данные ресурса `incoming_inventory` в группе «Inventory.IncomingInventory».
 
 ```go
-PostInventoryIncomingInventoryV2(ctx context.Context, request InventoryV2IncomingInventoryPostJSONRequestBody, timeoutSeconds *int) (*IncomingInventorySaveResponse, error)
+PostInventoryIncomingInventoryV2(ctx context.Context, request InventoryV2IncomingInventoryPostRequest, timeoutSeconds *int) (*IncomingInventorySaveResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -1148,7 +1148,7 @@ PostInventoryIncomingInventoryV2(ctx context.Context, request InventoryV2Incomin
 
 ### Тело запроса
 
-Тип аргумента `request` — [`InventoryV2IncomingInventoryPostJSONRequestBody`](../../api.gen.go#L29323).
+Тип аргумента `request` — [`InventoryV2IncomingInventoryPostRequest`](../../models.gen.go#L2451).
 
 OpenAPI требует JSON-тело.
 
@@ -1174,7 +1174,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.InventoryV2IncomingInventoryPostJSONRequestBody
+var request iikocloud.InventoryV2IncomingInventoryPostRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -1226,7 +1226,7 @@ if err != nil {
 Восстанавливает данные ресурса `incoming_inventory` в группе «Inventory.IncomingInventory».
 
 ```go
-RestoreInventoryIncomingInventoryV2(ctx context.Context, request InventoryV2IncomingInventoryRestoreJSONRequestBody, timeoutSeconds *int) (*IncomingInventorySaveResponse, error)
+RestoreInventoryIncomingInventoryV2(ctx context.Context, request InventoryV2IncomingInventoryRestoreRequest, timeoutSeconds *int) (*IncomingInventorySaveResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -1237,7 +1237,7 @@ RestoreInventoryIncomingInventoryV2(ctx context.Context, request InventoryV2Inco
 
 ### Тело запроса
 
-Тип аргумента `request` — [`InventoryV2IncomingInventoryRestoreJSONRequestBody`](../../api.gen.go#L29326).
+Тип аргумента `request` — [`InventoryV2IncomingInventoryRestoreRequest`](../../models.gen.go#L2454).
 
 OpenAPI требует JSON-тело.
 
@@ -1263,7 +1263,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.InventoryV2IncomingInventoryRestoreJSONRequestBody
+var request iikocloud.InventoryV2IncomingInventoryRestoreRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -1315,7 +1315,7 @@ if err != nil {
 Отменяет проведение данные ресурса `incoming_inventory` в группе «Inventory.IncomingInventory».
 
 ```go
-UnpostInventoryIncomingInventoryV2(ctx context.Context, request InventoryV2IncomingInventoryUnpostJSONRequestBody, timeoutSeconds *int) (*IncomingInventorySaveResponse, error)
+UnpostInventoryIncomingInventoryV2(ctx context.Context, request InventoryV2IncomingInventoryUnpostRequest, timeoutSeconds *int) (*IncomingInventorySaveResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -1326,7 +1326,7 @@ UnpostInventoryIncomingInventoryV2(ctx context.Context, request InventoryV2Incom
 
 ### Тело запроса
 
-Тип аргумента `request` — [`InventoryV2IncomingInventoryUnpostJSONRequestBody`](../../api.gen.go#L29329).
+Тип аргумента `request` — [`InventoryV2IncomingInventoryUnpostRequest`](../../models.gen.go#L2457).
 
 OpenAPI требует JSON-тело.
 
@@ -1352,7 +1352,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.InventoryV2IncomingInventoryUnpostJSONRequestBody
+var request iikocloud.InventoryV2IncomingInventoryUnpostRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -1404,7 +1404,7 @@ if err != nil {
 Обновляет данные ресурса `incoming_inventory` в группе «Inventory.IncomingInventory».
 
 ```go
-UpdateInventoryIncomingInventoryV2(ctx context.Context, request InventoryV2IncomingInventoryUpdateJSONRequestBody, timeoutSeconds *int) (*IncomingInventorySaveResponse, error)
+UpdateInventoryIncomingInventoryV2(ctx context.Context, request InventoryV2IncomingInventoryUpdateRequest, timeoutSeconds *int) (*IncomingInventorySaveResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -1415,7 +1415,7 @@ UpdateInventoryIncomingInventoryV2(ctx context.Context, request InventoryV2Incom
 
 ### Тело запроса
 
-Тип аргумента `request` — [`InventoryV2IncomingInventoryUpdateJSONRequestBody`](../../api.gen.go#L29332).
+Тип аргумента `request` — [`InventoryV2IncomingInventoryUpdateRequest`](../../models.gen.go#L2460).
 
 OpenAPI требует JSON-тело.
 
@@ -1468,7 +1468,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.InventoryV2IncomingInventoryUpdateJSONRequestBody
+var request iikocloud.InventoryV2IncomingInventoryUpdateRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }

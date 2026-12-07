@@ -8,12 +8,12 @@
 
 | HTTP | Метод Connection | Request | Response | Успех | Ошибки по OpenAPI |
 | --- | --- | --- | --- | --- | --- |
-| <a name="index-createfinanceaccountv1"></a> `POST /api/finance/v1/account/create` | [`CreateFinanceAccountV1`](#createfinanceaccountv1) | [`FinanceV1AccountCreateJSONRequestBody`](models-internal-finance-accounts.md#internal-finance-accounts-accountcreaterequest) | [`*InternalFinanceAccountsAccountResponse`](models-internal-finance-accounts.md#internal-finance-accounts-accountresponse) | [201](#createfinanceaccountv1-http-201) — Объект создан, поля `code`, `createdAt`, `deletedAt` и ещё 11 | [400](#createfinanceaccountv1-http-400), [401](#createfinanceaccountv1-http-401), [403](#createfinanceaccountv1-http-403), [404](#createfinanceaccountv1-http-404), [409](#createfinanceaccountv1-http-409), [422](#createfinanceaccountv1-http-422), [429](#createfinanceaccountv1-http-429), [500](#createfinanceaccountv1-http-500), [502](#createfinanceaccountv1-http-502) |
-| <a name="index-deletefinanceaccountv1"></a> `POST /api/finance/v1/account/delete` | [`DeleteFinanceAccountV1`](#deletefinanceaccountv1) | [`FinanceV1AccountDeleteJSONRequestBody`](models-internal-finance-accounts.md#internal-finance-accounts-accountdeleterequest) | [`*InternalFinanceAccountsAccountDeleteResponse`](models-internal-finance-accounts.md#internal-finance-accounts-accountdeleteresponse) | [200](#deletefinanceaccountv1-http-200) — Поля `id`, `isDeleted` | [400](#deletefinanceaccountv1-http-400), [401](#deletefinanceaccountv1-http-401), [403](#deletefinanceaccountv1-http-403), [404](#deletefinanceaccountv1-http-404), [409](#deletefinanceaccountv1-http-409), [422](#deletefinanceaccountv1-http-422), [429](#deletefinanceaccountv1-http-429), [500](#deletefinanceaccountv1-http-500), [502](#deletefinanceaccountv1-http-502) |
-| <a name="index-getfinanceaccountv1"></a> `POST /api/finance/v1/account/get` | [`GetFinanceAccountV1`](#getfinanceaccountv1) | [`FinanceV1AccountGetJSONRequestBody`](models-internal-finance-accounts.md#internal-finance-accounts-accountgetrequest) | [`*InternalFinanceAccountsAccountResponse`](models-internal-finance-accounts.md#internal-finance-accounts-accountresponse) | [200](#getfinanceaccountv1-http-200) — Поля `code`, `createdAt`, `deletedAt` и ещё 11 | [400](#getfinanceaccountv1-http-400), [401](#getfinanceaccountv1-http-401), [403](#getfinanceaccountv1-http-403), [404](#getfinanceaccountv1-http-404), [429](#getfinanceaccountv1-http-429), [500](#getfinanceaccountv1-http-500), [502](#getfinanceaccountv1-http-502) |
-| <a name="index-listfinanceaccountsv1"></a> `POST /api/finance/v1/account/list` | [`ListFinanceAccountsV1`](#listfinanceaccountsv1) | [`FinanceV1AccountListJSONRequestBody`](models-internal-finance-accounts.md#internal-finance-accounts-accountlistrequest) | [`*InternalFinanceAccountsAccountListResponse`](models-internal-finance-accounts.md#internal-finance-accounts-accountlistresponse) | [200](#listfinanceaccountsv1-http-200) — Поля `accounts`, `count` | [400](#listfinanceaccountsv1-http-400), [401](#listfinanceaccountsv1-http-401), [403](#listfinanceaccountsv1-http-403), [429](#listfinanceaccountsv1-http-429), [500](#listfinanceaccountsv1-http-500), [502](#listfinanceaccountsv1-http-502) |
-| <a name="index-restorefinanceaccountv1"></a> `POST /api/finance/v1/account/restore` | [`RestoreFinanceAccountV1`](#restorefinanceaccountv1) | [`FinanceV1AccountRestoreJSONRequestBody`](models-internal-finance-accounts.md#internal-finance-accounts-accountrestorerequest) | [`*InternalFinanceAccountsAccountRestoreResponse`](models-internal-finance-accounts.md#internal-finance-accounts-accountrestoreresponse) | [200](#restorefinanceaccountv1-http-200) — Поля `id`, `isDeleted`, `restoreDescendants` | [400](#restorefinanceaccountv1-http-400), [401](#restorefinanceaccountv1-http-401), [403](#restorefinanceaccountv1-http-403), [404](#restorefinanceaccountv1-http-404), [409](#restorefinanceaccountv1-http-409), [422](#restorefinanceaccountv1-http-422), [429](#restorefinanceaccountv1-http-429), [500](#restorefinanceaccountv1-http-500), [502](#restorefinanceaccountv1-http-502) |
-| <a name="index-updatefinanceaccountv1"></a> `POST /api/finance/v1/account/update` | [`UpdateFinanceAccountV1`](#updatefinanceaccountv1) | [`FinanceV1AccountUpdateJSONRequestBody`](models-internal-finance-accounts.md#internal-finance-accounts-accountupdaterequest) | [`*InternalFinanceAccountsAccountResponse`](models-internal-finance-accounts.md#internal-finance-accounts-accountresponse) | [200](#updatefinanceaccountv1-http-200) — Поля `code`, `createdAt`, `deletedAt` и ещё 11 | [400](#updatefinanceaccountv1-http-400), [401](#updatefinanceaccountv1-http-401), [403](#updatefinanceaccountv1-http-403), [404](#updatefinanceaccountv1-http-404), [409](#updatefinanceaccountv1-http-409), [422](#updatefinanceaccountv1-http-422), [429](#updatefinanceaccountv1-http-429), [500](#updatefinanceaccountv1-http-500), [502](#updatefinanceaccountv1-http-502) |
+| <a name="index-createfinanceaccountv1"></a> `POST /api/finance/v1/account/create` | [`CreateFinanceAccountV1`](#createfinanceaccountv1) | [`FinanceV1AccountCreateRequest`](models-internal-finance-accounts.md#internal-finance-accounts-accountcreaterequest) | [`*FinanceAccountsAccountResponse`](models-internal-finance-accounts.md#internal-finance-accounts-accountresponse) | [201](#createfinanceaccountv1-http-201) — Объект создан, поля `code`, `createdAt`, `deletedAt` и ещё 11 | [400](#createfinanceaccountv1-http-400), [401](#createfinanceaccountv1-http-401), [403](#createfinanceaccountv1-http-403), [404](#createfinanceaccountv1-http-404), [409](#createfinanceaccountv1-http-409), [422](#createfinanceaccountv1-http-422), [429](#createfinanceaccountv1-http-429), [500](#createfinanceaccountv1-http-500), [502](#createfinanceaccountv1-http-502) |
+| <a name="index-deletefinanceaccountv1"></a> `POST /api/finance/v1/account/delete` | [`DeleteFinanceAccountV1`](#deletefinanceaccountv1) | [`FinanceV1AccountDeleteRequest`](models-internal-finance-accounts.md#internal-finance-accounts-accountdeleterequest) | [`*FinanceAccountsAccountDeleteResponse`](models-internal-finance-accounts.md#internal-finance-accounts-accountdeleteresponse) | [200](#deletefinanceaccountv1-http-200) — Поля `id`, `isDeleted` | [400](#deletefinanceaccountv1-http-400), [401](#deletefinanceaccountv1-http-401), [403](#deletefinanceaccountv1-http-403), [404](#deletefinanceaccountv1-http-404), [409](#deletefinanceaccountv1-http-409), [422](#deletefinanceaccountv1-http-422), [429](#deletefinanceaccountv1-http-429), [500](#deletefinanceaccountv1-http-500), [502](#deletefinanceaccountv1-http-502) |
+| <a name="index-getfinanceaccountv1"></a> `POST /api/finance/v1/account/get` | [`GetFinanceAccountV1`](#getfinanceaccountv1) | [`FinanceV1AccountGetRequest`](models-internal-finance-accounts.md#internal-finance-accounts-accountgetrequest) | [`*FinanceAccountsAccountResponse`](models-internal-finance-accounts.md#internal-finance-accounts-accountresponse) | [200](#getfinanceaccountv1-http-200) — Поля `code`, `createdAt`, `deletedAt` и ещё 11 | [400](#getfinanceaccountv1-http-400), [401](#getfinanceaccountv1-http-401), [403](#getfinanceaccountv1-http-403), [404](#getfinanceaccountv1-http-404), [429](#getfinanceaccountv1-http-429), [500](#getfinanceaccountv1-http-500), [502](#getfinanceaccountv1-http-502) |
+| <a name="index-listfinanceaccountsv1"></a> `POST /api/finance/v1/account/list` | [`ListFinanceAccountsV1`](#listfinanceaccountsv1) | [`FinanceV1AccountListRequest`](models-internal-finance-accounts.md#internal-finance-accounts-accountlistrequest) | [`*FinanceAccountsAccountListResponse`](models-internal-finance-accounts.md#internal-finance-accounts-accountlistresponse) | [200](#listfinanceaccountsv1-http-200) — Поля `accounts`, `count` | [400](#listfinanceaccountsv1-http-400), [401](#listfinanceaccountsv1-http-401), [403](#listfinanceaccountsv1-http-403), [429](#listfinanceaccountsv1-http-429), [500](#listfinanceaccountsv1-http-500), [502](#listfinanceaccountsv1-http-502) |
+| <a name="index-restorefinanceaccountv1"></a> `POST /api/finance/v1/account/restore` | [`RestoreFinanceAccountV1`](#restorefinanceaccountv1) | [`FinanceV1AccountRestoreRequest`](models-internal-finance-accounts.md#internal-finance-accounts-accountrestorerequest) | [`*FinanceAccountsAccountRestoreResponse`](models-internal-finance-accounts.md#internal-finance-accounts-accountrestoreresponse) | [200](#restorefinanceaccountv1-http-200) — Поля `id`, `isDeleted`, `restoreDescendants` | [400](#restorefinanceaccountv1-http-400), [401](#restorefinanceaccountv1-http-401), [403](#restorefinanceaccountv1-http-403), [404](#restorefinanceaccountv1-http-404), [409](#restorefinanceaccountv1-http-409), [422](#restorefinanceaccountv1-http-422), [429](#restorefinanceaccountv1-http-429), [500](#restorefinanceaccountv1-http-500), [502](#restorefinanceaccountv1-http-502) |
+| <a name="index-updatefinanceaccountv1"></a> `POST /api/finance/v1/account/update` | [`UpdateFinanceAccountV1`](#updatefinanceaccountv1) | [`FinanceV1AccountUpdateRequest`](models-internal-finance-accounts.md#internal-finance-accounts-accountupdaterequest) | [`*FinanceAccountsAccountResponse`](models-internal-finance-accounts.md#internal-finance-accounts-accountresponse) | [200](#updatefinanceaccountv1-http-200) — Поля `code`, `createdAt`, `deletedAt` и ещё 11 | [400](#updatefinanceaccountv1-http-400), [401](#updatefinanceaccountv1-http-401), [403](#updatefinanceaccountv1-http-403), [404](#updatefinanceaccountv1-http-404), [409](#updatefinanceaccountv1-http-409), [422](#updatefinanceaccountv1-http-422), [429](#updatefinanceaccountv1-http-429), [500](#updatefinanceaccountv1-http-500), [502](#updatefinanceaccountv1-http-502) |
 
 ## CreateFinanceAccountV1
 
@@ -24,7 +24,7 @@
 Создаёт данные ресурса `account` в группе «Finance.Account».
 
 ```go
-CreateFinanceAccountV1(ctx context.Context, request FinanceV1AccountCreateJSONRequestBody, timeoutSeconds *int) (*InternalFinanceAccountsAccountResponse, error)
+CreateFinanceAccountV1(ctx context.Context, request FinanceV1AccountCreateRequest, timeoutSeconds *int) (*FinanceAccountsAccountResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -35,11 +35,11 @@ CreateFinanceAccountV1(ctx context.Context, request FinanceV1AccountCreateJSONRe
 
 ### Тело запроса
 
-Тип аргумента `request` — [`FinanceV1AccountCreateJSONRequestBody`](../../api.gen.go#L28796).
+Тип аргумента `request` — [`FinanceV1AccountCreateRequest`](../../models.gen.go#L1686).
 
 OpenAPI требует JSON-тело.
 
-Модель JSON — [`InternalFinanceAccountsAccountCreateRequest`](models-internal-finance-accounts.md#internal-finance-accounts-accountcreaterequest).
+Модель JSON — [`FinanceAccountsAccountCreateRequest`](models-internal-finance-accounts.md#internal-finance-accounts-accountcreaterequest).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -69,7 +69,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.FinanceV1AccountCreateJSONRequestBody
+var request iikocloud.FinanceV1AccountCreateRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -84,7 +84,7 @@ if err != nil {
 
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| [201 Created](#createfinanceaccountv1-http-201) | Объект создан, поля `code`, `createdAt`, `deletedAt` и ещё 11 | [`InternalFinanceAccountsAccountResponse`](models-internal-finance-accounts.md#internal-finance-accounts-accountresponse) | [`*InternalFinanceAccountsAccountResponse`](../../api.gen.go#L24459) |
+| [201 Created](#createfinanceaccountv1-http-201) | Объект создан, поля `code`, `createdAt`, `deletedAt` и ещё 11 | [`FinanceAccountsAccountResponse`](models-internal-finance-accounts.md#internal-finance-accounts-accountresponse) | [`*FinanceAccountsAccountResponse`](../../models.gen.go#L1620) |
 | [400 Bad Request](../errors.md#http-400) | <a name="createfinanceaccountv1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="createfinanceaccountv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [403 Forbidden](../errors.md#http-403) | <a name="createfinanceaccountv1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
@@ -138,7 +138,7 @@ if err != nil {
 Удаляет данные ресурса `account` в группе «Finance.Account».
 
 ```go
-DeleteFinanceAccountV1(ctx context.Context, request FinanceV1AccountDeleteJSONRequestBody, timeoutSeconds *int) (*InternalFinanceAccountsAccountDeleteResponse, error)
+DeleteFinanceAccountV1(ctx context.Context, request FinanceV1AccountDeleteRequest, timeoutSeconds *int) (*FinanceAccountsAccountDeleteResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -149,11 +149,11 @@ DeleteFinanceAccountV1(ctx context.Context, request FinanceV1AccountDeleteJSONRe
 
 ### Тело запроса
 
-Тип аргумента `request` — [`FinanceV1AccountDeleteJSONRequestBody`](../../api.gen.go#L28799).
+Тип аргумента `request` — [`FinanceV1AccountDeleteRequest`](../../models.gen.go#L1689).
 
 OpenAPI требует JSON-тело.
 
-Модель JSON — [`InternalFinanceAccountsAccountDeleteRequest`](models-internal-finance-accounts.md#internal-finance-accounts-accountdeleterequest).
+Модель JSON — [`FinanceAccountsAccountDeleteRequest`](models-internal-finance-accounts.md#internal-finance-accounts-accountdeleterequest).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -172,7 +172,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.FinanceV1AccountDeleteJSONRequestBody
+var request iikocloud.FinanceV1AccountDeleteRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -187,7 +187,7 @@ if err != nil {
 
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| [200 OK](#deletefinanceaccountv1-http-200) | Поля `id`, `isDeleted` | [`InternalFinanceAccountsAccountDeleteResponse`](models-internal-finance-accounts.md#internal-finance-accounts-accountdeleteresponse) | [`*InternalFinanceAccountsAccountDeleteResponse`](../../api.gen.go#L24417) |
+| [200 OK](#deletefinanceaccountv1-http-200) | Поля `id`, `isDeleted` | [`FinanceAccountsAccountDeleteResponse`](models-internal-finance-accounts.md#internal-finance-accounts-accountdeleteresponse) | [`*FinanceAccountsAccountDeleteResponse`](../../models.gen.go#L1608) |
 | [400 Bad Request](../errors.md#http-400) | <a name="deletefinanceaccountv1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="deletefinanceaccountv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [403 Forbidden](../errors.md#http-403) | <a name="deletefinanceaccountv1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
@@ -227,7 +227,7 @@ if err != nil {
 Читает данные ресурса `account` в группе «Finance.Account».
 
 ```go
-GetFinanceAccountV1(ctx context.Context, request FinanceV1AccountGetJSONRequestBody, timeoutSeconds *int) (*InternalFinanceAccountsAccountResponse, error)
+GetFinanceAccountV1(ctx context.Context, request FinanceV1AccountGetRequest, timeoutSeconds *int) (*FinanceAccountsAccountResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -238,11 +238,11 @@ GetFinanceAccountV1(ctx context.Context, request FinanceV1AccountGetJSONRequestB
 
 ### Тело запроса
 
-Тип аргумента `request` — [`FinanceV1AccountGetJSONRequestBody`](../../api.gen.go#L28802).
+Тип аргумента `request` — [`FinanceV1AccountGetRequest`](../../models.gen.go#L1692).
 
 OpenAPI требует JSON-тело.
 
-Модель JSON — [`InternalFinanceAccountsAccountGetRequest`](models-internal-finance-accounts.md#internal-finance-accounts-accountgetrequest).
+Модель JSON — [`FinanceAccountsAccountGetRequest`](models-internal-finance-accounts.md#internal-finance-accounts-accountgetrequest).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -261,7 +261,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.FinanceV1AccountGetJSONRequestBody
+var request iikocloud.FinanceV1AccountGetRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -276,7 +276,7 @@ if err != nil {
 
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| [200 OK](#getfinanceaccountv1-http-200) | Поля `code`, `createdAt`, `deletedAt` и ещё 11 | [`InternalFinanceAccountsAccountResponse`](models-internal-finance-accounts.md#internal-finance-accounts-accountresponse) | [`*InternalFinanceAccountsAccountResponse`](../../api.gen.go#L24459) |
+| [200 OK](#getfinanceaccountv1-http-200) | Поля `code`, `createdAt`, `deletedAt` и ещё 11 | [`FinanceAccountsAccountResponse`](models-internal-finance-accounts.md#internal-finance-accounts-accountresponse) | [`*FinanceAccountsAccountResponse`](../../models.gen.go#L1620) |
 | [400 Bad Request](../errors.md#http-400) | <a name="getfinanceaccountv1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="getfinanceaccountv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [403 Forbidden](../errors.md#http-403) | <a name="getfinanceaccountv1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
@@ -328,7 +328,7 @@ if err != nil {
 Читает справочник финансовых счетов для использования в финансовых операциях.
 
 ```go
-ListFinanceAccountsV1(ctx context.Context, request FinanceV1AccountListJSONRequestBody, timeoutSeconds *int) (*InternalFinanceAccountsAccountListResponse, error)
+ListFinanceAccountsV1(ctx context.Context, request FinanceV1AccountListRequest, timeoutSeconds *int) (*FinanceAccountsAccountListResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -339,15 +339,15 @@ ListFinanceAccountsV1(ctx context.Context, request FinanceV1AccountListJSONReque
 
 ### Тело запроса
 
-Тип аргумента `request` — [`FinanceV1AccountListJSONRequestBody`](../../api.gen.go#L28805).
+Тип аргумента `request` — [`FinanceV1AccountListRequest`](../../models.gen.go#L1695).
 
 OpenAPI требует JSON-тело.
 
-Модель JSON — [`InternalFinanceAccountsAccountListRequest`](models-internal-finance-accounts.md#internal-finance-accounts-accountlistrequest).
+Модель JSON — [`FinanceAccountsAccountListRequest`](models-internal-finance-accounts.md#internal-finance-accounts-accountlistrequest).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
-| `filters` | Условия, по которым отбираются записи. | массив [`InternalFinanceAccountsFilter`](models-internal-finance-accounts.md#internal-finance-accounts-filter) | обязательное | — |
+| `filters` | Условия, по которым отбираются записи. | массив [`FinanceAccountsFilter`](models-internal-finance-accounts.md#internal-finance-accounts-filter) | обязательное | — |
 | `limit` | Верхняя граница числа элементов в одной странице выдачи. | `integer` | обязательное | — |
 | `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | обязательное | — |
 
@@ -368,7 +368,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.FinanceV1AccountListJSONRequestBody
+var request iikocloud.FinanceV1AccountListRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -383,7 +383,7 @@ if err != nil {
 
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| [200 OK](#listfinanceaccountsv1-http-200) | Поля `accounts`, `count` | [`InternalFinanceAccountsAccountListResponse`](models-internal-finance-accounts.md#internal-finance-accounts-accountlistresponse) | [`*InternalFinanceAccountsAccountListResponse`](../../api.gen.go#L24444) |
+| [200 OK](#listfinanceaccountsv1-http-200) | Поля `accounts`, `count` | [`FinanceAccountsAccountListResponse`](models-internal-finance-accounts.md#internal-finance-accounts-accountlistresponse) | [`*FinanceAccountsAccountListResponse`](../../models.gen.go#L1617) |
 | [400 Bad Request](../errors.md#http-400) | <a name="listfinanceaccountsv1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="listfinanceaccountsv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [403 Forbidden](../errors.md#http-403) | <a name="listfinanceaccountsv1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
@@ -400,7 +400,7 @@ if err != nil {
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
-| `accounts` | Подробности приведены в описании схемы OpenAPI. | массив [`InternalFinanceAccountsAccount`](models-internal-finance-accounts.md#internal-finance-accounts-account) | необязательное | — |
+| `accounts` | Подробности приведены в описании схемы OpenAPI. | массив [`FinanceAccountsAccount`](models-internal-finance-accounts.md#internal-finance-accounts-account) | необязательное | — |
 | `count` | Количество записей или элементов. В ответе списка сопоставьте его с limit и offset. | `integer` | необязательное | — |
 | `limit` | Верхняя граница числа элементов в одной странице выдачи. | `integer` | необязательное | — |
 | `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
@@ -423,7 +423,7 @@ if err != nil {
 Восстанавливает данные ресурса `account` в группе «Finance.Account».
 
 ```go
-RestoreFinanceAccountV1(ctx context.Context, request FinanceV1AccountRestoreJSONRequestBody, timeoutSeconds *int) (*InternalFinanceAccountsAccountRestoreResponse, error)
+RestoreFinanceAccountV1(ctx context.Context, request FinanceV1AccountRestoreRequest, timeoutSeconds *int) (*FinanceAccountsAccountRestoreResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -434,11 +434,11 @@ RestoreFinanceAccountV1(ctx context.Context, request FinanceV1AccountRestoreJSON
 
 ### Тело запроса
 
-Тип аргумента `request` — [`FinanceV1AccountRestoreJSONRequestBody`](../../api.gen.go#L28808).
+Тип аргумента `request` — [`FinanceV1AccountRestoreRequest`](../../models.gen.go#L1701).
 
 OpenAPI требует JSON-тело.
 
-Модель JSON — [`InternalFinanceAccountsAccountRestoreRequest`](models-internal-finance-accounts.md#internal-finance-accounts-accountrestorerequest).
+Модель JSON — [`FinanceAccountsAccountRestoreRequest`](models-internal-finance-accounts.md#internal-finance-accounts-accountrestorerequest).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -459,7 +459,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.FinanceV1AccountRestoreJSONRequestBody
+var request iikocloud.FinanceV1AccountRestoreRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -474,7 +474,7 @@ if err != nil {
 
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| [200 OK](#restorefinanceaccountv1-http-200) | Поля `id`, `isDeleted`, `restoreDescendants` | [`InternalFinanceAccountsAccountRestoreResponse`](models-internal-finance-accounts.md#internal-finance-accounts-accountrestoreresponse) | [`*InternalFinanceAccountsAccountRestoreResponse`](../../api.gen.go#L24516) |
+| [200 OK](#restorefinanceaccountv1-http-200) | Поля `id`, `isDeleted`, `restoreDescendants` | [`FinanceAccountsAccountRestoreResponse`](models-internal-finance-accounts.md#internal-finance-accounts-accountrestoreresponse) | [`*FinanceAccountsAccountRestoreResponse`](../../models.gen.go#L1626) |
 | [400 Bad Request](../errors.md#http-400) | <a name="restorefinanceaccountv1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="restorefinanceaccountv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [403 Forbidden](../errors.md#http-403) | <a name="restorefinanceaccountv1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
@@ -515,7 +515,7 @@ if err != nil {
 Обновляет данные ресурса `account` в группе «Finance.Account».
 
 ```go
-UpdateFinanceAccountV1(ctx context.Context, request FinanceV1AccountUpdateJSONRequestBody, timeoutSeconds *int) (*InternalFinanceAccountsAccountResponse, error)
+UpdateFinanceAccountV1(ctx context.Context, request FinanceV1AccountUpdateRequest, timeoutSeconds *int) (*FinanceAccountsAccountResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -526,11 +526,11 @@ UpdateFinanceAccountV1(ctx context.Context, request FinanceV1AccountUpdateJSONRe
 
 ### Тело запроса
 
-Тип аргумента `request` — [`FinanceV1AccountUpdateJSONRequestBody`](../../api.gen.go#L28811).
+Тип аргумента `request` — [`FinanceV1AccountUpdateRequest`](../../models.gen.go#L1710).
 
 OpenAPI требует JSON-тело.
 
-Модель JSON — [`InternalFinanceAccountsAccountUpdateRequest`](models-internal-finance-accounts.md#internal-finance-accounts-accountupdaterequest).
+Модель JSON — [`FinanceAccountsAccountUpdateRequest`](models-internal-finance-accounts.md#internal-finance-accounts-accountupdaterequest).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -561,7 +561,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.FinanceV1AccountUpdateJSONRequestBody
+var request iikocloud.FinanceV1AccountUpdateRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -576,7 +576,7 @@ if err != nil {
 
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| [200 OK](#updatefinanceaccountv1-http-200) | Поля `code`, `createdAt`, `deletedAt` и ещё 11 | [`InternalFinanceAccountsAccountResponse`](models-internal-finance-accounts.md#internal-finance-accounts-accountresponse) | [`*InternalFinanceAccountsAccountResponse`](../../api.gen.go#L24459) |
+| [200 OK](#updatefinanceaccountv1-http-200) | Поля `code`, `createdAt`, `deletedAt` и ещё 11 | [`FinanceAccountsAccountResponse`](models-internal-finance-accounts.md#internal-finance-accounts-accountresponse) | [`*FinanceAccountsAccountResponse`](../../models.gen.go#L1620) |
 | [400 Bad Request](../errors.md#http-400) | <a name="updatefinanceaccountv1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="updatefinanceaccountv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [403 Forbidden](../errors.md#http-403) | <a name="updatefinanceaccountv1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |

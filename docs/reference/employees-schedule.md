@@ -8,11 +8,11 @@
 
 | HTTP | Метод Connection | Request | Response | Успех | Ошибки по OpenAPI |
 | --- | --- | --- | --- | --- | --- |
-| <a name="index-createemployeesschedulev1"></a> `POST /api/employees/v1/schedule/create` | [`CreateEmployeesScheduleV1`](#createemployeesschedulev1) | [`EmployeesV1ScheduleCreateJSONRequestBody`](models-internal-schedule.md#internal-schedule-schedulecreaterequest) | [`*InternalScheduleScheduleResponse`](models-internal-schedule.md#internal-schedule-scheduleresponse) | [200](#createemployeesschedulev1-http-200) — Поля `created`, `dateFrom`, `dateTo` и ещё 13 | [400](#createemployeesschedulev1-http-400), [401](#createemployeesschedulev1-http-401), [403](#createemployeesschedulev1-http-403), [404](#createemployeesschedulev1-http-404), [409](#createemployeesschedulev1-http-409), [422](#createemployeesschedulev1-http-422), [429](#createemployeesschedulev1-http-429), [500](#createemployeesschedulev1-http-500), [502](#createemployeesschedulev1-http-502) |
-| <a name="index-deleteemployeesschedulev1"></a> `POST /api/employees/v1/schedule/delete` | [`DeleteEmployeesScheduleV1`](#deleteemployeesschedulev1) | [`EmployeesV1ScheduleDeleteJSONRequestBody`](models-internal-schedule.md#internal-schedule-scheduledeleterequest) | [`*InternalScheduleScheduleDeleteResponse`](models-internal-schedule.md#internal-schedule-scheduledeleteresponse) | [200](#deleteemployeesschedulev1-http-200) — Поля `deleted`, `id` | [400](#deleteemployeesschedulev1-http-400), [401](#deleteemployeesschedulev1-http-401), [403](#deleteemployeesschedulev1-http-403), [404](#deleteemployeesschedulev1-http-404), [409](#deleteemployeesschedulev1-http-409), [422](#deleteemployeesschedulev1-http-422), [429](#deleteemployeesschedulev1-http-429), [500](#deleteemployeesschedulev1-http-500), [502](#deleteemployeesschedulev1-http-502) |
-| <a name="index-listemployeesschedulesv1"></a> `POST /api/employees/v1/schedule/list` | [`ListEmployeesSchedulesV1`](#listemployeesschedulesv1) | [`EmployeesV1ScheduleListJSONRequestBody`](models-internal-schedule.md#internal-schedule-schedulelistrequest) | [`*InternalScheduleScheduleListResponse`](models-internal-schedule.md#internal-schedule-schedulelistresponse) | [200](#listemployeesschedulesv1-http-200) — Список в `items` | [400](#listemployeesschedulesv1-http-400), [401](#listemployeesschedulesv1-http-401), [403](#listemployeesschedulesv1-http-403), [404](#listemployeesschedulesv1-http-404), [409](#listemployeesschedulesv1-http-409), [429](#listemployeesschedulesv1-http-429), [500](#listemployeesschedulesv1-http-500), [502](#listemployeesschedulesv1-http-502) |
-| <a name="index-listemployeesschedulescheduletypesv1"></a> `POST /api/employees/v1/schedule/schedule_types/list` | [`ListEmployeesScheduleScheduleTypesV1`](#listemployeesschedulescheduletypesv1) | [`EmployeesV1ScheduleScheduleTypesListJSONRequestBody`](models-internal-schedule.md#internal-schedule-scheduletypelistrequest) | [`*InternalScheduleScheduleTypeListResponse`](models-internal-schedule.md#internal-schedule-scheduletypelistresponse) | [200](#listemployeesschedulescheduletypesv1-http-200) — Список в `items` | [400](#listemployeesschedulescheduletypesv1-http-400), [401](#listemployeesschedulescheduletypesv1-http-401), [403](#listemployeesschedulescheduletypesv1-http-403), [404](#listemployeesschedulescheduletypesv1-http-404), [429](#listemployeesschedulescheduletypesv1-http-429), [500](#listemployeesschedulescheduletypesv1-http-500), [502](#listemployeesschedulescheduletypesv1-http-502) |
-| <a name="index-updateemployeesschedulev1"></a> `POST /api/employees/v1/schedule/update` | [`UpdateEmployeesScheduleV1`](#updateemployeesschedulev1) | [`EmployeesV1ScheduleUpdateJSONRequestBody`](models-internal-schedule.md#internal-schedule-scheduleupdaterequest) | [`*InternalScheduleScheduleResponse`](models-internal-schedule.md#internal-schedule-scheduleresponse) | [200](#updateemployeesschedulev1-http-200) — Поля `created`, `dateFrom`, `dateTo` и ещё 13 | [400](#updateemployeesschedulev1-http-400), [401](#updateemployeesschedulev1-http-401), [403](#updateemployeesschedulev1-http-403), [404](#updateemployeesschedulev1-http-404), [409](#updateemployeesschedulev1-http-409), [422](#updateemployeesschedulev1-http-422), [429](#updateemployeesschedulev1-http-429), [500](#updateemployeesschedulev1-http-500), [502](#updateemployeesschedulev1-http-502) |
+| <a name="index-createemployeesschedulev1"></a> `POST /api/employees/v1/schedule/create` | [`CreateEmployeesScheduleV1`](#createemployeesschedulev1) | [`EmployeesV1ScheduleCreateRequest`](models-internal-schedule.md#internal-schedule-schedulecreaterequest) | [`*ScheduleScheduleResponse`](models-internal-schedule.md#internal-schedule-scheduleresponse) | [200](#createemployeesschedulev1-http-200) — Поля `created`, `dateFrom`, `dateTo` и ещё 13 | [400](#createemployeesschedulev1-http-400), [401](#createemployeesschedulev1-http-401), [403](#createemployeesschedulev1-http-403), [404](#createemployeesschedulev1-http-404), [409](#createemployeesschedulev1-http-409), [422](#createemployeesschedulev1-http-422), [429](#createemployeesschedulev1-http-429), [500](#createemployeesschedulev1-http-500), [502](#createemployeesschedulev1-http-502) |
+| <a name="index-deleteemployeesschedulev1"></a> `POST /api/employees/v1/schedule/delete` | [`DeleteEmployeesScheduleV1`](#deleteemployeesschedulev1) | [`EmployeesV1ScheduleDeleteRequest`](models-internal-schedule.md#internal-schedule-scheduledeleterequest) | [`*ScheduleScheduleDeleteResponse`](models-internal-schedule.md#internal-schedule-scheduledeleteresponse) | [200](#deleteemployeesschedulev1-http-200) — Поля `deleted`, `id` | [400](#deleteemployeesschedulev1-http-400), [401](#deleteemployeesschedulev1-http-401), [403](#deleteemployeesschedulev1-http-403), [404](#deleteemployeesschedulev1-http-404), [409](#deleteemployeesschedulev1-http-409), [422](#deleteemployeesschedulev1-http-422), [429](#deleteemployeesschedulev1-http-429), [500](#deleteemployeesschedulev1-http-500), [502](#deleteemployeesschedulev1-http-502) |
+| <a name="index-listemployeesschedulesv1"></a> `POST /api/employees/v1/schedule/list` | [`ListEmployeesSchedulesV1`](#listemployeesschedulesv1) | [`EmployeesV1ScheduleListRequest`](models-internal-schedule.md#internal-schedule-schedulelistrequest) | [`*ScheduleScheduleListResponse`](models-internal-schedule.md#internal-schedule-schedulelistresponse) | [200](#listemployeesschedulesv1-http-200) — Список в `items` | [400](#listemployeesschedulesv1-http-400), [401](#listemployeesschedulesv1-http-401), [403](#listemployeesschedulesv1-http-403), [404](#listemployeesschedulesv1-http-404), [409](#listemployeesschedulesv1-http-409), [429](#listemployeesschedulesv1-http-429), [500](#listemployeesschedulesv1-http-500), [502](#listemployeesschedulesv1-http-502) |
+| <a name="index-listemployeesschedulescheduletypesv1"></a> `POST /api/employees/v1/schedule/schedule_types/list` | [`ListEmployeesScheduleScheduleTypesV1`](#listemployeesschedulescheduletypesv1) | [`EmployeesV1ScheduleScheduleTypesListRequest`](models-internal-schedule.md#internal-schedule-scheduletypelistrequest) | [`*ScheduleScheduleTypeListResponse`](models-internal-schedule.md#internal-schedule-scheduletypelistresponse) | [200](#listemployeesschedulescheduletypesv1-http-200) — Список в `items` | [400](#listemployeesschedulescheduletypesv1-http-400), [401](#listemployeesschedulescheduletypesv1-http-401), [403](#listemployeesschedulescheduletypesv1-http-403), [404](#listemployeesschedulescheduletypesv1-http-404), [429](#listemployeesschedulescheduletypesv1-http-429), [500](#listemployeesschedulescheduletypesv1-http-500), [502](#listemployeesschedulescheduletypesv1-http-502) |
+| <a name="index-updateemployeesschedulev1"></a> `POST /api/employees/v1/schedule/update` | [`UpdateEmployeesScheduleV1`](#updateemployeesschedulev1) | [`EmployeesV1ScheduleUpdateRequest`](models-internal-schedule.md#internal-schedule-scheduleupdaterequest) | [`*ScheduleScheduleResponse`](models-internal-schedule.md#internal-schedule-scheduleresponse) | [200](#updateemployeesschedulev1-http-200) — Поля `created`, `dateFrom`, `dateTo` и ещё 13 | [400](#updateemployeesschedulev1-http-400), [401](#updateemployeesschedulev1-http-401), [403](#updateemployeesschedulev1-http-403), [404](#updateemployeesschedulev1-http-404), [409](#updateemployeesschedulev1-http-409), [422](#updateemployeesschedulev1-http-422), [429](#updateemployeesschedulev1-http-429), [500](#updateemployeesschedulev1-http-500), [502](#updateemployeesschedulev1-http-502) |
 
 ## CreateEmployeesScheduleV1
 
@@ -23,7 +23,7 @@
 Создаёт данные ресурса `schedule` в группе «Employees.Schedule».
 
 ```go
-CreateEmployeesScheduleV1(ctx context.Context, request EmployeesV1ScheduleCreateJSONRequestBody, timeoutSeconds *int) (*InternalScheduleScheduleResponse, error)
+CreateEmployeesScheduleV1(ctx context.Context, request EmployeesV1ScheduleCreateRequest, timeoutSeconds *int) (*ScheduleScheduleResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -34,11 +34,11 @@ CreateEmployeesScheduleV1(ctx context.Context, request EmployeesV1ScheduleCreate
 
 ### Тело запроса
 
-Тип аргумента `request` — [`EmployeesV1ScheduleCreateJSONRequestBody`](../../api.gen.go#L28775).
+Тип аргумента `request` — [`EmployeesV1ScheduleCreateRequest`](../../models.gen.go#L1530).
 
 OpenAPI требует JSON-тело.
 
-Модель JSON — [`InternalScheduleScheduleCreateRequest`](models-internal-schedule.md#internal-schedule-schedulecreaterequest).
+Модель JSON — [`ScheduleScheduleCreateRequest`](models-internal-schedule.md#internal-schedule-schedulecreaterequest).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -67,7 +67,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.EmployeesV1ScheduleCreateJSONRequestBody
+var request iikocloud.EmployeesV1ScheduleCreateRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -82,7 +82,7 @@ if err != nil {
 
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| [200 OK](#createemployeesschedulev1-http-200) | Поля `created`, `dateFrom`, `dateTo` и ещё 13 | [`InternalScheduleScheduleResponse`](models-internal-schedule.md#internal-schedule-scheduleresponse) | [`*InternalScheduleScheduleResponse`](../../api.gen.go#L25368) |
+| [200 OK](#createemployeesschedulev1-http-200) | Поля `created`, `dateFrom`, `dateTo` и ещё 13 | [`ScheduleScheduleResponse`](models-internal-schedule.md#internal-schedule-scheduleresponse) | [`*ScheduleScheduleResponse`](../../models.gen.go#L3048) |
 | [400 Bad Request](../errors.md#http-400) | <a name="createemployeesschedulev1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="createemployeesschedulev1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [403 Forbidden](../errors.md#http-403) | <a name="createemployeesschedulev1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
@@ -112,7 +112,7 @@ if err != nil {
 | `nonPaidMinutes` | Данные — `non` / оплата / `minutes`. | `integer` | необязательное | — |
 | `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | необязательное | — |
 | `organizationName` | Название — организация. | `string` | необязательное | — |
-| `paymentDetails` | Данные — оплата / `details`. | `allOf` ([`InternalScheduleSchedulePaymentDetails`](models-internal-schedule.md#internal-schedule-schedulepaymentdetails)) | необязательное | — |
+| `paymentDetails` | Данные — оплата / `details`. | `allOf` ([`ScheduleSchedulePaymentDetails`](models-internal-schedule.md#internal-schedule-schedulepaymentdetails)) | необязательное | — |
 | `roleId` | Идентификатор — роль. | `string` (`uuid`) | необязательное | — |
 | `roleName` | Название — роль. | `string` | необязательное | — |
 | `scheduleTypeCode` | Код — график / вид. | `string` | необязательное | — |
@@ -136,7 +136,7 @@ if err != nil {
 Удаляет данные ресурса `schedule` в группе «Employees.Schedule».
 
 ```go
-DeleteEmployeesScheduleV1(ctx context.Context, request EmployeesV1ScheduleDeleteJSONRequestBody, timeoutSeconds *int) (*InternalScheduleScheduleDeleteResponse, error)
+DeleteEmployeesScheduleV1(ctx context.Context, request EmployeesV1ScheduleDeleteRequest, timeoutSeconds *int) (*ScheduleScheduleDeleteResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -147,11 +147,11 @@ DeleteEmployeesScheduleV1(ctx context.Context, request EmployeesV1ScheduleDelete
 
 ### Тело запроса
 
-Тип аргумента `request` — [`EmployeesV1ScheduleDeleteJSONRequestBody`](../../api.gen.go#L28778).
+Тип аргумента `request` — [`EmployeesV1ScheduleDeleteRequest`](../../models.gen.go#L1533).
 
 OpenAPI требует JSON-тело.
 
-Модель JSON — [`InternalScheduleScheduleDeleteRequest`](models-internal-schedule.md#internal-schedule-scheduledeleterequest).
+Модель JSON — [`ScheduleScheduleDeleteRequest`](models-internal-schedule.md#internal-schedule-scheduledeleterequest).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -172,7 +172,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.EmployeesV1ScheduleDeleteJSONRequestBody
+var request iikocloud.EmployeesV1ScheduleDeleteRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -187,7 +187,7 @@ if err != nil {
 
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| [200 OK](#deleteemployeesschedulev1-http-200) | Поля `deleted`, `id` | [`InternalScheduleScheduleDeleteResponse`](models-internal-schedule.md#internal-schedule-scheduledeleteresponse) | [`*InternalScheduleScheduleDeleteResponse`](../../api.gen.go#L25296) |
+| [200 OK](#deleteemployeesschedulev1-http-200) | Поля `deleted`, `id` | [`ScheduleScheduleDeleteResponse`](models-internal-schedule.md#internal-schedule-scheduledeleteresponse) | [`*ScheduleScheduleDeleteResponse`](../../models.gen.go#L3036) |
 | [400 Bad Request](../errors.md#http-400) | <a name="deleteemployeesschedulev1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="deleteemployeesschedulev1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [403 Forbidden](../errors.md#http-403) | <a name="deleteemployeesschedulev1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
@@ -227,7 +227,7 @@ if err != nil {
 Получает список данные ресурса `schedule` в группе «Employees.Schedule».
 
 ```go
-ListEmployeesSchedulesV1(ctx context.Context, request EmployeesV1ScheduleListJSONRequestBody, timeoutSeconds *int) (*InternalScheduleScheduleListResponse, error)
+ListEmployeesSchedulesV1(ctx context.Context, request EmployeesV1ScheduleListRequest, timeoutSeconds *int) (*ScheduleScheduleListResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -238,11 +238,11 @@ ListEmployeesSchedulesV1(ctx context.Context, request EmployeesV1ScheduleListJSO
 
 ### Тело запроса
 
-Тип аргумента `request` — [`EmployeesV1ScheduleListJSONRequestBody`](../../api.gen.go#L28781).
+Тип аргумента `request` — [`EmployeesV1ScheduleListRequest`](../../models.gen.go#L1536).
 
 OpenAPI требует JSON-тело.
 
-Модель JSON — [`InternalScheduleScheduleListRequest`](models-internal-schedule.md#internal-schedule-schedulelistrequest).
+Модель JSON — [`ScheduleScheduleListRequest`](models-internal-schedule.md#internal-schedule-schedulelistrequest).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -272,7 +272,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.EmployeesV1ScheduleListJSONRequestBody
+var request iikocloud.EmployeesV1ScheduleListRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -287,7 +287,7 @@ if err != nil {
 
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| [200 OK](#listemployeesschedulesv1-http-200) | Список в `items` | [`InternalScheduleScheduleListResponse`](models-internal-schedule.md#internal-schedule-schedulelistresponse) | [`*InternalScheduleScheduleListResponse`](../../api.gen.go#L25329) |
+| [200 OK](#listemployeesschedulesv1-http-200) | Список в `items` | [`ScheduleScheduleListResponse`](models-internal-schedule.md#internal-schedule-schedulelistresponse) | [`*ScheduleScheduleListResponse`](../../models.gen.go#L3042) |
 | [400 Bad Request](../errors.md#http-400) | <a name="listemployeesschedulesv1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="listemployeesschedulesv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [403 Forbidden](../errors.md#http-403) | <a name="listemployeesschedulesv1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
@@ -306,7 +306,7 @@ if err != nil {
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
-| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`InternalScheduleScheduleResponse`](models-internal-schedule.md#internal-schedule-scheduleresponse) | необязательное | — |
+| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`ScheduleScheduleResponse`](models-internal-schedule.md#internal-schedule-scheduleresponse) | необязательное | — |
 | `limit` | Верхняя граница числа элементов в одной странице выдачи. | `integer` | необязательное | — |
 | `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
 | `totalCount` | Общее число записей, удовлетворяющих запросу, до разбиения на страницы. | `integer` | необязательное | — |
@@ -334,7 +334,7 @@ if err != nil {
 Получает список данные ресурса `schedule_types` в группе «Employees.Schedule».
 
 ```go
-ListEmployeesScheduleScheduleTypesV1(ctx context.Context, request EmployeesV1ScheduleScheduleTypesListJSONRequestBody, timeoutSeconds *int) (*InternalScheduleScheduleTypeListResponse, error)
+ListEmployeesScheduleScheduleTypesV1(ctx context.Context, request EmployeesV1ScheduleScheduleTypesListRequest, timeoutSeconds *int) (*ScheduleScheduleTypeListResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -345,11 +345,11 @@ ListEmployeesScheduleScheduleTypesV1(ctx context.Context, request EmployeesV1Sch
 
 ### Тело запроса
 
-Тип аргумента `request` — [`EmployeesV1ScheduleScheduleTypesListJSONRequestBody`](../../api.gen.go#L28784).
+Тип аргумента `request` — [`EmployeesV1ScheduleScheduleTypesListRequest`](../../models.gen.go#L1539).
 
 OpenAPI требует JSON-тело.
 
-Модель JSON — [`InternalScheduleScheduleTypeListRequest`](models-internal-schedule.md#internal-schedule-scheduletypelistrequest).
+Модель JSON — [`ScheduleScheduleTypeListRequest`](models-internal-schedule.md#internal-schedule-scheduletypelistrequest).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -373,7 +373,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.EmployeesV1ScheduleScheduleTypesListJSONRequestBody
+var request iikocloud.EmployeesV1ScheduleScheduleTypesListRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -388,7 +388,7 @@ if err != nil {
 
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| [200 OK](#listemployeesschedulescheduletypesv1-http-200) | Список в `items` | [`InternalScheduleScheduleTypeListResponse`](models-internal-schedule.md#internal-schedule-scheduletypelistresponse) | [`*InternalScheduleScheduleTypeListResponse`](../../api.gen.go#L25431) |
+| [200 OK](#listemployeesschedulescheduletypesv1-http-200) | Список в `items` | [`ScheduleScheduleTypeListResponse`](models-internal-schedule.md#internal-schedule-scheduletypelistresponse) | [`*ScheduleScheduleTypeListResponse`](../../models.gen.go#L3054) |
 | [400 Bad Request](../errors.md#http-400) | <a name="listemployeesschedulescheduletypesv1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="listemployeesschedulescheduletypesv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [403 Forbidden](../errors.md#http-403) | <a name="listemployeesschedulescheduletypesv1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
@@ -406,7 +406,7 @@ if err != nil {
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
-| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`InternalScheduleScheduleTypeResponse`](models-internal-schedule.md#internal-schedule-scheduletyperesponse) | необязательное | — |
+| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`ScheduleScheduleTypeResponse`](models-internal-schedule.md#internal-schedule-scheduletyperesponse) | необязательное | — |
 | `limit` | Верхняя граница числа элементов в одной странице выдачи. | `integer` | необязательное | — |
 | `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
 | `totalCount` | Общее число записей, удовлетворяющих запросу, до разбиения на страницы. | `integer` | необязательное | — |
@@ -435,7 +435,7 @@ if err != nil {
 Обновляет данные ресурса `schedule` в группе «Employees.Schedule».
 
 ```go
-UpdateEmployeesScheduleV1(ctx context.Context, request EmployeesV1ScheduleUpdateJSONRequestBody, timeoutSeconds *int) (*InternalScheduleScheduleResponse, error)
+UpdateEmployeesScheduleV1(ctx context.Context, request EmployeesV1ScheduleUpdateRequest, timeoutSeconds *int) (*ScheduleScheduleResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -446,11 +446,11 @@ UpdateEmployeesScheduleV1(ctx context.Context, request EmployeesV1ScheduleUpdate
 
 ### Тело запроса
 
-Тип аргумента `request` — [`EmployeesV1ScheduleUpdateJSONRequestBody`](../../api.gen.go#L28787).
+Тип аргумента `request` — [`EmployeesV1ScheduleUpdateRequest`](../../models.gen.go#L1542).
 
 OpenAPI требует JSON-тело.
 
-Модель JSON — [`InternalScheduleScheduleUpdateRequest`](models-internal-schedule.md#internal-schedule-scheduleupdaterequest).
+Модель JSON — [`ScheduleScheduleUpdateRequest`](models-internal-schedule.md#internal-schedule-scheduleupdaterequest).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -476,7 +476,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.EmployeesV1ScheduleUpdateJSONRequestBody
+var request iikocloud.EmployeesV1ScheduleUpdateRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -491,7 +491,7 @@ if err != nil {
 
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| [200 OK](#updateemployeesschedulev1-http-200) | Поля `created`, `dateFrom`, `dateTo` и ещё 13 | [`InternalScheduleScheduleResponse`](models-internal-schedule.md#internal-schedule-scheduleresponse) | [`*InternalScheduleScheduleResponse`](../../api.gen.go#L25368) |
+| [200 OK](#updateemployeesschedulev1-http-200) | Поля `created`, `dateFrom`, `dateTo` и ещё 13 | [`ScheduleScheduleResponse`](models-internal-schedule.md#internal-schedule-scheduleresponse) | [`*ScheduleScheduleResponse`](../../models.gen.go#L3048) |
 | [400 Bad Request](../errors.md#http-400) | <a name="updateemployeesschedulev1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="updateemployeesschedulev1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [403 Forbidden](../errors.md#http-403) | <a name="updateemployeesschedulev1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
@@ -521,7 +521,7 @@ if err != nil {
 | `nonPaidMinutes` | Данные — `non` / оплата / `minutes`. | `integer` | необязательное | — |
 | `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | необязательное | — |
 | `organizationName` | Название — организация. | `string` | необязательное | — |
-| `paymentDetails` | Данные — оплата / `details`. | `allOf` ([`InternalScheduleSchedulePaymentDetails`](models-internal-schedule.md#internal-schedule-schedulepaymentdetails)) | необязательное | — |
+| `paymentDetails` | Данные — оплата / `details`. | `allOf` ([`ScheduleSchedulePaymentDetails`](models-internal-schedule.md#internal-schedule-schedulepaymentdetails)) | необязательное | — |
 | `roleId` | Идентификатор — роль. | `string` (`uuid`) | необязательное | — |
 | `roleName` | Название — роль. | `string` | необязательное | — |
 | `scheduleTypeCode` | Код — график / вид. | `string` | необязательное | — |

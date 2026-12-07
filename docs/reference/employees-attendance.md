@@ -8,12 +8,12 @@
 
 | HTTP | Метод Connection | Request | Response | Успех | Ошибки по OpenAPI |
 | --- | --- | --- | --- | --- | --- |
-| <a name="index-listemployeesattendancetypesv1"></a> `POST /api/employees/v1/attendance-type/list` | [`ListEmployeesAttendanceTypesV1`](#listemployeesattendancetypesv1) | [`EmployeesV1AttendanceTypeListJSONRequestBody`](models-attendance.md#attendancetypelistrequest) | [`*InternalAttendanceAttendanceTypeListResponse`](models-internal-attendance.md#internal-attendance-attendancetypelistresponse) | [200](#listemployeesattendancetypesv1-http-200) — Список в `items` | [400](#listemployeesattendancetypesv1-http-400), [401](#listemployeesattendancetypesv1-http-401), [403](#listemployeesattendancetypesv1-http-403), [404](#listemployeesattendancetypesv1-http-404), [429](#listemployeesattendancetypesv1-http-429), [500](#listemployeesattendancetypesv1-http-500), [502](#listemployeesattendancetypesv1-http-502) |
-| <a name="index-listemployeesattendanceavailabilitiesv1"></a> `POST /api/employees/v1/attendance/availability/list` | [`ListEmployeesAttendanceAvailabilitiesV1`](#listemployeesattendanceavailabilitiesv1) | [`EmployeesV1AttendanceAvailabilityListJSONRequestBody`](models-internal-attendance.md#internal-attendance-availabilitylistrequest) | [`*InternalAttendanceAvailabilityListResponse`](models-internal-attendance.md#internal-attendance-availabilitylistresponse) | [200](#listemployeesattendanceavailabilitiesv1-http-200) — Список в `items` | [400](#listemployeesattendanceavailabilitiesv1-http-400), [401](#listemployeesattendanceavailabilitiesv1-http-401), [403](#listemployeesattendanceavailabilitiesv1-http-403), [404](#listemployeesattendanceavailabilitiesv1-http-404), [429](#listemployeesattendanceavailabilitiesv1-http-429), [500](#listemployeesattendanceavailabilitiesv1-http-500), [502](#listemployeesattendanceavailabilitiesv1-http-502) |
-| <a name="index-createemployeesattendancev1"></a> `POST /api/employees/v1/attendance/create` | [`CreateEmployeesAttendanceV1`](#createemployeesattendancev1) | [`EmployeesV1AttendanceCreateJSONRequestBody`](models-internal-attendance.md#internal-attendance-attendancecreaterequest) | [`*InternalAttendanceAttendanceCreateResponse`](models-internal-attendance.md#internal-attendance-attendancecreateresponse) | [201](#createemployeesattendancev1-http-201) — Объект создан, поля `attendance` | [400](#createemployeesattendancev1-http-400), [401](#createemployeesattendancev1-http-401), [403](#createemployeesattendancev1-http-403), [404](#createemployeesattendancev1-http-404), [409](#createemployeesattendancev1-http-409), [422](#createemployeesattendancev1-http-422), [429](#createemployeesattendancev1-http-429), [500](#createemployeesattendancev1-http-500), [502](#createemployeesattendancev1-http-502) |
-| <a name="index-deleteemployeesattendancev1"></a> `POST /api/employees/v1/attendance/delete` | [`DeleteEmployeesAttendanceV1`](#deleteemployeesattendancev1) | [`EmployeesV1AttendanceDeleteJSONRequestBody`](models-internal-attendance.md#internal-attendance-attendancedeleterequest) | [`*InternalAttendanceAttendanceDeleteResponse`](models-internal-attendance.md#internal-attendance-attendancedeleteresponse) | [200](#deleteemployeesattendancev1-http-200) — Поля `id` | [400](#deleteemployeesattendancev1-http-400), [401](#deleteemployeesattendancev1-http-401), [403](#deleteemployeesattendancev1-http-403), [404](#deleteemployeesattendancev1-http-404), [409](#deleteemployeesattendancev1-http-409), [422](#deleteemployeesattendancev1-http-422), [429](#deleteemployeesattendancev1-http-429), [500](#deleteemployeesattendancev1-http-500), [502](#deleteemployeesattendancev1-http-502) |
-| <a name="index-listemployeesattendancesv1"></a> `POST /api/employees/v1/attendance/list` | [`ListEmployeesAttendancesV1`](#listemployeesattendancesv1) | [`EmployeesV1AttendanceListJSONRequestBody`](models-internal-attendance.md#internal-attendance-attendancelistrequest) | [`*InternalAttendanceAttendanceListResponse`](models-internal-attendance.md#internal-attendance-attendancelistresponse) | [200](#listemployeesattendancesv1-http-200) — Список в `items` | [400](#listemployeesattendancesv1-http-400), [401](#listemployeesattendancesv1-http-401), [403](#listemployeesattendancesv1-http-403), [404](#listemployeesattendancesv1-http-404), [429](#listemployeesattendancesv1-http-429), [500](#listemployeesattendancesv1-http-500), [502](#listemployeesattendancesv1-http-502) |
-| <a name="index-updateemployeesattendancev1"></a> `POST /api/employees/v1/attendance/update` | [`UpdateEmployeesAttendanceV1`](#updateemployeesattendancev1) | [`EmployeesV1AttendanceUpdateJSONRequestBody`](models-attendance.md#attendanceupdaterequest) | [`*InternalAttendanceAttendanceUpdateResponse`](models-internal-attendance.md#internal-attendance-attendanceupdateresponse) | [200](#updateemployeesattendancev1-http-200) — Поля `attendance` | [400](#updateemployeesattendancev1-http-400), [401](#updateemployeesattendancev1-http-401), [403](#updateemployeesattendancev1-http-403), [404](#updateemployeesattendancev1-http-404), [409](#updateemployeesattendancev1-http-409), [422](#updateemployeesattendancev1-http-422), [429](#updateemployeesattendancev1-http-429), [500](#updateemployeesattendancev1-http-500), [502](#updateemployeesattendancev1-http-502) |
+| <a name="index-listemployeesattendancetypesv1"></a> `POST /api/employees/v1/attendance-type/list` | [`ListEmployeesAttendanceTypesV1`](#listemployeesattendancetypesv1) | [`EmployeesV1AttendanceTypeListRequest`](models-attendance.md#attendancetypelistrequest) | [`*AttendanceAttendanceTypeListResponse`](models-internal-attendance.md#internal-attendance-attendancetypelistresponse) | [200](#listemployeesattendancetypesv1-http-200) — Список в `items` | [400](#listemployeesattendancetypesv1-http-400), [401](#listemployeesattendancetypesv1-http-401), [403](#listemployeesattendancetypesv1-http-403), [404](#listemployeesattendancetypesv1-http-404), [429](#listemployeesattendancetypesv1-http-429), [500](#listemployeesattendancetypesv1-http-500), [502](#listemployeesattendancetypesv1-http-502) |
+| <a name="index-listemployeesattendanceavailabilitiesv1"></a> `POST /api/employees/v1/attendance/availability/list` | [`ListEmployeesAttendanceAvailabilitiesV1`](#listemployeesattendanceavailabilitiesv1) | [`EmployeesV1AttendanceAvailabilityListRequest`](models-internal-attendance.md#internal-attendance-availabilitylistrequest) | [`*AttendanceAvailabilityListResponse`](models-internal-attendance.md#internal-attendance-availabilitylistresponse) | [200](#listemployeesattendanceavailabilitiesv1-http-200) — Список в `items` | [400](#listemployeesattendanceavailabilitiesv1-http-400), [401](#listemployeesattendanceavailabilitiesv1-http-401), [403](#listemployeesattendanceavailabilitiesv1-http-403), [404](#listemployeesattendanceavailabilitiesv1-http-404), [429](#listemployeesattendanceavailabilitiesv1-http-429), [500](#listemployeesattendanceavailabilitiesv1-http-500), [502](#listemployeesattendanceavailabilitiesv1-http-502) |
+| <a name="index-createemployeesattendancev1"></a> `POST /api/employees/v1/attendance/create` | [`CreateEmployeesAttendanceV1`](#createemployeesattendancev1) | [`EmployeesV1AttendanceCreateRequest`](models-internal-attendance.md#internal-attendance-attendancecreaterequest) | [`*AttendanceAttendanceCreateResponse`](models-internal-attendance.md#internal-attendance-attendancecreateresponse) | [201](#createemployeesattendancev1-http-201) — Объект создан, поля `attendance` | [400](#createemployeesattendancev1-http-400), [401](#createemployeesattendancev1-http-401), [403](#createemployeesattendancev1-http-403), [404](#createemployeesattendancev1-http-404), [409](#createemployeesattendancev1-http-409), [422](#createemployeesattendancev1-http-422), [429](#createemployeesattendancev1-http-429), [500](#createemployeesattendancev1-http-500), [502](#createemployeesattendancev1-http-502) |
+| <a name="index-deleteemployeesattendancev1"></a> `POST /api/employees/v1/attendance/delete` | [`DeleteEmployeesAttendanceV1`](#deleteemployeesattendancev1) | [`EmployeesV1AttendanceDeleteRequest`](models-internal-attendance.md#internal-attendance-attendancedeleterequest) | [`*AttendanceAttendanceDeleteResponse`](models-internal-attendance.md#internal-attendance-attendancedeleteresponse) | [200](#deleteemployeesattendancev1-http-200) — Поля `id` | [400](#deleteemployeesattendancev1-http-400), [401](#deleteemployeesattendancev1-http-401), [403](#deleteemployeesattendancev1-http-403), [404](#deleteemployeesattendancev1-http-404), [409](#deleteemployeesattendancev1-http-409), [422](#deleteemployeesattendancev1-http-422), [429](#deleteemployeesattendancev1-http-429), [500](#deleteemployeesattendancev1-http-500), [502](#deleteemployeesattendancev1-http-502) |
+| <a name="index-listemployeesattendancesv1"></a> `POST /api/employees/v1/attendance/list` | [`ListEmployeesAttendancesV1`](#listemployeesattendancesv1) | [`EmployeesV1AttendanceListRequest`](models-internal-attendance.md#internal-attendance-attendancelistrequest) | [`*AttendanceAttendanceListResponse`](models-internal-attendance.md#internal-attendance-attendancelistresponse) | [200](#listemployeesattendancesv1-http-200) — Список в `items` | [400](#listemployeesattendancesv1-http-400), [401](#listemployeesattendancesv1-http-401), [403](#listemployeesattendancesv1-http-403), [404](#listemployeesattendancesv1-http-404), [429](#listemployeesattendancesv1-http-429), [500](#listemployeesattendancesv1-http-500), [502](#listemployeesattendancesv1-http-502) |
+| <a name="index-updateemployeesattendancev1"></a> `POST /api/employees/v1/attendance/update` | [`UpdateEmployeesAttendanceV1`](#updateemployeesattendancev1) | [`EmployeesV1AttendanceUpdateRequest`](models-attendance.md#attendanceupdaterequest) | [`*AttendanceAttendanceUpdateResponse`](models-internal-attendance.md#internal-attendance-attendanceupdateresponse) | [200](#updateemployeesattendancev1-http-200) — Поля `attendance` | [400](#updateemployeesattendancev1-http-400), [401](#updateemployeesattendancev1-http-401), [403](#updateemployeesattendancev1-http-403), [404](#updateemployeesattendancev1-http-404), [409](#updateemployeesattendancev1-http-409), [422](#updateemployeesattendancev1-http-422), [429](#updateemployeesattendancev1-http-429), [500](#updateemployeesattendancev1-http-500), [502](#updateemployeesattendancev1-http-502) |
 
 ## ListEmployeesAttendanceTypesV1
 
@@ -24,7 +24,7 @@
 Получает список данные ресурса `attendance-type` в группе «Employees.Attendance».
 
 ```go
-ListEmployeesAttendanceTypesV1(ctx context.Context, request EmployeesV1AttendanceTypeListJSONRequestBody, timeoutSeconds *int) (*InternalAttendanceAttendanceTypeListResponse, error)
+ListEmployeesAttendanceTypesV1(ctx context.Context, request EmployeesV1AttendanceTypeListRequest, timeoutSeconds *int) (*AttendanceAttendanceTypeListResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -35,7 +35,7 @@ ListEmployeesAttendanceTypesV1(ctx context.Context, request EmployeesV1Attendanc
 
 ### Тело запроса
 
-Тип аргумента `request` — [`EmployeesV1AttendanceTypeListJSONRequestBody`](../../api.gen.go#L28718).
+Тип аргумента `request` — [`EmployeesV1AttendanceTypeListRequest`](../../models.gen.go#L1485).
 
 OpenAPI требует JSON-тело.
 
@@ -60,7 +60,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.EmployeesV1AttendanceTypeListJSONRequestBody
+var request iikocloud.EmployeesV1AttendanceTypeListRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -75,7 +75,7 @@ if err != nil {
 
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| [200 OK](#listemployeesattendancetypesv1-http-200) | Список в `items` | [`InternalAttendanceAttendanceTypeListResponse`](models-internal-attendance.md#internal-attendance-attendancetypelistresponse) | [`*InternalAttendanceAttendanceTypeListResponse`](../../api.gen.go#L23430) |
+| [200 OK](#listemployeesattendancetypesv1-http-200) | Список в `items` | [`AttendanceAttendanceTypeListResponse`](models-internal-attendance.md#internal-attendance-attendancetypelistresponse) | [`*AttendanceAttendanceTypeListResponse`](../../models.gen.go#L42) |
 | [400 Bad Request](../errors.md#http-400) | <a name="listemployeesattendancetypesv1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="listemployeesattendancetypesv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [403 Forbidden](../errors.md#http-403) | <a name="listemployeesattendancetypesv1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
@@ -93,7 +93,7 @@ if err != nil {
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
-| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`InternalAttendanceAttendanceTypeItem`](models-internal-attendance.md#internal-attendance-attendancetypeitem) | необязательное | — |
+| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`AttendanceAttendanceTypeItem`](models-internal-attendance.md#internal-attendance-attendancetypeitem) | необязательное | — |
 | `limit` | Верхняя граница числа элементов в одной странице выдачи. | `integer` | необязательное | — |
 | `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
 | `totalCount` | Общее число записей, удовлетворяющих запросу, до разбиения на страницы. | `integer` | необязательное | — |
@@ -122,7 +122,7 @@ if err != nil {
 Получает список данные ресурса `availability` в группе «Employees.Attendance».
 
 ```go
-ListEmployeesAttendanceAvailabilitiesV1(ctx context.Context, request EmployeesV1AttendanceAvailabilityListJSONRequestBody, timeoutSeconds *int) (*InternalAttendanceAvailabilityListResponse, error)
+ListEmployeesAttendanceAvailabilitiesV1(ctx context.Context, request EmployeesV1AttendanceAvailabilityListRequest, timeoutSeconds *int) (*AttendanceAvailabilityListResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -133,11 +133,11 @@ ListEmployeesAttendanceAvailabilitiesV1(ctx context.Context, request EmployeesV1
 
 ### Тело запроса
 
-Тип аргумента `request` — [`EmployeesV1AttendanceAvailabilityListJSONRequestBody`](../../api.gen.go#L28721).
+Тип аргумента `request` — [`EmployeesV1AttendanceAvailabilityListRequest`](../../models.gen.go#L1473).
 
 OpenAPI требует JSON-тело.
 
-Модель JSON — [`InternalAttendanceAvailabilityListRequest`](models-internal-attendance.md#internal-attendance-availabilitylistrequest).
+Модель JSON — [`AttendanceAvailabilityListRequest`](models-internal-attendance.md#internal-attendance-availabilitylistrequest).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -163,7 +163,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.EmployeesV1AttendanceAvailabilityListJSONRequestBody
+var request iikocloud.EmployeesV1AttendanceAvailabilityListRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -178,7 +178,7 @@ if err != nil {
 
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| [200 OK](#listemployeesattendanceavailabilitiesv1-http-200) | Список в `items` | [`InternalAttendanceAvailabilityListResponse`](models-internal-attendance.md#internal-attendance-availabilitylistresponse) | [`*InternalAttendanceAvailabilityListResponse`](../../api.gen.go#L23490) |
+| [200 OK](#listemployeesattendanceavailabilitiesv1-http-200) | Список в `items` | [`AttendanceAvailabilityListResponse`](models-internal-attendance.md#internal-attendance-availabilitylistresponse) | [`*AttendanceAvailabilityListResponse`](../../models.gen.go#L54) |
 | [400 Bad Request](../errors.md#http-400) | <a name="listemployeesattendanceavailabilitiesv1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="listemployeesattendanceavailabilitiesv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [403 Forbidden](../errors.md#http-403) | <a name="listemployeesattendanceavailabilitiesv1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
@@ -196,7 +196,7 @@ if err != nil {
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
-| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`InternalAttendanceAvailabilityItem`](models-internal-attendance.md#internal-attendance-availabilityitem) | необязательное | — |
+| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`AttendanceAvailabilityItem`](models-internal-attendance.md#internal-attendance-availabilityitem) | необязательное | — |
 | `totalCount` | Общее число записей, удовлетворяющих запросу, до разбиения на страницы. | `integer` | необязательное | — |
 
 Пример структуры JSON. Значения демонстрационные.
@@ -219,7 +219,7 @@ if err != nil {
 Создаёт данные ресурса `attendance` в группе «Employees.Attendance».
 
 ```go
-CreateEmployeesAttendanceV1(ctx context.Context, request EmployeesV1AttendanceCreateJSONRequestBody, timeoutSeconds *int) (*InternalAttendanceAttendanceCreateResponse, error)
+CreateEmployeesAttendanceV1(ctx context.Context, request EmployeesV1AttendanceCreateRequest, timeoutSeconds *int) (*AttendanceAttendanceCreateResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -230,11 +230,11 @@ CreateEmployeesAttendanceV1(ctx context.Context, request EmployeesV1AttendanceCr
 
 ### Тело запроса
 
-Тип аргумента `request` — [`EmployeesV1AttendanceCreateJSONRequestBody`](../../api.gen.go#L28724).
+Тип аргумента `request` — [`EmployeesV1AttendanceCreateRequest`](../../models.gen.go#L1476).
 
 OpenAPI требует JSON-тело.
 
-Модель JSON — [`InternalAttendanceAttendanceCreateRequest`](models-internal-attendance.md#internal-attendance-attendancecreaterequest).
+Модель JSON — [`AttendanceAttendanceCreateRequest`](models-internal-attendance.md#internal-attendance-attendancecreaterequest).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -266,7 +266,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.EmployeesV1AttendanceCreateJSONRequestBody
+var request iikocloud.EmployeesV1AttendanceCreateRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -281,7 +281,7 @@ if err != nil {
 
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| [201 Created](#createemployeesattendancev1-http-201) | Объект создан, поля `attendance` | [`InternalAttendanceAttendanceCreateResponse`](models-internal-attendance.md#internal-attendance-attendancecreateresponse) | [`*InternalAttendanceAttendanceCreateResponse`](../../api.gen.go#L23283) |
+| [201 Created](#createemployeesattendancev1-http-201) | Объект создан, поля `attendance` | [`AttendanceAttendanceCreateResponse`](models-internal-attendance.md#internal-attendance-attendancecreateresponse) | [`*AttendanceAttendanceCreateResponse`](../../models.gen.go#L21) |
 | [400 Bad Request](../errors.md#http-400) | <a name="createemployeesattendancev1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="createemployeesattendancev1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [403 Forbidden](../errors.md#http-403) | <a name="createemployeesattendancev1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
@@ -301,7 +301,7 @@ if err != nil {
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
-| `attendance` | Подробности приведены в описании схемы OpenAPI. | `allOf` ([`InternalAttendanceAttendanceResponse`](models-internal-attendance.md#internal-attendance-attendanceresponse)) | необязательное | — |
+| `attendance` | Подробности приведены в описании схемы OpenAPI. | `allOf` ([`AttendanceAttendanceResponse`](models-internal-attendance.md#internal-attendance-attendanceresponse)) | необязательное | — |
 
 Пример структуры JSON. Значения демонстрационные.
 
@@ -318,7 +318,7 @@ if err != nil {
 Удаляет данные ресурса `attendance` в группе «Employees.Attendance».
 
 ```go
-DeleteEmployeesAttendanceV1(ctx context.Context, request EmployeesV1AttendanceDeleteJSONRequestBody, timeoutSeconds *int) (*InternalAttendanceAttendanceDeleteResponse, error)
+DeleteEmployeesAttendanceV1(ctx context.Context, request EmployeesV1AttendanceDeleteRequest, timeoutSeconds *int) (*AttendanceAttendanceDeleteResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -329,11 +329,11 @@ DeleteEmployeesAttendanceV1(ctx context.Context, request EmployeesV1AttendanceDe
 
 ### Тело запроса
 
-Тип аргумента `request` — [`EmployeesV1AttendanceDeleteJSONRequestBody`](../../api.gen.go#L28727).
+Тип аргумента `request` — [`EmployeesV1AttendanceDeleteRequest`](../../models.gen.go#L1479).
 
 OpenAPI требует JSON-тело.
 
-Модель JSON — [`InternalAttendanceAttendanceDeleteRequest`](models-internal-attendance.md#internal-attendance-attendancedeleterequest).
+Модель JSON — [`AttendanceAttendanceDeleteRequest`](models-internal-attendance.md#internal-attendance-attendancedeleterequest).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -354,7 +354,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.EmployeesV1AttendanceDeleteJSONRequestBody
+var request iikocloud.EmployeesV1AttendanceDeleteRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -369,7 +369,7 @@ if err != nil {
 
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| [200 OK](#deleteemployeesattendancev1-http-200) | Поля `id` | [`InternalAttendanceAttendanceDeleteResponse`](models-internal-attendance.md#internal-attendance-attendancedeleteresponse) | [`*InternalAttendanceAttendanceDeleteResponse`](../../api.gen.go#L23298) |
+| [200 OK](#deleteemployeesattendancev1-http-200) | Поля `id` | [`AttendanceAttendanceDeleteResponse`](models-internal-attendance.md#internal-attendance-attendancedeleteresponse) | [`*AttendanceAttendanceDeleteResponse`](../../models.gen.go#L27) |
 | [400 Bad Request](../errors.md#http-400) | <a name="deleteemployeesattendancev1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="deleteemployeesattendancev1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [403 Forbidden](../errors.md#http-403) | <a name="deleteemployeesattendancev1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
@@ -408,7 +408,7 @@ if err != nil {
 Получает список данные ресурса `attendance` в группе «Employees.Attendance».
 
 ```go
-ListEmployeesAttendancesV1(ctx context.Context, request EmployeesV1AttendanceListJSONRequestBody, timeoutSeconds *int) (*InternalAttendanceAttendanceListResponse, error)
+ListEmployeesAttendancesV1(ctx context.Context, request EmployeesV1AttendanceListRequest, timeoutSeconds *int) (*AttendanceAttendanceListResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -419,11 +419,11 @@ ListEmployeesAttendancesV1(ctx context.Context, request EmployeesV1AttendanceLis
 
 ### Тело запроса
 
-Тип аргумента `request` — [`EmployeesV1AttendanceListJSONRequestBody`](../../api.gen.go#L28730).
+Тип аргумента `request` — [`EmployeesV1AttendanceListRequest`](../../models.gen.go#L1482).
 
 OpenAPI требует JSON-тело.
 
-Модель JSON — [`InternalAttendanceAttendanceListRequest`](models-internal-attendance.md#internal-attendance-attendancelistrequest).
+Модель JSON — [`AttendanceAttendanceListRequest`](models-internal-attendance.md#internal-attendance-attendancelistrequest).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -453,7 +453,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.EmployeesV1AttendanceListJSONRequestBody
+var request iikocloud.EmployeesV1AttendanceListRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -468,7 +468,7 @@ if err != nil {
 
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| [200 OK](#listemployeesattendancesv1-http-200) | Список в `items` | [`InternalAttendanceAttendanceListResponse`](models-internal-attendance.md#internal-attendance-attendancelistresponse) | [`*InternalAttendanceAttendanceListResponse`](../../api.gen.go#L23334) |
+| [200 OK](#listemployeesattendancesv1-http-200) | Список в `items` | [`AttendanceAttendanceListResponse`](models-internal-attendance.md#internal-attendance-attendancelistresponse) | [`*AttendanceAttendanceListResponse`](../../models.gen.go#L33) |
 | [400 Bad Request](../errors.md#http-400) | <a name="listemployeesattendancesv1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="listemployeesattendancesv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [403 Forbidden](../errors.md#http-403) | <a name="listemployeesattendancesv1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
@@ -486,7 +486,7 @@ if err != nil {
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
-| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`InternalAttendanceAttendanceResponse`](models-internal-attendance.md#internal-attendance-attendanceresponse) | необязательное | — |
+| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`AttendanceAttendanceResponse`](models-internal-attendance.md#internal-attendance-attendanceresponse) | необязательное | — |
 | `limit` | Верхняя граница числа элементов в одной странице выдачи. | `integer` | необязательное | — |
 | `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
 | `totalCount` | Общее число записей, удовлетворяющих запросу, до разбиения на страницы. | `integer` | необязательное | — |
@@ -514,7 +514,7 @@ if err != nil {
 Обновляет данные ресурса `attendance` в группе «Employees.Attendance».
 
 ```go
-UpdateEmployeesAttendanceV1(ctx context.Context, request EmployeesV1AttendanceUpdateJSONRequestBody, timeoutSeconds *int) (*InternalAttendanceAttendanceUpdateResponse, error)
+UpdateEmployeesAttendanceV1(ctx context.Context, request EmployeesV1AttendanceUpdateRequest, timeoutSeconds *int) (*AttendanceAttendanceUpdateResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -525,7 +525,7 @@ UpdateEmployeesAttendanceV1(ctx context.Context, request EmployeesV1AttendanceUp
 
 ### Тело запроса
 
-Тип аргумента `request` — [`EmployeesV1AttendanceUpdateJSONRequestBody`](../../api.gen.go#L28733).
+Тип аргумента `request` — [`EmployeesV1AttendanceUpdateRequest`](../../models.gen.go#L1488).
 
 OpenAPI требует JSON-тело.
 
@@ -565,7 +565,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.EmployeesV1AttendanceUpdateJSONRequestBody
+var request iikocloud.EmployeesV1AttendanceUpdateRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -580,7 +580,7 @@ if err != nil {
 
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| [200 OK](#updateemployeesattendancev1-http-200) | Поля `attendance` | [`InternalAttendanceAttendanceUpdateResponse`](models-internal-attendance.md#internal-attendance-attendanceupdateresponse) | [`*InternalAttendanceAttendanceUpdateResponse`](../../api.gen.go#L23445) |
+| [200 OK](#updateemployeesattendancev1-http-200) | Поля `attendance` | [`AttendanceAttendanceUpdateResponse`](models-internal-attendance.md#internal-attendance-attendanceupdateresponse) | [`*AttendanceAttendanceUpdateResponse`](../../models.gen.go#L45) |
 | [400 Bad Request](../errors.md#http-400) | <a name="updateemployeesattendancev1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="updateemployeesattendancev1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [403 Forbidden](../errors.md#http-403) | <a name="updateemployeesattendancev1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
@@ -600,7 +600,7 @@ if err != nil {
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
-| `attendance` | Подробности приведены в описании схемы OpenAPI. | `allOf` ([`InternalAttendanceAttendanceResponse`](models-internal-attendance.md#internal-attendance-attendanceresponse)) | необязательное | — |
+| `attendance` | Подробности приведены в описании схемы OpenAPI. | `allOf` ([`AttendanceAttendanceResponse`](models-internal-attendance.md#internal-attendance-attendanceresponse)) | необязательное | — |
 
 Пример структуры JSON. Значения демонстрационные.
 

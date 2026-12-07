@@ -6,7 +6,7 @@
 
 ## iikotransport-publicapi-contracts-paymenttypes-paymentprocessingtype
 
-OpenAPI `iikoTransport.PublicApi.Contracts.PaymentTypes.PaymentProcessingType`. Go [`IikoTransportPublicApiContractsPaymentTypesPaymentProcessingType`](../../api.gen.go#L21679).
+OpenAPI `iikoTransport.PublicApi.Contracts.PaymentTypes.PaymentProcessingType`. Go [`ContractsPaymentTypesPaymentProcessingType`](../../models.gen.go#L1149).
 
 Тип JSON — `string`.
 
@@ -14,7 +14,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.PaymentTypes.PaymentProcessingType`. 
 
 ## iikotransport-publicapi-contracts-paymenttypes-paymenttype
 
-OpenAPI `iikoTransport.PublicApi.Contracts.PaymentTypes.PaymentType`. Go [`IikoTransportPublicApiContractsPaymentTypesPaymentType`](../../api.gen.go#L21682).
+OpenAPI `iikoTransport.PublicApi.Contracts.PaymentTypes.PaymentType`. Go [`ContractsPaymentTypesPaymentType`](../../models.gen.go#L1152).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -26,14 +26,14 @@ OpenAPI `iikoTransport.PublicApi.Contracts.PaymentTypes.PaymentType`. Go [`IikoT
 | `id` | Идентификатор этой записи в iikoCloud. | `string` (`uuid`) | необязательное, допускает `null` | — |
 | `isDeleted` | Указывает, помечена ли запись как удалённая. | `boolean` | необязательное | — |
 | `name` | Отображаемое наименование записи. | `string` | необязательное, допускает `null` | — |
-| `paymentProcessingType` | Вид — оплата / `processing`. | `allOf` ([`IikoTransportPublicApiContractsPaymentTypesPaymentProcessingType`](models-paymenttypes.md#iikotransport-publicapi-contracts-paymenttypes-paymentprocessingtype)) | необязательное, допускает `null` | — |
-| `paymentTypeKind` | Данные — оплата / вид / `kind`. | `allOf` ([`IikoTransportPublicApiContractsPaymentTypesPaymentTypeKind`](models-paymenttypes.md#iikotransport-publicapi-contracts-paymenttypes-paymenttypekind)) | необязательное, допускает `null` | — |
+| `paymentProcessingType` | Вид — оплата / `processing`. | `allOf` ([`ContractsPaymentTypesPaymentProcessingType`](models-paymenttypes.md#iikotransport-publicapi-contracts-paymenttypes-paymentprocessingtype)) | необязательное, допускает `null` | — |
+| `paymentTypeKind` | Данные — оплата / вид / `kind`. | `allOf` ([`ContractsPaymentTypesPaymentTypeKind`](models-paymenttypes.md#iikotransport-publicapi-contracts-paymenttypes-paymenttypekind)) | необязательное, допускает `null` | — |
 | `printCheque` | Подробности приведены в описании схемы OpenAPI. | `boolean` | необязательное | — |
-| `terminalGroups` | Список — терминал / `groups`. | массив [`IikoTransportPublicApiContractsTerminalsTerminalGroup`](models-terminals.md#iikotransport-publicapi-contracts-terminals-terminalgroup) | обязательное | — |
+| `terminalGroups` | Список — терминал / `groups`. | массив [`ContractsTerminalsTerminalGroup`](models-terminals.md#iikotransport-publicapi-contracts-terminals-terminalgroup) | обязательное | — |
 
 ## iikotransport-publicapi-contracts-paymenttypes-paymenttypekind
 
-OpenAPI `iikoTransport.PublicApi.Contracts.PaymentTypes.PaymentTypeKind`. Go [`IikoTransportPublicApiContractsPaymentTypesPaymentTypeKind`](../../api.gen.go#L21721).
+OpenAPI `iikoTransport.PublicApi.Contracts.PaymentTypes.PaymentTypeKind`. Go [`ContractsPaymentTypesPaymentTypeKind`](../../models.gen.go#L1155).
 
 Тип JSON — `string`.
 
@@ -41,7 +41,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.PaymentTypes.PaymentTypeKind`. Go [`I
 
 ## iikotransport-publicapi-contracts-paymenttypes-paymenttypesrequest
 
-OpenAPI `iikoTransport.PublicApi.Contracts.PaymentTypes.PaymentTypesRequest`. Go [`IikoTransportPublicApiContractsPaymentTypesPaymentTypesRequest`](../../api.gen.go#L21724).
+OpenAPI `iikoTransport.PublicApi.Contracts.PaymentTypes.PaymentTypesRequest`. Go [`ContractsPaymentTypesPaymentTypesRequest`](../../models.gen.go#L1158).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -53,12 +53,12 @@ OpenAPI `iikoTransport.PublicApi.Contracts.PaymentTypes.PaymentTypesRequest`. Go
 
 ## iikotransport-publicapi-contracts-paymenttypes-paymenttypesresponse
 
-OpenAPI `iikoTransport.PublicApi.Contracts.PaymentTypes.PaymentTypesResponse`. Go [`IikoTransportPublicApiContractsPaymentTypesPaymentTypesResponse`](../../api.gen.go#L21730).
+OpenAPI `iikoTransport.PublicApi.Contracts.PaymentTypes.PaymentTypesResponse`. Go [`ContractsPaymentTypesPaymentTypesResponse`](../../models.gen.go#L1161).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
 | `correlationId` | Идентификатор вызова для диагностики и обращения в поддержку. | `string` (`uuid`) | обязательное | — |
-| `paymentTypes` | Список — оплата / `types`. | массив [`IikoTransportPublicApiContractsPaymentTypesPaymentType`](models-paymenttypes.md#iikotransport-publicapi-contracts-paymenttypes-paymenttype) | обязательное | — |
+| `paymentTypes` | Список — оплата / `types`. | массив [`ContractsPaymentTypesPaymentType`](models-paymenttypes.md#iikotransport-publicapi-contracts-paymenttypes-paymenttype) | обязательное | — |
 
 Используется в операциях
 

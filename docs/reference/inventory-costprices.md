@@ -8,8 +8,8 @@
 
 | HTTP | Метод Connection | Request | Response | Успех | Ошибки по OpenAPI |
 | --- | --- | --- | --- | --- | --- |
-| <a name="index-calculateinventorycostingsv1"></a> `POST /api/inventory/v1/costings/calculate` | [`CalculateInventoryCostingsV1`](#calculateinventorycostingsv1) · deprecated | [`InventoryV1CostingsCalculateJSONRequestBody`](models-get.md#getcostpricesrequest) | [`*GetCostPricesResponse`](models-get.md#getcostpricesresponse) | [200](#calculateinventorycostingsv1-http-200) — Поля `items`, `problemItems` | [400](#calculateinventorycostingsv1-http-400), [401](#calculateinventorycostingsv1-http-401), [405](#calculateinventorycostingsv1-http-405), [429](#calculateinventorycostingsv1-http-429), [500](#calculateinventorycostingsv1-http-500) |
-| <a name="index-calculateinventorycostingsv2"></a> `POST /api/inventory/v2/costings/calculate` | [`CalculateInventoryCostingsV2`](#calculateinventorycostingsv2) | [`InventoryV2CostingsCalculateJSONRequestBody`](models-get.md#getcostpricesrequestv2) | [`*GetCostPricesResponseV2`](models-get.md#getcostpricesresponsev2) | [200](#calculateinventorycostingsv2-http-200) — Поля `items`, `problemItems` | [400](#calculateinventorycostingsv2-http-400), [401](#calculateinventorycostingsv2-http-401), [405](#calculateinventorycostingsv2-http-405), [429](#calculateinventorycostingsv2-http-429), [500](#calculateinventorycostingsv2-http-500) |
+| <a name="index-calculateinventorycostingsv1"></a> `POST /api/inventory/v1/costings/calculate` | [`CalculateInventoryCostingsV1`](#calculateinventorycostingsv1) · deprecated | [`InventoryV1CostingsCalculateRequest`](models-get.md#getcostpricesrequest) | [`*GetCostPricesResponse`](models-get.md#getcostpricesresponse) | [200](#calculateinventorycostingsv1-http-200) — Поля `items`, `problemItems` | [400](#calculateinventorycostingsv1-http-400), [401](#calculateinventorycostingsv1-http-401), [405](#calculateinventorycostingsv1-http-405), [429](#calculateinventorycostingsv1-http-429), [500](#calculateinventorycostingsv1-http-500) |
+| <a name="index-calculateinventorycostingsv2"></a> `POST /api/inventory/v2/costings/calculate` | [`CalculateInventoryCostingsV2`](#calculateinventorycostingsv2) | [`InventoryV2CostingsCalculateRequest`](models-get.md#getcostpricesrequestv2) | [`*GetCostPricesResponseV2`](models-get.md#getcostpricesresponsev2) | [200](#calculateinventorycostingsv2-http-200) — Поля `items`, `problemItems` | [400](#calculateinventorycostingsv2-http-400), [401](#calculateinventorycostingsv2-http-401), [405](#calculateinventorycostingsv2-http-405), [429](#calculateinventorycostingsv2-http-429), [500](#calculateinventorycostingsv2-http-500) |
 
 ## CalculateInventoryCostingsV1
 
@@ -22,7 +22,7 @@
 iiko пометила операцию как устаревшую.
 
 ```go
-CalculateInventoryCostingsV1(ctx context.Context, request InventoryV1CostingsCalculateJSONRequestBody, timeoutSeconds *int) (*GetCostPricesResponse, error)
+CalculateInventoryCostingsV1(ctx context.Context, request InventoryV1CostingsCalculateRequest, timeoutSeconds *int) (*GetCostPricesResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -33,7 +33,7 @@ CalculateInventoryCostingsV1(ctx context.Context, request InventoryV1CostingsCal
 
 ### Тело запроса
 
-Тип аргумента `request` — [`InventoryV1CostingsCalculateJSONRequestBody`](../../api.gen.go#L28906).
+Тип аргумента `request` — [`InventoryV1CostingsCalculateRequest`](../../models.gen.go#L2106).
 
 OpenAPI требует JSON-тело.
 
@@ -66,7 +66,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.InventoryV1CostingsCalculateJSONRequestBody
+var request iikocloud.InventoryV1CostingsCalculateRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -121,7 +121,7 @@ if err != nil {
 Рассчитывает данные ресурса `costings` в группе «Inventory.CostPrices».
 
 ```go
-CalculateInventoryCostingsV2(ctx context.Context, request InventoryV2CostingsCalculateJSONRequestBody, timeoutSeconds *int) (*GetCostPricesResponseV2, error)
+CalculateInventoryCostingsV2(ctx context.Context, request InventoryV2CostingsCalculateRequest, timeoutSeconds *int) (*GetCostPricesResponseV2, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -132,7 +132,7 @@ CalculateInventoryCostingsV2(ctx context.Context, request InventoryV2CostingsCal
 
 ### Тело запроса
 
-Тип аргумента `request` — [`InventoryV2CostingsCalculateJSONRequestBody`](../../api.gen.go#L29290).
+Тип аргумента `request` — [`InventoryV2CostingsCalculateRequest`](../../models.gen.go#L2418).
 
 OpenAPI требует JSON-тело.
 
@@ -165,7 +165,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.InventoryV2CostingsCalculateJSONRequestBody
+var request iikocloud.InventoryV2CostingsCalculateRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }

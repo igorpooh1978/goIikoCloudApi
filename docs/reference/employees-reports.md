@@ -8,8 +8,8 @@
 
 | HTTP | Метод Connection | Request | Response | Успех | Ошибки по OpenAPI |
 | --- | --- | --- | --- | --- | --- |
-| <a name="index-getemployeesreportspersonalv1"></a> `POST /api/employees/v1/reports/personal` | [`GetEmployeesReportsPersonalV1`](#getemployeesreportspersonalv1) | [`EmployeesV1ReportsPersonalJSONRequestBody`](models-internal-reports.md#internal-reports-personalreportrequest) | [`*InternalReportsPersonalReportResponse`](models-internal-reports.md#internal-reports-personalreportresponse) | [200](#getemployeesreportspersonalv1-http-200) — Поля `dateFrom`, `dateTo`, `employeeId` и ещё 3 | [400](#getemployeesreportspersonalv1-http-400), [401](#getemployeesreportspersonalv1-http-401), [403](#getemployeesreportspersonalv1-http-403), [404](#getemployeesreportspersonalv1-http-404), [429](#getemployeesreportspersonalv1-http-429), [500](#getemployeesreportspersonalv1-http-500), [502](#getemployeesreportspersonalv1-http-502) |
-| <a name="index-getemployeesreportstransactiontotalsv1"></a> `POST /api/employees/v1/reports/transaction_totals` | [`GetEmployeesReportsTransactionTotalsV1`](#getemployeesreportstransactiontotalsv1) | [`EmployeesV1ReportsTransactionTotalsJSONRequestBody`](models-internal-reports.md#internal-reports-transactiontotalsrequest) | [`*InternalReportsTransactionTotalsResponse`](models-internal-reports.md#internal-reports-transactiontotalsresponse) | [200](#getemployeesreportstransactiontotalsv1-http-200) — Поля `accrualsSum`, `advancesSum`, `closingBalance` и ещё 8 | [400](#getemployeesreportstransactiontotalsv1-http-400), [401](#getemployeesreportstransactiontotalsv1-http-401), [403](#getemployeesreportstransactiontotalsv1-http-403), [404](#getemployeesreportstransactiontotalsv1-http-404), [429](#getemployeesreportstransactiontotalsv1-http-429), [500](#getemployeesreportstransactiontotalsv1-http-500), [502](#getemployeesreportstransactiontotalsv1-http-502) |
+| <a name="index-getemployeesreportspersonalv1"></a> `POST /api/employees/v1/reports/personal` | [`GetEmployeesReportsPersonalV1`](#getemployeesreportspersonalv1) | [`EmployeesV1ReportsPersonalRequest`](models-internal-reports.md#internal-reports-personalreportrequest) | [`*ReportsPersonalReportResponse`](models-internal-reports.md#internal-reports-personalreportresponse) | [200](#getemployeesreportspersonalv1-http-200) — Поля `dateFrom`, `dateTo`, `employeeId` и ещё 3 | [400](#getemployeesreportspersonalv1-http-400), [401](#getemployeesreportspersonalv1-http-401), [403](#getemployeesreportspersonalv1-http-403), [404](#getemployeesreportspersonalv1-http-404), [429](#getemployeesreportspersonalv1-http-429), [500](#getemployeesreportspersonalv1-http-500), [502](#getemployeesreportspersonalv1-http-502) |
+| <a name="index-getemployeesreportstransactiontotalsv1"></a> `POST /api/employees/v1/reports/transaction_totals` | [`GetEmployeesReportsTransactionTotalsV1`](#getemployeesreportstransactiontotalsv1) | [`EmployeesV1ReportsTransactionTotalsRequest`](models-internal-reports.md#internal-reports-transactiontotalsrequest) | [`*ReportsTransactionTotalsResponse`](models-internal-reports.md#internal-reports-transactiontotalsresponse) | [200](#getemployeesreportstransactiontotalsv1-http-200) — Поля `accrualsSum`, `advancesSum`, `closingBalance` и ещё 8 | [400](#getemployeesreportstransactiontotalsv1-http-400), [401](#getemployeesreportstransactiontotalsv1-http-401), [403](#getemployeesreportstransactiontotalsv1-http-403), [404](#getemployeesreportstransactiontotalsv1-http-404), [429](#getemployeesreportstransactiontotalsv1-http-429), [500](#getemployeesreportstransactiontotalsv1-http-500), [502](#getemployeesreportstransactiontotalsv1-http-502) |
 
 ## GetEmployeesReportsPersonalV1
 
@@ -20,7 +20,7 @@
 Получает данные для `reports/personal` в группе «Employees.Reports».
 
 ```go
-GetEmployeesReportsPersonalV1(ctx context.Context, request EmployeesV1ReportsPersonalJSONRequestBody, timeoutSeconds *int) (*InternalReportsPersonalReportResponse, error)
+GetEmployeesReportsPersonalV1(ctx context.Context, request EmployeesV1ReportsPersonalRequest, timeoutSeconds *int) (*ReportsPersonalReportResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -31,11 +31,11 @@ GetEmployeesReportsPersonalV1(ctx context.Context, request EmployeesV1ReportsPer
 
 ### Тело запроса
 
-Тип аргумента `request` — [`EmployeesV1ReportsPersonalJSONRequestBody`](../../api.gen.go#L28760).
+Тип аргумента `request` — [`EmployeesV1ReportsPersonalRequest`](../../models.gen.go#L1515).
 
 OpenAPI требует JSON-тело.
 
-Модель JSON — [`InternalReportsPersonalReportRequest`](models-internal-reports.md#internal-reports-personalreportrequest).
+Модель JSON — [`ReportsPersonalReportRequest`](models-internal-reports.md#internal-reports-personalreportrequest).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -61,7 +61,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.EmployeesV1ReportsPersonalJSONRequestBody
+var request iikocloud.EmployeesV1ReportsPersonalRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -76,7 +76,7 @@ if err != nil {
 
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| [200 OK](#getemployeesreportspersonalv1-http-200) | Поля `dateFrom`, `dateTo`, `employeeId` и ещё 3 | [`InternalReportsPersonalReportResponse`](models-internal-reports.md#internal-reports-personalreportresponse) | [`*InternalReportsPersonalReportResponse`](../../api.gen.go#L25002) |
+| [200 OK](#getemployeesreportspersonalv1-http-200) | Поля `dateFrom`, `dateTo`, `employeeId` и ещё 3 | [`ReportsPersonalReportResponse`](models-internal-reports.md#internal-reports-personalreportresponse) | [`*ReportsPersonalReportResponse`](../../models.gen.go#L3000) |
 | [400 Bad Request](../errors.md#http-400) | <a name="getemployeesreportspersonalv1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="getemployeesreportspersonalv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [403 Forbidden](../errors.md#http-403) | <a name="getemployeesreportspersonalv1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
@@ -98,8 +98,8 @@ if err != nil {
 | `dateTo` | Конечная граница периода. | `string` (`date`) | необязательное | — |
 | `employeeId` | Идентификатор — сотрудник. | `string` (`uuid`) | необязательное | — |
 | `employeeName` | Название — сотрудник. | `string` | необязательное | — |
-| `rows` | Подробности приведены в описании схемы OpenAPI. | массив [`InternalReportsPersonalReportRow`](models-internal-reports.md#internal-reports-personalreportrow) | необязательное | — |
-| `totals` | Подробности приведены в описании схемы OpenAPI. | `allOf` ([`InternalReportsPersonalReportTotals`](models-internal-reports.md#internal-reports-personalreporttotals)) | необязательное | — |
+| `rows` | Подробности приведены в описании схемы OpenAPI. | массив [`ReportsPersonalReportRow`](models-internal-reports.md#internal-reports-personalreportrow) | необязательное | — |
+| `totals` | Подробности приведены в описании схемы OpenAPI. | `allOf` ([`ReportsPersonalReportTotals`](models-internal-reports.md#internal-reports-personalreporttotals)) | необязательное | — |
 
 Пример структуры JSON. Значения демонстрационные.
 
@@ -116,7 +116,7 @@ if err != nil {
 Получает данные для `reports/transaction_totals` в группе «Employees.Reports».
 
 ```go
-GetEmployeesReportsTransactionTotalsV1(ctx context.Context, request EmployeesV1ReportsTransactionTotalsJSONRequestBody, timeoutSeconds *int) (*InternalReportsTransactionTotalsResponse, error)
+GetEmployeesReportsTransactionTotalsV1(ctx context.Context, request EmployeesV1ReportsTransactionTotalsRequest, timeoutSeconds *int) (*ReportsTransactionTotalsResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -127,11 +127,11 @@ GetEmployeesReportsTransactionTotalsV1(ctx context.Context, request EmployeesV1R
 
 ### Тело запроса
 
-Тип аргумента `request` — [`EmployeesV1ReportsTransactionTotalsJSONRequestBody`](../../api.gen.go#L28763).
+Тип аргумента `request` — [`EmployeesV1ReportsTransactionTotalsRequest`](../../models.gen.go#L1518).
 
 OpenAPI требует JSON-тело.
 
-Модель JSON — [`InternalReportsTransactionTotalsRequest`](models-internal-reports.md#internal-reports-transactiontotalsrequest).
+Модель JSON — [`ReportsTransactionTotalsRequest`](models-internal-reports.md#internal-reports-transactiontotalsrequest).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -154,7 +154,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.EmployeesV1ReportsTransactionTotalsJSONRequestBody
+var request iikocloud.EmployeesV1ReportsTransactionTotalsRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -169,7 +169,7 @@ if err != nil {
 
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| [200 OK](#getemployeesreportstransactiontotalsv1-http-200) | Поля `accrualsSum`, `advancesSum`, `closingBalance` и ещё 8 | [`InternalReportsTransactionTotalsResponse`](models-internal-reports.md#internal-reports-transactiontotalsresponse) | [`*InternalReportsTransactionTotalsResponse`](../../api.gen.go#L25122) |
+| [200 OK](#getemployeesreportstransactiontotalsv1-http-200) | Поля `accrualsSum`, `advancesSum`, `closingBalance` и ещё 8 | [`ReportsTransactionTotalsResponse`](models-internal-reports.md#internal-reports-transactiontotalsresponse) | [`*ReportsTransactionTotalsResponse`](../../models.gen.go#L3012) |
 | [400 Bad Request](../errors.md#http-400) | <a name="getemployeesreportstransactiontotalsv1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="getemployeesreportstransactiontotalsv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [403 Forbidden](../errors.md#http-403) | <a name="getemployeesreportstransactiontotalsv1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
@@ -197,7 +197,7 @@ if err != nil {
 | `openingBalance` | Данные — `opening` / остаток или баланс. | `number` | необязательное | — |
 | `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | необязательное | — |
 | `payoutsSum` | Денежная сумма — `payouts`. | `number` | необязательное | — |
-| `transactions` | Транзакции, относящиеся к запросу. | массив [`InternalReportsEmployeeTransaction`](models-internal-reports.md#internal-reports-employeetransaction) | необязательное | — |
+| `transactions` | Транзакции, относящиеся к запросу. | массив [`ReportsEmployeeTransaction`](models-internal-reports.md#internal-reports-employeetransaction) | необязательное | — |
 
 Пример структуры JSON. Значения демонстрационные.
 

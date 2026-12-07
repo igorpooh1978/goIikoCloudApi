@@ -6,7 +6,7 @@
 
 ## internal-finance-cashflowcategories-cashflowcategory
 
-OpenAPI `internal_finance_cashflowcategories.CashFlowCategory`. Go [`InternalFinanceCashflowcategoriesCashFlowCategory`](../../api.gen.go#L24597).
+OpenAPI `internal_finance_cashflowcategories.CashFlowCategory`. Go [`FinanceCashflowcategoriesCashFlowCategory`](../../models.gen.go#L1644).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -23,7 +23,7 @@ OpenAPI `internal_finance_cashflowcategories.CashFlowCategory`. Go [`InternalFin
 
 ## internal-finance-cashflowcategories-cashflowcategorycascaderesponse
 
-OpenAPI `internal_finance_cashflowcategories.CashFlowCategoryCascadeResponse`. Go [`InternalFinanceCashflowcategoriesCashFlowCategoryCascadeResponse`](../../api.gen.go#L24630).
+OpenAPI `internal_finance_cashflowcategories.CashFlowCategoryCascadeResponse`. Go [`FinanceCashflowcategoriesCashFlowCategoryCascadeResponse`](../../models.gen.go#L1647).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -38,7 +38,7 @@ OpenAPI `internal_finance_cashflowcategories.CashFlowCategoryCascadeResponse`. G
 
 ## internal-finance-cashflowcategories-cashflowcategorycreaterequest
 
-OpenAPI `internal_finance_cashflowcategories.CashFlowCategoryCreateRequest`. Go [`InternalFinanceCashflowcategoriesCashFlowCategoryCreateRequest`](../../api.gen.go#L24642).
+OpenAPI `internal_finance_cashflowcategories.CashFlowCategoryCreateRequest`. Go [`FinanceCashflowcategoriesCashFlowCategoryCreateRequest`](../../models.gen.go#L1650).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -53,7 +53,7 @@ OpenAPI `internal_finance_cashflowcategories.CashFlowCategoryCreateRequest`. Go 
 
 ## internal-finance-cashflowcategories-cashflowcategorydeleterequest
 
-OpenAPI `internal_finance_cashflowcategories.CashFlowCategoryDeleteRequest`. Go [`InternalFinanceCashflowcategoriesCashFlowCategoryDeleteRequest`](../../api.gen.go#L24657).
+OpenAPI `internal_finance_cashflowcategories.CashFlowCategoryDeleteRequest`. Go [`FinanceCashflowcategoriesCashFlowCategoryDeleteRequest`](../../models.gen.go#L1653).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -65,7 +65,7 @@ OpenAPI `internal_finance_cashflowcategories.CashFlowCategoryDeleteRequest`. Go 
 
 ## internal-finance-cashflowcategories-cashflowcategorygetrequest
 
-OpenAPI `internal_finance_cashflowcategories.CashFlowCategoryGetRequest`. Go [`InternalFinanceCashflowcategoriesCashFlowCategoryGetRequest`](../../api.gen.go#L24663).
+OpenAPI `internal_finance_cashflowcategories.CashFlowCategoryGetRequest`. Go [`FinanceCashflowcategoriesCashFlowCategoryGetRequest`](../../models.gen.go#L1656).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -77,11 +77,11 @@ OpenAPI `internal_finance_cashflowcategories.CashFlowCategoryGetRequest`. Go [`I
 
 ## internal-finance-cashflowcategories-cashflowcategorylistrequest
 
-OpenAPI `internal_finance_cashflowcategories.CashFlowCategoryListRequest`. Go [`InternalFinanceCashflowcategoriesCashFlowCategoryListRequest`](../../api.gen.go#L24669).
+OpenAPI `internal_finance_cashflowcategories.CashFlowCategoryListRequest`. Go [`FinanceCashflowcategoriesCashFlowCategoryListRequest`](../../models.gen.go#L1659).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
-| `filters` | Условия, по которым отбираются записи. | массив [`InternalFinanceCashflowcategoriesFilter`](models-internal-finance-cashflowcategories.md#internal-finance-cashflowcategories-filter) | обязательное | — |
+| `filters` | Условия, по которым отбираются записи. | массив [`FinanceCashflowcategoriesFilter`](models-internal-finance-cashflowcategories.md#internal-finance-cashflowcategories-filter) | обязательное | — |
 | `limit` | Верхняя граница числа элементов в одной странице выдачи. | `integer` | обязательное | — |
 | `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | обязательное | — |
 
@@ -91,11 +91,11 @@ OpenAPI `internal_finance_cashflowcategories.CashFlowCategoryListRequest`. Go [`
 
 ## internal-finance-cashflowcategories-cashflowcategorylistresponse
 
-OpenAPI `internal_finance_cashflowcategories.CashFlowCategoryListResponse`. Go [`InternalFinanceCashflowcategoriesCashFlowCategoryListResponse`](../../api.gen.go#L24681).
+OpenAPI `internal_finance_cashflowcategories.CashFlowCategoryListResponse`. Go [`FinanceCashflowcategoriesCashFlowCategoryListResponse`](../../models.gen.go#L1662).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
-| `cashFlowCategories` | Список — наличные / `flow` / `categories`. | массив [`InternalFinanceCashflowcategoriesCashFlowCategory`](models-internal-finance-cashflowcategories.md#internal-finance-cashflowcategories-cashflowcategory) | необязательное | — |
+| `cashFlowCategories` | Список — наличные / `flow` / `categories`. | массив [`FinanceCashflowcategoriesCashFlowCategory`](models-internal-finance-cashflowcategories.md#internal-finance-cashflowcategories-cashflowcategory) | необязательное | — |
 | `count` | Количество записей или элементов. В ответе списка сопоставьте его с limit и offset. | `integer` | необязательное | — |
 | `limit` | Верхняя граница числа элементов в одной странице выдачи. | `integer` | необязательное | — |
 | `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
@@ -106,7 +106,7 @@ OpenAPI `internal_finance_cashflowcategories.CashFlowCategoryListResponse`. Go [
 
 ## internal-finance-cashflowcategories-cashflowcategoryresponse
 
-OpenAPI `internal_finance_cashflowcategories.CashFlowCategoryResponse`. Go [`InternalFinanceCashflowcategoriesCashFlowCategoryResponse`](../../api.gen.go#L24696).
+OpenAPI `internal_finance_cashflowcategories.CashFlowCategoryResponse`. Go [`FinanceCashflowcategoriesCashFlowCategoryResponse`](../../models.gen.go#L1665).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -129,7 +129,7 @@ OpenAPI `internal_finance_cashflowcategories.CashFlowCategoryResponse`. Go [`Int
 
 ## internal-finance-cashflowcategories-cashflowcategoryrestorerequest
 
-OpenAPI `internal_finance_cashflowcategories.CashFlowCategoryRestoreRequest`. Go [`InternalFinanceCashflowcategoriesCashFlowCategoryRestoreRequest`](../../api.gen.go#L24729).
+OpenAPI `internal_finance_cashflowcategories.CashFlowCategoryRestoreRequest`. Go [`FinanceCashflowcategoriesCashFlowCategoryRestoreRequest`](../../models.gen.go#L1668).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -142,7 +142,7 @@ OpenAPI `internal_finance_cashflowcategories.CashFlowCategoryRestoreRequest`. Go
 
 ## internal-finance-cashflowcategories-cashflowcategoryupdaterequest
 
-OpenAPI `internal_finance_cashflowcategories.CashFlowCategoryUpdateRequest`. Go [`InternalFinanceCashflowcategoriesCashFlowCategoryUpdateRequest`](../../api.gen.go#L24738).
+OpenAPI `internal_finance_cashflowcategories.CashFlowCategoryUpdateRequest`. Go [`FinanceCashflowcategoriesCashFlowCategoryUpdateRequest`](../../models.gen.go#L1671).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -158,7 +158,7 @@ OpenAPI `internal_finance_cashflowcategories.CashFlowCategoryUpdateRequest`. Go 
 
 ## internal-finance-cashflowcategories-filter
 
-OpenAPI `internal_finance_cashflowcategories.Filter`. Go [`InternalFinanceCashflowcategoriesFilter`](../../api.gen.go#L24756).
+OpenAPI `internal_finance_cashflowcategories.Filter`. Go [`FinanceCashflowcategoriesFilter`](../../models.gen.go#L1674).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |

@@ -8,8 +8,8 @@
 
 | HTTP | Метод Connection | Request | Response | Успех | Ошибки по OpenAPI |
 | --- | --- | --- | --- | --- | --- |
-| <a name="index-getloyaltyiikocustomertransactionsbydatev1"></a> `POST /api/1/loyalty/iiko/customer/transactions/by_date` | [`GetLoyaltyIikoCustomerTransactionsByDateV1`](#getloyaltyiikocustomertransactionsbydatev1) | [`*V1LoyaltyIikoCustomerTransactionsByDateJSONRequestBody`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-report-gettransactionsreportbyperiodrequest) | [`*IikoNetServiceContractsApiIikoTransportReportGetTransactionsReportByPeriodResponse`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-report-gettransactionsreportbyperiodresponse) | [200](#getloyaltyiikocustomertransactionsbydatev1-http-200) — Поля `pageNumber`, `pageSize`, `transactions` | [400](#getloyaltyiikocustomertransactionsbydatev1-http-400), [401](#getloyaltyiikocustomertransactionsbydatev1-http-401), [408](#getloyaltyiikocustomertransactionsbydatev1-http-408), [500](#getloyaltyiikocustomertransactionsbydatev1-http-500) |
-| <a name="index-getloyaltyiikocustomertransactionsbyrevisionv1"></a> `POST /api/1/loyalty/iiko/customer/transactions/by_revision` | [`GetLoyaltyIikoCustomerTransactionsByRevisionV1`](#getloyaltyiikocustomertransactionsbyrevisionv1) | [`*V1LoyaltyIikoCustomerTransactionsByRevisionJSONRequestBody`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-report-gettransactionsreportbyrevisionrequest) | [`*IikoNetServiceContractsApiIikoTransportReportGetTransactionsReportByRevisionResponse`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-report-gettransactionsreportbyrevisionresponse) | [200](#getloyaltyiikocustomertransactionsbyrevisionv1-http-200) — Поля `lastRevision`, `lastTransactionId`, `pageSize` и ещё 1 | [400](#getloyaltyiikocustomertransactionsbyrevisionv1-http-400), [401](#getloyaltyiikocustomertransactionsbyrevisionv1-http-401), [408](#getloyaltyiikocustomertransactionsbyrevisionv1-http-408), [500](#getloyaltyiikocustomertransactionsbyrevisionv1-http-500) |
+| <a name="index-getloyaltyiikocustomertransactionsbydatev1"></a> `POST /api/1/loyalty/iiko/customer/transactions/by_date` | [`GetLoyaltyIikoCustomerTransactionsByDateV1`](#getloyaltyiikocustomertransactionsbydatev1) | [`*V1LoyaltyIikoCustomerTransactionsByDateRequest`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-report-gettransactionsreportbyperiodrequest) | [`*IikoNetReportGetTransactionsReportByPeriodResponse`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-report-gettransactionsreportbyperiodresponse) | [200](#getloyaltyiikocustomertransactionsbydatev1-http-200) — Поля `pageNumber`, `pageSize`, `transactions` | [400](#getloyaltyiikocustomertransactionsbydatev1-http-400), [401](#getloyaltyiikocustomertransactionsbydatev1-http-401), [408](#getloyaltyiikocustomertransactionsbydatev1-http-408), [500](#getloyaltyiikocustomertransactionsbydatev1-http-500) |
+| <a name="index-getloyaltyiikocustomertransactionsbyrevisionv1"></a> `POST /api/1/loyalty/iiko/customer/transactions/by_revision` | [`GetLoyaltyIikoCustomerTransactionsByRevisionV1`](#getloyaltyiikocustomertransactionsbyrevisionv1) | [`*V1LoyaltyIikoCustomerTransactionsByRevisionRequest`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-report-gettransactionsreportbyrevisionrequest) | [`*IikoNetReportGetTransactionsReportByRevisionResponse`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-report-gettransactionsreportbyrevisionresponse) | [200](#getloyaltyiikocustomertransactionsbyrevisionv1-http-200) — Поля `lastRevision`, `lastTransactionId`, `pageSize` и ещё 1 | [400](#getloyaltyiikocustomertransactionsbyrevisionv1-http-400), [401](#getloyaltyiikocustomertransactionsbyrevisionv1-http-401), [408](#getloyaltyiikocustomertransactionsbyrevisionv1-http-408), [500](#getloyaltyiikocustomertransactionsbyrevisionv1-http-500) |
 
 ## GetLoyaltyIikoCustomerTransactionsByDateV1
 
@@ -20,7 +20,7 @@
 Получает данные для `transactions/by_date` в группе «Report».
 
 ```go
-GetLoyaltyIikoCustomerTransactionsByDateV1(ctx context.Context, request *V1LoyaltyIikoCustomerTransactionsByDateJSONRequestBody, timeoutSeconds *int) (*IikoNetServiceContractsApiIikoTransportReportGetTransactionsReportByPeriodResponse, error)
+GetLoyaltyIikoCustomerTransactionsByDateV1(ctx context.Context, request *V1LoyaltyIikoCustomerTransactionsByDateRequest, timeoutSeconds *int) (*IikoNetReportGetTransactionsReportByPeriodResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -31,11 +31,11 @@ GetLoyaltyIikoCustomerTransactionsByDateV1(ctx context.Context, request *V1Loyal
 
 ### Тело запроса
 
-Тип аргумента `request` — [`*V1LoyaltyIikoCustomerTransactionsByDateJSONRequestBody`](../../api.gen.go#L28527).
+Тип аргумента `request` — [`*V1LoyaltyIikoCustomerTransactionsByDateRequest`](../../models.gen.go#L3306).
 
 При `nil` SDK отправляет запрос без тела. Обязательные поля в таблице относятся к переданному JSON.
 
-Модель JSON — [`IikoNetServiceContractsApiIikoTransportReportGetTransactionsReportByPeriodRequest`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-report-gettransactionsreportbyperiodrequest).
+Модель JSON — [`IikoNetReportGetTransactionsReportByPeriodRequest`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-report-gettransactionsreportbyperiodrequest).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -64,7 +64,7 @@ GetLoyaltyIikoCustomerTransactionsByDateV1(ctx context.Context, request *V1Loyal
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.V1LoyaltyIikoCustomerTransactionsByDateJSONRequestBody
+var request iikocloud.V1LoyaltyIikoCustomerTransactionsByDateRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -79,11 +79,11 @@ if err != nil {
 
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| [200 OK](#getloyaltyiikocustomertransactionsbydatev1-http-200) | Поля `pageNumber`, `pageSize`, `transactions` | [`IikoNetServiceContractsApiIikoTransportReportGetTransactionsReportByPeriodResponse`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-report-gettransactionsreportbyperiodresponse) | [`*IikoNetServiceContractsApiIikoTransportReportGetTransactionsReportByPeriodResponse`](../../api.gen.go#L15695) |
-| [400 Bad Request](../errors.md#http-400) | <a name="getloyaltyiikocustomertransactionsbydatev1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="getloyaltyiikocustomertransactionsbydatev1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [408 Request Timeout](../errors.md#http-408) | <a name="getloyaltyiikocustomertransactionsbydatev1-http-408"></a> Истекло время, отведённое на обработку запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="getloyaltyiikocustomertransactionsbydatev1-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#getloyaltyiikocustomertransactionsbydatev1-http-200) | Поля `pageNumber`, `pageSize`, `transactions` | [`IikoNetReportGetTransactionsReportByPeriodResponse`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-report-gettransactionsreportbyperiodresponse) | [`*IikoNetReportGetTransactionsReportByPeriodResponse`](../../models.gen.go#L2073) |
+| [400 Bad Request](../errors.md#http-400) | <a name="getloyaltyiikocustomertransactionsbydatev1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="getloyaltyiikocustomertransactionsbydatev1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [408 Request Timeout](../errors.md#http-408) | <a name="getloyaltyiikocustomertransactionsbydatev1-http-408"></a> Истекло время, отведённое на обработку запроса. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="getloyaltyiikocustomertransactionsbydatev1-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
@@ -96,7 +96,7 @@ if err != nil {
 | --- | --- | --- | --- | --- |
 | `pageNumber` | Номер — `page`. | `integer` (`int32`) | необязательное | — |
 | `pageSize` | Данные — `page` / размер. | `integer` (`int32`) | необязательное | — |
-| `transactions` | Транзакции, относящиеся к запросу. | массив [`IikoNetServiceContractsApiIikoTransportReportTransportTransactionsReportItem`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-report-transporttransactionsreportitem) | необязательное | — |
+| `transactions` | Транзакции, относящиеся к запросу. | массив [`IikoNetReportTransportTransactionsReportItem`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-report-transporttransactionsreportitem) | необязательное | — |
 
 Пример структуры JSON. Значения демонстрационные.
 
@@ -113,7 +113,7 @@ if err != nil {
 Получает данные для `transactions/by_revision` в группе «Report».
 
 ```go
-GetLoyaltyIikoCustomerTransactionsByRevisionV1(ctx context.Context, request *V1LoyaltyIikoCustomerTransactionsByRevisionJSONRequestBody, timeoutSeconds *int) (*IikoNetServiceContractsApiIikoTransportReportGetTransactionsReportByRevisionResponse, error)
+GetLoyaltyIikoCustomerTransactionsByRevisionV1(ctx context.Context, request *V1LoyaltyIikoCustomerTransactionsByRevisionRequest, timeoutSeconds *int) (*IikoNetReportGetTransactionsReportByRevisionResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -124,11 +124,11 @@ GetLoyaltyIikoCustomerTransactionsByRevisionV1(ctx context.Context, request *V1L
 
 ### Тело запроса
 
-Тип аргумента `request` — [`*V1LoyaltyIikoCustomerTransactionsByRevisionJSONRequestBody`](../../api.gen.go#L28530).
+Тип аргумента `request` — [`*V1LoyaltyIikoCustomerTransactionsByRevisionRequest`](../../models.gen.go#L3309).
 
 При `nil` SDK отправляет запрос без тела. Обязательные поля в таблице относятся к переданному JSON.
 
-Модель JSON — [`IikoNetServiceContractsApiIikoTransportReportGetTransactionsReportByRevisionRequest`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-report-gettransactionsreportbyrevisionrequest).
+Модель JSON — [`IikoNetReportGetTransactionsReportByRevisionRequest`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-report-gettransactionsreportbyrevisionrequest).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -153,7 +153,7 @@ GetLoyaltyIikoCustomerTransactionsByRevisionV1(ctx context.Context, request *V1L
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.V1LoyaltyIikoCustomerTransactionsByRevisionJSONRequestBody
+var request iikocloud.V1LoyaltyIikoCustomerTransactionsByRevisionRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -168,11 +168,11 @@ if err != nil {
 
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| [200 OK](#getloyaltyiikocustomertransactionsbyrevisionv1-http-200) | Поля `lastRevision`, `lastTransactionId`, `pageSize` и ещё 1 | [`IikoNetServiceContractsApiIikoTransportReportGetTransactionsReportByRevisionResponse`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-report-gettransactionsreportbyrevisionresponse) | [`*IikoNetServiceContractsApiIikoTransportReportGetTransactionsReportByRevisionResponse`](../../api.gen.go#L15725) |
-| [400 Bad Request](../errors.md#http-400) | <a name="getloyaltyiikocustomertransactionsbyrevisionv1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="getloyaltyiikocustomertransactionsbyrevisionv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [408 Request Timeout](../errors.md#http-408) | <a name="getloyaltyiikocustomertransactionsbyrevisionv1-http-408"></a> Истекло время, отведённое на обработку запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="getloyaltyiikocustomertransactionsbyrevisionv1-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#getloyaltyiikocustomertransactionsbyrevisionv1-http-200) | Поля `lastRevision`, `lastTransactionId`, `pageSize` и ещё 1 | [`IikoNetReportGetTransactionsReportByRevisionResponse`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-report-gettransactionsreportbyrevisionresponse) | [`*IikoNetReportGetTransactionsReportByRevisionResponse`](../../models.gen.go#L2079) |
+| [400 Bad Request](../errors.md#http-400) | <a name="getloyaltyiikocustomertransactionsbyrevisionv1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="getloyaltyiikocustomertransactionsbyrevisionv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [408 Request Timeout](../errors.md#http-408) | <a name="getloyaltyiikocustomertransactionsbyrevisionv1-http-408"></a> Истекло время, отведённое на обработку запроса. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="getloyaltyiikocustomertransactionsbyrevisionv1-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
@@ -186,7 +186,7 @@ if err != nil {
 | `lastRevision` | Ревизия — `last`. | `integer` (`int64`) | необязательное | — |
 | `lastTransactionId` | Идентификатор — `last` / транзакция. | `string` (`uuid`) | необязательное, допускает `null` | — |
 | `pageSize` | Данные — `page` / размер. | `integer` (`int32`) | необязательное | — |
-| `transactions` | Транзакции, относящиеся к запросу. | массив [`IikoNetServiceContractsApiIikoTransportReportTransportTransactionsReportItem`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-report-transporttransactionsreportitem) | необязательное | — |
+| `transactions` | Транзакции, относящиеся к запросу. | массив [`IikoNetReportTransportTransactionsReportItem`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-report-transporttransactionsreportitem) | необязательное | — |
 
 Пример структуры JSON. Значения демонстрационные.
 

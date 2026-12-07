@@ -152,7 +152,7 @@ OpenAPI `AssemblyChartListRequestV3`. Go [`AssemblyChartListRequestV3`](../../ap
 | --- | --- | --- | --- | --- |
 | `dateFrom` | Начальная граница периода. | `string` | необязательное | — |
 | `dateTo` | Конечная граница периода. | `string` | необязательное | — |
-| `filters` | Условия, по которым отбираются записи. | массив [`InternalDocumentAssemblyChartV3Filter`](models-internal-document-assembly-chart-v3.md#internal-document-assembly-chart-v3-filter) | необязательное | — |
+| `filters` | Условия, по которым отбираются записи. | массив [`AssemblyChartV3Filter`](models-internal-document-assembly-chart-v3.md#internal-document-assembly-chart-v3-filter) | необязательное | — |
 | `includeDeletedProducts` | Включает в выборку — удаление / `products`. | `boolean` | необязательное | — |
 | `includePreparedCharts` | Подробности приведены в описании схемы OpenAPI. | `boolean` | необязательное | — |
 | `knownRevision` | Ревизия — `known`. | `integer` | необязательное | — |

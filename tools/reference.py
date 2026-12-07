@@ -7,6 +7,7 @@ import re
 import subprocess
 
 from semantics import ASYNC_CREATES, STATUS_NOTES, field_description, response_condition
+from type_names import preferred_type
 
 ROOT = Path(__file__).resolve().parents[1]
 REFERENCE = ROOT / "docs" / "reference"
@@ -98,6 +99,7 @@ class Operation:
     has_params: bool
     uses_timeout: bool
     request_type: str
+    wire_request_type: str
     response_type: str
     success_fields: dict
 
@@ -137,7 +139,7 @@ class Operation:
         return f"({self.response_type}, error)"
 
 
-def describe_operations(spec, state, wire_code):
+def describe_operations(spec, state, wire_code, aliases):
     operations = []
     params_types = set(re.findall(r"^type (\w+Params) struct", wire_code, re.M))
     response_structs = dict(re.findall(r"^type (\w+Response) struct {\n(.*?)^}", wire_code, re.M | re.S))
@@ -147,9 +149,10 @@ def describe_operations(spec, state, wire_code):
         name = entry["connection"]
         endpoint = spec["paths"][path][method.lower()]
         body = endpoint.get("requestBody")
+        wire_request_type = preferred_type(raw + "JSONRequestBody", aliases) if body else ""
         request_type = ""
         if body:
-            request_type = ("" if body.get("required") else "*") + raw + "JSONRequestBody"
+            request_type = ("" if body.get("required") else "*") + wire_request_type
         has_params = raw + "Params" in params_types
         unhandled_params = [
             param for param in endpoint.get("parameters", [])
@@ -161,7 +164,8 @@ def describe_operations(spec, state, wire_code):
         )
         # Read the actual types emitted by the pinned OpenAPI Go generator.
         response_struct = response_structs[raw + "Response"]
-        success_fields = dict(re.findall(r"^\s+JSON(2\d\d)\s+(\S+)$", response_struct, re.M))
+        success_fields = {status: preferred_type(name, aliases)
+                          for status, name in re.findall(r"^\s+JSON(2\d\d)\s+(\S+)$", response_struct, re.M)}
         numeric_successes = [key for key in endpoint["responses"] if re.fullmatch(r"2\d\d", key)]
         if len(numeric_successes) == 1:
             response_type = success_fields.get(numeric_successes[0], "")
@@ -171,7 +175,7 @@ def describe_operations(spec, state, wire_code):
             request_type, response_type = MANUAL_TYPES[name]
         operations.append(Operation(
             route, name, raw, entry["tags"], entry["deprecated"], endpoint,
-            has_params, uses_timeout, request_type, response_type, success_fields,
+            has_params, uses_timeout, request_type, wire_request_type, response_type, success_fields,
         ))
     return operations
 
@@ -252,12 +256,12 @@ def tag_slug(tag):
     return "-".join(path_words(tag))
 
 
-def type_index(go_code):
+def type_index(go_code, filename="api.gen.go"):
     positions, schema_names = {}, {}
     for number, line in enumerate(go_code.splitlines(), start=1):
         go_type = re.match(r"^type (\w+) ", line)
         if go_type:
-            positions[go_type[1]] = number
+            positions[go_type[1]] = (filename, number)
         model = re.match(r"^// (\w+) defines model for (.+)\.$", line)
         if model:
             schema_names[model[2]] = model[1]
@@ -327,8 +331,8 @@ def field_table(schema, schemas, positions, schema_names, model_links, operation
 
 def type_link(name, positions, prefix="../../"):
     stripped = name.lstrip("*")
-    line = positions.get(stripped)
-    return f"[`{name}`]({prefix}api.gen.go#L{line})" if line else inline_code(name)
+    filename, line = positions.get(stripped, ("", None))
+    return f"[`{name}`]({prefix}{filename}#L{line})" if line else inline_code(name)
 
 
 PURPOSES = {
@@ -651,7 +655,7 @@ def index_model(name, schema, positions, model_links):
 def index_bodies(op, link, schemas, positions, model_links):
     request = source_type(op.spec.get("requestBody", {}))
     if op.name == "RefreshAccessToken":
-        body = index_model(op.raw + "JSONRequestBody", request, positions, model_links)
+        body = index_model(op.wire_request_type, request, positions, model_links)
         request_cell = f"{body} из `Config`"
     elif op.request_type:
         request_cell = index_model(op.request_type, request, positions, model_links)
@@ -754,7 +758,7 @@ def generate_model_pages(schemas, positions, schema_names, operation_links, usag
     return links, entries
 
 
-def generate_reference(operations, spec, state, wire_code):
+def generate_reference(operations, spec, state, wire_code, alias_code, aliases):
     groups = {}
     for operation in operations:
         groups.setdefault(next(iter(operation.tags), "Other"), []).append(operation)
@@ -771,6 +775,9 @@ def generate_reference(operations, spec, state, wire_code):
         "",
     ]
     positions, schema_names = type_index(wire_code)
+    alias_positions, _ = type_index(alias_code, filename="models.gen.go")
+    positions.update(alias_positions)
+    schema_names = {schema: aliases.get(name, name) for schema, name in schema_names.items()}
     schemas = spec["components"]["schemas"]
     operation_links = {
         op.route: (op.name, f"{tag_slug(tag)}.md#{op.name.lower()}")

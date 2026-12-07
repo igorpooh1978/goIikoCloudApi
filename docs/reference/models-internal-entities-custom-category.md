@@ -6,7 +6,7 @@
 
 ## internal-entities-custom-category-filter
 
-OpenAPI `internal_entities_custom_category.Filter`. Go [`InternalEntitiesCustomCategoryFilter`](../../api.gen.go#L24069).
+OpenAPI `internal_entities_custom_category.Filter`. Go [`EntitiesCustomCategoryFilter`](../../models.gen.go#L1557).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |

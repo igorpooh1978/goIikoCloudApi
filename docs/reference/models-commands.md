@@ -6,7 +6,7 @@
 
 ## iikotransport-publicapi-contracts-commands-errorcommandstatus
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Commands.ErrorCommandStatus`. Go [`IikoTransportPublicApiContractsCommandsErrorCommandStatus`](../../api.gen.go#L16076).
+OpenAPI `iikoTransport.PublicApi.Contracts.Commands.ErrorCommandStatus`. Go [`ContractsCommandsErrorCommandStatus`](../../models.gen.go#L132).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -16,7 +16,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Commands.ErrorCommandStatus`. Go [`Ii
 
 ## iikotransport-publicapi-contracts-commands-getcommandstatusrequest
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Commands.GetCommandStatusRequest`. Go [`IikoTransportPublicApiContractsCommandsGetCommandStatusRequest`](../../api.gen.go#L16088).
+OpenAPI `iikoTransport.PublicApi.Contracts.Commands.GetCommandStatusRequest`. Go [`ContractsCommandsGetCommandStatusRequest`](../../models.gen.go#L135).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -29,7 +29,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Commands.GetCommandStatusRequest`. Go
 
 ## iikotransport-publicapi-contracts-commands-getcommandstatusresponse
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Commands.GetCommandStatusResponse`. Go [`IikoTransportPublicApiContractsCommandsGetCommandStatusResponse`](../../api.gen.go#L16097).
+OpenAPI `iikoTransport.PublicApi.Contracts.Commands.GetCommandStatusResponse`. Go [`ContractsCommandsGetCommandStatusResponse`](../../models.gen.go#L138).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -41,7 +41,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Commands.GetCommandStatusResponse`. G
 
 ## iikotransport-publicapi-contracts-commands-inprogresscommandstatus
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Commands.InProgressCommandStatus`. Go [`IikoTransportPublicApiContractsCommandsInProgressCommandStatus`](../../api.gen.go#L16103).
+OpenAPI `iikoTransport.PublicApi.Contracts.Commands.InProgressCommandStatus`. Go [`ContractsCommandsInProgressCommandStatus`](../../models.gen.go#L141).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -49,7 +49,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Commands.InProgressCommandStatus`. Go
 
 ## iikotransport-publicapi-contracts-commands-successcommandstatus
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Commands.SuccessCommandStatus`. Go [`IikoTransportPublicApiContractsCommandsSuccessCommandStatus`](../../api.gen.go#L16109).
+OpenAPI `iikoTransport.PublicApi.Contracts.Commands.SuccessCommandStatus`. Go [`ContractsCommandsSuccessCommandStatus`](../../models.gen.go#L144).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
