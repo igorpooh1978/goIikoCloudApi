@@ -8,7 +8,7 @@
 
 | HTTP | Метод Connection | Request | Response | Успех | Ошибки по OpenAPI |
 | --- | --- | --- | --- | --- | --- |
-| <a name="index-listfinancechartofaccountsv1"></a> `POST /api/finance/v1/chart-of-accounts/list` | [`ListFinanceChartOfAccountsV1`](#listfinancechartofaccountsv1) | [`FinanceV1ChartOfAccountsListJSONRequestBody`](models-internal-finance-chartofaccounts.md#internal-finance-chartofaccounts-chartofaccountslistrequest) | [`*InternalFinanceChartofaccountsChartOfAccountsListResponse`](models-internal-finance-chartofaccounts.md#internal-finance-chartofaccounts-chartofaccountslistresponse) | [200](#listfinancechartofaccountsv1-http-200) — Список в `accounts` | [400](#listfinancechartofaccountsv1-http-400), [401](#listfinancechartofaccountsv1-http-401), [403](#listfinancechartofaccountsv1-http-403), [429](#listfinancechartofaccountsv1-http-429), [500](#listfinancechartofaccountsv1-http-500), [502](#listfinancechartofaccountsv1-http-502) |
+| <a name="index-listfinancechartofaccountsv1"></a> `POST /api/finance/v1/chart-of-accounts/list` | [`ListFinanceChartOfAccountsV1`](#listfinancechartofaccountsv1) | [`FinanceV1ChartOfAccountsListRequest`](models-internal-finance-chartofaccounts.md#internal-finance-chartofaccounts-chartofaccountslistrequest) | [`*FinanceChartofaccountsChartOfAccountsListResponse`](models-internal-finance-chartofaccounts.md#internal-finance-chartofaccounts-chartofaccountslistresponse) | [200](#listfinancechartofaccountsv1-http-200) — Список в `accounts` | [400](#listfinancechartofaccountsv1-http-400), [401](#listfinancechartofaccountsv1-http-401), [403](#listfinancechartofaccountsv1-http-403), [429](#listfinancechartofaccountsv1-http-429), [500](#listfinancechartofaccountsv1-http-500), [502](#listfinancechartofaccountsv1-http-502) |
 
 ## ListFinanceChartOfAccountsV1
 
@@ -19,7 +19,7 @@
 Получает список данные ресурса `chart-of-accounts` в группе «Finance.ChartOfAccounts».
 
 ```go
-ListFinanceChartOfAccountsV1(ctx context.Context, request FinanceV1ChartOfAccountsListJSONRequestBody, timeoutSeconds *int) (*InternalFinanceChartofaccountsChartOfAccountsListResponse, error)
+ListFinanceChartOfAccountsV1(ctx context.Context, request FinanceV1ChartOfAccountsListRequest, timeoutSeconds *int) (*FinanceChartofaccountsChartOfAccountsListResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -30,11 +30,11 @@ ListFinanceChartOfAccountsV1(ctx context.Context, request FinanceV1ChartOfAccoun
 
 ### Тело запроса
 
-Тип аргумента `request` — [`FinanceV1ChartOfAccountsListJSONRequestBody`](../../api.gen.go#L28838).
+Тип аргумента `request` — [`FinanceV1ChartOfAccountsListRequest`](../../models.gen.go#L1734).
 
 OpenAPI требует JSON-тело.
 
-Модель JSON — [`InternalFinanceChartofaccountsChartOfAccountsListRequest`](models-internal-finance-chartofaccounts.md#internal-finance-chartofaccounts-chartofaccountslistrequest).
+Модель JSON — [`FinanceChartofaccountsChartOfAccountsListRequest`](models-internal-finance-chartofaccounts.md#internal-finance-chartofaccounts-chartofaccountslistrequest).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -52,7 +52,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.FinanceV1ChartOfAccountsListJSONRequestBody
+var request iikocloud.FinanceV1ChartOfAccountsListRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -67,7 +67,7 @@ if err != nil {
 
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| [200 OK](#listfinancechartofaccountsv1-http-200) | Список в `accounts` | [`InternalFinanceChartofaccountsChartOfAccountsListResponse`](models-internal-finance-chartofaccounts.md#internal-finance-chartofaccounts-chartofaccountslistresponse) | [`*InternalFinanceChartofaccountsChartOfAccountsListResponse`](../../api.gen.go#L24813) |
+| [200 OK](#listfinancechartofaccountsv1-http-200) | Список в `accounts` | [`FinanceChartofaccountsChartOfAccountsListResponse`](models-internal-finance-chartofaccounts.md#internal-finance-chartofaccounts-chartofaccountslistresponse) | [`*FinanceChartofaccountsChartOfAccountsListResponse`](../../models.gen.go#L1683) |
 | [400 Bad Request](../errors.md#http-400) | <a name="listfinancechartofaccountsv1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="listfinancechartofaccountsv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [403 Forbidden](../errors.md#http-403) | <a name="listfinancechartofaccountsv1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
@@ -84,7 +84,7 @@ if err != nil {
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
-| `accounts` | Подробности приведены в описании схемы OpenAPI. | массив [`InternalFinanceChartofaccountsChartOfAccount`](models-internal-finance-chartofaccounts.md#internal-finance-chartofaccounts-chartofaccount) | необязательное | — |
+| `accounts` | Подробности приведены в описании схемы OpenAPI. | массив [`FinanceChartofaccountsChartOfAccount`](models-internal-finance-chartofaccounts.md#internal-finance-chartofaccounts-chartofaccount) | необязательное | — |
 
 Пример структуры JSON. Значения демонстрационные.
 

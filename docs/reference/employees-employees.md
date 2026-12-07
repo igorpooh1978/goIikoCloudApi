@@ -8,12 +8,12 @@
 
 | HTTP | Метод Connection | Request | Response | Успех | Ошибки по OpenAPI |
 | --- | --- | --- | --- | --- | --- |
-| <a name="index-createemployeesemployeev1"></a> `POST /api/employees/v1/employee/create` | [`CreateEmployeesEmployeeV1`](#createemployeesemployeev1) | [`EmployeesV1EmployeeCreateJSONRequestBody`](models-internal-employees.md#internal-employees-employeecreaterequest) | [`*InternalEmployeesEmployeeResponse`](models-internal-employees.md#internal-employees-employeeresponse) | [201](#createemployeesemployeev1-http-201) — Объект создан, поля `cardNumber`, `code`, `email` и ещё 16 | [400](#createemployeesemployeev1-http-400), [401](#createemployeesemployeev1-http-401), [403](#createemployeesemployeev1-http-403), [404](#createemployeesemployeev1-http-404), [409](#createemployeesemployeev1-http-409), [422](#createemployeesemployeev1-http-422), [429](#createemployeesemployeev1-http-429), [500](#createemployeesemployeev1-http-500), [502](#createemployeesemployeev1-http-502) |
-| <a name="index-fireemployeesemployeev1"></a> `POST /api/employees/v1/employee/fire` | [`FireEmployeesEmployeeV1`](#fireemployeesemployeev1) | [`EmployeesV1EmployeeFireJSONRequestBody`](models-internal-employees.md#internal-employees-employeefirerequest) | [`*InternalEmployeesEmployeeFireResponse`](models-internal-employees.md#internal-employees-employeefireresponse) | [200](#fireemployeesemployeev1-http-200) — Список в `firedIds` | [400](#fireemployeesemployeev1-http-400), [401](#fireemployeesemployeev1-http-401), [403](#fireemployeesemployeev1-http-403), [404](#fireemployeesemployeev1-http-404), [429](#fireemployeesemployeev1-http-429), [500](#fireemployeesemployeev1-http-500), [502](#fireemployeesemployeev1-http-502) |
-| <a name="index-getemployeesemployeev1"></a> `POST /api/employees/v1/employee/get` | [`GetEmployeesEmployeeV1`](#getemployeesemployeev1) | [`EmployeesV1EmployeeGetJSONRequestBody`](models-internal-employees.md#internal-employees-employeegetrequest) | [`*InternalEmployeesEmployeeResponse`](models-internal-employees.md#internal-employees-employeeresponse) | [200](#getemployeesemployeev1-http-200) — Поля `cardNumber`, `code`, `email` и ещё 16 | [400](#getemployeesemployeev1-http-400), [401](#getemployeesemployeev1-http-401), [403](#getemployeesemployeev1-http-403), [404](#getemployeesemployeev1-http-404), [429](#getemployeesemployeev1-http-429), [500](#getemployeesemployeev1-http-500), [502](#getemployeesemployeev1-http-502) |
-| <a name="index-listemployeesemployeesv1"></a> `POST /api/employees/v1/employee/list` | [`ListEmployeesEmployeesV1`](#listemployeesemployeesv1) | [`EmployeesV1EmployeeListJSONRequestBody`](models-internal-employees.md#internal-employees-employeelistrequest) | [`*InternalEmployeesSwaggerEmployeeListResponse`](models-internal-employees.md#internal-employees-swaggeremployeelistresponse) | [200](#listemployeesemployeesv1-http-200) — Список в `items` | [400](#listemployeesemployeesv1-http-400), [401](#listemployeesemployeesv1-http-401), [403](#listemployeesemployeesv1-http-403), [429](#listemployeesemployeesv1-http-429), [500](#listemployeesemployeesv1-http-500), [502](#listemployeesemployeesv1-http-502) |
-| <a name="index-restoreemployeesemployeev1"></a> `POST /api/employees/v1/employee/restore` | [`RestoreEmployeesEmployeeV1`](#restoreemployeesemployeev1) | [`EmployeesV1EmployeeRestoreJSONRequestBody`](models-internal-employees.md#internal-employees-employeerestorerequest) | [`*InternalEmployeesEmployeeRestoreResponse`](models-internal-employees.md#internal-employees-employeerestoreresponse) | [200](#restoreemployeesemployeev1-http-200) — Список в `restoredIds` | [400](#restoreemployeesemployeev1-http-400), [401](#restoreemployeesemployeev1-http-401), [403](#restoreemployeesemployeev1-http-403), [404](#restoreemployeesemployeev1-http-404), [429](#restoreemployeesemployeev1-http-429), [500](#restoreemployeesemployeev1-http-500), [502](#restoreemployeesemployeev1-http-502) |
-| <a name="index-updateemployeesemployeev1"></a> `POST /api/employees/v1/employee/update` | [`UpdateEmployeesEmployeeV1`](#updateemployeesemployeev1) | [`EmployeesV1EmployeeUpdateJSONRequestBody`](models-internal-employees.md#internal-employees-employeeupdaterequest) | [`*InternalEmployeesEmployeeResponse`](models-internal-employees.md#internal-employees-employeeresponse) | [200](#updateemployeesemployeev1-http-200) — Поля `cardNumber`, `code`, `email` и ещё 16 | [400](#updateemployeesemployeev1-http-400), [401](#updateemployeesemployeev1-http-401), [403](#updateemployeesemployeev1-http-403), [404](#updateemployeesemployeev1-http-404), [409](#updateemployeesemployeev1-http-409), [422](#updateemployeesemployeev1-http-422), [429](#updateemployeesemployeev1-http-429), [500](#updateemployeesemployeev1-http-500), [502](#updateemployeesemployeev1-http-502) |
+| <a name="index-createemployeesemployeev1"></a> `POST /api/employees/v1/employee/create` | [`CreateEmployeesEmployeeV1`](#createemployeesemployeev1) | [`EmployeesV1EmployeeCreateRequest`](models-internal-employees.md#internal-employees-employeecreaterequest) | [`*EmployeesEmployeeResponse`](models-internal-employees.md#internal-employees-employeeresponse) | [201](#createemployeesemployeev1-http-201) — Объект создан, поля `cardNumber`, `code`, `email` и ещё 16 | [400](#createemployeesemployeev1-http-400), [401](#createemployeesemployeev1-http-401), [403](#createemployeesemployeev1-http-403), [404](#createemployeesemployeev1-http-404), [409](#createemployeesemployeev1-http-409), [422](#createemployeesemployeev1-http-422), [429](#createemployeesemployeev1-http-429), [500](#createemployeesemployeev1-http-500), [502](#createemployeesemployeev1-http-502) |
+| <a name="index-fireemployeesemployeev1"></a> `POST /api/employees/v1/employee/fire` | [`FireEmployeesEmployeeV1`](#fireemployeesemployeev1) | [`EmployeesV1EmployeeFireRequest`](models-internal-employees.md#internal-employees-employeefirerequest) | [`*EmployeesEmployeeFireResponse`](models-internal-employees.md#internal-employees-employeefireresponse) | [200](#fireemployeesemployeev1-http-200) — Список в `firedIds` | [400](#fireemployeesemployeev1-http-400), [401](#fireemployeesemployeev1-http-401), [403](#fireemployeesemployeev1-http-403), [404](#fireemployeesemployeev1-http-404), [429](#fireemployeesemployeev1-http-429), [500](#fireemployeesemployeev1-http-500), [502](#fireemployeesemployeev1-http-502) |
+| <a name="index-getemployeesemployeev1"></a> `POST /api/employees/v1/employee/get` | [`GetEmployeesEmployeeV1`](#getemployeesemployeev1) | [`EmployeesV1EmployeeGetRequest`](models-internal-employees.md#internal-employees-employeegetrequest) | [`*EmployeesEmployeeResponse`](models-internal-employees.md#internal-employees-employeeresponse) | [200](#getemployeesemployeev1-http-200) — Поля `cardNumber`, `code`, `email` и ещё 16 | [400](#getemployeesemployeev1-http-400), [401](#getemployeesemployeev1-http-401), [403](#getemployeesemployeev1-http-403), [404](#getemployeesemployeev1-http-404), [429](#getemployeesemployeev1-http-429), [500](#getemployeesemployeev1-http-500), [502](#getemployeesemployeev1-http-502) |
+| <a name="index-listemployeesemployeesv1"></a> `POST /api/employees/v1/employee/list` | [`ListEmployeesEmployeesV1`](#listemployeesemployeesv1) | [`EmployeesV1EmployeeListRequest`](models-internal-employees.md#internal-employees-employeelistrequest) | [`*EmployeesSwaggerEmployeeListResponse`](models-internal-employees.md#internal-employees-swaggeremployeelistresponse) | [200](#listemployeesemployeesv1-http-200) — Список в `items` | [400](#listemployeesemployeesv1-http-400), [401](#listemployeesemployeesv1-http-401), [403](#listemployeesemployeesv1-http-403), [429](#listemployeesemployeesv1-http-429), [500](#listemployeesemployeesv1-http-500), [502](#listemployeesemployeesv1-http-502) |
+| <a name="index-restoreemployeesemployeev1"></a> `POST /api/employees/v1/employee/restore` | [`RestoreEmployeesEmployeeV1`](#restoreemployeesemployeev1) | [`EmployeesV1EmployeeRestoreRequest`](models-internal-employees.md#internal-employees-employeerestorerequest) | [`*EmployeesEmployeeRestoreResponse`](models-internal-employees.md#internal-employees-employeerestoreresponse) | [200](#restoreemployeesemployeev1-http-200) — Список в `restoredIds` | [400](#restoreemployeesemployeev1-http-400), [401](#restoreemployeesemployeev1-http-401), [403](#restoreemployeesemployeev1-http-403), [404](#restoreemployeesemployeev1-http-404), [429](#restoreemployeesemployeev1-http-429), [500](#restoreemployeesemployeev1-http-500), [502](#restoreemployeesemployeev1-http-502) |
+| <a name="index-updateemployeesemployeev1"></a> `POST /api/employees/v1/employee/update` | [`UpdateEmployeesEmployeeV1`](#updateemployeesemployeev1) | [`EmployeesV1EmployeeUpdateRequest`](models-internal-employees.md#internal-employees-employeeupdaterequest) | [`*EmployeesEmployeeResponse`](models-internal-employees.md#internal-employees-employeeresponse) | [200](#updateemployeesemployeev1-http-200) — Поля `cardNumber`, `code`, `email` и ещё 16 | [400](#updateemployeesemployeev1-http-400), [401](#updateemployeesemployeev1-http-401), [403](#updateemployeesemployeev1-http-403), [404](#updateemployeesemployeev1-http-404), [409](#updateemployeesemployeev1-http-409), [422](#updateemployeesemployeev1-http-422), [429](#updateemployeesemployeev1-http-429), [500](#updateemployeesemployeev1-http-500), [502](#updateemployeesemployeev1-http-502) |
 
 ## CreateEmployeesEmployeeV1
 
@@ -24,7 +24,7 @@
 Создаёт данные ресурса `employee` в группе «Employees.Employees».
 
 ```go
-CreateEmployeesEmployeeV1(ctx context.Context, request EmployeesV1EmployeeCreateJSONRequestBody, timeoutSeconds *int) (*InternalEmployeesEmployeeResponse, error)
+CreateEmployeesEmployeeV1(ctx context.Context, request EmployeesV1EmployeeCreateRequest, timeoutSeconds *int) (*EmployeesEmployeeResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -35,11 +35,11 @@ CreateEmployeesEmployeeV1(ctx context.Context, request EmployeesV1EmployeeCreate
 
 ### Тело запроса
 
-Тип аргумента `request` — [`EmployeesV1EmployeeCreateJSONRequestBody`](../../api.gen.go#L28736).
+Тип аргумента `request` — [`EmployeesV1EmployeeCreateRequest`](../../models.gen.go#L1491).
 
 OpenAPI требует JSON-тело.
 
-Модель JSON — [`InternalEmployeesEmployeeCreateRequest`](models-internal-employees.md#internal-employees-employeecreaterequest).
+Модель JSON — [`EmployeesEmployeeCreateRequest`](models-internal-employees.md#internal-employees-employeecreaterequest).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -76,7 +76,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.EmployeesV1EmployeeCreateJSONRequestBody
+var request iikocloud.EmployeesV1EmployeeCreateRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -91,7 +91,7 @@ if err != nil {
 
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| [201 Created](#createemployeesemployeev1-http-201) | Объект создан, поля `cardNumber`, `code`, `email` и ещё 16 | [`InternalEmployeesEmployeeResponse`](models-internal-employees.md#internal-employees-employeeresponse) | [`*InternalEmployeesEmployeeResponse`](../../api.gen.go#L23865) |
+| [201 Created](#createemployeesemployeev1-http-201) | Объект создан, поля `cardNumber`, `code`, `email` и ещё 16 | [`EmployeesEmployeeResponse`](models-internal-employees.md#internal-employees-employeeresponse) | [`*EmployeesEmployeeResponse`](../../models.gen.go#L1455) |
 | [400 Bad Request](../errors.md#http-400) | <a name="createemployeesemployeev1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="createemployeesemployeev1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [403 Forbidden](../errors.md#http-403) | <a name="createemployeesemployeev1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
@@ -149,7 +149,7 @@ if err != nil {
 Оформляет увольнение данные ресурса `employee` в группе «Employees.Employees».
 
 ```go
-FireEmployeesEmployeeV1(ctx context.Context, request EmployeesV1EmployeeFireJSONRequestBody, timeoutSeconds *int) (*InternalEmployeesEmployeeFireResponse, error)
+FireEmployeesEmployeeV1(ctx context.Context, request EmployeesV1EmployeeFireRequest, timeoutSeconds *int) (*EmployeesEmployeeFireResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -160,11 +160,11 @@ FireEmployeesEmployeeV1(ctx context.Context, request EmployeesV1EmployeeFireJSON
 
 ### Тело запроса
 
-Тип аргумента `request` — [`EmployeesV1EmployeeFireJSONRequestBody`](../../api.gen.go#L28739).
+Тип аргумента `request` — [`EmployeesV1EmployeeFireRequest`](../../models.gen.go#L1494).
 
 OpenAPI требует JSON-тело.
 
-Модель JSON — [`InternalEmployeesEmployeeFireRequest`](models-internal-employees.md#internal-employees-employeefirerequest).
+Модель JSON — [`EmployeesEmployeeFireRequest`](models-internal-employees.md#internal-employees-employeefirerequest).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -185,7 +185,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.EmployeesV1EmployeeFireJSONRequestBody
+var request iikocloud.EmployeesV1EmployeeFireRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -200,7 +200,7 @@ if err != nil {
 
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| [200 OK](#fireemployeesemployeev1-http-200) | Список в `firedIds` | [`InternalEmployeesEmployeeFireResponse`](models-internal-employees.md#internal-employees-employeefireresponse) | [`*InternalEmployeesEmployeeFireResponse`](../../api.gen.go#L23838) |
+| [200 OK](#fireemployeesemployeev1-http-200) | Список в `firedIds` | [`EmployeesEmployeeFireResponse`](models-internal-employees.md#internal-employees-employeefireresponse) | [`*EmployeesEmployeeFireResponse`](../../models.gen.go#L1446) |
 | [400 Bad Request](../errors.md#http-400) | <a name="fireemployeesemployeev1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="fireemployeesemployeev1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [403 Forbidden](../errors.md#http-403) | <a name="fireemployeesemployeev1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
@@ -235,7 +235,7 @@ if err != nil {
 Читает данные ресурса `employee` в группе «Employees.Employees».
 
 ```go
-GetEmployeesEmployeeV1(ctx context.Context, request EmployeesV1EmployeeGetJSONRequestBody, timeoutSeconds *int) (*InternalEmployeesEmployeeResponse, error)
+GetEmployeesEmployeeV1(ctx context.Context, request EmployeesV1EmployeeGetRequest, timeoutSeconds *int) (*EmployeesEmployeeResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -246,11 +246,11 @@ GetEmployeesEmployeeV1(ctx context.Context, request EmployeesV1EmployeeGetJSONRe
 
 ### Тело запроса
 
-Тип аргумента `request` — [`EmployeesV1EmployeeGetJSONRequestBody`](../../api.gen.go#L28742).
+Тип аргумента `request` — [`EmployeesV1EmployeeGetRequest`](../../models.gen.go#L1497).
 
 OpenAPI требует JSON-тело.
 
-Модель JSON — [`InternalEmployeesEmployeeGetRequest`](models-internal-employees.md#internal-employees-employeegetrequest).
+Модель JSON — [`EmployeesEmployeeGetRequest`](models-internal-employees.md#internal-employees-employeegetrequest).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -269,7 +269,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.EmployeesV1EmployeeGetJSONRequestBody
+var request iikocloud.EmployeesV1EmployeeGetRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -284,7 +284,7 @@ if err != nil {
 
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| [200 OK](#getemployeesemployeev1-http-200) | Поля `cardNumber`, `code`, `email` и ещё 16 | [`InternalEmployeesEmployeeResponse`](models-internal-employees.md#internal-employees-employeeresponse) | [`*InternalEmployeesEmployeeResponse`](../../api.gen.go#L23865) |
+| [200 OK](#getemployeesemployeev1-http-200) | Поля `cardNumber`, `code`, `email` и ещё 16 | [`EmployeesEmployeeResponse`](models-internal-employees.md#internal-employees-employeeresponse) | [`*EmployeesEmployeeResponse`](../../models.gen.go#L1455) |
 | [400 Bad Request](../errors.md#http-400) | <a name="getemployeesemployeev1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="getemployeesemployeev1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [403 Forbidden](../errors.md#http-403) | <a name="getemployeesemployeev1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
@@ -340,7 +340,7 @@ if err != nil {
 Получает список данные ресурса `employee` в группе «Employees.Employees».
 
 ```go
-ListEmployeesEmployeesV1(ctx context.Context, request EmployeesV1EmployeeListJSONRequestBody, timeoutSeconds *int) (*InternalEmployeesSwaggerEmployeeListResponse, error)
+ListEmployeesEmployeesV1(ctx context.Context, request EmployeesV1EmployeeListRequest, timeoutSeconds *int) (*EmployeesSwaggerEmployeeListResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -351,16 +351,16 @@ ListEmployeesEmployeesV1(ctx context.Context, request EmployeesV1EmployeeListJSO
 
 ### Тело запроса
 
-Тип аргумента `request` — [`EmployeesV1EmployeeListJSONRequestBody`](../../api.gen.go#L28745).
+Тип аргумента `request` — [`EmployeesV1EmployeeListRequest`](../../models.gen.go#L1500).
 
 OpenAPI требует JSON-тело.
 
-Модель JSON — [`InternalEmployeesEmployeeListRequest`](models-internal-employees.md#internal-employees-employeelistrequest).
+Модель JSON — [`EmployeesEmployeeListRequest`](models-internal-employees.md#internal-employees-employeelistrequest).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
 | `fields` | Подробности приведены в описании схемы OpenAPI. | массив `string` | необязательное | — |
-| `filters` | Условия, по которым отбираются записи. | массив [`InternalEmployeesFilter`](models-internal-employees.md#internal-employees-filter) | обязательное | — |
+| `filters` | Условия, по которым отбираются записи. | массив [`EmployeesFilter`](models-internal-employees.md#internal-employees-filter) | обязательное | — |
 | `limit` | Верхняя граница числа элементов в одной странице выдачи. | `integer` | необязательное | — |
 | `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
 
@@ -380,7 +380,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.EmployeesV1EmployeeListJSONRequestBody
+var request iikocloud.EmployeesV1EmployeeListRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -395,7 +395,7 @@ if err != nil {
 
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| [200 OK](#listemployeesemployeesv1-http-200) | Список в `items` | [`InternalEmployeesSwaggerEmployeeListResponse`](models-internal-employees.md#internal-employees-swaggeremployeelistresponse) | [`*InternalEmployeesSwaggerEmployeeListResponse`](../../api.gen.go#L23994) |
+| [200 OK](#listemployeesemployeesv1-http-200) | Список в `items` | [`EmployeesSwaggerEmployeeListResponse`](models-internal-employees.md#internal-employees-swaggeremployeelistresponse) | [`*EmployeesSwaggerEmployeeListResponse`](../../models.gen.go#L1470) |
 | [400 Bad Request](../errors.md#http-400) | <a name="listemployeesemployeesv1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="listemployeesemployeesv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [403 Forbidden](../errors.md#http-403) | <a name="listemployeesemployeesv1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
@@ -412,7 +412,7 @@ if err != nil {
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
-| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`InternalEmployeesEmployeeResponse`](models-internal-employees.md#internal-employees-employeeresponse) | необязательное | — |
+| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`EmployeesEmployeeResponse`](models-internal-employees.md#internal-employees-employeeresponse) | необязательное | — |
 | `limit` | Верхняя граница числа элементов в одной странице выдачи. | `integer` | необязательное | — |
 | `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
 | `totalCount` | Общее число записей, удовлетворяющих запросу, до разбиения на страницы. | `integer` | необязательное | — |
@@ -441,7 +441,7 @@ if err != nil {
 Восстанавливает данные ресурса `employee` в группе «Employees.Employees».
 
 ```go
-RestoreEmployeesEmployeeV1(ctx context.Context, request EmployeesV1EmployeeRestoreJSONRequestBody, timeoutSeconds *int) (*InternalEmployeesEmployeeRestoreResponse, error)
+RestoreEmployeesEmployeeV1(ctx context.Context, request EmployeesV1EmployeeRestoreRequest, timeoutSeconds *int) (*EmployeesEmployeeRestoreResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -452,11 +452,11 @@ RestoreEmployeesEmployeeV1(ctx context.Context, request EmployeesV1EmployeeResto
 
 ### Тело запроса
 
-Тип аргумента `request` — [`EmployeesV1EmployeeRestoreJSONRequestBody`](../../api.gen.go#L28748).
+Тип аргумента `request` — [`EmployeesV1EmployeeRestoreRequest`](../../models.gen.go#L1503).
 
 OpenAPI требует JSON-тело.
 
-Модель JSON — [`InternalEmployeesEmployeeRestoreRequest`](models-internal-employees.md#internal-employees-employeerestorerequest).
+Модель JSON — [`EmployeesEmployeeRestoreRequest`](models-internal-employees.md#internal-employees-employeerestorerequest).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -475,7 +475,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.EmployeesV1EmployeeRestoreJSONRequestBody
+var request iikocloud.EmployeesV1EmployeeRestoreRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -490,7 +490,7 @@ if err != nil {
 
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| [200 OK](#restoreemployeesemployeev1-http-200) | Список в `restoredIds` | [`InternalEmployeesEmployeeRestoreResponse`](models-internal-employees.md#internal-employees-employeerestoreresponse) | [`*InternalEmployeesEmployeeRestoreResponse`](../../api.gen.go#L23931) |
+| [200 OK](#restoreemployeesemployeev1-http-200) | Список в `restoredIds` | [`EmployeesEmployeeRestoreResponse`](models-internal-employees.md#internal-employees-employeerestoreresponse) | [`*EmployeesEmployeeRestoreResponse`](../../models.gen.go#L1461) |
 | [400 Bad Request](../errors.md#http-400) | <a name="restoreemployeesemployeev1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="restoreemployeesemployeev1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [403 Forbidden](../errors.md#http-403) | <a name="restoreemployeesemployeev1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
@@ -525,7 +525,7 @@ if err != nil {
 Обновляет данные ресурса `employee` в группе «Employees.Employees».
 
 ```go
-UpdateEmployeesEmployeeV1(ctx context.Context, request EmployeesV1EmployeeUpdateJSONRequestBody, timeoutSeconds *int) (*InternalEmployeesEmployeeResponse, error)
+UpdateEmployeesEmployeeV1(ctx context.Context, request EmployeesV1EmployeeUpdateRequest, timeoutSeconds *int) (*EmployeesEmployeeResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -536,11 +536,11 @@ UpdateEmployeesEmployeeV1(ctx context.Context, request EmployeesV1EmployeeUpdate
 
 ### Тело запроса
 
-Тип аргумента `request` — [`EmployeesV1EmployeeUpdateJSONRequestBody`](../../api.gen.go#L28751).
+Тип аргумента `request` — [`EmployeesV1EmployeeUpdateRequest`](../../models.gen.go#L1506).
 
 OpenAPI требует JSON-тело.
 
-Модель JSON — [`InternalEmployeesEmployeeUpdateRequest`](models-internal-employees.md#internal-employees-employeeupdaterequest).
+Модель JSON — [`EmployeesEmployeeUpdateRequest`](models-internal-employees.md#internal-employees-employeeupdaterequest).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -576,7 +576,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.EmployeesV1EmployeeUpdateJSONRequestBody
+var request iikocloud.EmployeesV1EmployeeUpdateRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -591,7 +591,7 @@ if err != nil {
 
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| [200 OK](#updateemployeesemployeev1-http-200) | Поля `cardNumber`, `code`, `email` и ещё 16 | [`InternalEmployeesEmployeeResponse`](models-internal-employees.md#internal-employees-employeeresponse) | [`*InternalEmployeesEmployeeResponse`](../../api.gen.go#L23865) |
+| [200 OK](#updateemployeesemployeev1-http-200) | Поля `cardNumber`, `code`, `email` и ещё 16 | [`EmployeesEmployeeResponse`](models-internal-employees.md#internal-employees-employeeresponse) | [`*EmployeesEmployeeResponse`](../../models.gen.go#L1455) |
 | [400 Bad Request](../errors.md#http-400) | <a name="updateemployeesemployeev1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="updateemployeesemployeev1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [403 Forbidden](../errors.md#http-403) | <a name="updateemployeesemployeev1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |

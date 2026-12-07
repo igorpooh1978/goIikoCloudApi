@@ -6,7 +6,7 @@
 
 ## internal-document-assembly-chart-v3-filter
 
-OpenAPI `internal_document_assembly_chart_v3.Filter`. Go [`InternalDocumentAssemblyChartV3Filter`](../../api.gen.go#L23637).
+OpenAPI `internal_document_assembly_chart_v3.Filter`. Go [`AssemblyChartV3Filter`](../../models.gen.go#L12).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -17,7 +17,7 @@ OpenAPI `internal_document_assembly_chart_v3.Filter`. Go [`InternalDocumentAssem
 
 ## internal-document-assembly-chart-v3-saverequestv3
 
-OpenAPI `internal_document_assembly_chart_v3.SaveRequestV3`. Go [`InternalDocumentAssemblyChartV3SaveRequestV3`](../../api.gen.go#L23652).
+OpenAPI `internal_document_assembly_chart_v3.SaveRequestV3`. Go [`AssemblyChartV3SaveRequestV3`](../../models.gen.go#L15).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |

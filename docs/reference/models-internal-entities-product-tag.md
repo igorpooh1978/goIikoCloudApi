@@ -6,7 +6,7 @@
 
 ## internal-entities-product-tag-filter
 
-OpenAPI `internal_entities_product_tag.Filter`. Go [`InternalEntitiesProductTagFilter`](../../api.gen.go#L24204).
+OpenAPI `internal_entities_product_tag.Filter`. Go [`EntitiesProductTagFilter`](../../models.gen.go#L1584).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |

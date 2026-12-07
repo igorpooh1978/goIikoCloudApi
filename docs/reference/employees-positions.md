@@ -8,8 +8,8 @@
 
 | HTTP | Метод Connection | Request | Response | Успех | Ошибки по OpenAPI |
 | --- | --- | --- | --- | --- | --- |
-| <a name="index-getemployeespositionsv1"></a> `POST /api/employees/v1/positions/get` | [`GetEmployeesPositionsV1`](#getemployeespositionsv1) | [`EmployeesV1PositionsGetJSONRequestBody`](models-get.md#getpositionrequest) | [`*EmployeePositionResponse`](models-employee.md#employeepositionresponse) | [200](#getemployeespositionsv1-http-200) — Поля `canWorkBySubstitutedCard`, `code`, `id` и ещё 5 | [400](#getemployeespositionsv1-http-400), [401](#getemployeespositionsv1-http-401), [403](#getemployeespositionsv1-http-403), [404](#getemployeespositionsv1-http-404), [405](#getemployeespositionsv1-http-405), [429](#getemployeespositionsv1-http-429), [500](#getemployeespositionsv1-http-500) |
-| <a name="index-listemployeespositionsv1"></a> `POST /api/employees/v1/positions/list` | [`ListEmployeesPositionsV1`](#listemployeespositionsv1) | [`EmployeesV1PositionsListJSONRequestBody`](models-list.md#listpositionsrequest) | [`*ListPositionsResponse`](models-list.md#listpositionsresponse) | [200](#listemployeespositionsv1-http-200) — Список в `items` | [400](#listemployeespositionsv1-http-400), [401](#listemployeespositionsv1-http-401), [405](#listemployeespositionsv1-http-405), [429](#listemployeespositionsv1-http-429), [500](#listemployeespositionsv1-http-500) |
+| <a name="index-getemployeespositionsv1"></a> `POST /api/employees/v1/positions/get` | [`GetEmployeesPositionsV1`](#getemployeespositionsv1) | [`EmployeesV1PositionsGetRequest`](models-get.md#getpositionrequest) | [`*EmployeePositionResponse`](models-employee.md#employeepositionresponse) | [200](#getemployeespositionsv1-http-200) — Поля `canWorkBySubstitutedCard`, `code`, `id` и ещё 5 | [400](#getemployeespositionsv1-http-400), [401](#getemployeespositionsv1-http-401), [403](#getemployeespositionsv1-http-403), [404](#getemployeespositionsv1-http-404), [405](#getemployeespositionsv1-http-405), [429](#getemployeespositionsv1-http-429), [500](#getemployeespositionsv1-http-500) |
+| <a name="index-listemployeespositionsv1"></a> `POST /api/employees/v1/positions/list` | [`ListEmployeesPositionsV1`](#listemployeespositionsv1) | [`EmployeesV1PositionsListRequest`](models-list.md#listpositionsrequest) | [`*ListPositionsResponse`](models-list.md#listpositionsresponse) | [200](#listemployeespositionsv1-http-200) — Список в `items` | [400](#listemployeespositionsv1-http-400), [401](#listemployeespositionsv1-http-401), [405](#listemployeespositionsv1-http-405), [429](#listemployeespositionsv1-http-429), [500](#listemployeespositionsv1-http-500) |
 
 ## GetEmployeesPositionsV1
 
@@ -20,7 +20,7 @@
 Читает данные ресурса `positions` в группе «Employees.Positions».
 
 ```go
-GetEmployeesPositionsV1(ctx context.Context, request EmployeesV1PositionsGetJSONRequestBody, timeoutSeconds *int) (*EmployeePositionResponse, error)
+GetEmployeesPositionsV1(ctx context.Context, request EmployeesV1PositionsGetRequest, timeoutSeconds *int) (*EmployeePositionResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -31,7 +31,7 @@ GetEmployeesPositionsV1(ctx context.Context, request EmployeesV1PositionsGetJSON
 
 ### Тело запроса
 
-Тип аргумента `request` — [`EmployeesV1PositionsGetJSONRequestBody`](../../api.gen.go#L28754).
+Тип аргумента `request` — [`EmployeesV1PositionsGetRequest`](../../models.gen.go#L1509).
 
 OpenAPI требует JSON-тело.
 
@@ -53,7 +53,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.EmployeesV1PositionsGetJSONRequestBody
+var request iikocloud.EmployeesV1PositionsGetRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -113,7 +113,7 @@ if err != nil {
 Получает список данные ресурса `positions` в группе «Employees.Positions».
 
 ```go
-ListEmployeesPositionsV1(ctx context.Context, request EmployeesV1PositionsListJSONRequestBody, timeoutSeconds *int) (*ListPositionsResponse, error)
+ListEmployeesPositionsV1(ctx context.Context, request EmployeesV1PositionsListRequest, timeoutSeconds *int) (*ListPositionsResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -124,7 +124,7 @@ ListEmployeesPositionsV1(ctx context.Context, request EmployeesV1PositionsListJS
 
 ### Тело запроса
 
-Тип аргумента `request` — [`EmployeesV1PositionsListJSONRequestBody`](../../api.gen.go#L28757).
+Тип аргумента `request` — [`EmployeesV1PositionsListRequest`](../../models.gen.go#L1512).
 
 OpenAPI требует JSON-тело.
 
@@ -150,7 +150,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.EmployeesV1PositionsListJSONRequestBody
+var request iikocloud.EmployeesV1PositionsListRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }

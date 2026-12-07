@@ -3,7 +3,7 @@
 Типизированный Go SDK для iikoCloud API. Клиент отправляет HTTP-запросы, управляет токеном конкретного API-ключа и разбирает ошибки iiko. Go 1.27.4.
 
 ```bash
-go get github.com/igorpooh1978/goIikoCloudApi@v0.3.0
+go get github.com/igorpooh1978/goIikoCloudApi@v0.4.0
 ```
 
 ```go
@@ -25,7 +25,7 @@ if err != nil {
 
 ```go
 products, err := conn.ListNomenclatureProductsV2(ctx,
-    iikocloud.NomenclatureV2ProductListJSONRequestBody{Limit: new(100)}, nil)
+    iikocloud.NomenclatureV2ProductListRequest{Limit: new(100)}, nil)
 ```
 
 [Номенклатура](docs/reference/nomenclature-nomenclatureproduct.md#listnomenclatureproductsv2) · [Меню](docs/reference/menu.md) · [Заказы](docs/reference/orders.md#createorderv1) · [Финансы](docs/reference/finance-account.md#listfinanceaccountsv1)
@@ -41,6 +41,8 @@ products, err := conn.ListNomenclatureProductsV2(ctx,
 | Меню, заказы, номенклатура, склад, финансы и остальные API | [475 методов по группам](docs/operations.md) · [Поля вложенных моделей](docs/reference/models.md) |
 | Обновление SDK по OpenAPI и проверка изменений | [Генерация и сверка](docs/maintenance.md) |
 | Работа из Codex и других агентов | [AGENTS.md](AGENTS.md) · [навык iiko-cloud-sdk](.agents/skills/iiko-cloud-sdk/SKILL.md) |
+
+[История версий](CHANGELOG.md)
 
 ## Задачи SDK
 

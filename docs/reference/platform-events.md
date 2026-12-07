@@ -8,8 +8,8 @@
 
 | HTTP | Метод Connection | Request | Response | Успех | Ошибки по OpenAPI |
 | --- | --- | --- | --- | --- | --- |
-| <a name="index-listplatformeventsv1"></a> `POST /api/platform/v1/events/list` | [`ListPlatformEventsV1`](#listplatformeventsv1) | [`PlatformV1EventsListJSONRequestBody`](models-event.md#eventlistrequest) | [`*EventListResponse`](models-event.md#eventlistresponse) | [200](#listplatformeventsv1-http-200) — Список в `items` | [400](#listplatformeventsv1-http-400), [401](#listplatformeventsv1-http-401), [403](#listplatformeventsv1-http-403), [429](#listplatformeventsv1-http-429), [500](#listplatformeventsv1-http-500), [502](#listplatformeventsv1-http-502) |
-| <a name="index-listplatformeventsmetadatasv1"></a> `POST /api/platform/v1/events/metadata/list` | [`ListPlatformEventsMetadatasV1`](#listplatformeventsmetadatasv1) | [`PlatformV1EventsMetadataListJSONRequestBody`](models-event.md#eventmetadatalistrequest) | [`*EventMetadataListResponse`](models-event.md#eventmetadatalistresponse) | [200](#listplatformeventsmetadatasv1-http-200) — Список в `eventGroups` | [400](#listplatformeventsmetadatasv1-http-400), [401](#listplatformeventsmetadatasv1-http-401), [403](#listplatformeventsmetadatasv1-http-403), [429](#listplatformeventsmetadatasv1-http-429), [500](#listplatformeventsmetadatasv1-http-500), [502](#listplatformeventsmetadatasv1-http-502) |
+| <a name="index-listplatformeventsv1"></a> `POST /api/platform/v1/events/list` | [`ListPlatformEventsV1`](#listplatformeventsv1) | [`PlatformV1EventsListRequest`](models-event.md#eventlistrequest) | [`*EventListResponse`](models-event.md#eventlistresponse) | [200](#listplatformeventsv1-http-200) — Список в `items` | [400](#listplatformeventsv1-http-400), [401](#listplatformeventsv1-http-401), [403](#listplatformeventsv1-http-403), [429](#listplatformeventsv1-http-429), [500](#listplatformeventsv1-http-500), [502](#listplatformeventsv1-http-502) |
+| <a name="index-listplatformeventsmetadatasv1"></a> `POST /api/platform/v1/events/metadata/list` | [`ListPlatformEventsMetadatasV1`](#listplatformeventsmetadatasv1) | [`PlatformV1EventsMetadataListRequest`](models-event.md#eventmetadatalistrequest) | [`*EventMetadataListResponse`](models-event.md#eventmetadatalistresponse) | [200](#listplatformeventsmetadatasv1-http-200) — Список в `eventGroups` | [400](#listplatformeventsmetadatasv1-http-400), [401](#listplatformeventsmetadatasv1-http-401), [403](#listplatformeventsmetadatasv1-http-403), [429](#listplatformeventsmetadatasv1-http-429), [500](#listplatformeventsmetadatasv1-http-500), [502](#listplatformeventsmetadatasv1-http-502) |
 
 ## ListPlatformEventsV1
 
@@ -20,7 +20,7 @@
 Получает список данные ресурса `events` в группе «Platform.Events».
 
 ```go
-ListPlatformEventsV1(ctx context.Context, request PlatformV1EventsListJSONRequestBody, timeoutSeconds *int) (*EventListResponse, error)
+ListPlatformEventsV1(ctx context.Context, request PlatformV1EventsListRequest, timeoutSeconds *int) (*EventListResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -31,7 +31,7 @@ ListPlatformEventsV1(ctx context.Context, request PlatformV1EventsListJSONReques
 
 ### Тело запроса
 
-Тип аргумента `request` — [`PlatformV1EventsListJSONRequestBody`](../../api.gen.go#L29793).
+Тип аргумента `request` — [`PlatformV1EventsListRequest`](../../models.gen.go#L2937).
 
 OpenAPI требует JSON-тело.
 
@@ -58,7 +58,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.PlatformV1EventsListJSONRequestBody
+var request iikocloud.PlatformV1EventsListRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -116,7 +116,7 @@ if err != nil {
 Получает список данные ресурса `metadata` в группе «Platform.Events».
 
 ```go
-ListPlatformEventsMetadatasV1(ctx context.Context, request PlatformV1EventsMetadataListJSONRequestBody, timeoutSeconds *int) (*EventMetadataListResponse, error)
+ListPlatformEventsMetadatasV1(ctx context.Context, request PlatformV1EventsMetadataListRequest, timeoutSeconds *int) (*EventMetadataListResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -127,7 +127,7 @@ ListPlatformEventsMetadatasV1(ctx context.Context, request PlatformV1EventsMetad
 
 ### Тело запроса
 
-Тип аргумента `request` — [`PlatformV1EventsMetadataListJSONRequestBody`](../../api.gen.go#L29796).
+Тип аргумента `request` — [`PlatformV1EventsMetadataListRequest`](../../models.gen.go#L2940).
 
 OpenAPI требует JSON-тело.
 
@@ -146,7 +146,7 @@ OpenAPI не перечисляет отдельные поля для этог�
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.PlatformV1EventsMetadataListJSONRequestBody
+var request iikocloud.PlatformV1EventsMetadataListRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }

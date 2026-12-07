@@ -8,9 +8,9 @@
 
 | HTTP | Метод Connection | Request | Response | Успех | Ошибки по OpenAPI |
 | --- | --- | --- | --- | --- | --- |
-| <a name="index-getemployeessalaryv1"></a> `POST /api/employees/v1/salary/get` | [`GetEmployeesSalaryV1`](#getemployeessalaryv1) | [`EmployeesV1SalaryGetJSONRequestBody`](models-internal-salary.md#internal-salary-salarygetrequest) | [`*InternalSalarySalaryResponse`](models-internal-salary.md#internal-salary-salaryresponse) | [200](#getemployeessalaryv1-http-200) — Поля `created`, `dateFrom`, `dateTo` и ещё 9 | [400](#getemployeessalaryv1-http-400), [401](#getemployeessalaryv1-http-401), [403](#getemployeessalaryv1-http-403), [404](#getemployeessalaryv1-http-404), [429](#getemployeessalaryv1-http-429), [500](#getemployeessalaryv1-http-500), [502](#getemployeessalaryv1-http-502) |
-| <a name="index-listemployeessalariesv1"></a> `POST /api/employees/v1/salary/list` | [`ListEmployeesSalariesV1`](#listemployeessalariesv1) | [`EmployeesV1SalaryListJSONRequestBody`](models-internal-salary.md#internal-salary-salarylistrequest) | [`*InternalSalarySalaryListResponse`](models-internal-salary.md#internal-salary-salarylistresponse) | [200](#listemployeessalariesv1-http-200) — Список в `items` | [400](#listemployeessalariesv1-http-400), [401](#listemployeessalariesv1-http-401), [403](#listemployeessalariesv1-http-403), [404](#listemployeessalariesv1-http-404), [429](#listemployeessalariesv1-http-429), [500](#listemployeessalariesv1-http-500), [502](#listemployeessalariesv1-http-502) |
-| <a name="index-setemployeessalaryv1"></a> `POST /api/employees/v1/salary/set` | [`SetEmployeesSalaryV1`](#setemployeessalaryv1) | [`EmployeesV1SalarySetJSONRequestBody`](models-internal-salary.md#internal-salary-salarysetrequest) | [`*InternalSalarySalaryResponse`](models-internal-salary.md#internal-salary-salaryresponse) | [200](#setemployeessalaryv1-http-200) — Поля `created`, `dateFrom`, `dateTo` и ещё 9 | [400](#setemployeessalaryv1-http-400), [401](#setemployeessalaryv1-http-401), [403](#setemployeessalaryv1-http-403), [404](#setemployeessalaryv1-http-404), [409](#setemployeessalaryv1-http-409), [422](#setemployeessalaryv1-http-422), [429](#setemployeessalaryv1-http-429), [500](#setemployeessalaryv1-http-500), [502](#setemployeessalaryv1-http-502) |
+| <a name="index-getemployeessalaryv1"></a> `POST /api/employees/v1/salary/get` | [`GetEmployeesSalaryV1`](#getemployeessalaryv1) | [`EmployeesV1SalaryGetRequest`](models-internal-salary.md#internal-salary-salarygetrequest) | [`*SalarySalaryResponse`](models-internal-salary.md#internal-salary-salaryresponse) | [200](#getemployeessalaryv1-http-200) — Поля `created`, `dateFrom`, `dateTo` и ещё 9 | [400](#getemployeessalaryv1-http-400), [401](#getemployeessalaryv1-http-401), [403](#getemployeessalaryv1-http-403), [404](#getemployeessalaryv1-http-404), [429](#getemployeessalaryv1-http-429), [500](#getemployeessalaryv1-http-500), [502](#getemployeessalaryv1-http-502) |
+| <a name="index-listemployeessalariesv1"></a> `POST /api/employees/v1/salary/list` | [`ListEmployeesSalariesV1`](#listemployeessalariesv1) | [`EmployeesV1SalaryListRequest`](models-internal-salary.md#internal-salary-salarylistrequest) | [`*SalarySalaryListResponse`](models-internal-salary.md#internal-salary-salarylistresponse) | [200](#listemployeessalariesv1-http-200) — Список в `items` | [400](#listemployeessalariesv1-http-400), [401](#listemployeessalariesv1-http-401), [403](#listemployeessalariesv1-http-403), [404](#listemployeessalariesv1-http-404), [429](#listemployeessalariesv1-http-429), [500](#listemployeessalariesv1-http-500), [502](#listemployeessalariesv1-http-502) |
+| <a name="index-setemployeessalaryv1"></a> `POST /api/employees/v1/salary/set` | [`SetEmployeesSalaryV1`](#setemployeessalaryv1) | [`EmployeesV1SalarySetRequest`](models-internal-salary.md#internal-salary-salarysetrequest) | [`*SalarySalaryResponse`](models-internal-salary.md#internal-salary-salaryresponse) | [200](#setemployeessalaryv1-http-200) — Поля `created`, `dateFrom`, `dateTo` и ещё 9 | [400](#setemployeessalaryv1-http-400), [401](#setemployeessalaryv1-http-401), [403](#setemployeessalaryv1-http-403), [404](#setemployeessalaryv1-http-404), [409](#setemployeessalaryv1-http-409), [422](#setemployeessalaryv1-http-422), [429](#setemployeessalaryv1-http-429), [500](#setemployeessalaryv1-http-500), [502](#setemployeessalaryv1-http-502) |
 
 ## GetEmployeesSalaryV1
 
@@ -21,7 +21,7 @@
 Читает данные ресурса `salary` в группе «Employees.Salary».
 
 ```go
-GetEmployeesSalaryV1(ctx context.Context, request EmployeesV1SalaryGetJSONRequestBody, timeoutSeconds *int) (*InternalSalarySalaryResponse, error)
+GetEmployeesSalaryV1(ctx context.Context, request EmployeesV1SalaryGetRequest, timeoutSeconds *int) (*SalarySalaryResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -32,11 +32,11 @@ GetEmployeesSalaryV1(ctx context.Context, request EmployeesV1SalaryGetJSONReques
 
 ### Тело запроса
 
-Тип аргумента `request` — [`EmployeesV1SalaryGetJSONRequestBody`](../../api.gen.go#L28766).
+Тип аргумента `request` — [`EmployeesV1SalaryGetRequest`](../../models.gen.go#L1521).
 
 OpenAPI требует JSON-тело.
 
-Модель JSON — [`InternalSalarySalaryGetRequest`](models-internal-salary.md#internal-salary-salarygetrequest).
+Модель JSON — [`SalarySalaryGetRequest`](models-internal-salary.md#internal-salary-salarygetrequest).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -58,7 +58,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.EmployeesV1SalaryGetJSONRequestBody
+var request iikocloud.EmployeesV1SalaryGetRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -73,7 +73,7 @@ if err != nil {
 
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| [200 OK](#getemployeessalaryv1-http-200) | Поля `created`, `dateFrom`, `dateTo` и ещё 9 | [`InternalSalarySalaryResponse`](models-internal-salary.md#internal-salary-salaryresponse) | [`*InternalSalarySalaryResponse`](../../api.gen.go#L25206) |
+| [200 OK](#getemployeessalaryv1-http-200) | Поля `created`, `dateFrom`, `dateTo` и ещё 9 | [`SalarySalaryResponse`](models-internal-salary.md#internal-salary-salaryresponse) | [`*SalarySalaryResponse`](../../models.gen.go#L3024) |
 | [400 Bad Request](../errors.md#http-400) | <a name="getemployeessalaryv1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="getemployeessalaryv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [403 Forbidden](../errors.md#http-403) | <a name="getemployeessalaryv1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
@@ -121,7 +121,7 @@ if err != nil {
 Получает список данные ресурса `salary` в группе «Employees.Salary».
 
 ```go
-ListEmployeesSalariesV1(ctx context.Context, request EmployeesV1SalaryListJSONRequestBody, timeoutSeconds *int) (*InternalSalarySalaryListResponse, error)
+ListEmployeesSalariesV1(ctx context.Context, request EmployeesV1SalaryListRequest, timeoutSeconds *int) (*SalarySalaryListResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -132,11 +132,11 @@ ListEmployeesSalariesV1(ctx context.Context, request EmployeesV1SalaryListJSONRe
 
 ### Тело запроса
 
-Тип аргумента `request` — [`EmployeesV1SalaryListJSONRequestBody`](../../api.gen.go#L28769).
+Тип аргумента `request` — [`EmployeesV1SalaryListRequest`](../../models.gen.go#L1524).
 
 OpenAPI требует JSON-тело.
 
-Модель JSON — [`InternalSalarySalaryListRequest`](models-internal-salary.md#internal-salary-salarylistrequest).
+Модель JSON — [`SalarySalaryListRequest`](models-internal-salary.md#internal-salary-salarylistrequest).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -163,7 +163,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.EmployeesV1SalaryListJSONRequestBody
+var request iikocloud.EmployeesV1SalaryListRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -178,7 +178,7 @@ if err != nil {
 
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| [200 OK](#listemployeessalariesv1-http-200) | Список в `items` | [`InternalSalarySalaryListResponse`](models-internal-salary.md#internal-salary-salarylistresponse) | [`*InternalSalarySalaryListResponse`](../../api.gen.go#L25191) |
+| [200 OK](#listemployeessalariesv1-http-200) | Список в `items` | [`SalarySalaryListResponse`](models-internal-salary.md#internal-salary-salarylistresponse) | [`*SalarySalaryListResponse`](../../models.gen.go#L3021) |
 | [400 Bad Request](../errors.md#http-400) | <a name="listemployeessalariesv1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="listemployeessalariesv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [403 Forbidden](../errors.md#http-403) | <a name="listemployeessalariesv1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
@@ -196,7 +196,7 @@ if err != nil {
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
-| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`InternalSalarySalaryResponse`](models-internal-salary.md#internal-salary-salaryresponse) | необязательное | — |
+| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`SalarySalaryResponse`](models-internal-salary.md#internal-salary-salaryresponse) | необязательное | — |
 | `limit` | Верхняя граница числа элементов в одной странице выдачи. | `integer` | необязательное | — |
 | `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
 | `totalCount` | Общее число записей, удовлетворяющих запросу, до разбиения на страницы. | `integer` | необязательное | — |
@@ -224,7 +224,7 @@ if err != nil {
 Устанавливает данные ресурса `salary` в группе «Employees.Salary».
 
 ```go
-SetEmployeesSalaryV1(ctx context.Context, request EmployeesV1SalarySetJSONRequestBody, timeoutSeconds *int) (*InternalSalarySalaryResponse, error)
+SetEmployeesSalaryV1(ctx context.Context, request EmployeesV1SalarySetRequest, timeoutSeconds *int) (*SalarySalaryResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -235,11 +235,11 @@ SetEmployeesSalaryV1(ctx context.Context, request EmployeesV1SalarySetJSONReques
 
 ### Тело запроса
 
-Тип аргумента `request` — [`EmployeesV1SalarySetJSONRequestBody`](../../api.gen.go#L28772).
+Тип аргумента `request` — [`EmployeesV1SalarySetRequest`](../../models.gen.go#L1527).
 
 OpenAPI требует JSON-тело.
 
-Модель JSON — [`InternalSalarySalarySetRequest`](models-internal-salary.md#internal-salary-salarysetrequest).
+Модель JSON — [`SalarySalarySetRequest`](models-internal-salary.md#internal-salary-salarysetrequest).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -265,7 +265,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.EmployeesV1SalarySetJSONRequestBody
+var request iikocloud.EmployeesV1SalarySetRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -280,7 +280,7 @@ if err != nil {
 
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| [200 OK](#setemployeessalaryv1-http-200) | Поля `created`, `dateFrom`, `dateTo` и ещё 9 | [`InternalSalarySalaryResponse`](models-internal-salary.md#internal-salary-salaryresponse) | [`*InternalSalarySalaryResponse`](../../api.gen.go#L25206) |
+| [200 OK](#setemployeessalaryv1-http-200) | Поля `created`, `dateFrom`, `dateTo` и ещё 9 | [`SalarySalaryResponse`](models-internal-salary.md#internal-salary-salaryresponse) | [`*SalarySalaryResponse`](../../models.gen.go#L3024) |
 | [400 Bad Request](../errors.md#http-400) | <a name="setemployeessalaryv1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="setemployeessalaryv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [403 Forbidden](../errors.md#http-403) | <a name="setemployeessalaryv1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |

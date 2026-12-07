@@ -6,7 +6,7 @@
 
 ## internal-entities-pay-in-out-type-filter
 
-OpenAPI `internal_entities_pay_in_out_type.Filter`. Go [`InternalEntitiesPayInOutTypeFilter`](../../api.gen.go#L24144).
+OpenAPI `internal_entities_pay_in_out_type.Filter`. Go [`EntitiesPayInOutTypeFilter`](../../models.gen.go#L1572).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |

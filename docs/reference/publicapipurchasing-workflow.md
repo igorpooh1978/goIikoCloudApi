@@ -8,10 +8,10 @@
 
 | HTTP | Метод Connection | Request | Response | Успех | Ошибки по OpenAPI |
 | --- | --- | --- | --- | --- | --- |
-| <a name="index-activatepurchasingworkflowsv1"></a> `POST /api/purchasing/v1/workflows/activate` | [`ActivatePurchasingWorkflowsV1`](#activatepurchasingworkflowsv1) | [`PurchasingV1WorkflowsActivateJSONRequestBody`](models-internal-workflow.md#internal-workflow-workflowtogglerequest) | [`*InternalWorkflowWorkflowStatusToggleResponse`](models-internal-workflow.md#internal-workflow-workflowstatustoggleresponse) | [200](#activatepurchasingworkflowsv1-http-200) — Поля `active`, `id` | [400](#activatepurchasingworkflowsv1-http-400), [429](#activatepurchasingworkflowsv1-http-429), [500](#activatepurchasingworkflowsv1-http-500) |
-| <a name="index-deactivatepurchasingworkflowsv1"></a> `POST /api/purchasing/v1/workflows/deactivate` | [`DeactivatePurchasingWorkflowsV1`](#deactivatepurchasingworkflowsv1) | [`PurchasingV1WorkflowsDeactivateJSONRequestBody`](models-internal-workflow.md#internal-workflow-workflowtogglerequest) | [`*InternalWorkflowWorkflowStatusToggleResponse`](models-internal-workflow.md#internal-workflow-workflowstatustoggleresponse) | [200](#deactivatepurchasingworkflowsv1-http-200) — Поля `active`, `id` | [400](#deactivatepurchasingworkflowsv1-http-400), [429](#deactivatepurchasingworkflowsv1-http-429), [500](#deactivatepurchasingworkflowsv1-http-500) |
-| <a name="index-getpurchasingworkflowsv1"></a> `POST /api/purchasing/v1/workflows/get` | [`GetPurchasingWorkflowsV1`](#getpurchasingworkflowsv1) | [`PurchasingV1WorkflowsGetJSONRequestBody`](models-internal-workflow.md#internal-workflow-workflowgetrequest) | [`*Workflow`](models-workflow.md#workflow) | [200](#getpurchasingworkflowsv1-http-200) — Поля `account`, `active`, `createdAt` и ещё 10 | [400](#getpurchasingworkflowsv1-http-400), [404](#getpurchasingworkflowsv1-http-404), [429](#getpurchasingworkflowsv1-http-429), [500](#getpurchasingworkflowsv1-http-500) |
-| <a name="index-listpurchasingworkflowsv1"></a> `POST /api/purchasing/v1/workflows/list` | [`ListPurchasingWorkflowsV1`](#listpurchasingworkflowsv1) | [`PurchasingV1WorkflowsListJSONRequestBody`](models-internal-workflow.md#internal-workflow-workflowlistrequest) | [`*InternalWorkflowWorkflowListResponse`](models-internal-workflow.md#internal-workflow-workflowlistresponse) | [200](#listpurchasingworkflowsv1-http-200) — Список в `workflows` | [400](#listpurchasingworkflowsv1-http-400), [429](#listpurchasingworkflowsv1-http-429), [500](#listpurchasingworkflowsv1-http-500) |
+| <a name="index-activatepurchasingworkflowsv1"></a> `POST /api/purchasing/v1/workflows/activate` | [`ActivatePurchasingWorkflowsV1`](#activatepurchasingworkflowsv1) | [`PurchasingV1WorkflowsActivateRequest`](models-internal-workflow.md#internal-workflow-workflowtogglerequest) | [`*WorkflowWorkflowStatusToggleResponse`](models-internal-workflow.md#internal-workflow-workflowstatustoggleresponse) | [200](#activatepurchasingworkflowsv1-http-200) — Поля `active`, `id` | [400](#activatepurchasingworkflowsv1-http-400), [429](#activatepurchasingworkflowsv1-http-429), [500](#activatepurchasingworkflowsv1-http-500) |
+| <a name="index-deactivatepurchasingworkflowsv1"></a> `POST /api/purchasing/v1/workflows/deactivate` | [`DeactivatePurchasingWorkflowsV1`](#deactivatepurchasingworkflowsv1) | [`PurchasingV1WorkflowsDeactivateRequest`](models-internal-workflow.md#internal-workflow-workflowtogglerequest) | [`*WorkflowWorkflowStatusToggleResponse`](models-internal-workflow.md#internal-workflow-workflowstatustoggleresponse) | [200](#deactivatepurchasingworkflowsv1-http-200) — Поля `active`, `id` | [400](#deactivatepurchasingworkflowsv1-http-400), [429](#deactivatepurchasingworkflowsv1-http-429), [500](#deactivatepurchasingworkflowsv1-http-500) |
+| <a name="index-getpurchasingworkflowsv1"></a> `POST /api/purchasing/v1/workflows/get` | [`GetPurchasingWorkflowsV1`](#getpurchasingworkflowsv1) | [`PurchasingV1WorkflowsGetRequest`](models-internal-workflow.md#internal-workflow-workflowgetrequest) | [`*Workflow`](models-workflow.md#workflow) | [200](#getpurchasingworkflowsv1-http-200) — Поля `account`, `active`, `createdAt` и ещё 10 | [400](#getpurchasingworkflowsv1-http-400), [404](#getpurchasingworkflowsv1-http-404), [429](#getpurchasingworkflowsv1-http-429), [500](#getpurchasingworkflowsv1-http-500) |
+| <a name="index-listpurchasingworkflowsv1"></a> `POST /api/purchasing/v1/workflows/list` | [`ListPurchasingWorkflowsV1`](#listpurchasingworkflowsv1) | [`PurchasingV1WorkflowsListRequest`](models-internal-workflow.md#internal-workflow-workflowlistrequest) | [`*WorkflowWorkflowListResponse`](models-internal-workflow.md#internal-workflow-workflowlistresponse) | [200](#listpurchasingworkflowsv1-http-200) — Список в `workflows` | [400](#listpurchasingworkflowsv1-http-400), [429](#listpurchasingworkflowsv1-http-429), [500](#listpurchasingworkflowsv1-http-500) |
 
 ## ActivatePurchasingWorkflowsV1
 
@@ -22,7 +22,7 @@
 Активирует данные ресурса `workflows` в группе «PublicApiPurchasing.Workflow».
 
 ```go
-ActivatePurchasingWorkflowsV1(ctx context.Context, request PurchasingV1WorkflowsActivateJSONRequestBody) (*InternalWorkflowWorkflowStatusToggleResponse, error)
+ActivatePurchasingWorkflowsV1(ctx context.Context, request PurchasingV1WorkflowsActivateRequest) (*WorkflowWorkflowStatusToggleResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -31,11 +31,11 @@ ActivatePurchasingWorkflowsV1(ctx context.Context, request PurchasingV1Workflows
 
 ### Тело запроса
 
-Тип аргумента `request` — [`PurchasingV1WorkflowsActivateJSONRequestBody`](../../api.gen.go#L29820).
+Тип аргумента `request` — [`PurchasingV1WorkflowsActivateRequest`](../../models.gen.go#L2967).
 
 OpenAPI требует JSON-тело.
 
-Модель JSON — [`InternalWorkflowWorkflowToggleRequest`](models-internal-workflow.md#internal-workflow-workflowtogglerequest).
+Модель JSON — [`WorkflowWorkflowToggleRequest`](models-internal-workflow.md#internal-workflow-workflowtogglerequest).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -52,7 +52,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.PurchasingV1WorkflowsActivateJSONRequestBody
+var request iikocloud.PurchasingV1WorkflowsActivateRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -67,7 +67,7 @@ if err != nil {
 
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| [200 OK](#activatepurchasingworkflowsv1-http-200) | Поля `active`, `id` | [`InternalWorkflowWorkflowStatusToggleResponse`](models-internal-workflow.md#internal-workflow-workflowstatustoggleresponse) | [`*InternalWorkflowWorkflowStatusToggleResponse`](../../api.gen.go#L25524) |
+| [200 OK](#activatepurchasingworkflowsv1-http-200) | Поля `active`, `id` | [`WorkflowWorkflowStatusToggleResponse`](models-internal-workflow.md#internal-workflow-workflowstatustoggleresponse) | [`*WorkflowWorkflowStatusToggleResponse`](../../models.gen.go#L3492) |
 | [400 Bad Request](../errors.md#http-400) | <a name="activatepurchasingworkflowsv1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [429 Too Many Requests](../errors.md#http-429) | <a name="activatepurchasingworkflowsv1-http-429"></a> Превышен лимит частоты вызовов. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [500 Internal Server Error](../errors.md#http-500) | <a name="activatepurchasingworkflowsv1-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
@@ -101,7 +101,7 @@ if err != nil {
 Деактивирует данные ресурса `workflows` в группе «PublicApiPurchasing.Workflow».
 
 ```go
-DeactivatePurchasingWorkflowsV1(ctx context.Context, request PurchasingV1WorkflowsDeactivateJSONRequestBody) (*InternalWorkflowWorkflowStatusToggleResponse, error)
+DeactivatePurchasingWorkflowsV1(ctx context.Context, request PurchasingV1WorkflowsDeactivateRequest) (*WorkflowWorkflowStatusToggleResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -110,11 +110,11 @@ DeactivatePurchasingWorkflowsV1(ctx context.Context, request PurchasingV1Workflo
 
 ### Тело запроса
 
-Тип аргумента `request` — [`PurchasingV1WorkflowsDeactivateJSONRequestBody`](../../api.gen.go#L29823).
+Тип аргумента `request` — [`PurchasingV1WorkflowsDeactivateRequest`](../../models.gen.go#L2970).
 
 OpenAPI требует JSON-тело.
 
-Модель JSON — [`InternalWorkflowWorkflowToggleRequest`](models-internal-workflow.md#internal-workflow-workflowtogglerequest).
+Модель JSON — [`WorkflowWorkflowToggleRequest`](models-internal-workflow.md#internal-workflow-workflowtogglerequest).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -131,7 +131,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.PurchasingV1WorkflowsDeactivateJSONRequestBody
+var request iikocloud.PurchasingV1WorkflowsDeactivateRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -146,7 +146,7 @@ if err != nil {
 
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| [200 OK](#deactivatepurchasingworkflowsv1-http-200) | Поля `active`, `id` | [`InternalWorkflowWorkflowStatusToggleResponse`](models-internal-workflow.md#internal-workflow-workflowstatustoggleresponse) | [`*InternalWorkflowWorkflowStatusToggleResponse`](../../api.gen.go#L25524) |
+| [200 OK](#deactivatepurchasingworkflowsv1-http-200) | Поля `active`, `id` | [`WorkflowWorkflowStatusToggleResponse`](models-internal-workflow.md#internal-workflow-workflowstatustoggleresponse) | [`*WorkflowWorkflowStatusToggleResponse`](../../models.gen.go#L3492) |
 | [400 Bad Request](../errors.md#http-400) | <a name="deactivatepurchasingworkflowsv1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [429 Too Many Requests](../errors.md#http-429) | <a name="deactivatepurchasingworkflowsv1-http-429"></a> Превышен лимит частоты вызовов. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [500 Internal Server Error](../errors.md#http-500) | <a name="deactivatepurchasingworkflowsv1-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
@@ -180,7 +180,7 @@ if err != nil {
 Читает данные ресурса `workflows` в группе «PublicApiPurchasing.Workflow».
 
 ```go
-GetPurchasingWorkflowsV1(ctx context.Context, request PurchasingV1WorkflowsGetJSONRequestBody) (*Workflow, error)
+GetPurchasingWorkflowsV1(ctx context.Context, request PurchasingV1WorkflowsGetRequest) (*Workflow, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -189,11 +189,11 @@ GetPurchasingWorkflowsV1(ctx context.Context, request PurchasingV1WorkflowsGetJS
 
 ### Тело запроса
 
-Тип аргумента `request` — [`PurchasingV1WorkflowsGetJSONRequestBody`](../../api.gen.go#L29826).
+Тип аргумента `request` — [`PurchasingV1WorkflowsGetRequest`](../../models.gen.go#L2973).
 
 OpenAPI требует JSON-тело.
 
-Модель JSON — [`InternalWorkflowWorkflowGetRequest`](models-internal-workflow.md#internal-workflow-workflowgetrequest).
+Модель JSON — [`WorkflowWorkflowGetRequest`](models-internal-workflow.md#internal-workflow-workflowgetrequest).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -210,7 +210,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.PurchasingV1WorkflowsGetJSONRequestBody
+var request iikocloud.PurchasingV1WorkflowsGetRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -272,7 +272,7 @@ if err != nil {
 Получает список данные ресурса `workflows` в группе «PublicApiPurchasing.Workflow».
 
 ```go
-ListPurchasingWorkflowsV1(ctx context.Context, request PurchasingV1WorkflowsListJSONRequestBody) (*InternalWorkflowWorkflowListResponse, error)
+ListPurchasingWorkflowsV1(ctx context.Context, request PurchasingV1WorkflowsListRequest) (*WorkflowWorkflowListResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -281,11 +281,11 @@ ListPurchasingWorkflowsV1(ctx context.Context, request PurchasingV1WorkflowsList
 
 ### Тело запроса
 
-Тип аргумента `request` — [`PurchasingV1WorkflowsListJSONRequestBody`](../../api.gen.go#L29829).
+Тип аргумента `request` — [`PurchasingV1WorkflowsListRequest`](../../models.gen.go#L2976).
 
 OpenAPI требует JSON-тело.
 
-Модель JSON — [`InternalWorkflowWorkflowListRequest`](models-internal-workflow.md#internal-workflow-workflowlistrequest).
+Модель JSON — [`WorkflowWorkflowListRequest`](models-internal-workflow.md#internal-workflow-workflowlistrequest).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -305,7 +305,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.PurchasingV1WorkflowsListJSONRequestBody
+var request iikocloud.PurchasingV1WorkflowsListRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -320,7 +320,7 @@ if err != nil {
 
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| [200 OK](#listpurchasingworkflowsv1-http-200) | Список в `workflows` | [`InternalWorkflowWorkflowListResponse`](models-internal-workflow.md#internal-workflow-workflowlistresponse) | [`*InternalWorkflowWorkflowListResponse`](../../api.gen.go#L25518) |
+| [200 OK](#listpurchasingworkflowsv1-http-200) | Список в `workflows` | [`WorkflowWorkflowListResponse`](models-internal-workflow.md#internal-workflow-workflowlistresponse) | [`*WorkflowWorkflowListResponse`](../../models.gen.go#L3489) |
 | [400 Bad Request](../errors.md#http-400) | <a name="listpurchasingworkflowsv1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [429 Too Many Requests](../errors.md#http-429) | <a name="listpurchasingworkflowsv1-http-429"></a> Превышен лимит частоты вызовов. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [500 Internal Server Error](../errors.md#http-500) | <a name="listpurchasingworkflowsv1-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |

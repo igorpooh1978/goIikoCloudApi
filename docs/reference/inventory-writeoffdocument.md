@@ -8,19 +8,19 @@
 
 | HTTP | Метод Connection | Request | Response | Успех | Ошибки по OpenAPI |
 | --- | --- | --- | --- | --- | --- |
-| <a name="index-cancelinventorywriteoffdocumentv1"></a> `POST /api/inventory/v1/writeoff_document/cancel` | [`CancelInventoryWriteoffDocumentV1`](#cancelinventorywriteoffdocumentv1) · deprecated | [`InventoryV1WriteoffDocumentCancelJSONRequestBody`](models-get.md#getbyidrequest) | [`*WriteoffDocumentSaveResponse`](models-writeoff.md#writeoffdocumentsaveresponse) | [200](#cancelinventorywriteoffdocumentv1-http-200) — Поля `documentId`, `documentNumber`, `message` | [400](#cancelinventorywriteoffdocumentv1-http-400), [401](#cancelinventorywriteoffdocumentv1-http-401), [405](#cancelinventorywriteoffdocumentv1-http-405), [429](#cancelinventorywriteoffdocumentv1-http-429), [500](#cancelinventorywriteoffdocumentv1-http-500) |
-| <a name="index-createinventorywriteoffdocumentv1"></a> `POST /api/inventory/v1/writeoff_document/create` | [`CreateInventoryWriteoffDocumentV1`](#createinventorywriteoffdocumentv1) · deprecated | [`InventoryV1WriteoffDocumentCreateJSONRequestBody`](models-writeoff.md#writeoffdocumentcreaterequest) | [`*WriteoffDocumentSaveResponse`](models-writeoff.md#writeoffdocumentsaveresponse) | [201](#createinventorywriteoffdocumentv1-http-201) — Объект создан, поля `documentId`, `documentNumber`, `message` | [400](#createinventorywriteoffdocumentv1-http-400), [401](#createinventorywriteoffdocumentv1-http-401), [405](#createinventorywriteoffdocumentv1-http-405), [429](#createinventorywriteoffdocumentv1-http-429), [500](#createinventorywriteoffdocumentv1-http-500), [502](#createinventorywriteoffdocumentv1-http-502) |
-| <a name="index-getinventorywriteoffdocumentv1"></a> `POST /api/inventory/v1/writeoff_document/get` | [`GetInventoryWriteoffDocumentV1`](#getinventorywriteoffdocumentv1) · deprecated | [`InventoryV1WriteoffDocumentGetJSONRequestBody`](models-get.md#getbyidrequest) | [`*WriteoffDocumentGetResponse`](models-writeoff.md#writeoffdocumentgetresponse) | [200](#getinventorywriteoffdocumentv1-http-200) — Поля `comment`, `conception`, `date` и ещё 12 | [400](#getinventorywriteoffdocumentv1-http-400), [401](#getinventorywriteoffdocumentv1-http-401), [403](#getinventorywriteoffdocumentv1-http-403), [404](#getinventorywriteoffdocumentv1-http-404), [405](#getinventorywriteoffdocumentv1-http-405), [429](#getinventorywriteoffdocumentv1-http-429), [500](#getinventorywriteoffdocumentv1-http-500), [502](#getinventorywriteoffdocumentv1-http-502) |
-| <a name="index-listinventorywriteoffdocumentsv1"></a> `POST /api/inventory/v1/writeoff_document/list` | [`ListInventoryWriteoffDocumentsV1`](#listinventorywriteoffdocumentsv1) · deprecated | [`InventoryV1WriteoffDocumentListJSONRequestBody`](models-list.md#listrequest) | [`*[]WriteoffDocumentListItem`](models-writeoff.md#writeoffdocumentlistitem) | [200](#listinventorywriteoffdocumentsv1-http-200) — Массив элементов `WriteoffDocumentListItem` | [400](#listinventorywriteoffdocumentsv1-http-400), [401](#listinventorywriteoffdocumentsv1-http-401), [405](#listinventorywriteoffdocumentsv1-http-405), [429](#listinventorywriteoffdocumentsv1-http-429), [500](#listinventorywriteoffdocumentsv1-http-500) |
-| <a name="index-postinventorywriteoffdocumentv1"></a> `POST /api/inventory/v1/writeoff_document/post` | [`PostInventoryWriteoffDocumentV1`](#postinventorywriteoffdocumentv1) | [`InventoryV1WriteoffDocumentPostJSONRequestBody`](models-get.md#getbyidrequest) | [`*WriteoffDocumentSaveResponse`](models-writeoff.md#writeoffdocumentsaveresponse) | [200](#postinventorywriteoffdocumentv1-http-200) — Поля `documentId`, `documentNumber`, `message` | [400](#postinventorywriteoffdocumentv1-http-400), [401](#postinventorywriteoffdocumentv1-http-401), [405](#postinventorywriteoffdocumentv1-http-405), [429](#postinventorywriteoffdocumentv1-http-429), [500](#postinventorywriteoffdocumentv1-http-500) |
-| <a name="index-unpostinventorywriteoffdocumentv1"></a> `POST /api/inventory/v1/writeoff_document/unpost` | [`UnpostInventoryWriteoffDocumentV1`](#unpostinventorywriteoffdocumentv1) | [`InventoryV1WriteoffDocumentUnpostJSONRequestBody`](models-get.md#getbyidrequest) | [`*WriteoffDocumentSaveResponse`](models-writeoff.md#writeoffdocumentsaveresponse) | [200](#unpostinventorywriteoffdocumentv1-http-200) — Поля `documentId`, `documentNumber`, `message` | [400](#unpostinventorywriteoffdocumentv1-http-400), [401](#unpostinventorywriteoffdocumentv1-http-401), [405](#unpostinventorywriteoffdocumentv1-http-405), [429](#unpostinventorywriteoffdocumentv1-http-429), [500](#unpostinventorywriteoffdocumentv1-http-500) |
-| <a name="index-updateinventorywriteoffdocumentv1"></a> `POST /api/inventory/v1/writeoff_document/update` | [`UpdateInventoryWriteoffDocumentV1`](#updateinventorywriteoffdocumentv1) · deprecated | [`InventoryV1WriteoffDocumentUpdateJSONRequestBody`](models-writeoff.md#writeoffdocumentupdaterequest) | [`*WriteoffDocumentSaveResponse`](models-writeoff.md#writeoffdocumentsaveresponse) | [200](#updateinventorywriteoffdocumentv1-http-200) — Поля `documentId`, `documentNumber`, `message` | [400](#updateinventorywriteoffdocumentv1-http-400), [401](#updateinventorywriteoffdocumentv1-http-401), [405](#updateinventorywriteoffdocumentv1-http-405), [409](#updateinventorywriteoffdocumentv1-http-409), [429](#updateinventorywriteoffdocumentv1-http-429), [500](#updateinventorywriteoffdocumentv1-http-500) |
-| <a name="index-createinventorywriteoffdocumentv2"></a> `POST /api/inventory/v2/writeoff_document/create` | [`CreateInventoryWriteoffDocumentV2`](#createinventorywriteoffdocumentv2) | [`InventoryV2WriteoffDocumentCreateJSONRequestBody`](models-writeoff.md#writeoffdocumentcreaterequestv2) | [`*WriteoffDocumentSaveResponse`](models-writeoff.md#writeoffdocumentsaveresponse) | [201](#createinventorywriteoffdocumentv2-http-201) — Объект создан, поля `documentId`, `documentNumber`, `message` | [400](#createinventorywriteoffdocumentv2-http-400), [401](#createinventorywriteoffdocumentv2-http-401), [429](#createinventorywriteoffdocumentv2-http-429), [500](#createinventorywriteoffdocumentv2-http-500) |
-| <a name="index-deleteinventorywriteoffdocumentv2"></a> `POST /api/inventory/v2/writeoff_document/delete` | [`DeleteInventoryWriteoffDocumentV2`](#deleteinventorywriteoffdocumentv2) | [`InventoryV2WriteoffDocumentDeleteJSONRequestBody`](models-get.md#getbyidrequest) | [`*WriteoffDocumentSaveResponse`](models-writeoff.md#writeoffdocumentsaveresponse) | [200](#deleteinventorywriteoffdocumentv2-http-200) — Поля `documentId`, `documentNumber`, `message` | [400](#deleteinventorywriteoffdocumentv2-http-400), [401](#deleteinventorywriteoffdocumentv2-http-401), [405](#deleteinventorywriteoffdocumentv2-http-405), [429](#deleteinventorywriteoffdocumentv2-http-429), [500](#deleteinventorywriteoffdocumentv2-http-500) |
-| <a name="index-getinventorywriteoffdocumentv2"></a> `POST /api/inventory/v2/writeoff_document/get` | [`GetInventoryWriteoffDocumentV2`](#getinventorywriteoffdocumentv2) | [`InventoryV2WriteoffDocumentGetJSONRequestBody`](models-get.md#getbyidrequest) | [`*WriteoffDocumentGetResponseV2`](models-writeoff.md#writeoffdocumentgetresponsev2) | [200](#getinventorywriteoffdocumentv2-http-200) — Поля `comment`, `conception`, `date` и ещё 12 | [400](#getinventorywriteoffdocumentv2-http-400), [401](#getinventorywriteoffdocumentv2-http-401), [404](#getinventorywriteoffdocumentv2-http-404), [429](#getinventorywriteoffdocumentv2-http-429), [500](#getinventorywriteoffdocumentv2-http-500) |
-| <a name="index-listinventorywriteoffdocumentsv2"></a> `POST /api/inventory/v2/writeoff_document/list` | [`ListInventoryWriteoffDocumentsV2`](#listinventorywriteoffdocumentsv2) | [`InventoryV2WriteoffDocumentListJSONRequestBody`](models-list.md#listrequest) | [`*[]WriteoffDocumentListItemV2`](models-writeoff.md#writeoffdocumentlistitemv2) | [200](#listinventorywriteoffdocumentsv2-http-200) — Массив элементов `WriteoffDocumentListItemV2` | [400](#listinventorywriteoffdocumentsv2-http-400), [429](#listinventorywriteoffdocumentsv2-http-429), [500](#listinventorywriteoffdocumentsv2-http-500) |
-| <a name="index-restoreinventorywriteoffdocumentv2"></a> `POST /api/inventory/v2/writeoff_document/restore` | [`RestoreInventoryWriteoffDocumentV2`](#restoreinventorywriteoffdocumentv2) | [`InventoryV2WriteoffDocumentRestoreJSONRequestBody`](models-get.md#getbyidrequest) | [`*WriteoffDocumentSaveResponse`](models-writeoff.md#writeoffdocumentsaveresponse) | [200](#restoreinventorywriteoffdocumentv2-http-200) — Поля `documentId`, `documentNumber`, `message` | [400](#restoreinventorywriteoffdocumentv2-http-400), [401](#restoreinventorywriteoffdocumentv2-http-401), [405](#restoreinventorywriteoffdocumentv2-http-405), [429](#restoreinventorywriteoffdocumentv2-http-429), [500](#restoreinventorywriteoffdocumentv2-http-500) |
-| <a name="index-updateinventorywriteoffdocumentv2"></a> `POST /api/inventory/v2/writeoff_document/update` | [`UpdateInventoryWriteoffDocumentV2`](#updateinventorywriteoffdocumentv2) | [`InventoryV2WriteoffDocumentUpdateJSONRequestBody`](models-writeoff.md#writeoffdocumentupdaterequestv2) | [`*WriteoffDocumentSaveResponse`](models-writeoff.md#writeoffdocumentsaveresponse) | [200](#updateinventorywriteoffdocumentv2-http-200) — Поля `documentId`, `documentNumber`, `message` | [400](#updateinventorywriteoffdocumentv2-http-400), [401](#updateinventorywriteoffdocumentv2-http-401), [409](#updateinventorywriteoffdocumentv2-http-409), [429](#updateinventorywriteoffdocumentv2-http-429), [500](#updateinventorywriteoffdocumentv2-http-500) |
+| <a name="index-cancelinventorywriteoffdocumentv1"></a> `POST /api/inventory/v1/writeoff_document/cancel` | [`CancelInventoryWriteoffDocumentV1`](#cancelinventorywriteoffdocumentv1) · deprecated | [`InventoryV1WriteoffDocumentCancelRequest`](models-get.md#getbyidrequest) | [`*WriteoffDocumentSaveResponse`](models-writeoff.md#writeoffdocumentsaveresponse) | [200](#cancelinventorywriteoffdocumentv1-http-200) — Поля `documentId`, `documentNumber`, `message` | [400](#cancelinventorywriteoffdocumentv1-http-400), [401](#cancelinventorywriteoffdocumentv1-http-401), [405](#cancelinventorywriteoffdocumentv1-http-405), [429](#cancelinventorywriteoffdocumentv1-http-429), [500](#cancelinventorywriteoffdocumentv1-http-500) |
+| <a name="index-createinventorywriteoffdocumentv1"></a> `POST /api/inventory/v1/writeoff_document/create` | [`CreateInventoryWriteoffDocumentV1`](#createinventorywriteoffdocumentv1) · deprecated | [`InventoryV1WriteoffDocumentCreateRequest`](models-writeoff.md#writeoffdocumentcreaterequest) | [`*WriteoffDocumentSaveResponse`](models-writeoff.md#writeoffdocumentsaveresponse) | [201](#createinventorywriteoffdocumentv1-http-201) — Объект создан, поля `documentId`, `documentNumber`, `message` | [400](#createinventorywriteoffdocumentv1-http-400), [401](#createinventorywriteoffdocumentv1-http-401), [405](#createinventorywriteoffdocumentv1-http-405), [429](#createinventorywriteoffdocumentv1-http-429), [500](#createinventorywriteoffdocumentv1-http-500), [502](#createinventorywriteoffdocumentv1-http-502) |
+| <a name="index-getinventorywriteoffdocumentv1"></a> `POST /api/inventory/v1/writeoff_document/get` | [`GetInventoryWriteoffDocumentV1`](#getinventorywriteoffdocumentv1) · deprecated | [`InventoryV1WriteoffDocumentGetRequest`](models-get.md#getbyidrequest) | [`*WriteoffDocumentGetResponse`](models-writeoff.md#writeoffdocumentgetresponse) | [200](#getinventorywriteoffdocumentv1-http-200) — Поля `comment`, `conception`, `date` и ещё 12 | [400](#getinventorywriteoffdocumentv1-http-400), [401](#getinventorywriteoffdocumentv1-http-401), [403](#getinventorywriteoffdocumentv1-http-403), [404](#getinventorywriteoffdocumentv1-http-404), [405](#getinventorywriteoffdocumentv1-http-405), [429](#getinventorywriteoffdocumentv1-http-429), [500](#getinventorywriteoffdocumentv1-http-500), [502](#getinventorywriteoffdocumentv1-http-502) |
+| <a name="index-listinventorywriteoffdocumentsv1"></a> `POST /api/inventory/v1/writeoff_document/list` | [`ListInventoryWriteoffDocumentsV1`](#listinventorywriteoffdocumentsv1) · deprecated | [`InventoryV1WriteoffDocumentListRequest`](models-list.md#listrequest) | [`*[]WriteoffDocumentListItem`](models-writeoff.md#writeoffdocumentlistitem) | [200](#listinventorywriteoffdocumentsv1-http-200) — Массив элементов `WriteoffDocumentListItem` | [400](#listinventorywriteoffdocumentsv1-http-400), [401](#listinventorywriteoffdocumentsv1-http-401), [405](#listinventorywriteoffdocumentsv1-http-405), [429](#listinventorywriteoffdocumentsv1-http-429), [500](#listinventorywriteoffdocumentsv1-http-500) |
+| <a name="index-postinventorywriteoffdocumentv1"></a> `POST /api/inventory/v1/writeoff_document/post` | [`PostInventoryWriteoffDocumentV1`](#postinventorywriteoffdocumentv1) | [`InventoryV1WriteoffDocumentPostRequest`](models-get.md#getbyidrequest) | [`*WriteoffDocumentSaveResponse`](models-writeoff.md#writeoffdocumentsaveresponse) | [200](#postinventorywriteoffdocumentv1-http-200) — Поля `documentId`, `documentNumber`, `message` | [400](#postinventorywriteoffdocumentv1-http-400), [401](#postinventorywriteoffdocumentv1-http-401), [405](#postinventorywriteoffdocumentv1-http-405), [429](#postinventorywriteoffdocumentv1-http-429), [500](#postinventorywriteoffdocumentv1-http-500) |
+| <a name="index-unpostinventorywriteoffdocumentv1"></a> `POST /api/inventory/v1/writeoff_document/unpost` | [`UnpostInventoryWriteoffDocumentV1`](#unpostinventorywriteoffdocumentv1) | [`InventoryV1WriteoffDocumentUnpostRequest`](models-get.md#getbyidrequest) | [`*WriteoffDocumentSaveResponse`](models-writeoff.md#writeoffdocumentsaveresponse) | [200](#unpostinventorywriteoffdocumentv1-http-200) — Поля `documentId`, `documentNumber`, `message` | [400](#unpostinventorywriteoffdocumentv1-http-400), [401](#unpostinventorywriteoffdocumentv1-http-401), [405](#unpostinventorywriteoffdocumentv1-http-405), [429](#unpostinventorywriteoffdocumentv1-http-429), [500](#unpostinventorywriteoffdocumentv1-http-500) |
+| <a name="index-updateinventorywriteoffdocumentv1"></a> `POST /api/inventory/v1/writeoff_document/update` | [`UpdateInventoryWriteoffDocumentV1`](#updateinventorywriteoffdocumentv1) · deprecated | [`InventoryV1WriteoffDocumentUpdateRequest`](models-writeoff.md#writeoffdocumentupdaterequest) | [`*WriteoffDocumentSaveResponse`](models-writeoff.md#writeoffdocumentsaveresponse) | [200](#updateinventorywriteoffdocumentv1-http-200) — Поля `documentId`, `documentNumber`, `message` | [400](#updateinventorywriteoffdocumentv1-http-400), [401](#updateinventorywriteoffdocumentv1-http-401), [405](#updateinventorywriteoffdocumentv1-http-405), [409](#updateinventorywriteoffdocumentv1-http-409), [429](#updateinventorywriteoffdocumentv1-http-429), [500](#updateinventorywriteoffdocumentv1-http-500) |
+| <a name="index-createinventorywriteoffdocumentv2"></a> `POST /api/inventory/v2/writeoff_document/create` | [`CreateInventoryWriteoffDocumentV2`](#createinventorywriteoffdocumentv2) | [`InventoryV2WriteoffDocumentCreateRequest`](models-writeoff.md#writeoffdocumentcreaterequestv2) | [`*WriteoffDocumentSaveResponse`](models-writeoff.md#writeoffdocumentsaveresponse) | [201](#createinventorywriteoffdocumentv2-http-201) — Объект создан, поля `documentId`, `documentNumber`, `message` | [400](#createinventorywriteoffdocumentv2-http-400), [401](#createinventorywriteoffdocumentv2-http-401), [429](#createinventorywriteoffdocumentv2-http-429), [500](#createinventorywriteoffdocumentv2-http-500) |
+| <a name="index-deleteinventorywriteoffdocumentv2"></a> `POST /api/inventory/v2/writeoff_document/delete` | [`DeleteInventoryWriteoffDocumentV2`](#deleteinventorywriteoffdocumentv2) | [`InventoryV2WriteoffDocumentDeleteRequest`](models-get.md#getbyidrequest) | [`*WriteoffDocumentSaveResponse`](models-writeoff.md#writeoffdocumentsaveresponse) | [200](#deleteinventorywriteoffdocumentv2-http-200) — Поля `documentId`, `documentNumber`, `message` | [400](#deleteinventorywriteoffdocumentv2-http-400), [401](#deleteinventorywriteoffdocumentv2-http-401), [405](#deleteinventorywriteoffdocumentv2-http-405), [429](#deleteinventorywriteoffdocumentv2-http-429), [500](#deleteinventorywriteoffdocumentv2-http-500) |
+| <a name="index-getinventorywriteoffdocumentv2"></a> `POST /api/inventory/v2/writeoff_document/get` | [`GetInventoryWriteoffDocumentV2`](#getinventorywriteoffdocumentv2) | [`InventoryV2WriteoffDocumentGetRequest`](models-get.md#getbyidrequest) | [`*WriteoffDocumentGetResponseV2`](models-writeoff.md#writeoffdocumentgetresponsev2) | [200](#getinventorywriteoffdocumentv2-http-200) — Поля `comment`, `conception`, `date` и ещё 12 | [400](#getinventorywriteoffdocumentv2-http-400), [401](#getinventorywriteoffdocumentv2-http-401), [404](#getinventorywriteoffdocumentv2-http-404), [429](#getinventorywriteoffdocumentv2-http-429), [500](#getinventorywriteoffdocumentv2-http-500) |
+| <a name="index-listinventorywriteoffdocumentsv2"></a> `POST /api/inventory/v2/writeoff_document/list` | [`ListInventoryWriteoffDocumentsV2`](#listinventorywriteoffdocumentsv2) | [`InventoryV2WriteoffDocumentListRequest`](models-list.md#listrequest) | [`*[]WriteoffDocumentListItemV2`](models-writeoff.md#writeoffdocumentlistitemv2) | [200](#listinventorywriteoffdocumentsv2-http-200) — Массив элементов `WriteoffDocumentListItemV2` | [400](#listinventorywriteoffdocumentsv2-http-400), [429](#listinventorywriteoffdocumentsv2-http-429), [500](#listinventorywriteoffdocumentsv2-http-500) |
+| <a name="index-restoreinventorywriteoffdocumentv2"></a> `POST /api/inventory/v2/writeoff_document/restore` | [`RestoreInventoryWriteoffDocumentV2`](#restoreinventorywriteoffdocumentv2) | [`InventoryV2WriteoffDocumentRestoreRequest`](models-get.md#getbyidrequest) | [`*WriteoffDocumentSaveResponse`](models-writeoff.md#writeoffdocumentsaveresponse) | [200](#restoreinventorywriteoffdocumentv2-http-200) — Поля `documentId`, `documentNumber`, `message` | [400](#restoreinventorywriteoffdocumentv2-http-400), [401](#restoreinventorywriteoffdocumentv2-http-401), [405](#restoreinventorywriteoffdocumentv2-http-405), [429](#restoreinventorywriteoffdocumentv2-http-429), [500](#restoreinventorywriteoffdocumentv2-http-500) |
+| <a name="index-updateinventorywriteoffdocumentv2"></a> `POST /api/inventory/v2/writeoff_document/update` | [`UpdateInventoryWriteoffDocumentV2`](#updateinventorywriteoffdocumentv2) | [`InventoryV2WriteoffDocumentUpdateRequest`](models-writeoff.md#writeoffdocumentupdaterequestv2) | [`*WriteoffDocumentSaveResponse`](models-writeoff.md#writeoffdocumentsaveresponse) | [200](#updateinventorywriteoffdocumentv2-http-200) — Поля `documentId`, `documentNumber`, `message` | [400](#updateinventorywriteoffdocumentv2-http-400), [401](#updateinventorywriteoffdocumentv2-http-401), [409](#updateinventorywriteoffdocumentv2-http-409), [429](#updateinventorywriteoffdocumentv2-http-429), [500](#updateinventorywriteoffdocumentv2-http-500) |
 
 ## CancelInventoryWriteoffDocumentV1
 
@@ -33,7 +33,7 @@
 iiko пометила операцию как устаревшую.
 
 ```go
-CancelInventoryWriteoffDocumentV1(ctx context.Context, request InventoryV1WriteoffDocumentCancelJSONRequestBody, timeoutSeconds *int) (*WriteoffDocumentSaveResponse, error)
+CancelInventoryWriteoffDocumentV1(ctx context.Context, request InventoryV1WriteoffDocumentCancelRequest, timeoutSeconds *int) (*WriteoffDocumentSaveResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -44,7 +44,7 @@ CancelInventoryWriteoffDocumentV1(ctx context.Context, request InventoryV1Writeo
 
 ### Тело запроса
 
-Тип аргумента `request` — [`InventoryV1WriteoffDocumentCancelJSONRequestBody`](../../api.gen.go#L29261).
+Тип аргумента `request` — [`InventoryV1WriteoffDocumentCancelRequest`](../../models.gen.go#L2397).
 
 OpenAPI требует JSON-тело.
 
@@ -70,7 +70,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.InventoryV1WriteoffDocumentCancelJSONRequestBody
+var request iikocloud.InventoryV1WriteoffDocumentCancelRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -124,7 +124,7 @@ if err != nil {
 iiko пометила операцию как устаревшую.
 
 ```go
-CreateInventoryWriteoffDocumentV1(ctx context.Context, request InventoryV1WriteoffDocumentCreateJSONRequestBody, timeoutSeconds *int) (*WriteoffDocumentSaveResponse, error)
+CreateInventoryWriteoffDocumentV1(ctx context.Context, request InventoryV1WriteoffDocumentCreateRequest, timeoutSeconds *int) (*WriteoffDocumentSaveResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -135,7 +135,7 @@ CreateInventoryWriteoffDocumentV1(ctx context.Context, request InventoryV1Writeo
 
 ### Тело запроса
 
-Тип аргумента `request` — [`InventoryV1WriteoffDocumentCreateJSONRequestBody`](../../api.gen.go#L29266).
+Тип аргумента `request` — [`InventoryV1WriteoffDocumentCreateRequest`](../../models.gen.go#L2400).
 
 OpenAPI требует JSON-тело.
 
@@ -178,7 +178,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.InventoryV1WriteoffDocumentCreateJSONRequestBody
+var request iikocloud.InventoryV1WriteoffDocumentCreateRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -233,7 +233,7 @@ if err != nil {
 iiko пометила операцию как устаревшую.
 
 ```go
-GetInventoryWriteoffDocumentV1(ctx context.Context, request InventoryV1WriteoffDocumentGetJSONRequestBody, timeoutSeconds *int) (*WriteoffDocumentGetResponse, error)
+GetInventoryWriteoffDocumentV1(ctx context.Context, request InventoryV1WriteoffDocumentGetRequest, timeoutSeconds *int) (*WriteoffDocumentGetResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -244,7 +244,7 @@ GetInventoryWriteoffDocumentV1(ctx context.Context, request InventoryV1WriteoffD
 
 ### Тело запроса
 
-Тип аргумента `request` — [`InventoryV1WriteoffDocumentGetJSONRequestBody`](../../api.gen.go#L29271).
+Тип аргумента `request` — [`InventoryV1WriteoffDocumentGetRequest`](../../models.gen.go#L2403).
 
 OpenAPI требует JSON-тело.
 
@@ -270,7 +270,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.InventoryV1WriteoffDocumentGetJSONRequestBody
+var request iikocloud.InventoryV1WriteoffDocumentGetRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -342,7 +342,7 @@ if err != nil {
 iiko пометила операцию как устаревшую.
 
 ```go
-ListInventoryWriteoffDocumentsV1(ctx context.Context, request InventoryV1WriteoffDocumentListJSONRequestBody, timeoutSeconds *int) (*[]WriteoffDocumentListItem, error)
+ListInventoryWriteoffDocumentsV1(ctx context.Context, request InventoryV1WriteoffDocumentListRequest, timeoutSeconds *int) (*[]WriteoffDocumentListItem, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -353,7 +353,7 @@ ListInventoryWriteoffDocumentsV1(ctx context.Context, request InventoryV1Writeof
 
 ### Тело запроса
 
-Тип аргумента `request` — [`InventoryV1WriteoffDocumentListJSONRequestBody`](../../api.gen.go#L29276).
+Тип аргумента `request` — [`InventoryV1WriteoffDocumentListRequest`](../../models.gen.go#L2406).
 
 OpenAPI требует JSON-тело.
 
@@ -384,7 +384,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.InventoryV1WriteoffDocumentListJSONRequestBody
+var request iikocloud.InventoryV1WriteoffDocumentListRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -434,7 +434,7 @@ if err != nil {
 Проводит данные ресурса `writeoff_document` в группе «Inventory.WriteoffDocument».
 
 ```go
-PostInventoryWriteoffDocumentV1(ctx context.Context, request InventoryV1WriteoffDocumentPostJSONRequestBody, timeoutSeconds *int) (*WriteoffDocumentSaveResponse, error)
+PostInventoryWriteoffDocumentV1(ctx context.Context, request InventoryV1WriteoffDocumentPostRequest, timeoutSeconds *int) (*WriteoffDocumentSaveResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -445,7 +445,7 @@ PostInventoryWriteoffDocumentV1(ctx context.Context, request InventoryV1Writeoff
 
 ### Тело запроса
 
-Тип аргумента `request` — [`InventoryV1WriteoffDocumentPostJSONRequestBody`](../../api.gen.go#L29279).
+Тип аргумента `request` — [`InventoryV1WriteoffDocumentPostRequest`](../../models.gen.go#L2409).
 
 OpenAPI требует JSON-тело.
 
@@ -471,7 +471,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.InventoryV1WriteoffDocumentPostJSONRequestBody
+var request iikocloud.InventoryV1WriteoffDocumentPostRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -523,7 +523,7 @@ if err != nil {
 Отменяет проведение данные ресурса `writeoff_document` в группе «Inventory.WriteoffDocument».
 
 ```go
-UnpostInventoryWriteoffDocumentV1(ctx context.Context, request InventoryV1WriteoffDocumentUnpostJSONRequestBody, timeoutSeconds *int) (*WriteoffDocumentSaveResponse, error)
+UnpostInventoryWriteoffDocumentV1(ctx context.Context, request InventoryV1WriteoffDocumentUnpostRequest, timeoutSeconds *int) (*WriteoffDocumentSaveResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -534,7 +534,7 @@ UnpostInventoryWriteoffDocumentV1(ctx context.Context, request InventoryV1Writeo
 
 ### Тело запроса
 
-Тип аргумента `request` — [`InventoryV1WriteoffDocumentUnpostJSONRequestBody`](../../api.gen.go#L29282).
+Тип аргумента `request` — [`InventoryV1WriteoffDocumentUnpostRequest`](../../models.gen.go#L2412).
 
 OpenAPI требует JSON-тело.
 
@@ -560,7 +560,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.InventoryV1WriteoffDocumentUnpostJSONRequestBody
+var request iikocloud.InventoryV1WriteoffDocumentUnpostRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -614,7 +614,7 @@ if err != nil {
 iiko пометила операцию как устаревшую.
 
 ```go
-UpdateInventoryWriteoffDocumentV1(ctx context.Context, request InventoryV1WriteoffDocumentUpdateJSONRequestBody, timeoutSeconds *int) (*WriteoffDocumentSaveResponse, error)
+UpdateInventoryWriteoffDocumentV1(ctx context.Context, request InventoryV1WriteoffDocumentUpdateRequest, timeoutSeconds *int) (*WriteoffDocumentSaveResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -625,7 +625,7 @@ UpdateInventoryWriteoffDocumentV1(ctx context.Context, request InventoryV1Writeo
 
 ### Тело запроса
 
-Тип аргумента `request` — [`InventoryV1WriteoffDocumentUpdateJSONRequestBody`](../../api.gen.go#L29287).
+Тип аргумента `request` — [`InventoryV1WriteoffDocumentUpdateRequest`](../../models.gen.go#L2415).
 
 OpenAPI требует JSON-тело.
 
@@ -670,7 +670,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.InventoryV1WriteoffDocumentUpdateJSONRequestBody
+var request iikocloud.InventoryV1WriteoffDocumentUpdateRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -723,7 +723,7 @@ if err != nil {
 Создаёт данные ресурса `writeoff_document` в группе «Inventory.WriteoffDocument».
 
 ```go
-CreateInventoryWriteoffDocumentV2(ctx context.Context, request InventoryV2WriteoffDocumentCreateJSONRequestBody, timeoutSeconds *int) (*WriteoffDocumentSaveResponse, error)
+CreateInventoryWriteoffDocumentV2(ctx context.Context, request InventoryV2WriteoffDocumentCreateRequest, timeoutSeconds *int) (*WriteoffDocumentSaveResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -734,7 +734,7 @@ CreateInventoryWriteoffDocumentV2(ctx context.Context, request InventoryV2Writeo
 
 ### Тело запроса
 
-Тип аргумента `request` — [`InventoryV2WriteoffDocumentCreateJSONRequestBody`](../../api.gen.go#L29533).
+Тип аргумента `request` — [`InventoryV2WriteoffDocumentCreateRequest`](../../models.gen.go#L2661).
 
 OpenAPI требует JSON-тело.
 
@@ -777,7 +777,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.InventoryV2WriteoffDocumentCreateJSONRequestBody
+var request iikocloud.InventoryV2WriteoffDocumentCreateRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -828,7 +828,7 @@ if err != nil {
 Удаляет данные ресурса `writeoff_document` в группе «Inventory.WriteoffDocument».
 
 ```go
-DeleteInventoryWriteoffDocumentV2(ctx context.Context, request InventoryV2WriteoffDocumentDeleteJSONRequestBody, timeoutSeconds *int) (*WriteoffDocumentSaveResponse, error)
+DeleteInventoryWriteoffDocumentV2(ctx context.Context, request InventoryV2WriteoffDocumentDeleteRequest, timeoutSeconds *int) (*WriteoffDocumentSaveResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -839,7 +839,7 @@ DeleteInventoryWriteoffDocumentV2(ctx context.Context, request InventoryV2Writeo
 
 ### Тело запроса
 
-Тип аргумента `request` — [`InventoryV2WriteoffDocumentDeleteJSONRequestBody`](../../api.gen.go#L29536).
+Тип аргумента `request` — [`InventoryV2WriteoffDocumentDeleteRequest`](../../models.gen.go#L2664).
 
 OpenAPI требует JSON-тело.
 
@@ -865,7 +865,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.InventoryV2WriteoffDocumentDeleteJSONRequestBody
+var request iikocloud.InventoryV2WriteoffDocumentDeleteRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -917,7 +917,7 @@ if err != nil {
 Читает данные ресурса `writeoff_document` в группе «Inventory.WriteoffDocument».
 
 ```go
-GetInventoryWriteoffDocumentV2(ctx context.Context, request InventoryV2WriteoffDocumentGetJSONRequestBody, timeoutSeconds *int) (*WriteoffDocumentGetResponseV2, error)
+GetInventoryWriteoffDocumentV2(ctx context.Context, request InventoryV2WriteoffDocumentGetRequest, timeoutSeconds *int) (*WriteoffDocumentGetResponseV2, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -928,7 +928,7 @@ GetInventoryWriteoffDocumentV2(ctx context.Context, request InventoryV2WriteoffD
 
 ### Тело запроса
 
-Тип аргумента `request` — [`InventoryV2WriteoffDocumentGetJSONRequestBody`](../../api.gen.go#L29539).
+Тип аргумента `request` — [`InventoryV2WriteoffDocumentGetRequest`](../../models.gen.go#L2667).
 
 OpenAPI требует JSON-тело.
 
@@ -954,7 +954,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.InventoryV2WriteoffDocumentGetJSONRequestBody
+var request iikocloud.InventoryV2WriteoffDocumentGetRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -1021,7 +1021,7 @@ if err != nil {
 Получает список данные ресурса `writeoff_document` в группе «Inventory.WriteoffDocument».
 
 ```go
-ListInventoryWriteoffDocumentsV2(ctx context.Context, request InventoryV2WriteoffDocumentListJSONRequestBody, timeoutSeconds *int) (*[]WriteoffDocumentListItemV2, error)
+ListInventoryWriteoffDocumentsV2(ctx context.Context, request InventoryV2WriteoffDocumentListRequest, timeoutSeconds *int) (*[]WriteoffDocumentListItemV2, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -1032,7 +1032,7 @@ ListInventoryWriteoffDocumentsV2(ctx context.Context, request InventoryV2Writeof
 
 ### Тело запроса
 
-Тип аргумента `request` — [`InventoryV2WriteoffDocumentListJSONRequestBody`](../../api.gen.go#L29542).
+Тип аргумента `request` — [`InventoryV2WriteoffDocumentListRequest`](../../models.gen.go#L2670).
 
 OpenAPI требует JSON-тело.
 
@@ -1063,7 +1063,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.InventoryV2WriteoffDocumentListJSONRequestBody
+var request iikocloud.InventoryV2WriteoffDocumentListRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -1111,7 +1111,7 @@ if err != nil {
 Восстанавливает данные ресурса `writeoff_document` в группе «Inventory.WriteoffDocument».
 
 ```go
-RestoreInventoryWriteoffDocumentV2(ctx context.Context, request InventoryV2WriteoffDocumentRestoreJSONRequestBody, timeoutSeconds *int) (*WriteoffDocumentSaveResponse, error)
+RestoreInventoryWriteoffDocumentV2(ctx context.Context, request InventoryV2WriteoffDocumentRestoreRequest, timeoutSeconds *int) (*WriteoffDocumentSaveResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -1122,7 +1122,7 @@ RestoreInventoryWriteoffDocumentV2(ctx context.Context, request InventoryV2Write
 
 ### Тело запроса
 
-Тип аргумента `request` — [`InventoryV2WriteoffDocumentRestoreJSONRequestBody`](../../api.gen.go#L29545).
+Тип аргумента `request` — [`InventoryV2WriteoffDocumentRestoreRequest`](../../models.gen.go#L2673).
 
 OpenAPI требует JSON-тело.
 
@@ -1148,7 +1148,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.InventoryV2WriteoffDocumentRestoreJSONRequestBody
+var request iikocloud.InventoryV2WriteoffDocumentRestoreRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -1200,7 +1200,7 @@ if err != nil {
 Обновляет данные ресурса `writeoff_document` в группе «Inventory.WriteoffDocument».
 
 ```go
-UpdateInventoryWriteoffDocumentV2(ctx context.Context, request InventoryV2WriteoffDocumentUpdateJSONRequestBody, timeoutSeconds *int) (*WriteoffDocumentSaveResponse, error)
+UpdateInventoryWriteoffDocumentV2(ctx context.Context, request InventoryV2WriteoffDocumentUpdateRequest, timeoutSeconds *int) (*WriteoffDocumentSaveResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -1211,7 +1211,7 @@ UpdateInventoryWriteoffDocumentV2(ctx context.Context, request InventoryV2Writeo
 
 ### Тело запроса
 
-Тип аргумента `request` — [`InventoryV2WriteoffDocumentUpdateJSONRequestBody`](../../api.gen.go#L29548).
+Тип аргумента `request` — [`InventoryV2WriteoffDocumentUpdateRequest`](../../models.gen.go#L2676).
 
 OpenAPI требует JSON-тело.
 
@@ -1256,7 +1256,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.InventoryV2WriteoffDocumentUpdateJSONRequestBody
+var request iikocloud.InventoryV2WriteoffDocumentUpdateRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }

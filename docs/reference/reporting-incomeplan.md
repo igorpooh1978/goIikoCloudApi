@@ -8,7 +8,7 @@
 
 | HTTP | Метод Connection | Request | Response | Успех | Ошибки по OpenAPI |
 | --- | --- | --- | --- | --- | --- |
-| <a name="index-listreportingincomeplansv1"></a> `POST /api/reporting/v1/income-plan/list` | [`ListReportingIncomePlansV1`](#listreportingincomeplansv1) | [`ReportingV1IncomePlanListJSONRequestBody`](models-get.md#getincomeplanrequest) | [`*GetIncomePlanResponse`](models-get.md#getincomeplanresponse) | [200](#listreportingincomeplansv1-http-200) — Список в `items` | [400](#listreportingincomeplansv1-http-400), [401](#listreportingincomeplansv1-http-401), [403](#listreportingincomeplansv1-http-403), [429](#listreportingincomeplansv1-http-429), [500](#listreportingincomeplansv1-http-500), [502](#listreportingincomeplansv1-http-502), [504](#listreportingincomeplansv1-http-504) |
+| <a name="index-listreportingincomeplansv1"></a> `POST /api/reporting/v1/income-plan/list` | [`ListReportingIncomePlansV1`](#listreportingincomeplansv1) | [`ReportingV1IncomePlanListRequest`](models-get.md#getincomeplanrequest) | [`*GetIncomePlanResponse`](models-get.md#getincomeplanresponse) | [200](#listreportingincomeplansv1-http-200) — Список в `items` | [400](#listreportingincomeplansv1-http-400), [401](#listreportingincomeplansv1-http-401), [403](#listreportingincomeplansv1-http-403), [429](#listreportingincomeplansv1-http-429), [500](#listreportingincomeplansv1-http-500), [502](#listreportingincomeplansv1-http-502), [504](#listreportingincomeplansv1-http-504) |
 
 ## ListReportingIncomePlansV1
 
@@ -19,7 +19,7 @@
 Получает список данные ресурса `income-plan` в группе «Reporting.IncomePlan».
 
 ```go
-ListReportingIncomePlansV1(ctx context.Context, request ReportingV1IncomePlanListJSONRequestBody, timeoutSeconds *int) (*GetIncomePlanResponse, error)
+ListReportingIncomePlansV1(ctx context.Context, request ReportingV1IncomePlanListRequest, timeoutSeconds *int) (*GetIncomePlanResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -30,7 +30,7 @@ ListReportingIncomePlansV1(ctx context.Context, request ReportingV1IncomePlanLis
 
 ### Тело запроса
 
-Тип аргумента `request` — [`ReportingV1IncomePlanListJSONRequestBody`](../../api.gen.go#L29832).
+Тип аргумента `request` — [`ReportingV1IncomePlanListRequest`](../../models.gen.go#L2979).
 
 OpenAPI требует JSON-тело.
 
@@ -57,7 +57,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.ReportingV1IncomePlanListJSONRequestBody
+var request iikocloud.ReportingV1IncomePlanListRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }

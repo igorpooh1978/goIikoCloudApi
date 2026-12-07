@@ -8,23 +8,23 @@
 
 | HTTP | Метод Connection | Request | Response | Успех | Ошибки по OpenAPI |
 | --- | --- | --- | --- | --- | --- |
-| <a name="index-listnomenclaturealcoholclassesv1"></a> `POST /api/nomenclature/v1/alcohol-class/list` | [`ListNomenclatureAlcoholClassesV1`](#listnomenclaturealcoholclassesv1) | [`NomenclatureV1AlcoholClassListJSONRequestBody`](models-alcohol.md#alcoholclasslistrequest) | [`*AlcoholClassListResponse`](models-alcohol.md#alcoholclasslistresponse) | [200](#listnomenclaturealcoholclassesv1-http-200) — Список в `items` | [400](#listnomenclaturealcoholclassesv1-http-400), [401](#listnomenclaturealcoholclassesv1-http-401), [403](#listnomenclaturealcoholclassesv1-http-403), [429](#listnomenclaturealcoholclassesv1-http-429), [500](#listnomenclaturealcoholclassesv1-http-500) |
-| <a name="index-listnomenclatureallergengroupsv1"></a> `POST /api/nomenclature/v1/allergen-group/list` | [`ListNomenclatureAllergenGroupsV1`](#listnomenclatureallergengroupsv1) | [`NomenclatureV1AllergenGroupListJSONRequestBody`](models-allergen.md#allergengrouplistrequest) | [`*AllergenGroupListResponse`](models-allergen.md#allergengrouplistresponse) | [200](#listnomenclatureallergengroupsv1-http-200) — Список в `items` | [400](#listnomenclatureallergengroupsv1-http-400), [401](#listnomenclatureallergengroupsv1-http-401), [403](#listnomenclatureallergengroupsv1-http-403), [429](#listnomenclatureallergengroupsv1-http-429), [500](#listnomenclatureallergengroupsv1-http-500) |
-| <a name="index-listnomenclatureamountunitsv1"></a> `POST /api/nomenclature/v1/amount-unit/list` | [`ListNomenclatureAmountUnitsV1`](#listnomenclatureamountunitsv1) | [`NomenclatureV1AmountUnitListJSONRequestBody`](models-amount.md#amountunitlistrequest) | [`*AmountUnitListResponse`](models-amount.md#amountunitlistresponse) | [200](#listnomenclatureamountunitsv1-http-200) — Список в `items` | [400](#listnomenclatureamountunitsv1-http-400), [401](#listnomenclatureamountunitsv1-http-401), [403](#listnomenclatureamountunitsv1-http-403), [429](#listnomenclatureamountunitsv1-http-429), [500](#listnomenclatureamountunitsv1-http-500) |
-| <a name="index-listnomenclaturecontainersv1"></a> `POST /api/nomenclature/v1/container/list` | [`ListNomenclatureContainersV1`](#listnomenclaturecontainersv1) | [`NomenclatureV1ContainerListJSONRequestBody`](models-container.md#containerlistrequest) | [`*ContainerListResponse`](models-container.md#containerlistresponse) | [200](#listnomenclaturecontainersv1-http-200) — Список в `items` | [400](#listnomenclaturecontainersv1-http-400), [401](#listnomenclaturecontainersv1-http-401), [403](#listnomenclaturecontainersv1-http-403), [429](#listnomenclaturecontainersv1-http-429), [500](#listnomenclaturecontainersv1-http-500) |
-| <a name="index-listnomenclaturecustomcategoriesv1"></a> `POST /api/nomenclature/v1/custom-category/list` | [`ListNomenclatureCustomCategoriesV1`](#listnomenclaturecustomcategoriesv1) | [`NomenclatureV1CustomCategoryListJSONRequestBody`](models-custom.md#customcategorylistrequest) | [`*CustomCategoryListResponse`](models-custom.md#customcategorylistresponse) | [200](#listnomenclaturecustomcategoriesv1-http-200) — Список в `items` | [400](#listnomenclaturecustomcategoriesv1-http-400), [401](#listnomenclaturecustomcategoriesv1-http-401), [403](#listnomenclaturecustomcategoriesv1-http-403), [429](#listnomenclaturecustomcategoriesv1-http-429), [500](#listnomenclaturecustomcategoriesv1-http-500) |
-| <a name="index-listnomenclaturediscounttypesv1"></a> `POST /api/nomenclature/v1/discount-type/list` | [`ListNomenclatureDiscountTypesV1`](#listnomenclaturediscounttypesv1) | [`NomenclatureV1DiscountTypeListJSONRequestBody`](models-discount.md#discounttypelistrequest) | [`*DiscountTypeListResponse`](models-discount.md#discounttypelistresponse) | [200](#listnomenclaturediscounttypesv1-http-200) — Список в `items` | [400](#listnomenclaturediscounttypesv1-http-400), [401](#listnomenclaturediscounttypesv1-http-401), [403](#listnomenclaturediscounttypesv1-http-403), [429](#listnomenclaturediscounttypesv1-http-429), [500](#listnomenclaturediscounttypesv1-http-500) |
-| <a name="index-listnomenclaturemenusv1"></a> `POST /api/nomenclature/v1/menu/list` | [`ListNomenclatureMenusV1`](#listnomenclaturemenusv1) | [`NomenclatureV1MenuListJSONRequestBody`](models-menu.md#menusectionlistrequest) | [`*MenuSectionListResponse`](models-menu.md#menusectionlistresponse) | [200](#listnomenclaturemenusv1-http-200) — Список в `items` | [400](#listnomenclaturemenusv1-http-400), [401](#listnomenclaturemenusv1-http-401), [403](#listnomenclaturemenusv1-http-403), [429](#listnomenclaturemenusv1-http-429), [500](#listnomenclaturemenusv1-http-500) |
-| <a name="index-listnomenclaturemodifierschemasv1"></a> `POST /api/nomenclature/v1/modifier-schema/list` | [`ListNomenclatureModifierSchemasV1`](#listnomenclaturemodifierschemasv1) | [`NomenclatureV1ModifierSchemaListJSONRequestBody`](models-modifier.md#modifierschemalistrequest) | [`*ModifierSchemaListResponse`](models-modifier.md#modifierschemalistresponse) | [200](#listnomenclaturemodifierschemasv1-http-200) — Список в `items` | [400](#listnomenclaturemodifierschemasv1-http-400), [401](#listnomenclaturemodifierschemasv1-http-401), [403](#listnomenclaturemodifierschemasv1-http-403), [429](#listnomenclaturemodifierschemasv1-http-429), [500](#listnomenclaturemodifierschemasv1-http-500) |
-| <a name="index-listnomenclaturenutritioncomponentsv1"></a> `POST /api/nomenclature/v1/nutrition-component/list` | [`ListNomenclatureNutritionComponentsV1`](#listnomenclaturenutritioncomponentsv1) | [`NomenclatureV1NutritionComponentListJSONRequestBody`](models-nutrition.md#nutritioncomponentlistrequest) | [`*NutritionComponentListResponse`](models-nutrition.md#nutritioncomponentlistresponse) | [200](#listnomenclaturenutritioncomponentsv1-http-200) — Список в `items` | [400](#listnomenclaturenutritioncomponentsv1-http-400), [401](#listnomenclaturenutritioncomponentsv1-http-401), [403](#listnomenclaturenutritioncomponentsv1-http-403), [429](#listnomenclaturenutritioncomponentsv1-http-429), [500](#listnomenclaturenutritioncomponentsv1-http-500) |
-| <a name="index-getnomenclatureoutereconomicactivitynomenclaturecodesv1"></a> `POST /api/nomenclature/v1/outer_economic_activity_nomenclature_codes/get` | [`GetNomenclatureOuterEconomicActivityNomenclatureCodesV1`](#getnomenclatureoutereconomicactivitynomenclaturecodesv1) | [`NomenclatureV1OuterEconomicActivityNomenclatureCodesGetJSONRequestBody`](models-outer.md#outereconomicactivitynomenclaturecodegetrequest) | [`*OuterEconomicActivityNomenclatureCode`](models-outer.md#outereconomicactivitynomenclaturecode) | [200](#getnomenclatureoutereconomicactivitynomenclaturecodesv1-http-200) — Поля `id`, `isDeleted`, `name` и ещё 1 | [400](#getnomenclatureoutereconomicactivitynomenclaturecodesv1-http-400), [401](#getnomenclatureoutereconomicactivitynomenclaturecodesv1-http-401), [403](#getnomenclatureoutereconomicactivitynomenclaturecodesv1-http-403), [404](#getnomenclatureoutereconomicactivitynomenclaturecodesv1-http-404), [429](#getnomenclatureoutereconomicactivitynomenclaturecodesv1-http-429), [500](#getnomenclatureoutereconomicactivitynomenclaturecodesv1-http-500), [502](#getnomenclatureoutereconomicactivitynomenclaturecodesv1-http-502) |
-| <a name="index-listnomenclatureoutereconomicactivitynomenclaturecodesv1"></a> `POST /api/nomenclature/v1/outer_economic_activity_nomenclature_codes/list` | [`ListNomenclatureOuterEconomicActivityNomenclatureCodesV1`](#listnomenclatureoutereconomicactivitynomenclaturecodesv1) | [`NomenclatureV1OuterEconomicActivityNomenclatureCodesListJSONRequestBody`](models-outer.md#outereconomicactivitynomenclaturecodelistrequest) | [`*OuterEconomicActivityNomenclatureCodeListResponse`](models-outer.md#outereconomicactivitynomenclaturecodelistresponse) | [200](#listnomenclatureoutereconomicactivitynomenclaturecodesv1-http-200) — Список в `items` | [400](#listnomenclatureoutereconomicactivitynomenclaturecodesv1-http-400), [401](#listnomenclatureoutereconomicactivitynomenclaturecodesv1-http-401), [403](#listnomenclatureoutereconomicactivitynomenclaturecodesv1-http-403), [429](#listnomenclatureoutereconomicactivitynomenclaturecodesv1-http-429), [500](#listnomenclatureoutereconomicactivitynomenclaturecodesv1-http-500), [502](#listnomenclatureoutereconomicactivitynomenclaturecodesv1-http-502) |
-| <a name="index-listnomenclaturepayinouttypesv1"></a> `POST /api/nomenclature/v1/pay-in-out-type/list` | [`ListNomenclaturePayInOutTypesV1`](#listnomenclaturepayinouttypesv1) | [`NomenclatureV1PayInOutTypeListJSONRequestBody`](models-pay.md#payinouttypelistrequest) | [`*PayInOutTypeListResponse`](models-pay.md#payinouttypelistresponse) | [200](#listnomenclaturepayinouttypesv1-http-200) — Список в `items` | [400](#listnomenclaturepayinouttypesv1-http-400), [401](#listnomenclaturepayinouttypesv1-http-401), [403](#listnomenclaturepayinouttypesv1-http-403), [429](#listnomenclaturepayinouttypesv1-http-429), [500](#listnomenclaturepayinouttypesv1-http-500) |
-| <a name="index-listnomenclatureplacetypesv1"></a> `POST /api/nomenclature/v1/place-type/list` | [`ListNomenclaturePlaceTypesV1`](#listnomenclatureplacetypesv1) | [`NomenclatureV1PlaceTypeListJSONRequestBody`](models-place.md#placetypelistrequest) | [`*PlaceTypeListResponse`](models-place.md#placetypelistresponse) | [200](#listnomenclatureplacetypesv1-http-200) — Список в `items` | [400](#listnomenclatureplacetypesv1-http-400), [401](#listnomenclatureplacetypesv1-http-401), [403](#listnomenclatureplacetypesv1-http-403), [429](#listnomenclatureplacetypesv1-http-429), [500](#listnomenclatureplacetypesv1-http-500) |
-| <a name="index-listnomenclatureproducersv1"></a> `POST /api/nomenclature/v1/producer/list` | [`ListNomenclatureProducersV1`](#listnomenclatureproducersv1) | [`NomenclatureV1ProducerListJSONRequestBody`](models-producer.md#producerlistrequest) | [`*ProducerListResponse`](models-producer.md#producerlistresponse) | [200](#listnomenclatureproducersv1-http-200) — Список в `items` | [400](#listnomenclatureproducersv1-http-400), [401](#listnomenclatureproducersv1-http-401), [403](#listnomenclatureproducersv1-http-403), [429](#listnomenclatureproducersv1-http-429), [500](#listnomenclatureproducersv1-http-500) |
-| <a name="index-listnomenclatureproductsizesv1"></a> `POST /api/nomenclature/v1/product-size/list` | [`ListNomenclatureProductSizesV1`](#listnomenclatureproductsizesv1) | [`NomenclatureV1ProductSizeListJSONRequestBody`](models-product.md#productsizelistrequest) | [`*ProductSizeListResponse`](models-product.md#productsizelistresponse) | [200](#listnomenclatureproductsizesv1-http-200) — Список в `items` | [400](#listnomenclatureproductsizesv1-http-400), [401](#listnomenclatureproductsizesv1-http-401), [403](#listnomenclatureproductsizesv1-http-403), [429](#listnomenclatureproductsizesv1-http-429), [500](#listnomenclatureproductsizesv1-http-500) |
-| <a name="index-listnomenclatureproducttagsv1"></a> `POST /api/nomenclature/v1/product-tag/list` | [`ListNomenclatureProductTagsV1`](#listnomenclatureproducttagsv1) | [`NomenclatureV1ProductTagListJSONRequestBody`](models-product.md#producttaglistrequest) | [`*ProductTagListResponse`](models-product.md#producttaglistresponse) | [200](#listnomenclatureproducttagsv1-http-200) — Список в `items` | [400](#listnomenclatureproducttagsv1-http-400), [401](#listnomenclatureproducttagsv1-http-401), [403](#listnomenclatureproducttagsv1-http-403), [429](#listnomenclatureproducttagsv1-http-429), [500](#listnomenclatureproducttagsv1-http-500) |
-| <a name="index-listnomenclaturescheduletypesv1"></a> `POST /api/nomenclature/v1/schedule-type/list` | [`ListNomenclatureScheduleTypesV1`](#listnomenclaturescheduletypesv1) | [`NomenclatureV1ScheduleTypeListJSONRequestBody`](models-schedule.md#scheduletypelistrequest) | [`*ScheduleTypeListResponse`](models-schedule.md#scheduletypelistresponse) | [200](#listnomenclaturescheduletypesv1-http-200) — Список в `items` | [400](#listnomenclaturescheduletypesv1-http-400), [401](#listnomenclaturescheduletypesv1-http-401), [403](#listnomenclaturescheduletypesv1-http-403), [429](#listnomenclaturescheduletypesv1-http-429), [500](#listnomenclaturescheduletypesv1-http-500) |
+| <a name="index-listnomenclaturealcoholclassesv1"></a> `POST /api/nomenclature/v1/alcohol-class/list` | [`ListNomenclatureAlcoholClassesV1`](#listnomenclaturealcoholclassesv1) | [`NomenclatureV1AlcoholClassListRequest`](models-alcohol.md#alcoholclasslistrequest) | [`*AlcoholClassListResponse`](models-alcohol.md#alcoholclasslistresponse) | [200](#listnomenclaturealcoholclassesv1-http-200) — Список в `items` | [400](#listnomenclaturealcoholclassesv1-http-400), [401](#listnomenclaturealcoholclassesv1-http-401), [403](#listnomenclaturealcoholclassesv1-http-403), [429](#listnomenclaturealcoholclassesv1-http-429), [500](#listnomenclaturealcoholclassesv1-http-500) |
+| <a name="index-listnomenclatureallergengroupsv1"></a> `POST /api/nomenclature/v1/allergen-group/list` | [`ListNomenclatureAllergenGroupsV1`](#listnomenclatureallergengroupsv1) | [`NomenclatureV1AllergenGroupListRequest`](models-allergen.md#allergengrouplistrequest) | [`*AllergenGroupListResponse`](models-allergen.md#allergengrouplistresponse) | [200](#listnomenclatureallergengroupsv1-http-200) — Список в `items` | [400](#listnomenclatureallergengroupsv1-http-400), [401](#listnomenclatureallergengroupsv1-http-401), [403](#listnomenclatureallergengroupsv1-http-403), [429](#listnomenclatureallergengroupsv1-http-429), [500](#listnomenclatureallergengroupsv1-http-500) |
+| <a name="index-listnomenclatureamountunitsv1"></a> `POST /api/nomenclature/v1/amount-unit/list` | [`ListNomenclatureAmountUnitsV1`](#listnomenclatureamountunitsv1) | [`NomenclatureV1AmountUnitListRequest`](models-amount.md#amountunitlistrequest) | [`*AmountUnitListResponse`](models-amount.md#amountunitlistresponse) | [200](#listnomenclatureamountunitsv1-http-200) — Список в `items` | [400](#listnomenclatureamountunitsv1-http-400), [401](#listnomenclatureamountunitsv1-http-401), [403](#listnomenclatureamountunitsv1-http-403), [429](#listnomenclatureamountunitsv1-http-429), [500](#listnomenclatureamountunitsv1-http-500) |
+| <a name="index-listnomenclaturecontainersv1"></a> `POST /api/nomenclature/v1/container/list` | [`ListNomenclatureContainersV1`](#listnomenclaturecontainersv1) | [`NomenclatureV1ContainerListRequest`](models-container.md#containerlistrequest) | [`*ContainerListResponse`](models-container.md#containerlistresponse) | [200](#listnomenclaturecontainersv1-http-200) — Список в `items` | [400](#listnomenclaturecontainersv1-http-400), [401](#listnomenclaturecontainersv1-http-401), [403](#listnomenclaturecontainersv1-http-403), [429](#listnomenclaturecontainersv1-http-429), [500](#listnomenclaturecontainersv1-http-500) |
+| <a name="index-listnomenclaturecustomcategoriesv1"></a> `POST /api/nomenclature/v1/custom-category/list` | [`ListNomenclatureCustomCategoriesV1`](#listnomenclaturecustomcategoriesv1) | [`NomenclatureV1CustomCategoryListRequest`](models-custom.md#customcategorylistrequest) | [`*CustomCategoryListResponse`](models-custom.md#customcategorylistresponse) | [200](#listnomenclaturecustomcategoriesv1-http-200) — Список в `items` | [400](#listnomenclaturecustomcategoriesv1-http-400), [401](#listnomenclaturecustomcategoriesv1-http-401), [403](#listnomenclaturecustomcategoriesv1-http-403), [429](#listnomenclaturecustomcategoriesv1-http-429), [500](#listnomenclaturecustomcategoriesv1-http-500) |
+| <a name="index-listnomenclaturediscounttypesv1"></a> `POST /api/nomenclature/v1/discount-type/list` | [`ListNomenclatureDiscountTypesV1`](#listnomenclaturediscounttypesv1) | [`NomenclatureV1DiscountTypeListRequest`](models-discount.md#discounttypelistrequest) | [`*DiscountTypeListResponse`](models-discount.md#discounttypelistresponse) | [200](#listnomenclaturediscounttypesv1-http-200) — Список в `items` | [400](#listnomenclaturediscounttypesv1-http-400), [401](#listnomenclaturediscounttypesv1-http-401), [403](#listnomenclaturediscounttypesv1-http-403), [429](#listnomenclaturediscounttypesv1-http-429), [500](#listnomenclaturediscounttypesv1-http-500) |
+| <a name="index-listnomenclaturemenusv1"></a> `POST /api/nomenclature/v1/menu/list` | [`ListNomenclatureMenusV1`](#listnomenclaturemenusv1) | [`NomenclatureV1MenuListRequest`](models-menu.md#menusectionlistrequest) | [`*MenuSectionListResponse`](models-menu.md#menusectionlistresponse) | [200](#listnomenclaturemenusv1-http-200) — Список в `items` | [400](#listnomenclaturemenusv1-http-400), [401](#listnomenclaturemenusv1-http-401), [403](#listnomenclaturemenusv1-http-403), [429](#listnomenclaturemenusv1-http-429), [500](#listnomenclaturemenusv1-http-500) |
+| <a name="index-listnomenclaturemodifierschemasv1"></a> `POST /api/nomenclature/v1/modifier-schema/list` | [`ListNomenclatureModifierSchemasV1`](#listnomenclaturemodifierschemasv1) | [`NomenclatureV1ModifierSchemaListRequest`](models-modifier.md#modifierschemalistrequest) | [`*ModifierSchemaListResponse`](models-modifier.md#modifierschemalistresponse) | [200](#listnomenclaturemodifierschemasv1-http-200) — Список в `items` | [400](#listnomenclaturemodifierschemasv1-http-400), [401](#listnomenclaturemodifierschemasv1-http-401), [403](#listnomenclaturemodifierschemasv1-http-403), [429](#listnomenclaturemodifierschemasv1-http-429), [500](#listnomenclaturemodifierschemasv1-http-500) |
+| <a name="index-listnomenclaturenutritioncomponentsv1"></a> `POST /api/nomenclature/v1/nutrition-component/list` | [`ListNomenclatureNutritionComponentsV1`](#listnomenclaturenutritioncomponentsv1) | [`NomenclatureV1NutritionComponentListRequest`](models-nutrition.md#nutritioncomponentlistrequest) | [`*NutritionComponentListResponse`](models-nutrition.md#nutritioncomponentlistresponse) | [200](#listnomenclaturenutritioncomponentsv1-http-200) — Список в `items` | [400](#listnomenclaturenutritioncomponentsv1-http-400), [401](#listnomenclaturenutritioncomponentsv1-http-401), [403](#listnomenclaturenutritioncomponentsv1-http-403), [429](#listnomenclaturenutritioncomponentsv1-http-429), [500](#listnomenclaturenutritioncomponentsv1-http-500) |
+| <a name="index-getnomenclatureoutereconomicactivitynomenclaturecodesv1"></a> `POST /api/nomenclature/v1/outer_economic_activity_nomenclature_codes/get` | [`GetNomenclatureOuterEconomicActivityNomenclatureCodesV1`](#getnomenclatureoutereconomicactivitynomenclaturecodesv1) | [`NomenclatureV1OuterEconomicActivityNomenclatureCodesGetRequest`](models-outer.md#outereconomicactivitynomenclaturecodegetrequest) | [`*OuterEconomicActivityNomenclatureCode`](models-outer.md#outereconomicactivitynomenclaturecode) | [200](#getnomenclatureoutereconomicactivitynomenclaturecodesv1-http-200) — Поля `id`, `isDeleted`, `name` и ещё 1 | [400](#getnomenclatureoutereconomicactivitynomenclaturecodesv1-http-400), [401](#getnomenclatureoutereconomicactivitynomenclaturecodesv1-http-401), [403](#getnomenclatureoutereconomicactivitynomenclaturecodesv1-http-403), [404](#getnomenclatureoutereconomicactivitynomenclaturecodesv1-http-404), [429](#getnomenclatureoutereconomicactivitynomenclaturecodesv1-http-429), [500](#getnomenclatureoutereconomicactivitynomenclaturecodesv1-http-500), [502](#getnomenclatureoutereconomicactivitynomenclaturecodesv1-http-502) |
+| <a name="index-listnomenclatureoutereconomicactivitynomenclaturecodesv1"></a> `POST /api/nomenclature/v1/outer_economic_activity_nomenclature_codes/list` | [`ListNomenclatureOuterEconomicActivityNomenclatureCodesV1`](#listnomenclatureoutereconomicactivitynomenclaturecodesv1) | [`NomenclatureV1OuterEconomicActivityNomenclatureCodesListRequest`](models-outer.md#outereconomicactivitynomenclaturecodelistrequest) | [`*OuterEconomicActivityNomenclatureCodeListResponse`](models-outer.md#outereconomicactivitynomenclaturecodelistresponse) | [200](#listnomenclatureoutereconomicactivitynomenclaturecodesv1-http-200) — Список в `items` | [400](#listnomenclatureoutereconomicactivitynomenclaturecodesv1-http-400), [401](#listnomenclatureoutereconomicactivitynomenclaturecodesv1-http-401), [403](#listnomenclatureoutereconomicactivitynomenclaturecodesv1-http-403), [429](#listnomenclatureoutereconomicactivitynomenclaturecodesv1-http-429), [500](#listnomenclatureoutereconomicactivitynomenclaturecodesv1-http-500), [502](#listnomenclatureoutereconomicactivitynomenclaturecodesv1-http-502) |
+| <a name="index-listnomenclaturepayinouttypesv1"></a> `POST /api/nomenclature/v1/pay-in-out-type/list` | [`ListNomenclaturePayInOutTypesV1`](#listnomenclaturepayinouttypesv1) | [`NomenclatureV1PayInOutTypeListRequest`](models-pay.md#payinouttypelistrequest) | [`*PayInOutTypeListResponse`](models-pay.md#payinouttypelistresponse) | [200](#listnomenclaturepayinouttypesv1-http-200) — Список в `items` | [400](#listnomenclaturepayinouttypesv1-http-400), [401](#listnomenclaturepayinouttypesv1-http-401), [403](#listnomenclaturepayinouttypesv1-http-403), [429](#listnomenclaturepayinouttypesv1-http-429), [500](#listnomenclaturepayinouttypesv1-http-500) |
+| <a name="index-listnomenclatureplacetypesv1"></a> `POST /api/nomenclature/v1/place-type/list` | [`ListNomenclaturePlaceTypesV1`](#listnomenclatureplacetypesv1) | [`NomenclatureV1PlaceTypeListRequest`](models-place.md#placetypelistrequest) | [`*PlaceTypeListResponse`](models-place.md#placetypelistresponse) | [200](#listnomenclatureplacetypesv1-http-200) — Список в `items` | [400](#listnomenclatureplacetypesv1-http-400), [401](#listnomenclatureplacetypesv1-http-401), [403](#listnomenclatureplacetypesv1-http-403), [429](#listnomenclatureplacetypesv1-http-429), [500](#listnomenclatureplacetypesv1-http-500) |
+| <a name="index-listnomenclatureproducersv1"></a> `POST /api/nomenclature/v1/producer/list` | [`ListNomenclatureProducersV1`](#listnomenclatureproducersv1) | [`NomenclatureV1ProducerListRequest`](models-producer.md#producerlistrequest) | [`*ProducerListResponse`](models-producer.md#producerlistresponse) | [200](#listnomenclatureproducersv1-http-200) — Список в `items` | [400](#listnomenclatureproducersv1-http-400), [401](#listnomenclatureproducersv1-http-401), [403](#listnomenclatureproducersv1-http-403), [429](#listnomenclatureproducersv1-http-429), [500](#listnomenclatureproducersv1-http-500) |
+| <a name="index-listnomenclatureproductsizesv1"></a> `POST /api/nomenclature/v1/product-size/list` | [`ListNomenclatureProductSizesV1`](#listnomenclatureproductsizesv1) | [`NomenclatureV1ProductSizeListRequest`](models-product.md#productsizelistrequest) | [`*ProductSizeListResponse`](models-product.md#productsizelistresponse) | [200](#listnomenclatureproductsizesv1-http-200) — Список в `items` | [400](#listnomenclatureproductsizesv1-http-400), [401](#listnomenclatureproductsizesv1-http-401), [403](#listnomenclatureproductsizesv1-http-403), [429](#listnomenclatureproductsizesv1-http-429), [500](#listnomenclatureproductsizesv1-http-500) |
+| <a name="index-listnomenclatureproducttagsv1"></a> `POST /api/nomenclature/v1/product-tag/list` | [`ListNomenclatureProductTagsV1`](#listnomenclatureproducttagsv1) | [`NomenclatureV1ProductTagListRequest`](models-product.md#producttaglistrequest) | [`*ProductTagListResponse`](models-product.md#producttaglistresponse) | [200](#listnomenclatureproducttagsv1-http-200) — Список в `items` | [400](#listnomenclatureproducttagsv1-http-400), [401](#listnomenclatureproducttagsv1-http-401), [403](#listnomenclatureproducttagsv1-http-403), [429](#listnomenclatureproducttagsv1-http-429), [500](#listnomenclatureproducttagsv1-http-500) |
+| <a name="index-listnomenclaturescheduletypesv1"></a> `POST /api/nomenclature/v1/schedule-type/list` | [`ListNomenclatureScheduleTypesV1`](#listnomenclaturescheduletypesv1) | [`NomenclatureV1ScheduleTypeListRequest`](models-schedule.md#scheduletypelistrequest) | [`*ScheduleTypeListResponse`](models-schedule.md#scheduletypelistresponse) | [200](#listnomenclaturescheduletypesv1-http-200) — Список в `items` | [400](#listnomenclaturescheduletypesv1-http-400), [401](#listnomenclaturescheduletypesv1-http-401), [403](#listnomenclaturescheduletypesv1-http-403), [429](#listnomenclaturescheduletypesv1-http-429), [500](#listnomenclaturescheduletypesv1-http-500) |
 
 ## ListNomenclatureAlcoholClassesV1
 
@@ -35,7 +35,7 @@
 Получает список данные ресурса `alcohol-class` в группе «Nomenclature.Directories».
 
 ```go
-ListNomenclatureAlcoholClassesV1(ctx context.Context, request NomenclatureV1AlcoholClassListJSONRequestBody, timeoutSeconds *int) (*AlcoholClassListResponse, error)
+ListNomenclatureAlcoholClassesV1(ctx context.Context, request NomenclatureV1AlcoholClassListRequest, timeoutSeconds *int) (*AlcoholClassListResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -46,7 +46,7 @@ ListNomenclatureAlcoholClassesV1(ctx context.Context, request NomenclatureV1Alco
 
 ### Тело запроса
 
-Тип аргумента `request` — [`NomenclatureV1AlcoholClassListJSONRequestBody`](../../api.gen.go#L29557).
+Тип аргумента `request` — [`NomenclatureV1AlcoholClassListRequest`](../../models.gen.go#L2697).
 
 OpenAPI требует JSON-тело.
 
@@ -54,7 +54,7 @@ OpenAPI требует JSON-тело.
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
-| `filters` | Условия, по которым отбираются записи. | массив [`InternalEntitiesAlcoholClassFilter`](models-internal-entities-alcohol-class.md#internal-entities-alcohol-class-filter) | необязательное | — |
+| `filters` | Условия, по которым отбираются записи. | массив [`EntitiesAlcoholClassFilter`](models-internal-entities-alcohol-class.md#internal-entities-alcohol-class-filter) | необязательное | — |
 | `limit` | Верхняя граница числа элементов в одной странице выдачи. Допустимые значения от 1 до 1000. | `integer` | необязательное | — |
 | `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
 
@@ -71,7 +71,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.NomenclatureV1AlcoholClassListJSONRequestBody
+var request iikocloud.NomenclatureV1AlcoholClassListRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -131,7 +131,7 @@ if err != nil {
 Получает список данные ресурса `allergen-group` в группе «Nomenclature.Directories».
 
 ```go
-ListNomenclatureAllergenGroupsV1(ctx context.Context, request NomenclatureV1AllergenGroupListJSONRequestBody, timeoutSeconds *int) (*AllergenGroupListResponse, error)
+ListNomenclatureAllergenGroupsV1(ctx context.Context, request NomenclatureV1AllergenGroupListRequest, timeoutSeconds *int) (*AllergenGroupListResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -142,7 +142,7 @@ ListNomenclatureAllergenGroupsV1(ctx context.Context, request NomenclatureV1Alle
 
 ### Тело запроса
 
-Тип аргумента `request` — [`NomenclatureV1AllergenGroupListJSONRequestBody`](../../api.gen.go#L29560).
+Тип аргумента `request` — [`NomenclatureV1AllergenGroupListRequest`](../../models.gen.go#L2700).
 
 OpenAPI требует JSON-тело.
 
@@ -150,7 +150,7 @@ OpenAPI требует JSON-тело.
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
-| `filters` | Условия, по которым отбираются записи. | массив [`InternalEntitiesAllergenGroupFilter`](models-internal-entities-allergen-group.md#internal-entities-allergen-group-filter) | необязательное | — |
+| `filters` | Условия, по которым отбираются записи. | массив [`EntitiesAllergenGroupFilter`](models-internal-entities-allergen-group.md#internal-entities-allergen-group-filter) | необязательное | — |
 | `limit` | Верхняя граница числа элементов в одной странице выдачи. Допустимые значения от 1 до 1000. | `integer` | необязательное | — |
 | `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
 
@@ -167,7 +167,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.NomenclatureV1AllergenGroupListJSONRequestBody
+var request iikocloud.NomenclatureV1AllergenGroupListRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -227,7 +227,7 @@ if err != nil {
 Получает список данные ресурса `amount-unit` в группе «Nomenclature.Directories».
 
 ```go
-ListNomenclatureAmountUnitsV1(ctx context.Context, request NomenclatureV1AmountUnitListJSONRequestBody, timeoutSeconds *int) (*AmountUnitListResponse, error)
+ListNomenclatureAmountUnitsV1(ctx context.Context, request NomenclatureV1AmountUnitListRequest, timeoutSeconds *int) (*AmountUnitListResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -238,7 +238,7 @@ ListNomenclatureAmountUnitsV1(ctx context.Context, request NomenclatureV1AmountU
 
 ### Тело запроса
 
-Тип аргумента `request` — [`NomenclatureV1AmountUnitListJSONRequestBody`](../../api.gen.go#L29563).
+Тип аргумента `request` — [`NomenclatureV1AmountUnitListRequest`](../../models.gen.go#L2703).
 
 OpenAPI требует JSON-тело.
 
@@ -246,7 +246,7 @@ OpenAPI требует JSON-тело.
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
-| `filters` | Условия, по которым отбираются записи. | массив [`InternalEntitiesAmountUnitFilter`](models-internal-entities-amount-unit.md#internal-entities-amount-unit-filter) | необязательное | — |
+| `filters` | Условия, по которым отбираются записи. | массив [`EntitiesAmountUnitFilter`](models-internal-entities-amount-unit.md#internal-entities-amount-unit-filter) | необязательное | — |
 | `limit` | Верхняя граница числа элементов в одной странице выдачи. Допустимые значения от 1 до 1000. | `integer` | необязательное | — |
 | `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
 
@@ -263,7 +263,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.NomenclatureV1AmountUnitListJSONRequestBody
+var request iikocloud.NomenclatureV1AmountUnitListRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -323,7 +323,7 @@ if err != nil {
 Получает список данные ресурса `container` в группе «Nomenclature.Directories».
 
 ```go
-ListNomenclatureContainersV1(ctx context.Context, request NomenclatureV1ContainerListJSONRequestBody, timeoutSeconds *int) (*ContainerListResponse, error)
+ListNomenclatureContainersV1(ctx context.Context, request NomenclatureV1ContainerListRequest, timeoutSeconds *int) (*ContainerListResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -334,7 +334,7 @@ ListNomenclatureContainersV1(ctx context.Context, request NomenclatureV1Containe
 
 ### Тело запроса
 
-Тип аргумента `request` — [`NomenclatureV1ContainerListJSONRequestBody`](../../api.gen.go#L29606).
+Тип аргумента `request` — [`NomenclatureV1ContainerListRequest`](../../models.gen.go#L2736).
 
 OpenAPI требует JSON-тело.
 
@@ -342,7 +342,7 @@ OpenAPI требует JSON-тело.
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
-| `filters` | Условия, по которым отбираются записи. | массив [`InternalEntitiesContainerFilter`](models-internal-entities-container.md#internal-entities-container-filter) | необязательное | — |
+| `filters` | Условия, по которым отбираются записи. | массив [`EntitiesContainerFilter`](models-internal-entities-container.md#internal-entities-container-filter) | необязательное | — |
 | `limit` | Верхняя граница числа элементов в одной странице выдачи. Допустимые значения от 1 до 1000. | `integer` | необязательное | — |
 | `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
 
@@ -359,7 +359,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.NomenclatureV1ContainerListJSONRequestBody
+var request iikocloud.NomenclatureV1ContainerListRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -419,7 +419,7 @@ if err != nil {
 Получает список данные ресурса `custom-category` в группе «Nomenclature.Directories».
 
 ```go
-ListNomenclatureCustomCategoriesV1(ctx context.Context, request NomenclatureV1CustomCategoryListJSONRequestBody, timeoutSeconds *int) (*CustomCategoryListResponse, error)
+ListNomenclatureCustomCategoriesV1(ctx context.Context, request NomenclatureV1CustomCategoryListRequest, timeoutSeconds *int) (*CustomCategoryListResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -430,7 +430,7 @@ ListNomenclatureCustomCategoriesV1(ctx context.Context, request NomenclatureV1Cu
 
 ### Тело запроса
 
-Тип аргумента `request` — [`NomenclatureV1CustomCategoryListJSONRequestBody`](../../api.gen.go#L29609).
+Тип аргумента `request` — [`NomenclatureV1CustomCategoryListRequest`](../../models.gen.go#L2739).
 
 OpenAPI требует JSON-тело.
 
@@ -438,7 +438,7 @@ OpenAPI требует JSON-тело.
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
-| `filters` | Условия, по которым отбираются записи. | массив [`InternalEntitiesCustomCategoryFilter`](models-internal-entities-custom-category.md#internal-entities-custom-category-filter) | необязательное | — |
+| `filters` | Условия, по которым отбираются записи. | массив [`EntitiesCustomCategoryFilter`](models-internal-entities-custom-category.md#internal-entities-custom-category-filter) | необязательное | — |
 | `limit` | Верхняя граница числа элементов в одной странице выдачи. Допустимые значения от 1 до 1000. | `integer` | необязательное | — |
 | `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
 
@@ -455,7 +455,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.NomenclatureV1CustomCategoryListJSONRequestBody
+var request iikocloud.NomenclatureV1CustomCategoryListRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -515,7 +515,7 @@ if err != nil {
 Получает список данные ресурса `discount-type` в группе «Nomenclature.Directories».
 
 ```go
-ListNomenclatureDiscountTypesV1(ctx context.Context, request NomenclatureV1DiscountTypeListJSONRequestBody, timeoutSeconds *int) (*DiscountTypeListResponse, error)
+ListNomenclatureDiscountTypesV1(ctx context.Context, request NomenclatureV1DiscountTypeListRequest, timeoutSeconds *int) (*DiscountTypeListResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -526,7 +526,7 @@ ListNomenclatureDiscountTypesV1(ctx context.Context, request NomenclatureV1Disco
 
 ### Тело запроса
 
-Тип аргумента `request` — [`NomenclatureV1DiscountTypeListJSONRequestBody`](../../api.gen.go#L29612).
+Тип аргумента `request` — [`NomenclatureV1DiscountTypeListRequest`](../../models.gen.go#L2742).
 
 OpenAPI требует JSON-тело.
 
@@ -534,7 +534,7 @@ OpenAPI требует JSON-тело.
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
-| `filters` | Условия, по которым отбираются записи. | массив [`InternalEntitiesDiscountTypeFilter`](models-internal-entities-discount-type.md#internal-entities-discount-type-filter) | необязательное | — |
+| `filters` | Условия, по которым отбираются записи. | массив [`EntitiesDiscountTypeFilter`](models-internal-entities-discount-type.md#internal-entities-discount-type-filter) | необязательное | — |
 | `limit` | Верхняя граница числа элементов в одной странице выдачи. Допустимые значения от 1 до 1000. | `integer` | необязательное | — |
 | `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
 
@@ -551,7 +551,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.NomenclatureV1DiscountTypeListJSONRequestBody
+var request iikocloud.NomenclatureV1DiscountTypeListRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -611,7 +611,7 @@ if err != nil {
 Получает список данные ресурса `menu` в группе «Nomenclature.Directories».
 
 ```go
-ListNomenclatureMenusV1(ctx context.Context, request NomenclatureV1MenuListJSONRequestBody, timeoutSeconds *int) (*MenuSectionListResponse, error)
+ListNomenclatureMenusV1(ctx context.Context, request NomenclatureV1MenuListRequest, timeoutSeconds *int) (*MenuSectionListResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -622,7 +622,7 @@ ListNomenclatureMenusV1(ctx context.Context, request NomenclatureV1MenuListJSONR
 
 ### Тело запроса
 
-Тип аргумента `request` — [`NomenclatureV1MenuListJSONRequestBody`](../../api.gen.go#L29640).
+Тип аргумента `request` — [`NomenclatureV1MenuListRequest`](../../models.gen.go#L2760).
 
 OpenAPI требует JSON-тело.
 
@@ -630,7 +630,7 @@ OpenAPI требует JSON-тело.
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
-| `filters` | Условия, по которым отбираются записи. | массив [`InternalEntitiesMenuSectionFilter`](models-internal-entities-menu-section.md#internal-entities-menu-section-filter) | необязательное | — |
+| `filters` | Условия, по которым отбираются записи. | массив [`EntitiesMenuSectionFilter`](models-internal-entities-menu-section.md#internal-entities-menu-section-filter) | необязательное | — |
 | `limit` | Верхняя граница числа элементов в одной странице выдачи. Допустимые значения от 1 до 1000. | `integer` | необязательное | — |
 | `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
 
@@ -647,7 +647,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.NomenclatureV1MenuListJSONRequestBody
+var request iikocloud.NomenclatureV1MenuListRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -707,7 +707,7 @@ if err != nil {
 Получает список данные ресурса `modifier-schema` в группе «Nomenclature.Directories».
 
 ```go
-ListNomenclatureModifierSchemasV1(ctx context.Context, request NomenclatureV1ModifierSchemaListJSONRequestBody, timeoutSeconds *int) (*ModifierSchemaListResponse, error)
+ListNomenclatureModifierSchemasV1(ctx context.Context, request NomenclatureV1ModifierSchemaListRequest, timeoutSeconds *int) (*ModifierSchemaListResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -718,7 +718,7 @@ ListNomenclatureModifierSchemasV1(ctx context.Context, request NomenclatureV1Mod
 
 ### Тело запроса
 
-Тип аргумента `request` — [`NomenclatureV1ModifierSchemaListJSONRequestBody`](../../api.gen.go#L29643).
+Тип аргумента `request` — [`NomenclatureV1ModifierSchemaListRequest`](../../models.gen.go#L2763).
 
 OpenAPI требует JSON-тело.
 
@@ -726,7 +726,7 @@ OpenAPI требует JSON-тело.
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
-| `filters` | Условия, по которым отбираются записи. | массив [`InternalEntitiesModifierSchemaFilter`](models-internal-entities-modifier-schema.md#internal-entities-modifier-schema-filter) | необязательное | — |
+| `filters` | Условия, по которым отбираются записи. | массив [`EntitiesModifierSchemaFilter`](models-internal-entities-modifier-schema.md#internal-entities-modifier-schema-filter) | необязательное | — |
 | `limit` | Верхняя граница числа элементов в одной странице выдачи. Допустимые значения от 1 до 1000. | `integer` | необязательное | — |
 | `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
 
@@ -743,7 +743,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.NomenclatureV1ModifierSchemaListJSONRequestBody
+var request iikocloud.NomenclatureV1ModifierSchemaListRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -803,7 +803,7 @@ if err != nil {
 Получает список данные ресурса `nutrition-component` в группе «Nomenclature.Directories».
 
 ```go
-ListNomenclatureNutritionComponentsV1(ctx context.Context, request NomenclatureV1NutritionComponentListJSONRequestBody, timeoutSeconds *int) (*NutritionComponentListResponse, error)
+ListNomenclatureNutritionComponentsV1(ctx context.Context, request NomenclatureV1NutritionComponentListRequest, timeoutSeconds *int) (*NutritionComponentListResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -814,7 +814,7 @@ ListNomenclatureNutritionComponentsV1(ctx context.Context, request NomenclatureV
 
 ### Тело запроса
 
-Тип аргумента `request` — [`NomenclatureV1NutritionComponentListJSONRequestBody`](../../api.gen.go#L29646).
+Тип аргумента `request` — [`NomenclatureV1NutritionComponentListRequest`](../../models.gen.go#L2766).
 
 OpenAPI требует JSON-тело.
 
@@ -822,7 +822,7 @@ OpenAPI требует JSON-тело.
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
-| `filters` | Условия, по которым отбираются записи. | массив [`InternalEntitiesNutritionComponentFilter`](models-internal-entities-nutrition-component.md#internal-entities-nutrition-component-filter) | необязательное | — |
+| `filters` | Условия, по которым отбираются записи. | массив [`EntitiesNutritionComponentFilter`](models-internal-entities-nutrition-component.md#internal-entities-nutrition-component-filter) | необязательное | — |
 | `limit` | Верхняя граница числа элементов в одной странице выдачи. Допустимые значения от 1 до 1000. | `integer` | необязательное | — |
 | `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
 
@@ -839,7 +839,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.NomenclatureV1NutritionComponentListJSONRequestBody
+var request iikocloud.NomenclatureV1NutritionComponentListRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -899,7 +899,7 @@ if err != nil {
 Читает данные ресурса `outer_economic_activity_nomenclature_codes` в группе «Nomenclature.Directories».
 
 ```go
-GetNomenclatureOuterEconomicActivityNomenclatureCodesV1(ctx context.Context, request NomenclatureV1OuterEconomicActivityNomenclatureCodesGetJSONRequestBody, timeoutSeconds *int) (*OuterEconomicActivityNomenclatureCode, error)
+GetNomenclatureOuterEconomicActivityNomenclatureCodesV1(ctx context.Context, request NomenclatureV1OuterEconomicActivityNomenclatureCodesGetRequest, timeoutSeconds *int) (*OuterEconomicActivityNomenclatureCode, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -910,7 +910,7 @@ GetNomenclatureOuterEconomicActivityNomenclatureCodesV1(ctx context.Context, req
 
 ### Тело запроса
 
-Тип аргумента `request` — [`NomenclatureV1OuterEconomicActivityNomenclatureCodesGetJSONRequestBody`](../../api.gen.go#L29649).
+Тип аргумента `request` — [`NomenclatureV1OuterEconomicActivityNomenclatureCodesGetRequest`](../../models.gen.go#L2769).
 
 OpenAPI требует JSON-тело.
 
@@ -931,7 +931,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.NomenclatureV1OuterEconomicActivityNomenclatureCodesGetJSONRequestBody
+var request iikocloud.NomenclatureV1OuterEconomicActivityNomenclatureCodesGetRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -987,7 +987,7 @@ if err != nil {
 Получает список данные ресурса `outer_economic_activity_nomenclature_codes` в группе «Nomenclature.Directories».
 
 ```go
-ListNomenclatureOuterEconomicActivityNomenclatureCodesV1(ctx context.Context, request NomenclatureV1OuterEconomicActivityNomenclatureCodesListJSONRequestBody, timeoutSeconds *int) (*OuterEconomicActivityNomenclatureCodeListResponse, error)
+ListNomenclatureOuterEconomicActivityNomenclatureCodesV1(ctx context.Context, request NomenclatureV1OuterEconomicActivityNomenclatureCodesListRequest, timeoutSeconds *int) (*OuterEconomicActivityNomenclatureCodeListResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -998,7 +998,7 @@ ListNomenclatureOuterEconomicActivityNomenclatureCodesV1(ctx context.Context, re
 
 ### Тело запроса
 
-Тип аргумента `request` — [`NomenclatureV1OuterEconomicActivityNomenclatureCodesListJSONRequestBody`](../../api.gen.go#L29652).
+Тип аргумента `request` — [`NomenclatureV1OuterEconomicActivityNomenclatureCodesListRequest`](../../models.gen.go#L2772).
 
 OpenAPI требует JSON-тело.
 
@@ -1019,7 +1019,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.NomenclatureV1OuterEconomicActivityNomenclatureCodesListJSONRequestBody
+var request iikocloud.NomenclatureV1OuterEconomicActivityNomenclatureCodesListRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -1077,7 +1077,7 @@ if err != nil {
 Получает список данные ресурса `pay-in-out-type` в группе «Nomenclature.Directories».
 
 ```go
-ListNomenclaturePayInOutTypesV1(ctx context.Context, request NomenclatureV1PayInOutTypeListJSONRequestBody, timeoutSeconds *int) (*PayInOutTypeListResponse, error)
+ListNomenclaturePayInOutTypesV1(ctx context.Context, request NomenclatureV1PayInOutTypeListRequest, timeoutSeconds *int) (*PayInOutTypeListResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -1088,7 +1088,7 @@ ListNomenclaturePayInOutTypesV1(ctx context.Context, request NomenclatureV1PayIn
 
 ### Тело запроса
 
-Тип аргумента `request` — [`NomenclatureV1PayInOutTypeListJSONRequestBody`](../../api.gen.go#L29655).
+Тип аргумента `request` — [`NomenclatureV1PayInOutTypeListRequest`](../../models.gen.go#L2775).
 
 OpenAPI требует JSON-тело.
 
@@ -1096,7 +1096,7 @@ OpenAPI требует JSON-тело.
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
-| `filters` | Условия, по которым отбираются записи. | массив [`InternalEntitiesPayInOutTypeFilter`](models-internal-entities-pay-in-out-type.md#internal-entities-pay-in-out-type-filter) | необязательное | — |
+| `filters` | Условия, по которым отбираются записи. | массив [`EntitiesPayInOutTypeFilter`](models-internal-entities-pay-in-out-type.md#internal-entities-pay-in-out-type-filter) | необязательное | — |
 | `limit` | Верхняя граница числа элементов в одной странице выдачи. Допустимые значения от 1 до 1000. | `integer` | необязательное | — |
 | `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
 
@@ -1113,7 +1113,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.NomenclatureV1PayInOutTypeListJSONRequestBody
+var request iikocloud.NomenclatureV1PayInOutTypeListRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -1173,7 +1173,7 @@ if err != nil {
 Получает список данные ресурса `place-type` в группе «Nomenclature.Directories».
 
 ```go
-ListNomenclaturePlaceTypesV1(ctx context.Context, request NomenclatureV1PlaceTypeListJSONRequestBody, timeoutSeconds *int) (*PlaceTypeListResponse, error)
+ListNomenclaturePlaceTypesV1(ctx context.Context, request NomenclatureV1PlaceTypeListRequest, timeoutSeconds *int) (*PlaceTypeListResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -1184,7 +1184,7 @@ ListNomenclaturePlaceTypesV1(ctx context.Context, request NomenclatureV1PlaceTyp
 
 ### Тело запроса
 
-Тип аргумента `request` — [`NomenclatureV1PlaceTypeListJSONRequestBody`](../../api.gen.go#L29658).
+Тип аргумента `request` — [`NomenclatureV1PlaceTypeListRequest`](../../models.gen.go#L2778).
 
 OpenAPI требует JSON-тело.
 
@@ -1192,7 +1192,7 @@ OpenAPI требует JSON-тело.
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
-| `filters` | Условия, по которым отбираются записи. | массив [`InternalEntitiesPlaceTypeFilter`](models-internal-entities-place-type.md#internal-entities-place-type-filter) | необязательное | — |
+| `filters` | Условия, по которым отбираются записи. | массив [`EntitiesPlaceTypeFilter`](models-internal-entities-place-type.md#internal-entities-place-type-filter) | необязательное | — |
 | `limit` | Верхняя граница числа элементов в одной странице выдачи. Допустимые значения от 1 до 1000. | `integer` | необязательное | — |
 | `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
 
@@ -1209,7 +1209,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.NomenclatureV1PlaceTypeListJSONRequestBody
+var request iikocloud.NomenclatureV1PlaceTypeListRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -1269,7 +1269,7 @@ if err != nil {
 Получает список данные ресурса `producer` в группе «Nomenclature.Directories».
 
 ```go
-ListNomenclatureProducersV1(ctx context.Context, request NomenclatureV1ProducerListJSONRequestBody, timeoutSeconds *int) (*ProducerListResponse, error)
+ListNomenclatureProducersV1(ctx context.Context, request NomenclatureV1ProducerListRequest, timeoutSeconds *int) (*ProducerListResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -1280,7 +1280,7 @@ ListNomenclatureProducersV1(ctx context.Context, request NomenclatureV1ProducerL
 
 ### Тело запроса
 
-Тип аргумента `request` — [`NomenclatureV1ProducerListJSONRequestBody`](../../api.gen.go#L29661).
+Тип аргумента `request` — [`NomenclatureV1ProducerListRequest`](../../models.gen.go#L2781).
 
 OpenAPI требует JSON-тело.
 
@@ -1288,7 +1288,7 @@ OpenAPI требует JSON-тело.
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
-| `filters` | Условия, по которым отбираются записи. | массив [`InternalEntitiesProducerFilter`](models-internal-entities-producer.md#internal-entities-producer-filter) | необязательное | — |
+| `filters` | Условия, по которым отбираются записи. | массив [`EntitiesProducerFilter`](models-internal-entities-producer.md#internal-entities-producer-filter) | необязательное | — |
 | `limit` | Верхняя граница числа элементов в одной странице выдачи. Допустимые значения от 1 до 1000. | `integer` | необязательное | — |
 | `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
 
@@ -1305,7 +1305,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.NomenclatureV1ProducerListJSONRequestBody
+var request iikocloud.NomenclatureV1ProducerListRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -1365,7 +1365,7 @@ if err != nil {
 Получает список данные ресурса `product-size` в группе «Nomenclature.Directories».
 
 ```go
-ListNomenclatureProductSizesV1(ctx context.Context, request NomenclatureV1ProductSizeListJSONRequestBody, timeoutSeconds *int) (*ProductSizeListResponse, error)
+ListNomenclatureProductSizesV1(ctx context.Context, request NomenclatureV1ProductSizeListRequest, timeoutSeconds *int) (*ProductSizeListResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -1376,7 +1376,7 @@ ListNomenclatureProductSizesV1(ctx context.Context, request NomenclatureV1Produc
 
 ### Тело запроса
 
-Тип аргумента `request` — [`NomenclatureV1ProductSizeListJSONRequestBody`](../../api.gen.go#L29679).
+Тип аргумента `request` — [`NomenclatureV1ProductSizeListRequest`](../../models.gen.go#L2811).
 
 OpenAPI требует JSON-тело.
 
@@ -1384,7 +1384,7 @@ OpenAPI требует JSON-тело.
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
-| `filters` | Условия, по которым отбираются записи. | массив [`InternalEntitiesProductSizeFilter`](models-internal-entities-product-size.md#internal-entities-product-size-filter) | необязательное | — |
+| `filters` | Условия, по которым отбираются записи. | массив [`EntitiesProductSizeFilter`](models-internal-entities-product-size.md#internal-entities-product-size-filter) | необязательное | — |
 | `limit` | Верхняя граница числа элементов в одной странице выдачи. Допустимые значения от 1 до 1000. | `integer` | необязательное | — |
 | `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
 
@@ -1401,7 +1401,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.NomenclatureV1ProductSizeListJSONRequestBody
+var request iikocloud.NomenclatureV1ProductSizeListRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -1461,7 +1461,7 @@ if err != nil {
 Получает список данные ресурса `product-tag` в группе «Nomenclature.Directories».
 
 ```go
-ListNomenclatureProductTagsV1(ctx context.Context, request NomenclatureV1ProductTagListJSONRequestBody, timeoutSeconds *int) (*ProductTagListResponse, error)
+ListNomenclatureProductTagsV1(ctx context.Context, request NomenclatureV1ProductTagListRequest, timeoutSeconds *int) (*ProductTagListResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -1472,7 +1472,7 @@ ListNomenclatureProductTagsV1(ctx context.Context, request NomenclatureV1Product
 
 ### Тело запроса
 
-Тип аргумента `request` — [`NomenclatureV1ProductTagListJSONRequestBody`](../../api.gen.go#L29682).
+Тип аргумента `request` — [`NomenclatureV1ProductTagListRequest`](../../models.gen.go#L2814).
 
 OpenAPI требует JSON-тело.
 
@@ -1480,7 +1480,7 @@ OpenAPI требует JSON-тело.
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
-| `filters` | Условия, по которым отбираются записи. | массив [`InternalEntitiesProductTagFilter`](models-internal-entities-product-tag.md#internal-entities-product-tag-filter) | необязательное | — |
+| `filters` | Условия, по которым отбираются записи. | массив [`EntitiesProductTagFilter`](models-internal-entities-product-tag.md#internal-entities-product-tag-filter) | необязательное | — |
 | `limit` | Верхняя граница числа элементов в одной странице выдачи. Допустимые значения от 1 до 1000. | `integer` | необязательное | — |
 | `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
 
@@ -1497,7 +1497,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.NomenclatureV1ProductTagListJSONRequestBody
+var request iikocloud.NomenclatureV1ProductTagListRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -1557,7 +1557,7 @@ if err != nil {
 Получает список данные ресурса `schedule-type` в группе «Nomenclature.Directories».
 
 ```go
-ListNomenclatureScheduleTypesV1(ctx context.Context, request NomenclatureV1ScheduleTypeListJSONRequestBody, timeoutSeconds *int) (*ScheduleTypeListResponse, error)
+ListNomenclatureScheduleTypesV1(ctx context.Context, request NomenclatureV1ScheduleTypeListRequest, timeoutSeconds *int) (*ScheduleTypeListResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -1568,7 +1568,7 @@ ListNomenclatureScheduleTypesV1(ctx context.Context, request NomenclatureV1Sched
 
 ### Тело запроса
 
-Тип аргумента `request` — [`NomenclatureV1ScheduleTypeListJSONRequestBody`](../../api.gen.go#L29715).
+Тип аргумента `request` — [`NomenclatureV1ScheduleTypeListRequest`](../../models.gen.go#L2823).
 
 OpenAPI требует JSON-тело.
 
@@ -1576,7 +1576,7 @@ OpenAPI требует JSON-тело.
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
-| `filters` | Условия, по которым отбираются записи. | массив [`InternalEntitiesScheduleTypeFilter`](models-internal-entities-schedule-type.md#internal-entities-schedule-type-filter) | необязательное | — |
+| `filters` | Условия, по которым отбираются записи. | массив [`EntitiesScheduleTypeFilter`](models-internal-entities-schedule-type.md#internal-entities-schedule-type-filter) | необязательное | — |
 | `limit` | Верхняя граница числа элементов в одной странице выдачи. Допустимые значения от 1 до 1000. | `integer` | необязательное | — |
 | `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
 
@@ -1593,7 +1593,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.NomenclatureV1ScheduleTypeListJSONRequestBody
+var request iikocloud.NomenclatureV1ScheduleTypeListRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }

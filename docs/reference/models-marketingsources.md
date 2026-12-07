@@ -6,7 +6,7 @@
 
 ## iikotransport-publicapi-contracts-marketingsources-marketingsource
 
-OpenAPI `iikoTransport.PublicApi.Contracts.MarketingSources.MarketingSource`. Go [`IikoTransportPublicApiContractsMarketingSourcesMarketingSource`](../../api.gen.go#L20078).
+OpenAPI `iikoTransport.PublicApi.Contracts.MarketingSources.MarketingSource`. Go [`ContractsMarketingSourcesMarketingSource`](../../models.gen.go#L888).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -19,7 +19,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.MarketingSources.MarketingSource`. Go
 
 ## iikotransport-publicapi-contracts-marketingsources-marketingsourcesrequest
 
-OpenAPI `iikoTransport.PublicApi.Contracts.MarketingSources.MarketingSourcesRequest`. Go [`IikoTransportPublicApiContractsMarketingSourcesMarketingSourcesRequest`](../../api.gen.go#L20099).
+OpenAPI `iikoTransport.PublicApi.Contracts.MarketingSources.MarketingSourcesRequest`. Go [`ContractsMarketingSourcesMarketingSourcesRequest`](../../models.gen.go#L891).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -31,12 +31,12 @@ OpenAPI `iikoTransport.PublicApi.Contracts.MarketingSources.MarketingSourcesRequ
 
 ## iikotransport-publicapi-contracts-marketingsources-marketingsourcesresponse
 
-OpenAPI `iikoTransport.PublicApi.Contracts.MarketingSources.MarketingSourcesResponse`. Go [`IikoTransportPublicApiContractsMarketingSourcesMarketingSourcesResponse`](../../api.gen.go#L20105).
+OpenAPI `iikoTransport.PublicApi.Contracts.MarketingSources.MarketingSourcesResponse`. Go [`ContractsMarketingSourcesMarketingSourcesResponse`](../../models.gen.go#L894).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
 | `correlationId` | Идентификатор вызова для диагностики и обращения в поддержку. | `string` (`uuid`) | обязательное | — |
-| `marketingSources` | Подробности приведены в описании схемы OpenAPI. | массив [`IikoTransportPublicApiContractsMarketingSourcesMarketingSource`](models-marketingsources.md#iikotransport-publicapi-contracts-marketingsources-marketingsource) | обязательное | — |
+| `marketingSources` | Подробности приведены в описании схемы OpenAPI. | массив [`ContractsMarketingSourcesMarketingSource`](models-marketingsources.md#iikotransport-publicapi-contracts-marketingsources-marketingsource) | обязательное | — |
 
 Используется в операциях
 

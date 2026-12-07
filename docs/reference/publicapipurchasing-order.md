@@ -8,13 +8,13 @@
 
 | HTTP | Метод Connection | Request | Response | Успех | Ошибки по OpenAPI |
 | --- | --- | --- | --- | --- | --- |
-| <a name="index-createpurchasingordersv1"></a> `POST /api/purchasing/v1/orders/create` | [`CreatePurchasingOrdersV1`](#createpurchasingordersv1) | [`PurchasingV1OrdersCreateJSONRequestBody`](models-internal-orders.md#internal-orders-createorderrequest) | [`*InternalOrdersCreateOrderResponse`](models-internal-orders.md#internal-orders-createorderresponse) | [200](#createpurchasingordersv1-http-200) — Поля `taskId` | [400](#createpurchasingordersv1-http-400), [403](#createpurchasingordersv1-http-403), [429](#createpurchasingordersv1-http-429), [500](#createpurchasingordersv1-http-500) |
-| <a name="index-getpurchasingordersv1"></a> `POST /api/purchasing/v1/orders/get` | [`GetPurchasingOrdersV1`](#getpurchasingordersv1) | [`PurchasingV1OrdersGetJSONRequestBody`](models-internal-orders.md#internal-orders-ordergetrequest) | [`*Order`](models-order.md#order) | [200](#getpurchasingordersv1-http-200) — Поля `actualDeliveryDate`, `childOrderId`, `createdAt` и ещё 24 | [400](#getpurchasingordersv1-http-400), [403](#getpurchasingordersv1-http-403), [404](#getpurchasingordersv1-http-404), [429](#getpurchasingordersv1-http-429), [500](#getpurchasingordersv1-http-500) |
-| <a name="index-listpurchasingordersv1"></a> `POST /api/purchasing/v1/orders/list` | [`ListPurchasingOrdersV1`](#listpurchasingordersv1) | [`PurchasingV1OrdersListJSONRequestBody`](models-internal-orders.md#internal-orders-orderlistrequest) | [`*InternalOrdersOrderListResponse`](models-internal-orders.md#internal-orders-orderlistresponse) | [200](#listpurchasingordersv1-http-200) — Список в `orders` | [400](#listpurchasingordersv1-http-400), [403](#listpurchasingordersv1-http-403), [429](#listpurchasingordersv1-http-429), [500](#listpurchasingordersv1-http-500) |
-| <a name="index-addpurchasingordersproductsv1"></a> `POST /api/purchasing/v1/orders/products/add` | [`AddPurchasingOrdersProductsV1`](#addpurchasingordersproductsv1) | [`PurchasingV1OrdersProductsAddJSONRequestBody`](models-internal-orders.md#internal-orders-orderproductsaddrequest) | [`*InternalOrdersCreateOrderResponse`](models-internal-orders.md#internal-orders-createorderresponse) | [200](#addpurchasingordersproductsv1-http-200) — Поля `taskId` | [400](#addpurchasingordersproductsv1-http-400), [403](#addpurchasingordersproductsv1-http-403), [429](#addpurchasingordersproductsv1-http-429), [500](#addpurchasingordersproductsv1-http-500) |
-| <a name="index-selectpurchasingorderssupplierv1"></a> `POST /api/purchasing/v1/orders/supplier/select` | [`SelectPurchasingOrdersSupplierV1`](#selectpurchasingorderssupplierv1) | [`PurchasingV1OrdersSupplierSelectJSONRequestBody`](models-internal-orders.md#internal-orders-ordersupplierselectrequest) | [`*InternalOrdersCreateOrderResponse`](models-internal-orders.md#internal-orders-createorderresponse) | [200](#selectpurchasingorderssupplierv1-http-200) — Поля `taskId` | [400](#selectpurchasingorderssupplierv1-http-400), [403](#selectpurchasingorderssupplierv1-http-403), [429](#selectpurchasingorderssupplierv1-http-429), [500](#selectpurchasingorderssupplierv1-http-500) |
-| <a name="index-getpurchasingorderstaskstatusv1"></a> `POST /api/purchasing/v1/orders/task_status` | [`GetPurchasingOrdersTaskStatusV1`](#getpurchasingorderstaskstatusv1) | [`PurchasingV1OrdersTaskStatusJSONRequestBody`](models-internal-orders.md#internal-orders-taskstatusrequest) | [`*InternalOrdersTaskStatusResponse`](models-internal-orders.md#internal-orders-taskstatusresponse) | [200](#getpurchasingorderstaskstatusv1-http-200) — Поля `error`, `order_id`, `status` и ещё 1 | [400](#getpurchasingorderstaskstatusv1-http-400), [403](#getpurchasingorderstaskstatusv1-http-403), [429](#getpurchasingorderstaskstatusv1-http-429), [500](#getpurchasingorderstaskstatusv1-http-500) |
-| <a name="index-selectpurchasingordersunitsv1"></a> `POST /api/purchasing/v1/orders/units/select` | [`SelectPurchasingOrdersUnitsV1`](#selectpurchasingordersunitsv1) | [`PurchasingV1OrdersUnitsSelectJSONRequestBody`](models-internal-orders.md#internal-orders-orderunitsselectrequest) | [`*InternalOrdersCreateOrderResponse`](models-internal-orders.md#internal-orders-createorderresponse) | [200](#selectpurchasingordersunitsv1-http-200) — Поля `taskId` | [400](#selectpurchasingordersunitsv1-http-400), [403](#selectpurchasingordersunitsv1-http-403), [429](#selectpurchasingordersunitsv1-http-429), [500](#selectpurchasingordersunitsv1-http-500) |
+| <a name="index-createpurchasingordersv1"></a> `POST /api/purchasing/v1/orders/create` | [`CreatePurchasingOrdersV1`](#createpurchasingordersv1) | [`PurchasingV1OrdersCreateRequest`](models-internal-orders.md#internal-orders-createorderrequest) | [`*OrdersCreateOrderResponse`](models-internal-orders.md#internal-orders-createorderresponse) | [200](#createpurchasingordersv1-http-200) — Поля `taskId` | [400](#createpurchasingordersv1-http-400), [403](#createpurchasingordersv1-http-403), [429](#createpurchasingordersv1-http-429), [500](#createpurchasingordersv1-http-500) |
+| <a name="index-getpurchasingordersv1"></a> `POST /api/purchasing/v1/orders/get` | [`GetPurchasingOrdersV1`](#getpurchasingordersv1) | [`PurchasingV1OrdersGetRequest`](models-internal-orders.md#internal-orders-ordergetrequest) | [`*Order`](models-order.md#order) | [200](#getpurchasingordersv1-http-200) — Поля `actualDeliveryDate`, `childOrderId`, `createdAt` и ещё 24 | [400](#getpurchasingordersv1-http-400), [403](#getpurchasingordersv1-http-403), [404](#getpurchasingordersv1-http-404), [429](#getpurchasingordersv1-http-429), [500](#getpurchasingordersv1-http-500) |
+| <a name="index-listpurchasingordersv1"></a> `POST /api/purchasing/v1/orders/list` | [`ListPurchasingOrdersV1`](#listpurchasingordersv1) | [`PurchasingV1OrdersListRequest`](models-internal-orders.md#internal-orders-orderlistrequest) | [`*OrdersOrderListResponse`](models-internal-orders.md#internal-orders-orderlistresponse) | [200](#listpurchasingordersv1-http-200) — Список в `orders` | [400](#listpurchasingordersv1-http-400), [403](#listpurchasingordersv1-http-403), [429](#listpurchasingordersv1-http-429), [500](#listpurchasingordersv1-http-500) |
+| <a name="index-addpurchasingordersproductsv1"></a> `POST /api/purchasing/v1/orders/products/add` | [`AddPurchasingOrdersProductsV1`](#addpurchasingordersproductsv1) | [`PurchasingV1OrdersProductsAddRequest`](models-internal-orders.md#internal-orders-orderproductsaddrequest) | [`*OrdersCreateOrderResponse`](models-internal-orders.md#internal-orders-createorderresponse) | [200](#addpurchasingordersproductsv1-http-200) — Поля `taskId` | [400](#addpurchasingordersproductsv1-http-400), [403](#addpurchasingordersproductsv1-http-403), [429](#addpurchasingordersproductsv1-http-429), [500](#addpurchasingordersproductsv1-http-500) |
+| <a name="index-selectpurchasingorderssupplierv1"></a> `POST /api/purchasing/v1/orders/supplier/select` | [`SelectPurchasingOrdersSupplierV1`](#selectpurchasingorderssupplierv1) | [`PurchasingV1OrdersSupplierSelectRequest`](models-internal-orders.md#internal-orders-ordersupplierselectrequest) | [`*OrdersCreateOrderResponse`](models-internal-orders.md#internal-orders-createorderresponse) | [200](#selectpurchasingorderssupplierv1-http-200) — Поля `taskId` | [400](#selectpurchasingorderssupplierv1-http-400), [403](#selectpurchasingorderssupplierv1-http-403), [429](#selectpurchasingorderssupplierv1-http-429), [500](#selectpurchasingorderssupplierv1-http-500) |
+| <a name="index-getpurchasingorderstaskstatusv1"></a> `POST /api/purchasing/v1/orders/task_status` | [`GetPurchasingOrdersTaskStatusV1`](#getpurchasingorderstaskstatusv1) | [`PurchasingV1OrdersTaskStatusRequest`](models-internal-orders.md#internal-orders-taskstatusrequest) | [`*OrdersTaskStatusResponse`](models-internal-orders.md#internal-orders-taskstatusresponse) | [200](#getpurchasingorderstaskstatusv1-http-200) — Поля `error`, `order_id`, `status` и ещё 1 | [400](#getpurchasingorderstaskstatusv1-http-400), [403](#getpurchasingorderstaskstatusv1-http-403), [429](#getpurchasingorderstaskstatusv1-http-429), [500](#getpurchasingorderstaskstatusv1-http-500) |
+| <a name="index-selectpurchasingordersunitsv1"></a> `POST /api/purchasing/v1/orders/units/select` | [`SelectPurchasingOrdersUnitsV1`](#selectpurchasingordersunitsv1) | [`PurchasingV1OrdersUnitsSelectRequest`](models-internal-orders.md#internal-orders-orderunitsselectrequest) | [`*OrdersCreateOrderResponse`](models-internal-orders.md#internal-orders-createorderresponse) | [200](#selectpurchasingordersunitsv1-http-200) — Поля `taskId` | [400](#selectpurchasingordersunitsv1-http-400), [403](#selectpurchasingordersunitsv1-http-403), [429](#selectpurchasingordersunitsv1-http-429), [500](#selectpurchasingordersunitsv1-http-500) |
 
 ## CreatePurchasingOrdersV1
 
@@ -25,7 +25,7 @@
 Создаёт данные ресурса `orders` в группе «PublicApiPurchasing.Order».
 
 ```go
-CreatePurchasingOrdersV1(ctx context.Context, request PurchasingV1OrdersCreateJSONRequestBody) (*InternalOrdersCreateOrderResponse, error)
+CreatePurchasingOrdersV1(ctx context.Context, request PurchasingV1OrdersCreateRequest) (*OrdersCreateOrderResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -34,11 +34,11 @@ CreatePurchasingOrdersV1(ctx context.Context, request PurchasingV1OrdersCreateJS
 
 ### Тело запроса
 
-Тип аргумента `request` — [`PurchasingV1OrdersCreateJSONRequestBody`](../../api.gen.go#L29799).
+Тип аргумента `request` — [`PurchasingV1OrdersCreateRequest`](../../models.gen.go#L2946).
 
 OpenAPI требует JSON-тело.
 
-Модель JSON — [`InternalOrdersCreateOrderRequest`](models-internal-orders.md#internal-orders-createorderrequest).
+Модель JSON — [`OrdersCreateOrderRequest`](models-internal-orders.md#internal-orders-createorderrequest).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -58,7 +58,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.PurchasingV1OrdersCreateJSONRequestBody
+var request iikocloud.PurchasingV1OrdersCreateRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -73,7 +73,7 @@ if err != nil {
 
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| [200 OK](#createpurchasingordersv1-http-200) | Поля `taskId` | [`InternalOrdersCreateOrderResponse`](models-internal-orders.md#internal-orders-createorderresponse) | [`*InternalOrdersCreateOrderResponse`](../../api.gen.go#L24834) |
+| [200 OK](#createpurchasingordersv1-http-200) | Поля `taskId` | [`OrdersCreateOrderResponse`](models-internal-orders.md#internal-orders-createorderresponse) | [`*OrdersCreateOrderResponse`](../../models.gen.go#L2904) |
 | [400 Bad Request](../errors.md#http-400) | <a name="createpurchasingordersv1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [403 Forbidden](../errors.md#http-403) | <a name="createpurchasingordersv1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [429 Too Many Requests](../errors.md#http-429) | <a name="createpurchasingordersv1-http-429"></a> Превышен лимит частоты вызовов. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
@@ -105,7 +105,7 @@ if err != nil {
 Читает данные ресурса `orders` в группе «PublicApiPurchasing.Order».
 
 ```go
-GetPurchasingOrdersV1(ctx context.Context, request PurchasingV1OrdersGetJSONRequestBody) (*Order, error)
+GetPurchasingOrdersV1(ctx context.Context, request PurchasingV1OrdersGetRequest) (*Order, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -114,11 +114,11 @@ GetPurchasingOrdersV1(ctx context.Context, request PurchasingV1OrdersGetJSONRequ
 
 ### Тело запроса
 
-Тип аргумента `request` — [`PurchasingV1OrdersGetJSONRequestBody`](../../api.gen.go#L29802).
+Тип аргумента `request` — [`PurchasingV1OrdersGetRequest`](../../models.gen.go#L2949).
 
 OpenAPI требует JSON-тело.
 
-Модель JSON — [`InternalOrdersOrderGetRequest`](models-internal-orders.md#internal-orders-ordergetrequest).
+Модель JSON — [`OrdersOrderGetRequest`](models-internal-orders.md#internal-orders-ordergetrequest).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -136,7 +136,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.PurchasingV1OrdersGetJSONRequestBody
+var request iikocloud.PurchasingV1OrdersGetRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -212,7 +212,7 @@ if err != nil {
 Получает список данные ресурса `orders` в группе «PublicApiPurchasing.Order».
 
 ```go
-ListPurchasingOrdersV1(ctx context.Context, request PurchasingV1OrdersListJSONRequestBody) (*InternalOrdersOrderListResponse, error)
+ListPurchasingOrdersV1(ctx context.Context, request PurchasingV1OrdersListRequest) (*OrdersOrderListResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -221,15 +221,15 @@ ListPurchasingOrdersV1(ctx context.Context, request PurchasingV1OrdersListJSONRe
 
 ### Тело запроса
 
-Тип аргумента `request` — [`PurchasingV1OrdersListJSONRequestBody`](../../api.gen.go#L29805).
+Тип аргумента `request` — [`PurchasingV1OrdersListRequest`](../../models.gen.go#L2952).
 
 OpenAPI требует JSON-тело.
 
-Модель JSON — [`InternalOrdersOrderListRequest`](models-internal-orders.md#internal-orders-orderlistrequest).
+Модель JSON — [`OrdersOrderListRequest`](models-internal-orders.md#internal-orders-orderlistrequest).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
-| `filters` | Условия, по которым отбираются записи. | `allOf` ([`InternalOrdersOrderListFilters`](models-internal-orders.md#internal-orders-orderlistfilters)) | необязательное | — |
+| `filters` | Условия, по которым отбираются записи. | `allOf` ([`OrdersOrderListFilters`](models-internal-orders.md#internal-orders-orderlistfilters)) | необязательное | — |
 | `limit` | Верхняя граница числа элементов в одной странице выдачи. | `integer` | необязательное | — |
 | `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
 | `store` | Склад, к которому относится запись. | `integer` | необязательное | — |
@@ -247,7 +247,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.PurchasingV1OrdersListJSONRequestBody
+var request iikocloud.PurchasingV1OrdersListRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -262,7 +262,7 @@ if err != nil {
 
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| [200 OK](#listpurchasingordersv1-http-200) | Список в `orders` | [`InternalOrdersOrderListResponse`](models-internal-orders.md#internal-orders-orderlistresponse) | [`*InternalOrdersOrderListResponse`](../../api.gen.go#L24891) |
+| [200 OK](#listpurchasingordersv1-http-200) | Список в `orders` | [`OrdersOrderListResponse`](models-internal-orders.md#internal-orders-orderlistresponse) | [`*OrdersOrderListResponse`](../../models.gen.go#L2916) |
 | [400 Bad Request](../errors.md#http-400) | <a name="listpurchasingordersv1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [403 Forbidden](../errors.md#http-403) | <a name="listpurchasingordersv1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [429 Too Many Requests](../errors.md#http-429) | <a name="listpurchasingordersv1-http-429"></a> Превышен лимит частоты вызовов. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
@@ -294,7 +294,7 @@ if err != nil {
 Добавляет данные ресурса `products` в группе «PublicApiPurchasing.Order».
 
 ```go
-AddPurchasingOrdersProductsV1(ctx context.Context, request PurchasingV1OrdersProductsAddJSONRequestBody) (*InternalOrdersCreateOrderResponse, error)
+AddPurchasingOrdersProductsV1(ctx context.Context, request PurchasingV1OrdersProductsAddRequest) (*OrdersCreateOrderResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -303,11 +303,11 @@ AddPurchasingOrdersProductsV1(ctx context.Context, request PurchasingV1OrdersPro
 
 ### Тело запроса
 
-Тип аргумента `request` — [`PurchasingV1OrdersProductsAddJSONRequestBody`](../../api.gen.go#L29808).
+Тип аргумента `request` — [`PurchasingV1OrdersProductsAddRequest`](../../models.gen.go#L2955).
 
 OpenAPI требует JSON-тело.
 
-Модель JSON — [`InternalOrdersOrderProductsAddRequest`](models-internal-orders.md#internal-orders-orderproductsaddrequest).
+Модель JSON — [`OrdersOrderProductsAddRequest`](models-internal-orders.md#internal-orders-orderproductsaddrequest).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -325,7 +325,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.PurchasingV1OrdersProductsAddJSONRequestBody
+var request iikocloud.PurchasingV1OrdersProductsAddRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -340,7 +340,7 @@ if err != nil {
 
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| [200 OK](#addpurchasingordersproductsv1-http-200) | Поля `taskId` | [`InternalOrdersCreateOrderResponse`](models-internal-orders.md#internal-orders-createorderresponse) | [`*InternalOrdersCreateOrderResponse`](../../api.gen.go#L24834) |
+| [200 OK](#addpurchasingordersproductsv1-http-200) | Поля `taskId` | [`OrdersCreateOrderResponse`](models-internal-orders.md#internal-orders-createorderresponse) | [`*OrdersCreateOrderResponse`](../../models.gen.go#L2904) |
 | [400 Bad Request](../errors.md#http-400) | <a name="addpurchasingordersproductsv1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [403 Forbidden](../errors.md#http-403) | <a name="addpurchasingordersproductsv1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [429 Too Many Requests](../errors.md#http-429) | <a name="addpurchasingordersproductsv1-http-429"></a> Превышен лимит частоты вызовов. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
@@ -372,7 +372,7 @@ if err != nil {
 Выбирает данные ресурса `supplier` в группе «PublicApiPurchasing.Order».
 
 ```go
-SelectPurchasingOrdersSupplierV1(ctx context.Context, request PurchasingV1OrdersSupplierSelectJSONRequestBody) (*InternalOrdersCreateOrderResponse, error)
+SelectPurchasingOrdersSupplierV1(ctx context.Context, request PurchasingV1OrdersSupplierSelectRequest) (*OrdersCreateOrderResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -381,11 +381,11 @@ SelectPurchasingOrdersSupplierV1(ctx context.Context, request PurchasingV1Orders
 
 ### Тело запроса
 
-Тип аргумента `request` — [`PurchasingV1OrdersSupplierSelectJSONRequestBody`](../../api.gen.go#L29811).
+Тип аргумента `request` — [`PurchasingV1OrdersSupplierSelectRequest`](../../models.gen.go#L2958).
 
 OpenAPI требует JSON-тело.
 
-Модель JSON — [`InternalOrdersOrderSupplierSelectRequest`](models-internal-orders.md#internal-orders-ordersupplierselectrequest).
+Модель JSON — [`OrdersOrderSupplierSelectRequest`](models-internal-orders.md#internal-orders-ordersupplierselectrequest).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -403,7 +403,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.PurchasingV1OrdersSupplierSelectJSONRequestBody
+var request iikocloud.PurchasingV1OrdersSupplierSelectRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -418,7 +418,7 @@ if err != nil {
 
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| [200 OK](#selectpurchasingorderssupplierv1-http-200) | Поля `taskId` | [`InternalOrdersCreateOrderResponse`](models-internal-orders.md#internal-orders-createorderresponse) | [`*InternalOrdersCreateOrderResponse`](../../api.gen.go#L24834) |
+| [200 OK](#selectpurchasingorderssupplierv1-http-200) | Поля `taskId` | [`OrdersCreateOrderResponse`](models-internal-orders.md#internal-orders-createorderresponse) | [`*OrdersCreateOrderResponse`](../../models.gen.go#L2904) |
 | [400 Bad Request](../errors.md#http-400) | <a name="selectpurchasingorderssupplierv1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [403 Forbidden](../errors.md#http-403) | <a name="selectpurchasingorderssupplierv1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [429 Too Many Requests](../errors.md#http-429) | <a name="selectpurchasingorderssupplierv1-http-429"></a> Превышен лимит частоты вызовов. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
@@ -450,7 +450,7 @@ if err != nil {
 Получает данные для `orders/task_status` в группе «PublicApiPurchasing.Order».
 
 ```go
-GetPurchasingOrdersTaskStatusV1(ctx context.Context, request PurchasingV1OrdersTaskStatusJSONRequestBody) (*InternalOrdersTaskStatusResponse, error)
+GetPurchasingOrdersTaskStatusV1(ctx context.Context, request PurchasingV1OrdersTaskStatusRequest) (*OrdersTaskStatusResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -459,11 +459,11 @@ GetPurchasingOrdersTaskStatusV1(ctx context.Context, request PurchasingV1OrdersT
 
 ### Тело запроса
 
-Тип аргумента `request` — [`PurchasingV1OrdersTaskStatusJSONRequestBody`](../../api.gen.go#L29814).
+Тип аргумента `request` — [`PurchasingV1OrdersTaskStatusRequest`](../../models.gen.go#L2961).
 
 OpenAPI требует JSON-тело.
 
-Модель JSON — [`InternalOrdersTaskStatusRequest`](models-internal-orders.md#internal-orders-taskstatusrequest).
+Модель JSON — [`OrdersTaskStatusRequest`](models-internal-orders.md#internal-orders-taskstatusrequest).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -480,7 +480,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.PurchasingV1OrdersTaskStatusJSONRequestBody
+var request iikocloud.PurchasingV1OrdersTaskStatusRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -495,7 +495,7 @@ if err != nil {
 
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| [200 OK](#getpurchasingorderstaskstatusv1-http-200) | Поля `error`, `order_id`, `status` и ещё 1 | [`InternalOrdersTaskStatusResponse`](models-internal-orders.md#internal-orders-taskstatusresponse) | [`*InternalOrdersTaskStatusResponse`](../../api.gen.go#L24942) |
+| [200 OK](#getpurchasingorderstaskstatusv1-http-200) | Поля `error`, `order_id`, `status` и ещё 1 | [`OrdersTaskStatusResponse`](models-internal-orders.md#internal-orders-taskstatusresponse) | [`*OrdersTaskStatusResponse`](../../models.gen.go#L2934) |
 | [400 Bad Request](../errors.md#http-400) | <a name="getpurchasingorderstaskstatusv1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [403 Forbidden](../errors.md#http-403) | <a name="getpurchasingorderstaskstatusv1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [429 Too Many Requests](../errors.md#http-429) | <a name="getpurchasingorderstaskstatusv1-http-429"></a> Превышен лимит частоты вызовов. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
@@ -530,7 +530,7 @@ if err != nil {
 Выбирает данные ресурса `units` в группе «PublicApiPurchasing.Order».
 
 ```go
-SelectPurchasingOrdersUnitsV1(ctx context.Context, request PurchasingV1OrdersUnitsSelectJSONRequestBody) (*InternalOrdersCreateOrderResponse, error)
+SelectPurchasingOrdersUnitsV1(ctx context.Context, request PurchasingV1OrdersUnitsSelectRequest) (*OrdersCreateOrderResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -539,16 +539,16 @@ SelectPurchasingOrdersUnitsV1(ctx context.Context, request PurchasingV1OrdersUni
 
 ### Тело запроса
 
-Тип аргумента `request` — [`PurchasingV1OrdersUnitsSelectJSONRequestBody`](../../api.gen.go#L29817).
+Тип аргумента `request` — [`PurchasingV1OrdersUnitsSelectRequest`](../../models.gen.go#L2964).
 
 OpenAPI требует JSON-тело.
 
-Модель JSON — [`InternalOrdersOrderUnitsSelectRequest`](models-internal-orders.md#internal-orders-orderunitsselectrequest).
+Модель JSON — [`OrdersOrderUnitsSelectRequest`](models-internal-orders.md#internal-orders-orderunitsselectrequest).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
 | `orderId` | Идентификатор заказа в iikoCloud. | `integer` | необязательное | — |
-| `units` | Подробности приведены в описании схемы OpenAPI. | массив [`InternalOrdersOrderUnitsSelectUnit`](models-internal-orders.md#internal-orders-orderunitsselectunit) | необязательное | — |
+| `units` | Подробности приведены в описании схемы OpenAPI. | массив [`OrdersOrderUnitsSelectUnit`](models-internal-orders.md#internal-orders-orderunitsselectunit) | необязательное | — |
 
 ### Пример тела
 
@@ -561,7 +561,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.PurchasingV1OrdersUnitsSelectJSONRequestBody
+var request iikocloud.PurchasingV1OrdersUnitsSelectRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -576,7 +576,7 @@ if err != nil {
 
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| [200 OK](#selectpurchasingordersunitsv1-http-200) | Поля `taskId` | [`InternalOrdersCreateOrderResponse`](models-internal-orders.md#internal-orders-createorderresponse) | [`*InternalOrdersCreateOrderResponse`](../../api.gen.go#L24834) |
+| [200 OK](#selectpurchasingordersunitsv1-http-200) | Поля `taskId` | [`OrdersCreateOrderResponse`](models-internal-orders.md#internal-orders-createorderresponse) | [`*OrdersCreateOrderResponse`](../../models.gen.go#L2904) |
 | [400 Bad Request](../errors.md#http-400) | <a name="selectpurchasingordersunitsv1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [403 Forbidden](../errors.md#http-403) | <a name="selectpurchasingordersunitsv1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [429 Too Many Requests](../errors.md#http-429) | <a name="selectpurchasingordersunitsv1-http-429"></a> Превышен лимит частоты вызовов. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |

@@ -6,7 +6,7 @@
 
 ## internal-entities-discount-type-filter
 
-OpenAPI `internal_entities_discount_type.Filter`. Go [`InternalEntitiesDiscountTypeFilter`](../../api.gen.go#L24084).
+OpenAPI `internal_entities_discount_type.Filter`. Go [`EntitiesDiscountTypeFilter`](../../models.gen.go#L1560).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |

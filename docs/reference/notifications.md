@@ -8,7 +8,7 @@
 
 | HTTP | Метод Connection | Request | Response | Успех | Ошибки по OpenAPI |
 | --- | --- | --- | --- | --- | --- |
-| <a name="index-sendnotificationsv1"></a> `POST /api/1/notifications/send` | [`SendNotificationsV1`](#sendnotificationsv1) | [`*V1NotificationsSendJSONRequestBody`](models-notifications.md#iikotransport-publicapi-contracts-notifications-sendnotificationrequest) | [`*IikoTransportPublicApiContractsCommonCorrelationIdResponse`](models-common.md#iikotransport-publicapi-contracts-common-correlationidresponse) | [200](#sendnotificationsv1-http-200) — Поля `correlationId` | [400](#sendnotificationsv1-http-400), [401](#sendnotificationsv1-http-401), [408](#sendnotificationsv1-http-408), [500](#sendnotificationsv1-http-500) |
+| <a name="index-sendnotificationsv1"></a> `POST /api/1/notifications/send` | [`SendNotificationsV1`](#sendnotificationsv1) | [`*V1NotificationsSendRequest`](models-notifications.md#iikotransport-publicapi-contracts-notifications-sendnotificationrequest) | [`*ContractsCommonCorrelationIdResponse`](models-common.md#iikotransport-publicapi-contracts-common-correlationidresponse) | [200](#sendnotificationsv1-http-200) — Поля `correlationId` | [400](#sendnotificationsv1-http-400), [401](#sendnotificationsv1-http-401), [408](#sendnotificationsv1-http-408), [500](#sendnotificationsv1-http-500) |
 
 ## SendNotificationsV1
 
@@ -19,7 +19,7 @@
 Отправляет данные ресурса `notifications` в группе «Notifications».
 
 ```go
-SendNotificationsV1(ctx context.Context, request *V1NotificationsSendJSONRequestBody, timeoutSeconds *int) (*IikoTransportPublicApiContractsCommonCorrelationIdResponse, error)
+SendNotificationsV1(ctx context.Context, request *V1NotificationsSendRequest, timeoutSeconds *int) (*ContractsCommonCorrelationIdResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -30,11 +30,11 @@ SendNotificationsV1(ctx context.Context, request *V1NotificationsSendJSONRequest
 
 ### Тело запроса
 
-Тип аргумента `request` — [`*V1NotificationsSendJSONRequestBody`](../../api.gen.go#L28578).
+Тип аргумента `request` — [`*V1NotificationsSendRequest`](../../models.gen.go#L3348).
 
 При `nil` SDK отправляет запрос без тела. Обязательные поля в таблице относятся к переданному JSON.
 
-Модель JSON — [`IikoTransportPublicApiContractsNotificationsSendNotificationRequest`](models-notifications.md#iikotransport-publicapi-contracts-notifications-sendnotificationrequest).
+Модель JSON — [`ContractsNotificationsSendNotificationRequest`](models-notifications.md#iikotransport-publicapi-contracts-notifications-sendnotificationrequest).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -55,7 +55,7 @@ SendNotificationsV1(ctx context.Context, request *V1NotificationsSendJSONRequest
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.V1NotificationsSendJSONRequestBody
+var request iikocloud.V1NotificationsSendRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -70,11 +70,11 @@ if err != nil {
 
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| [200 OK](#sendnotificationsv1-http-200) | Поля `correlationId` | [`IikoTransportPublicApiContractsCommonCorrelationIdResponse`](models-common.md#iikotransport-publicapi-contracts-common-correlationidresponse) | [`*IikoTransportPublicApiContractsCommonCorrelationIdResponse`](../../api.gen.go#L16115) |
-| [400 Bad Request](../errors.md#http-400) | <a name="sendnotificationsv1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="sendnotificationsv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [408 Request Timeout](../errors.md#http-408) | <a name="sendnotificationsv1-http-408"></a> Истекло время, отведённое на обработку запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="sendnotificationsv1-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#sendnotificationsv1-http-200) | Поля `correlationId` | [`ContractsCommonCorrelationIdResponse`](models-common.md#iikotransport-publicapi-contracts-common-correlationidresponse) | [`*ContractsCommonCorrelationIdResponse`](../../models.gen.go#L147) |
+| [400 Bad Request](../errors.md#http-400) | <a name="sendnotificationsv1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="sendnotificationsv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [408 Request Timeout](../errors.md#http-408) | <a name="sendnotificationsv1-http-408"></a> Истекло время, отведённое на обработку запроса. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="sendnotificationsv1-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).

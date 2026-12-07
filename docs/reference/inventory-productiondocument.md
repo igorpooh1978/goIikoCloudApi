@@ -8,19 +8,19 @@
 
 | HTTP | Метод Connection | Request | Response | Успех | Ошибки по OpenAPI |
 | --- | --- | --- | --- | --- | --- |
-| <a name="index-cancelinventoryproductiondocumentv1"></a> `POST /api/inventory/v1/production_document/cancel` | [`CancelInventoryProductionDocumentV1`](#cancelinventoryproductiondocumentv1) · deprecated | [`InventoryV1ProductionDocumentCancelJSONRequestBody`](models-get.md#getbyidrequest) | [`*ProductionDocumentSaveResponse`](models-production.md#productiondocumentsaveresponse) | [200](#cancelinventoryproductiondocumentv1-http-200) — Поля `documentId`, `documentNumber`, `message` | [400](#cancelinventoryproductiondocumentv1-http-400), [401](#cancelinventoryproductiondocumentv1-http-401), [405](#cancelinventoryproductiondocumentv1-http-405), [429](#cancelinventoryproductiondocumentv1-http-429), [500](#cancelinventoryproductiondocumentv1-http-500) |
-| <a name="index-createinventoryproductiondocumentv1"></a> `POST /api/inventory/v1/production_document/create` | [`CreateInventoryProductionDocumentV1`](#createinventoryproductiondocumentv1) · deprecated | [`InventoryV1ProductionDocumentCreateJSONRequestBody`](models-production.md#productiondocumentcreaterequest) | [`*ProductionDocumentSaveResponse`](models-production.md#productiondocumentsaveresponse) | [201](#createinventoryproductiondocumentv1-http-201) — Объект создан, поля `documentId`, `documentNumber`, `message` | [400](#createinventoryproductiondocumentv1-http-400), [401](#createinventoryproductiondocumentv1-http-401), [405](#createinventoryproductiondocumentv1-http-405), [429](#createinventoryproductiondocumentv1-http-429), [500](#createinventoryproductiondocumentv1-http-500) |
-| <a name="index-getinventoryproductiondocumentv1"></a> `POST /api/inventory/v1/production_document/get` | [`GetInventoryProductionDocumentV1`](#getinventoryproductiondocumentv1) · deprecated | [`InventoryV1ProductionDocumentGetJSONRequestBody`](models-get.md#getbyidrequest) | [`*ProductionDocumentGetResponse`](models-production.md#productiondocumentgetresponse) | [200](#getinventoryproductiondocumentv1-http-200) — Поля `comment`, `conception`, `date` и ещё 12 | [400](#getinventoryproductiondocumentv1-http-400), [401](#getinventoryproductiondocumentv1-http-401), [405](#getinventoryproductiondocumentv1-http-405), [429](#getinventoryproductiondocumentv1-http-429), [500](#getinventoryproductiondocumentv1-http-500) |
-| <a name="index-listinventoryproductiondocumentsv1"></a> `POST /api/inventory/v1/production_document/list` | [`ListInventoryProductionDocumentsV1`](#listinventoryproductiondocumentsv1) · deprecated | [`InventoryV1ProductionDocumentListJSONRequestBody`](models-list.md#listrequest) | [`*[]ProductionDocumentListItem`](models-production.md#productiondocumentlistitem) | [200](#listinventoryproductiondocumentsv1-http-200) — Массив элементов `ProductionDocumentListItem` | [400](#listinventoryproductiondocumentsv1-http-400), [401](#listinventoryproductiondocumentsv1-http-401), [405](#listinventoryproductiondocumentsv1-http-405), [429](#listinventoryproductiondocumentsv1-http-429), [500](#listinventoryproductiondocumentsv1-http-500) |
-| <a name="index-postinventoryproductiondocumentv1"></a> `POST /api/inventory/v1/production_document/post` | [`PostInventoryProductionDocumentV1`](#postinventoryproductiondocumentv1) | [`InventoryV1ProductionDocumentPostJSONRequestBody`](models-get.md#getbyidrequest) | [`*ProductionDocumentSaveResponse`](models-production.md#productiondocumentsaveresponse) | [200](#postinventoryproductiondocumentv1-http-200) — Поля `documentId`, `documentNumber`, `message` | [400](#postinventoryproductiondocumentv1-http-400), [401](#postinventoryproductiondocumentv1-http-401), [405](#postinventoryproductiondocumentv1-http-405), [429](#postinventoryproductiondocumentv1-http-429), [500](#postinventoryproductiondocumentv1-http-500) |
-| <a name="index-unpostinventoryproductiondocumentv1"></a> `POST /api/inventory/v1/production_document/unpost` | [`UnpostInventoryProductionDocumentV1`](#unpostinventoryproductiondocumentv1) | [`InventoryV1ProductionDocumentUnpostJSONRequestBody`](models-get.md#getbyidrequest) | [`*ProductionDocumentSaveResponse`](models-production.md#productiondocumentsaveresponse) | [200](#unpostinventoryproductiondocumentv1-http-200) — Поля `documentId`, `documentNumber`, `message` | [400](#unpostinventoryproductiondocumentv1-http-400), [401](#unpostinventoryproductiondocumentv1-http-401), [405](#unpostinventoryproductiondocumentv1-http-405), [429](#unpostinventoryproductiondocumentv1-http-429), [500](#unpostinventoryproductiondocumentv1-http-500) |
-| <a name="index-updateinventoryproductiondocumentv1"></a> `POST /api/inventory/v1/production_document/update` | [`UpdateInventoryProductionDocumentV1`](#updateinventoryproductiondocumentv1) · deprecated | [`InventoryV1ProductionDocumentUpdateJSONRequestBody`](models-production.md#productiondocumentupdaterequest) | [`*ProductionDocumentSaveResponse`](models-production.md#productiondocumentsaveresponse) | [200](#updateinventoryproductiondocumentv1-http-200) — Поля `documentId`, `documentNumber`, `message` | [400](#updateinventoryproductiondocumentv1-http-400), [401](#updateinventoryproductiondocumentv1-http-401), [405](#updateinventoryproductiondocumentv1-http-405), [409](#updateinventoryproductiondocumentv1-http-409), [429](#updateinventoryproductiondocumentv1-http-429), [500](#updateinventoryproductiondocumentv1-http-500) |
-| <a name="index-createinventoryproductiondocumentv2"></a> `POST /api/inventory/v2/production_document/create` | [`CreateInventoryProductionDocumentV2`](#createinventoryproductiondocumentv2) | [`InventoryV2ProductionDocumentCreateJSONRequestBody`](models-production.md#productiondocumentcreaterequestv2) | [`*ProductionDocumentSaveResponse`](models-production.md#productiondocumentsaveresponse) | [201](#createinventoryproductiondocumentv2-http-201) — Объект создан, поля `documentId`, `documentNumber`, `message` | [400](#createinventoryproductiondocumentv2-http-400), [401](#createinventoryproductiondocumentv2-http-401), [429](#createinventoryproductiondocumentv2-http-429), [500](#createinventoryproductiondocumentv2-http-500) |
-| <a name="index-deleteinventoryproductiondocumentv2"></a> `POST /api/inventory/v2/production_document/delete` | [`DeleteInventoryProductionDocumentV2`](#deleteinventoryproductiondocumentv2) | [`InventoryV2ProductionDocumentDeleteJSONRequestBody`](models-get.md#getbyidrequest) | [`*ProductionDocumentSaveResponse`](models-production.md#productiondocumentsaveresponse) | [200](#deleteinventoryproductiondocumentv2-http-200) — Поля `documentId`, `documentNumber`, `message` | [400](#deleteinventoryproductiondocumentv2-http-400), [401](#deleteinventoryproductiondocumentv2-http-401), [405](#deleteinventoryproductiondocumentv2-http-405), [429](#deleteinventoryproductiondocumentv2-http-429), [500](#deleteinventoryproductiondocumentv2-http-500) |
-| <a name="index-getinventoryproductiondocumentv2"></a> `POST /api/inventory/v2/production_document/get` | [`GetInventoryProductionDocumentV2`](#getinventoryproductiondocumentv2) | [`InventoryV2ProductionDocumentGetJSONRequestBody`](models-get.md#getbyidrequest) | [`*ProductionDocumentGetResponseV2`](models-production.md#productiondocumentgetresponsev2) | [200](#getinventoryproductiondocumentv2-http-200) — Поля `comment`, `conception`, `date` и ещё 12 | [400](#getinventoryproductiondocumentv2-http-400), [401](#getinventoryproductiondocumentv2-http-401), [404](#getinventoryproductiondocumentv2-http-404), [429](#getinventoryproductiondocumentv2-http-429), [500](#getinventoryproductiondocumentv2-http-500) |
-| <a name="index-listinventoryproductiondocumentsv2"></a> `POST /api/inventory/v2/production_document/list` | [`ListInventoryProductionDocumentsV2`](#listinventoryproductiondocumentsv2) | [`InventoryV2ProductionDocumentListJSONRequestBody`](models-list.md#listrequest) | [`*[]ProductionDocumentListItemV2`](models-production.md#productiondocumentlistitemv2) | [200](#listinventoryproductiondocumentsv2-http-200) — Массив элементов `ProductionDocumentListItemV2` | [400](#listinventoryproductiondocumentsv2-http-400), [429](#listinventoryproductiondocumentsv2-http-429), [500](#listinventoryproductiondocumentsv2-http-500) |
-| <a name="index-restoreinventoryproductiondocumentv2"></a> `POST /api/inventory/v2/production_document/restore` | [`RestoreInventoryProductionDocumentV2`](#restoreinventoryproductiondocumentv2) | [`InventoryV2ProductionDocumentRestoreJSONRequestBody`](models-get.md#getbyidrequest) | [`*ProductionDocumentSaveResponse`](models-production.md#productiondocumentsaveresponse) | [200](#restoreinventoryproductiondocumentv2-http-200) — Поля `documentId`, `documentNumber`, `message` | [400](#restoreinventoryproductiondocumentv2-http-400), [401](#restoreinventoryproductiondocumentv2-http-401), [405](#restoreinventoryproductiondocumentv2-http-405), [429](#restoreinventoryproductiondocumentv2-http-429), [500](#restoreinventoryproductiondocumentv2-http-500) |
-| <a name="index-updateinventoryproductiondocumentv2"></a> `POST /api/inventory/v2/production_document/update` | [`UpdateInventoryProductionDocumentV2`](#updateinventoryproductiondocumentv2) | [`InventoryV2ProductionDocumentUpdateJSONRequestBody`](models-production.md#productiondocumentupdaterequestv2) | [`*ProductionDocumentSaveResponse`](models-production.md#productiondocumentsaveresponse) | [200](#updateinventoryproductiondocumentv2-http-200) — Поля `documentId`, `documentNumber`, `message` | [400](#updateinventoryproductiondocumentv2-http-400), [401](#updateinventoryproductiondocumentv2-http-401), [409](#updateinventoryproductiondocumentv2-http-409), [429](#updateinventoryproductiondocumentv2-http-429), [500](#updateinventoryproductiondocumentv2-http-500) |
+| <a name="index-cancelinventoryproductiondocumentv1"></a> `POST /api/inventory/v1/production_document/cancel` | [`CancelInventoryProductionDocumentV1`](#cancelinventoryproductiondocumentv1) · deprecated | [`InventoryV1ProductionDocumentCancelRequest`](models-get.md#getbyidrequest) | [`*ProductionDocumentSaveResponse`](models-production.md#productiondocumentsaveresponse) | [200](#cancelinventoryproductiondocumentv1-http-200) — Поля `documentId`, `documentNumber`, `message` | [400](#cancelinventoryproductiondocumentv1-http-400), [401](#cancelinventoryproductiondocumentv1-http-401), [405](#cancelinventoryproductiondocumentv1-http-405), [429](#cancelinventoryproductiondocumentv1-http-429), [500](#cancelinventoryproductiondocumentv1-http-500) |
+| <a name="index-createinventoryproductiondocumentv1"></a> `POST /api/inventory/v1/production_document/create` | [`CreateInventoryProductionDocumentV1`](#createinventoryproductiondocumentv1) · deprecated | [`InventoryV1ProductionDocumentCreateRequest`](models-production.md#productiondocumentcreaterequest) | [`*ProductionDocumentSaveResponse`](models-production.md#productiondocumentsaveresponse) | [201](#createinventoryproductiondocumentv1-http-201) — Объект создан, поля `documentId`, `documentNumber`, `message` | [400](#createinventoryproductiondocumentv1-http-400), [401](#createinventoryproductiondocumentv1-http-401), [405](#createinventoryproductiondocumentv1-http-405), [429](#createinventoryproductiondocumentv1-http-429), [500](#createinventoryproductiondocumentv1-http-500) |
+| <a name="index-getinventoryproductiondocumentv1"></a> `POST /api/inventory/v1/production_document/get` | [`GetInventoryProductionDocumentV1`](#getinventoryproductiondocumentv1) · deprecated | [`InventoryV1ProductionDocumentGetRequest`](models-get.md#getbyidrequest) | [`*ProductionDocumentGetResponse`](models-production.md#productiondocumentgetresponse) | [200](#getinventoryproductiondocumentv1-http-200) — Поля `comment`, `conception`, `date` и ещё 12 | [400](#getinventoryproductiondocumentv1-http-400), [401](#getinventoryproductiondocumentv1-http-401), [405](#getinventoryproductiondocumentv1-http-405), [429](#getinventoryproductiondocumentv1-http-429), [500](#getinventoryproductiondocumentv1-http-500) |
+| <a name="index-listinventoryproductiondocumentsv1"></a> `POST /api/inventory/v1/production_document/list` | [`ListInventoryProductionDocumentsV1`](#listinventoryproductiondocumentsv1) · deprecated | [`InventoryV1ProductionDocumentListRequest`](models-list.md#listrequest) | [`*[]ProductionDocumentListItem`](models-production.md#productiondocumentlistitem) | [200](#listinventoryproductiondocumentsv1-http-200) — Массив элементов `ProductionDocumentListItem` | [400](#listinventoryproductiondocumentsv1-http-400), [401](#listinventoryproductiondocumentsv1-http-401), [405](#listinventoryproductiondocumentsv1-http-405), [429](#listinventoryproductiondocumentsv1-http-429), [500](#listinventoryproductiondocumentsv1-http-500) |
+| <a name="index-postinventoryproductiondocumentv1"></a> `POST /api/inventory/v1/production_document/post` | [`PostInventoryProductionDocumentV1`](#postinventoryproductiondocumentv1) | [`InventoryV1ProductionDocumentPostRequest`](models-get.md#getbyidrequest) | [`*ProductionDocumentSaveResponse`](models-production.md#productiondocumentsaveresponse) | [200](#postinventoryproductiondocumentv1-http-200) — Поля `documentId`, `documentNumber`, `message` | [400](#postinventoryproductiondocumentv1-http-400), [401](#postinventoryproductiondocumentv1-http-401), [405](#postinventoryproductiondocumentv1-http-405), [429](#postinventoryproductiondocumentv1-http-429), [500](#postinventoryproductiondocumentv1-http-500) |
+| <a name="index-unpostinventoryproductiondocumentv1"></a> `POST /api/inventory/v1/production_document/unpost` | [`UnpostInventoryProductionDocumentV1`](#unpostinventoryproductiondocumentv1) | [`InventoryV1ProductionDocumentUnpostRequest`](models-get.md#getbyidrequest) | [`*ProductionDocumentSaveResponse`](models-production.md#productiondocumentsaveresponse) | [200](#unpostinventoryproductiondocumentv1-http-200) — Поля `documentId`, `documentNumber`, `message` | [400](#unpostinventoryproductiondocumentv1-http-400), [401](#unpostinventoryproductiondocumentv1-http-401), [405](#unpostinventoryproductiondocumentv1-http-405), [429](#unpostinventoryproductiondocumentv1-http-429), [500](#unpostinventoryproductiondocumentv1-http-500) |
+| <a name="index-updateinventoryproductiondocumentv1"></a> `POST /api/inventory/v1/production_document/update` | [`UpdateInventoryProductionDocumentV1`](#updateinventoryproductiondocumentv1) · deprecated | [`InventoryV1ProductionDocumentUpdateRequest`](models-production.md#productiondocumentupdaterequest) | [`*ProductionDocumentSaveResponse`](models-production.md#productiondocumentsaveresponse) | [200](#updateinventoryproductiondocumentv1-http-200) — Поля `documentId`, `documentNumber`, `message` | [400](#updateinventoryproductiondocumentv1-http-400), [401](#updateinventoryproductiondocumentv1-http-401), [405](#updateinventoryproductiondocumentv1-http-405), [409](#updateinventoryproductiondocumentv1-http-409), [429](#updateinventoryproductiondocumentv1-http-429), [500](#updateinventoryproductiondocumentv1-http-500) |
+| <a name="index-createinventoryproductiondocumentv2"></a> `POST /api/inventory/v2/production_document/create` | [`CreateInventoryProductionDocumentV2`](#createinventoryproductiondocumentv2) | [`InventoryV2ProductionDocumentCreateRequest`](models-production.md#productiondocumentcreaterequestv2) | [`*ProductionDocumentSaveResponse`](models-production.md#productiondocumentsaveresponse) | [201](#createinventoryproductiondocumentv2-http-201) — Объект создан, поля `documentId`, `documentNumber`, `message` | [400](#createinventoryproductiondocumentv2-http-400), [401](#createinventoryproductiondocumentv2-http-401), [429](#createinventoryproductiondocumentv2-http-429), [500](#createinventoryproductiondocumentv2-http-500) |
+| <a name="index-deleteinventoryproductiondocumentv2"></a> `POST /api/inventory/v2/production_document/delete` | [`DeleteInventoryProductionDocumentV2`](#deleteinventoryproductiondocumentv2) | [`InventoryV2ProductionDocumentDeleteRequest`](models-get.md#getbyidrequest) | [`*ProductionDocumentSaveResponse`](models-production.md#productiondocumentsaveresponse) | [200](#deleteinventoryproductiondocumentv2-http-200) — Поля `documentId`, `documentNumber`, `message` | [400](#deleteinventoryproductiondocumentv2-http-400), [401](#deleteinventoryproductiondocumentv2-http-401), [405](#deleteinventoryproductiondocumentv2-http-405), [429](#deleteinventoryproductiondocumentv2-http-429), [500](#deleteinventoryproductiondocumentv2-http-500) |
+| <a name="index-getinventoryproductiondocumentv2"></a> `POST /api/inventory/v2/production_document/get` | [`GetInventoryProductionDocumentV2`](#getinventoryproductiondocumentv2) | [`InventoryV2ProductionDocumentGetRequest`](models-get.md#getbyidrequest) | [`*ProductionDocumentGetResponseV2`](models-production.md#productiondocumentgetresponsev2) | [200](#getinventoryproductiondocumentv2-http-200) — Поля `comment`, `conception`, `date` и ещё 12 | [400](#getinventoryproductiondocumentv2-http-400), [401](#getinventoryproductiondocumentv2-http-401), [404](#getinventoryproductiondocumentv2-http-404), [429](#getinventoryproductiondocumentv2-http-429), [500](#getinventoryproductiondocumentv2-http-500) |
+| <a name="index-listinventoryproductiondocumentsv2"></a> `POST /api/inventory/v2/production_document/list` | [`ListInventoryProductionDocumentsV2`](#listinventoryproductiondocumentsv2) | [`InventoryV2ProductionDocumentListRequest`](models-list.md#listrequest) | [`*[]ProductionDocumentListItemV2`](models-production.md#productiondocumentlistitemv2) | [200](#listinventoryproductiondocumentsv2-http-200) — Массив элементов `ProductionDocumentListItemV2` | [400](#listinventoryproductiondocumentsv2-http-400), [429](#listinventoryproductiondocumentsv2-http-429), [500](#listinventoryproductiondocumentsv2-http-500) |
+| <a name="index-restoreinventoryproductiondocumentv2"></a> `POST /api/inventory/v2/production_document/restore` | [`RestoreInventoryProductionDocumentV2`](#restoreinventoryproductiondocumentv2) | [`InventoryV2ProductionDocumentRestoreRequest`](models-get.md#getbyidrequest) | [`*ProductionDocumentSaveResponse`](models-production.md#productiondocumentsaveresponse) | [200](#restoreinventoryproductiondocumentv2-http-200) — Поля `documentId`, `documentNumber`, `message` | [400](#restoreinventoryproductiondocumentv2-http-400), [401](#restoreinventoryproductiondocumentv2-http-401), [405](#restoreinventoryproductiondocumentv2-http-405), [429](#restoreinventoryproductiondocumentv2-http-429), [500](#restoreinventoryproductiondocumentv2-http-500) |
+| <a name="index-updateinventoryproductiondocumentv2"></a> `POST /api/inventory/v2/production_document/update` | [`UpdateInventoryProductionDocumentV2`](#updateinventoryproductiondocumentv2) | [`InventoryV2ProductionDocumentUpdateRequest`](models-production.md#productiondocumentupdaterequestv2) | [`*ProductionDocumentSaveResponse`](models-production.md#productiondocumentsaveresponse) | [200](#updateinventoryproductiondocumentv2-http-200) — Поля `documentId`, `documentNumber`, `message` | [400](#updateinventoryproductiondocumentv2-http-400), [401](#updateinventoryproductiondocumentv2-http-401), [409](#updateinventoryproductiondocumentv2-http-409), [429](#updateinventoryproductiondocumentv2-http-429), [500](#updateinventoryproductiondocumentv2-http-500) |
 
 ## CancelInventoryProductionDocumentV1
 
@@ -33,7 +33,7 @@
 iiko пометила операцию как устаревшую.
 
 ```go
-CancelInventoryProductionDocumentV1(ctx context.Context, request InventoryV1ProductionDocumentCancelJSONRequestBody, timeoutSeconds *int) (*ProductionDocumentSaveResponse, error)
+CancelInventoryProductionDocumentV1(ctx context.Context, request InventoryV1ProductionDocumentCancelRequest, timeoutSeconds *int) (*ProductionDocumentSaveResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -44,7 +44,7 @@ CancelInventoryProductionDocumentV1(ctx context.Context, request InventoryV1Prod
 
 ### Тело запроса
 
-Тип аргумента `request` — [`InventoryV1ProductionDocumentCancelJSONRequestBody`](../../api.gen.go#L29138).
+Тип аргумента `request` — [`InventoryV1ProductionDocumentCancelRequest`](../../models.gen.go#L2304).
 
 OpenAPI требует JSON-тело.
 
@@ -70,7 +70,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.InventoryV1ProductionDocumentCancelJSONRequestBody
+var request iikocloud.InventoryV1ProductionDocumentCancelRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -124,7 +124,7 @@ if err != nil {
 iiko пометила операцию как устаревшую.
 
 ```go
-CreateInventoryProductionDocumentV1(ctx context.Context, request InventoryV1ProductionDocumentCreateJSONRequestBody, timeoutSeconds *int) (*ProductionDocumentSaveResponse, error)
+CreateInventoryProductionDocumentV1(ctx context.Context, request InventoryV1ProductionDocumentCreateRequest, timeoutSeconds *int) (*ProductionDocumentSaveResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -135,7 +135,7 @@ CreateInventoryProductionDocumentV1(ctx context.Context, request InventoryV1Prod
 
 ### Тело запроса
 
-Тип аргумента `request` — [`InventoryV1ProductionDocumentCreateJSONRequestBody`](../../api.gen.go#L29143).
+Тип аргумента `request` — [`InventoryV1ProductionDocumentCreateRequest`](../../models.gen.go#L2307).
 
 OpenAPI требует JSON-тело.
 
@@ -178,7 +178,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.InventoryV1ProductionDocumentCreateJSONRequestBody
+var request iikocloud.InventoryV1ProductionDocumentCreateRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -232,7 +232,7 @@ if err != nil {
 iiko пометила операцию как устаревшую.
 
 ```go
-GetInventoryProductionDocumentV1(ctx context.Context, request InventoryV1ProductionDocumentGetJSONRequestBody, timeoutSeconds *int) (*ProductionDocumentGetResponse, error)
+GetInventoryProductionDocumentV1(ctx context.Context, request InventoryV1ProductionDocumentGetRequest, timeoutSeconds *int) (*ProductionDocumentGetResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -243,7 +243,7 @@ GetInventoryProductionDocumentV1(ctx context.Context, request InventoryV1Product
 
 ### Тело запроса
 
-Тип аргумента `request` — [`InventoryV1ProductionDocumentGetJSONRequestBody`](../../api.gen.go#L29148).
+Тип аргумента `request` — [`InventoryV1ProductionDocumentGetRequest`](../../models.gen.go#L2310).
 
 OpenAPI требует JSON-тело.
 
@@ -269,7 +269,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.InventoryV1ProductionDocumentGetJSONRequestBody
+var request iikocloud.InventoryV1ProductionDocumentGetRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -338,7 +338,7 @@ if err != nil {
 iiko пометила операцию как устаревшую.
 
 ```go
-ListInventoryProductionDocumentsV1(ctx context.Context, request InventoryV1ProductionDocumentListJSONRequestBody, timeoutSeconds *int) (*[]ProductionDocumentListItem, error)
+ListInventoryProductionDocumentsV1(ctx context.Context, request InventoryV1ProductionDocumentListRequest, timeoutSeconds *int) (*[]ProductionDocumentListItem, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -349,7 +349,7 @@ ListInventoryProductionDocumentsV1(ctx context.Context, request InventoryV1Produ
 
 ### Тело запроса
 
-Тип аргумента `request` — [`InventoryV1ProductionDocumentListJSONRequestBody`](../../api.gen.go#L29153).
+Тип аргумента `request` — [`InventoryV1ProductionDocumentListRequest`](../../models.gen.go#L2313).
 
 OpenAPI требует JSON-тело.
 
@@ -380,7 +380,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.InventoryV1ProductionDocumentListJSONRequestBody
+var request iikocloud.InventoryV1ProductionDocumentListRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -430,7 +430,7 @@ if err != nil {
 Проводит данные ресурса `production_document` в группе «Inventory.ProductionDocument».
 
 ```go
-PostInventoryProductionDocumentV1(ctx context.Context, request InventoryV1ProductionDocumentPostJSONRequestBody, timeoutSeconds *int) (*ProductionDocumentSaveResponse, error)
+PostInventoryProductionDocumentV1(ctx context.Context, request InventoryV1ProductionDocumentPostRequest, timeoutSeconds *int) (*ProductionDocumentSaveResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -441,7 +441,7 @@ PostInventoryProductionDocumentV1(ctx context.Context, request InventoryV1Produc
 
 ### Тело запроса
 
-Тип аргумента `request` — [`InventoryV1ProductionDocumentPostJSONRequestBody`](../../api.gen.go#L29156).
+Тип аргумента `request` — [`InventoryV1ProductionDocumentPostRequest`](../../models.gen.go#L2316).
 
 OpenAPI требует JSON-тело.
 
@@ -467,7 +467,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.InventoryV1ProductionDocumentPostJSONRequestBody
+var request iikocloud.InventoryV1ProductionDocumentPostRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -519,7 +519,7 @@ if err != nil {
 Отменяет проведение данные ресурса `production_document` в группе «Inventory.ProductionDocument».
 
 ```go
-UnpostInventoryProductionDocumentV1(ctx context.Context, request InventoryV1ProductionDocumentUnpostJSONRequestBody, timeoutSeconds *int) (*ProductionDocumentSaveResponse, error)
+UnpostInventoryProductionDocumentV1(ctx context.Context, request InventoryV1ProductionDocumentUnpostRequest, timeoutSeconds *int) (*ProductionDocumentSaveResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -530,7 +530,7 @@ UnpostInventoryProductionDocumentV1(ctx context.Context, request InventoryV1Prod
 
 ### Тело запроса
 
-Тип аргумента `request` — [`InventoryV1ProductionDocumentUnpostJSONRequestBody`](../../api.gen.go#L29159).
+Тип аргумента `request` — [`InventoryV1ProductionDocumentUnpostRequest`](../../models.gen.go#L2319).
 
 OpenAPI требует JSON-тело.
 
@@ -556,7 +556,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.InventoryV1ProductionDocumentUnpostJSONRequestBody
+var request iikocloud.InventoryV1ProductionDocumentUnpostRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -610,7 +610,7 @@ if err != nil {
 iiko пометила операцию как устаревшую.
 
 ```go
-UpdateInventoryProductionDocumentV1(ctx context.Context, request InventoryV1ProductionDocumentUpdateJSONRequestBody, timeoutSeconds *int) (*ProductionDocumentSaveResponse, error)
+UpdateInventoryProductionDocumentV1(ctx context.Context, request InventoryV1ProductionDocumentUpdateRequest, timeoutSeconds *int) (*ProductionDocumentSaveResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -621,7 +621,7 @@ UpdateInventoryProductionDocumentV1(ctx context.Context, request InventoryV1Prod
 
 ### Тело запроса
 
-Тип аргумента `request` — [`InventoryV1ProductionDocumentUpdateJSONRequestBody`](../../api.gen.go#L29164).
+Тип аргумента `request` — [`InventoryV1ProductionDocumentUpdateRequest`](../../models.gen.go#L2322).
 
 OpenAPI требует JSON-тело.
 
@@ -666,7 +666,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.InventoryV1ProductionDocumentUpdateJSONRequestBody
+var request iikocloud.InventoryV1ProductionDocumentUpdateRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -719,7 +719,7 @@ if err != nil {
 Создаёт данные ресурса `production_document` в группе «Inventory.ProductionDocument».
 
 ```go
-CreateInventoryProductionDocumentV2(ctx context.Context, request InventoryV2ProductionDocumentCreateJSONRequestBody, timeoutSeconds *int) (*ProductionDocumentSaveResponse, error)
+CreateInventoryProductionDocumentV2(ctx context.Context, request InventoryV2ProductionDocumentCreateRequest, timeoutSeconds *int) (*ProductionDocumentSaveResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -730,7 +730,7 @@ CreateInventoryProductionDocumentV2(ctx context.Context, request InventoryV2Prod
 
 ### Тело запроса
 
-Тип аргумента `request` — [`InventoryV2ProductionDocumentCreateJSONRequestBody`](../../api.gen.go#L29440).
+Тип аргумента `request` — [`InventoryV2ProductionDocumentCreateRequest`](../../models.gen.go#L2568).
 
 OpenAPI требует JSON-тело.
 
@@ -773,7 +773,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.InventoryV2ProductionDocumentCreateJSONRequestBody
+var request iikocloud.InventoryV2ProductionDocumentCreateRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -824,7 +824,7 @@ if err != nil {
 Удаляет данные ресурса `production_document` в группе «Inventory.ProductionDocument».
 
 ```go
-DeleteInventoryProductionDocumentV2(ctx context.Context, request InventoryV2ProductionDocumentDeleteJSONRequestBody, timeoutSeconds *int) (*ProductionDocumentSaveResponse, error)
+DeleteInventoryProductionDocumentV2(ctx context.Context, request InventoryV2ProductionDocumentDeleteRequest, timeoutSeconds *int) (*ProductionDocumentSaveResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -835,7 +835,7 @@ DeleteInventoryProductionDocumentV2(ctx context.Context, request InventoryV2Prod
 
 ### Тело запроса
 
-Тип аргумента `request` — [`InventoryV2ProductionDocumentDeleteJSONRequestBody`](../../api.gen.go#L29443).
+Тип аргумента `request` — [`InventoryV2ProductionDocumentDeleteRequest`](../../models.gen.go#L2571).
 
 OpenAPI требует JSON-тело.
 
@@ -861,7 +861,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.InventoryV2ProductionDocumentDeleteJSONRequestBody
+var request iikocloud.InventoryV2ProductionDocumentDeleteRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -913,7 +913,7 @@ if err != nil {
 Читает данные ресурса `production_document` в группе «Inventory.ProductionDocument».
 
 ```go
-GetInventoryProductionDocumentV2(ctx context.Context, request InventoryV2ProductionDocumentGetJSONRequestBody, timeoutSeconds *int) (*ProductionDocumentGetResponseV2, error)
+GetInventoryProductionDocumentV2(ctx context.Context, request InventoryV2ProductionDocumentGetRequest, timeoutSeconds *int) (*ProductionDocumentGetResponseV2, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -924,7 +924,7 @@ GetInventoryProductionDocumentV2(ctx context.Context, request InventoryV2Product
 
 ### Тело запроса
 
-Тип аргумента `request` — [`InventoryV2ProductionDocumentGetJSONRequestBody`](../../api.gen.go#L29446).
+Тип аргумента `request` — [`InventoryV2ProductionDocumentGetRequest`](../../models.gen.go#L2574).
 
 OpenAPI требует JSON-тело.
 
@@ -950,7 +950,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.InventoryV2ProductionDocumentGetJSONRequestBody
+var request iikocloud.InventoryV2ProductionDocumentGetRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -1017,7 +1017,7 @@ if err != nil {
 Получает список данные ресурса `production_document` в группе «Inventory.ProductionDocument».
 
 ```go
-ListInventoryProductionDocumentsV2(ctx context.Context, request InventoryV2ProductionDocumentListJSONRequestBody, timeoutSeconds *int) (*[]ProductionDocumentListItemV2, error)
+ListInventoryProductionDocumentsV2(ctx context.Context, request InventoryV2ProductionDocumentListRequest, timeoutSeconds *int) (*[]ProductionDocumentListItemV2, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -1028,7 +1028,7 @@ ListInventoryProductionDocumentsV2(ctx context.Context, request InventoryV2Produ
 
 ### Тело запроса
 
-Тип аргумента `request` — [`InventoryV2ProductionDocumentListJSONRequestBody`](../../api.gen.go#L29449).
+Тип аргумента `request` — [`InventoryV2ProductionDocumentListRequest`](../../models.gen.go#L2577).
 
 OpenAPI требует JSON-тело.
 
@@ -1059,7 +1059,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.InventoryV2ProductionDocumentListJSONRequestBody
+var request iikocloud.InventoryV2ProductionDocumentListRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -1107,7 +1107,7 @@ if err != nil {
 Восстанавливает данные ресурса `production_document` в группе «Inventory.ProductionDocument».
 
 ```go
-RestoreInventoryProductionDocumentV2(ctx context.Context, request InventoryV2ProductionDocumentRestoreJSONRequestBody, timeoutSeconds *int) (*ProductionDocumentSaveResponse, error)
+RestoreInventoryProductionDocumentV2(ctx context.Context, request InventoryV2ProductionDocumentRestoreRequest, timeoutSeconds *int) (*ProductionDocumentSaveResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -1118,7 +1118,7 @@ RestoreInventoryProductionDocumentV2(ctx context.Context, request InventoryV2Pro
 
 ### Тело запроса
 
-Тип аргумента `request` — [`InventoryV2ProductionDocumentRestoreJSONRequestBody`](../../api.gen.go#L29452).
+Тип аргумента `request` — [`InventoryV2ProductionDocumentRestoreRequest`](../../models.gen.go#L2580).
 
 OpenAPI требует JSON-тело.
 
@@ -1144,7 +1144,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.InventoryV2ProductionDocumentRestoreJSONRequestBody
+var request iikocloud.InventoryV2ProductionDocumentRestoreRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -1196,7 +1196,7 @@ if err != nil {
 Обновляет данные ресурса `production_document` в группе «Inventory.ProductionDocument».
 
 ```go
-UpdateInventoryProductionDocumentV2(ctx context.Context, request InventoryV2ProductionDocumentUpdateJSONRequestBody, timeoutSeconds *int) (*ProductionDocumentSaveResponse, error)
+UpdateInventoryProductionDocumentV2(ctx context.Context, request InventoryV2ProductionDocumentUpdateRequest, timeoutSeconds *int) (*ProductionDocumentSaveResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -1207,7 +1207,7 @@ UpdateInventoryProductionDocumentV2(ctx context.Context, request InventoryV2Prod
 
 ### Тело запроса
 
-Тип аргумента `request` — [`InventoryV2ProductionDocumentUpdateJSONRequestBody`](../../api.gen.go#L29455).
+Тип аргумента `request` — [`InventoryV2ProductionDocumentUpdateRequest`](../../models.gen.go#L2583).
 
 OpenAPI требует JSON-тело.
 
@@ -1252,7 +1252,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.InventoryV2ProductionDocumentUpdateJSONRequestBody
+var request iikocloud.InventoryV2ProductionDocumentUpdateRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }

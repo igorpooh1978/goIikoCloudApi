@@ -8,13 +8,13 @@
 
 | HTTP | Метод Connection | Request | Response | Успех | Ошибки по OpenAPI |
 | --- | --- | --- | --- | --- | --- |
-| <a name="index-cancelfinanceincomingservicev1"></a> `POST /api/finance/v1/incoming_service/cancel` | [`CancelFinanceIncomingServiceV1`](#cancelfinanceincomingservicev1) | [`FinanceV1IncomingServiceCancelJSONRequestBody`](models-get.md#getbyidrequest) | [`*IncomingServiceSaveResponse`](models-incoming.md#incomingservicesaveresponse) | [200](#cancelfinanceincomingservicev1-http-200) — Поля `documentId`, `documentNumber`, `message` | [400](#cancelfinanceincomingservicev1-http-400), [401](#cancelfinanceincomingservicev1-http-401), [405](#cancelfinanceincomingservicev1-http-405), [429](#cancelfinanceincomingservicev1-http-429), [500](#cancelfinanceincomingservicev1-http-500) |
-| <a name="index-createfinanceincomingservicev1"></a> `POST /api/finance/v1/incoming_service/create` | [`CreateFinanceIncomingServiceV1`](#createfinanceincomingservicev1) | [`FinanceV1IncomingServiceCreateJSONRequestBody`](models-incoming.md#incomingservicecreaterequest) | [`*IncomingServiceSaveResponse`](models-incoming.md#incomingservicesaveresponse) | [201](#createfinanceincomingservicev1-http-201) — Объект создан, поля `documentId`, `documentNumber`, `message` | [400](#createfinanceincomingservicev1-http-400), [401](#createfinanceincomingservicev1-http-401), [405](#createfinanceincomingservicev1-http-405), [429](#createfinanceincomingservicev1-http-429), [500](#createfinanceincomingservicev1-http-500) |
-| <a name="index-getfinanceincomingservicev1"></a> `POST /api/finance/v1/incoming_service/get` | [`GetFinanceIncomingServiceV1`](#getfinanceincomingservicev1) | [`FinanceV1IncomingServiceGetJSONRequestBody`](models-get.md#getbyidrequest) | [`*IncomingServiceGetResponse`](models-incoming.md#incomingservicegetresponse) | [200](#getfinanceincomingservicev1-http-200) — Поля `comment`, `conception`, `contractDate` и ещё 21 | [400](#getfinanceincomingservicev1-http-400), [401](#getfinanceincomingservicev1-http-401), [405](#getfinanceincomingservicev1-http-405), [429](#getfinanceincomingservicev1-http-429), [500](#getfinanceincomingservicev1-http-500) |
-| <a name="index-listfinanceincomingservicesv1"></a> `POST /api/finance/v1/incoming_service/list` | [`ListFinanceIncomingServicesV1`](#listfinanceincomingservicesv1) | [`FinanceV1IncomingServiceListJSONRequestBody`](models-list.md#listrequest) | [`*[]IncomingServiceListItem`](models-incoming.md#incomingservicelistitem) | [200](#listfinanceincomingservicesv1-http-200) — Массив элементов `IncomingServiceListItem` | [400](#listfinanceincomingservicesv1-http-400), [401](#listfinanceincomingservicesv1-http-401), [405](#listfinanceincomingservicesv1-http-405), [429](#listfinanceincomingservicesv1-http-429), [500](#listfinanceincomingservicesv1-http-500) |
-| <a name="index-postfinanceincomingservicev1"></a> `POST /api/finance/v1/incoming_service/post` | [`PostFinanceIncomingServiceV1`](#postfinanceincomingservicev1) | [`FinanceV1IncomingServicePostJSONRequestBody`](models-get.md#getbyidrequest) | [`*IncomingServiceSaveResponse`](models-incoming.md#incomingservicesaveresponse) | [200](#postfinanceincomingservicev1-http-200) — Поля `documentId`, `documentNumber`, `message` | [400](#postfinanceincomingservicev1-http-400), [401](#postfinanceincomingservicev1-http-401), [405](#postfinanceincomingservicev1-http-405), [429](#postfinanceincomingservicev1-http-429), [500](#postfinanceincomingservicev1-http-500) |
-| <a name="index-unpostfinanceincomingservicev1"></a> `POST /api/finance/v1/incoming_service/unpost` | [`UnpostFinanceIncomingServiceV1`](#unpostfinanceincomingservicev1) | [`FinanceV1IncomingServiceUnpostJSONRequestBody`](models-get.md#getbyidrequest) | [`*IncomingServiceSaveResponse`](models-incoming.md#incomingservicesaveresponse) | [200](#unpostfinanceincomingservicev1-http-200) — Поля `documentId`, `documentNumber`, `message` | [400](#unpostfinanceincomingservicev1-http-400), [401](#unpostfinanceincomingservicev1-http-401), [405](#unpostfinanceincomingservicev1-http-405), [429](#unpostfinanceincomingservicev1-http-429), [500](#unpostfinanceincomingservicev1-http-500) |
-| <a name="index-updatefinanceincomingservicev1"></a> `POST /api/finance/v1/incoming_service/update` | [`UpdateFinanceIncomingServiceV1`](#updatefinanceincomingservicev1) | [`FinanceV1IncomingServiceUpdateJSONRequestBody`](models-incoming.md#incomingserviceupdaterequest) | [`*IncomingServiceSaveResponse`](models-incoming.md#incomingservicesaveresponse) | [200](#updatefinanceincomingservicev1-http-200) — Поля `documentId`, `documentNumber`, `message` | [400](#updatefinanceincomingservicev1-http-400), [401](#updatefinanceincomingservicev1-http-401), [405](#updatefinanceincomingservicev1-http-405), [429](#updatefinanceincomingservicev1-http-429), [500](#updatefinanceincomingservicev1-http-500) |
+| <a name="index-cancelfinanceincomingservicev1"></a> `POST /api/finance/v1/incoming_service/cancel` | [`CancelFinanceIncomingServiceV1`](#cancelfinanceincomingservicev1) | [`FinanceV1IncomingServiceCancelRequest`](models-get.md#getbyidrequest) | [`*IncomingServiceSaveResponse`](models-incoming.md#incomingservicesaveresponse) | [200](#cancelfinanceincomingservicev1-http-200) — Поля `documentId`, `documentNumber`, `message` | [400](#cancelfinanceincomingservicev1-http-400), [401](#cancelfinanceincomingservicev1-http-401), [405](#cancelfinanceincomingservicev1-http-405), [429](#cancelfinanceincomingservicev1-http-429), [500](#cancelfinanceincomingservicev1-http-500) |
+| <a name="index-createfinanceincomingservicev1"></a> `POST /api/finance/v1/incoming_service/create` | [`CreateFinanceIncomingServiceV1`](#createfinanceincomingservicev1) | [`FinanceV1IncomingServiceCreateRequest`](models-incoming.md#incomingservicecreaterequest) | [`*IncomingServiceSaveResponse`](models-incoming.md#incomingservicesaveresponse) | [201](#createfinanceincomingservicev1-http-201) — Объект создан, поля `documentId`, `documentNumber`, `message` | [400](#createfinanceincomingservicev1-http-400), [401](#createfinanceincomingservicev1-http-401), [405](#createfinanceincomingservicev1-http-405), [429](#createfinanceincomingservicev1-http-429), [500](#createfinanceincomingservicev1-http-500) |
+| <a name="index-getfinanceincomingservicev1"></a> `POST /api/finance/v1/incoming_service/get` | [`GetFinanceIncomingServiceV1`](#getfinanceincomingservicev1) | [`FinanceV1IncomingServiceGetRequest`](models-get.md#getbyidrequest) | [`*IncomingServiceGetResponse`](models-incoming.md#incomingservicegetresponse) | [200](#getfinanceincomingservicev1-http-200) — Поля `comment`, `conception`, `contractDate` и ещё 21 | [400](#getfinanceincomingservicev1-http-400), [401](#getfinanceincomingservicev1-http-401), [405](#getfinanceincomingservicev1-http-405), [429](#getfinanceincomingservicev1-http-429), [500](#getfinanceincomingservicev1-http-500) |
+| <a name="index-listfinanceincomingservicesv1"></a> `POST /api/finance/v1/incoming_service/list` | [`ListFinanceIncomingServicesV1`](#listfinanceincomingservicesv1) | [`FinanceV1IncomingServiceListRequest`](models-list.md#listrequest) | [`*[]IncomingServiceListItem`](models-incoming.md#incomingservicelistitem) | [200](#listfinanceincomingservicesv1-http-200) — Массив элементов `IncomingServiceListItem` | [400](#listfinanceincomingservicesv1-http-400), [401](#listfinanceincomingservicesv1-http-401), [405](#listfinanceincomingservicesv1-http-405), [429](#listfinanceincomingservicesv1-http-429), [500](#listfinanceincomingservicesv1-http-500) |
+| <a name="index-postfinanceincomingservicev1"></a> `POST /api/finance/v1/incoming_service/post` | [`PostFinanceIncomingServiceV1`](#postfinanceincomingservicev1) | [`FinanceV1IncomingServicePostRequest`](models-get.md#getbyidrequest) | [`*IncomingServiceSaveResponse`](models-incoming.md#incomingservicesaveresponse) | [200](#postfinanceincomingservicev1-http-200) — Поля `documentId`, `documentNumber`, `message` | [400](#postfinanceincomingservicev1-http-400), [401](#postfinanceincomingservicev1-http-401), [405](#postfinanceincomingservicev1-http-405), [429](#postfinanceincomingservicev1-http-429), [500](#postfinanceincomingservicev1-http-500) |
+| <a name="index-unpostfinanceincomingservicev1"></a> `POST /api/finance/v1/incoming_service/unpost` | [`UnpostFinanceIncomingServiceV1`](#unpostfinanceincomingservicev1) | [`FinanceV1IncomingServiceUnpostRequest`](models-get.md#getbyidrequest) | [`*IncomingServiceSaveResponse`](models-incoming.md#incomingservicesaveresponse) | [200](#unpostfinanceincomingservicev1-http-200) — Поля `documentId`, `documentNumber`, `message` | [400](#unpostfinanceincomingservicev1-http-400), [401](#unpostfinanceincomingservicev1-http-401), [405](#unpostfinanceincomingservicev1-http-405), [429](#unpostfinanceincomingservicev1-http-429), [500](#unpostfinanceincomingservicev1-http-500) |
+| <a name="index-updatefinanceincomingservicev1"></a> `POST /api/finance/v1/incoming_service/update` | [`UpdateFinanceIncomingServiceV1`](#updatefinanceincomingservicev1) | [`FinanceV1IncomingServiceUpdateRequest`](models-incoming.md#incomingserviceupdaterequest) | [`*IncomingServiceSaveResponse`](models-incoming.md#incomingservicesaveresponse) | [200](#updatefinanceincomingservicev1-http-200) — Поля `documentId`, `documentNumber`, `message` | [400](#updatefinanceincomingservicev1-http-400), [401](#updatefinanceincomingservicev1-http-401), [405](#updatefinanceincomingservicev1-http-405), [429](#updatefinanceincomingservicev1-http-429), [500](#updatefinanceincomingservicev1-http-500) |
 
 ## CancelFinanceIncomingServiceV1
 
@@ -25,7 +25,7 @@
 Отменяет данные ресурса `incoming_service` в группе «Finance.IncomingService».
 
 ```go
-CancelFinanceIncomingServiceV1(ctx context.Context, request FinanceV1IncomingServiceCancelJSONRequestBody, timeoutSeconds *int) (*IncomingServiceSaveResponse, error)
+CancelFinanceIncomingServiceV1(ctx context.Context, request FinanceV1IncomingServiceCancelRequest, timeoutSeconds *int) (*IncomingServiceSaveResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -36,7 +36,7 @@ CancelFinanceIncomingServiceV1(ctx context.Context, request FinanceV1IncomingSer
 
 ### Тело запроса
 
-Тип аргумента `request` — [`FinanceV1IncomingServiceCancelJSONRequestBody`](../../api.gen.go#L28844).
+Тип аргумента `request` — [`FinanceV1IncomingServiceCancelRequest`](../../models.gen.go#L1740).
 
 OpenAPI требует JSON-тело.
 
@@ -62,7 +62,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.FinanceV1IncomingServiceCancelJSONRequestBody
+var request iikocloud.FinanceV1IncomingServiceCancelRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -114,7 +114,7 @@ if err != nil {
 Создаёт данные ресурса `incoming_service` в группе «Finance.IncomingService».
 
 ```go
-CreateFinanceIncomingServiceV1(ctx context.Context, request FinanceV1IncomingServiceCreateJSONRequestBody, timeoutSeconds *int) (*IncomingServiceSaveResponse, error)
+CreateFinanceIncomingServiceV1(ctx context.Context, request FinanceV1IncomingServiceCreateRequest, timeoutSeconds *int) (*IncomingServiceSaveResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -125,7 +125,7 @@ CreateFinanceIncomingServiceV1(ctx context.Context, request FinanceV1IncomingSer
 
 ### Тело запроса
 
-Тип аргумента `request` — [`FinanceV1IncomingServiceCreateJSONRequestBody`](../../api.gen.go#L28847).
+Тип аргумента `request` — [`FinanceV1IncomingServiceCreateRequest`](../../models.gen.go#L1743).
 
 OpenAPI требует JSON-тело.
 
@@ -176,7 +176,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.FinanceV1IncomingServiceCreateJSONRequestBody
+var request iikocloud.FinanceV1IncomingServiceCreateRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -228,7 +228,7 @@ if err != nil {
 Читает данные ресурса `incoming_service` в группе «Finance.IncomingService».
 
 ```go
-GetFinanceIncomingServiceV1(ctx context.Context, request FinanceV1IncomingServiceGetJSONRequestBody, timeoutSeconds *int) (*IncomingServiceGetResponse, error)
+GetFinanceIncomingServiceV1(ctx context.Context, request FinanceV1IncomingServiceGetRequest, timeoutSeconds *int) (*IncomingServiceGetResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -239,7 +239,7 @@ GetFinanceIncomingServiceV1(ctx context.Context, request FinanceV1IncomingServic
 
 ### Тело запроса
 
-Тип аргумента `request` — [`FinanceV1IncomingServiceGetJSONRequestBody`](../../api.gen.go#L28850).
+Тип аргумента `request` — [`FinanceV1IncomingServiceGetRequest`](../../models.gen.go#L1746).
 
 OpenAPI требует JSON-тело.
 
@@ -265,7 +265,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.FinanceV1IncomingServiceGetJSONRequestBody
+var request iikocloud.FinanceV1IncomingServiceGetRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -340,7 +340,7 @@ if err != nil {
 Получает список данные ресурса `incoming_service` в группе «Finance.IncomingService».
 
 ```go
-ListFinanceIncomingServicesV1(ctx context.Context, request FinanceV1IncomingServiceListJSONRequestBody, timeoutSeconds *int) (*[]IncomingServiceListItem, error)
+ListFinanceIncomingServicesV1(ctx context.Context, request FinanceV1IncomingServiceListRequest, timeoutSeconds *int) (*[]IncomingServiceListItem, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -351,7 +351,7 @@ ListFinanceIncomingServicesV1(ctx context.Context, request FinanceV1IncomingServ
 
 ### Тело запроса
 
-Тип аргумента `request` — [`FinanceV1IncomingServiceListJSONRequestBody`](../../api.gen.go#L28853).
+Тип аргумента `request` — [`FinanceV1IncomingServiceListRequest`](../../models.gen.go#L1749).
 
 OpenAPI требует JSON-тело.
 
@@ -382,7 +382,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.FinanceV1IncomingServiceListJSONRequestBody
+var request iikocloud.FinanceV1IncomingServiceListRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -428,7 +428,7 @@ if err != nil {
 Проводит данные ресурса `incoming_service` в группе «Finance.IncomingService».
 
 ```go
-PostFinanceIncomingServiceV1(ctx context.Context, request FinanceV1IncomingServicePostJSONRequestBody, timeoutSeconds *int) (*IncomingServiceSaveResponse, error)
+PostFinanceIncomingServiceV1(ctx context.Context, request FinanceV1IncomingServicePostRequest, timeoutSeconds *int) (*IncomingServiceSaveResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -439,7 +439,7 @@ PostFinanceIncomingServiceV1(ctx context.Context, request FinanceV1IncomingServi
 
 ### Тело запроса
 
-Тип аргумента `request` — [`FinanceV1IncomingServicePostJSONRequestBody`](../../api.gen.go#L28856).
+Тип аргумента `request` — [`FinanceV1IncomingServicePostRequest`](../../models.gen.go#L1752).
 
 OpenAPI требует JSON-тело.
 
@@ -465,7 +465,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.FinanceV1IncomingServicePostJSONRequestBody
+var request iikocloud.FinanceV1IncomingServicePostRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -517,7 +517,7 @@ if err != nil {
 Отменяет проведение данные ресурса `incoming_service` в группе «Finance.IncomingService».
 
 ```go
-UnpostFinanceIncomingServiceV1(ctx context.Context, request FinanceV1IncomingServiceUnpostJSONRequestBody, timeoutSeconds *int) (*IncomingServiceSaveResponse, error)
+UnpostFinanceIncomingServiceV1(ctx context.Context, request FinanceV1IncomingServiceUnpostRequest, timeoutSeconds *int) (*IncomingServiceSaveResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -528,7 +528,7 @@ UnpostFinanceIncomingServiceV1(ctx context.Context, request FinanceV1IncomingSer
 
 ### Тело запроса
 
-Тип аргумента `request` — [`FinanceV1IncomingServiceUnpostJSONRequestBody`](../../api.gen.go#L28859).
+Тип аргумента `request` — [`FinanceV1IncomingServiceUnpostRequest`](../../models.gen.go#L1755).
 
 OpenAPI требует JSON-тело.
 
@@ -554,7 +554,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.FinanceV1IncomingServiceUnpostJSONRequestBody
+var request iikocloud.FinanceV1IncomingServiceUnpostRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -606,7 +606,7 @@ if err != nil {
 Обновляет данные ресурса `incoming_service` в группе «Finance.IncomingService».
 
 ```go
-UpdateFinanceIncomingServiceV1(ctx context.Context, request FinanceV1IncomingServiceUpdateJSONRequestBody, timeoutSeconds *int) (*IncomingServiceSaveResponse, error)
+UpdateFinanceIncomingServiceV1(ctx context.Context, request FinanceV1IncomingServiceUpdateRequest, timeoutSeconds *int) (*IncomingServiceSaveResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -617,7 +617,7 @@ UpdateFinanceIncomingServiceV1(ctx context.Context, request FinanceV1IncomingSer
 
 ### Тело запроса
 
-Тип аргумента `request` — [`FinanceV1IncomingServiceUpdateJSONRequestBody`](../../api.gen.go#L28862).
+Тип аргумента `request` — [`FinanceV1IncomingServiceUpdateRequest`](../../models.gen.go#L1758).
 
 OpenAPI требует JSON-тело.
 
@@ -670,7 +670,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.FinanceV1IncomingServiceUpdateJSONRequestBody
+var request iikocloud.FinanceV1IncomingServiceUpdateRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }

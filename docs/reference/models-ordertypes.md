@@ -6,7 +6,7 @@
 
 ## iikotransport-publicapi-contracts-ordertypes-orderservicetype
 
-OpenAPI `iikoTransport.PublicApi.Contracts.OrderTypes.OrderServiceType`. Go [`IikoTransportPublicApiContractsOrderTypesOrderServiceType`](../../api.gen.go#L21331).
+OpenAPI `iikoTransport.PublicApi.Contracts.OrderTypes.OrderServiceType`. Go [`ContractsOrderTypesOrderServiceType`](../../models.gen.go#L1083).
 
 Тип JSON — `string`.
 
@@ -14,7 +14,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.OrderTypes.OrderServiceType`. Go [`Ii
 
 ## iikotransport-publicapi-contracts-ordertypes-ordertype
 
-OpenAPI `iikoTransport.PublicApi.Contracts.OrderTypes.OrderType`. Go [`IikoTransportPublicApiContractsOrderTypesOrderType`](../../api.gen.go#L21334).
+OpenAPI `iikoTransport.PublicApi.Contracts.OrderTypes.OrderType`. Go [`ContractsOrderTypesOrderType`](../../models.gen.go#L1086).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -23,11 +23,11 @@ OpenAPI `iikoTransport.PublicApi.Contracts.OrderTypes.OrderType`. Go [`IikoTrans
 | `isDefault` | Признак — значение по умолчанию. | `boolean` | необязательное, допускает `null` | — |
 | `isDeleted` | Указывает, помечена ли запись как удалённая. | `boolean` | необязательное | — |
 | `name` | Отображаемое наименование записи. | `string` | обязательное | — |
-| `orderServiceType` | Вид — заказ / `service`. | `allOf` ([`IikoTransportPublicApiContractsOrderTypesOrderServiceType`](models-ordertypes.md#iikotransport-publicapi-contracts-ordertypes-orderservicetype)) | обязательное | — |
+| `orderServiceType` | Вид — заказ / `service`. | `allOf` ([`ContractsOrderTypesOrderServiceType`](models-ordertypes.md#iikotransport-publicapi-contracts-ordertypes-orderservicetype)) | обязательное | — |
 
 ## iikotransport-publicapi-contracts-ordertypes-ordertypesrequest
 
-OpenAPI `iikoTransport.PublicApi.Contracts.OrderTypes.OrderTypesRequest`. Go [`IikoTransportPublicApiContractsOrderTypesOrderTypesRequest`](../../api.gen.go#L21355).
+OpenAPI `iikoTransport.PublicApi.Contracts.OrderTypes.OrderTypesRequest`. Go [`ContractsOrderTypesOrderTypesRequest`](../../models.gen.go#L1092).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -39,12 +39,12 @@ OpenAPI `iikoTransport.PublicApi.Contracts.OrderTypes.OrderTypesRequest`. Go [`I
 
 ## iikotransport-publicapi-contracts-ordertypes-ordertypesresponse
 
-OpenAPI `iikoTransport.PublicApi.Contracts.OrderTypes.OrderTypesResponse`. Go [`IikoTransportPublicApiContractsOrderTypesOrderTypesResponse`](../../api.gen.go#L21361).
+OpenAPI `iikoTransport.PublicApi.Contracts.OrderTypes.OrderTypesResponse`. Go [`ContractsOrderTypesOrderTypesResponse`](../../models.gen.go#L1095).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
 | `correlationId` | Идентификатор вызова для диагностики и обращения в поддержку. | `string` (`uuid`) | обязательное | — |
-| `orderTypes` | Список — заказ / `types`. | массив [`IikoTransportPublicApiContractsCommonRmsItemsResponseWrapper1IikoTransportPublicApiContractsOrderTypesOrderTypeIikoTransportPublicApiContractsVersion9952CultureNeutralPublicKeyTokenNull`](models-common.md#iikotransport-publicapi-contracts-common-rmsitemsresponsewrapper-1-iikotransport-publicapi-contracts-ordertypes-ordertype-iikotransport-publicapi-contracts-version-9-9-5-2-culture-neutral-publickeytoken-null) | обязательное | — |
+| `orderTypes` | Список — заказ / `types`. | массив [`ContractsOrderTypesOrderTypeItems`](models-common.md#iikotransport-publicapi-contracts-common-rmsitemsresponsewrapper-1-iikotransport-publicapi-contracts-ordertypes-ordertype-iikotransport-publicapi-contracts-version-9-9-5-2-culture-neutral-publickeytoken-null) | обязательное | — |
 
 Используется в операциях
 

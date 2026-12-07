@@ -44,7 +44,7 @@ OpenAPI `ModifierSchemaListRequest`. Go [`ModifierSchemaListRequest`](../../api.
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
-| `filters` | Условия, по которым отбираются записи. | массив [`InternalEntitiesModifierSchemaFilter`](models-internal-entities-modifier-schema.md#internal-entities-modifier-schema-filter) | необязательное | — |
+| `filters` | Условия, по которым отбираются записи. | массив [`EntitiesModifierSchemaFilter`](models-internal-entities-modifier-schema.md#internal-entities-modifier-schema-filter) | необязательное | — |
 | `limit` | Верхняя граница числа элементов в одной странице выдачи. Допустимые значения от 1 до 1000. | `integer` | необязательное | — |
 | `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
 

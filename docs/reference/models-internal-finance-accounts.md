@@ -6,7 +6,7 @@
 
 ## internal-finance-accounts-account
 
-OpenAPI `internal_finance_accounts.Account`. Go [`InternalFinanceAccountsAccount`](../../api.gen.go#L24336).
+OpenAPI `internal_finance_accounts.Account`. Go [`FinanceAccountsAccount`](../../models.gen.go#L1599).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -28,7 +28,7 @@ OpenAPI `internal_finance_accounts.Account`. Go [`InternalFinanceAccountsAccount
 
 ## internal-finance-accounts-accountcreaterequest
 
-OpenAPI `internal_finance_accounts.AccountCreateRequest`. Go [`InternalFinanceAccountsAccountCreateRequest`](../../api.gen.go#L24384).
+OpenAPI `internal_finance_accounts.AccountCreateRequest`. Go [`FinanceAccountsAccountCreateRequest`](../../models.gen.go#L1602).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -47,7 +47,7 @@ OpenAPI `internal_finance_accounts.AccountCreateRequest`. Go [`InternalFinanceAc
 
 ## internal-finance-accounts-accountdeleterequest
 
-OpenAPI `internal_finance_accounts.AccountDeleteRequest`. Go [`InternalFinanceAccountsAccountDeleteRequest`](../../api.gen.go#L24411).
+OpenAPI `internal_finance_accounts.AccountDeleteRequest`. Go [`FinanceAccountsAccountDeleteRequest`](../../models.gen.go#L1605).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -59,7 +59,7 @@ OpenAPI `internal_finance_accounts.AccountDeleteRequest`. Go [`InternalFinanceAc
 
 ## internal-finance-accounts-accountdeleteresponse
 
-OpenAPI `internal_finance_accounts.AccountDeleteResponse`. Go [`InternalFinanceAccountsAccountDeleteResponse`](../../api.gen.go#L24417).
+OpenAPI `internal_finance_accounts.AccountDeleteResponse`. Go [`FinanceAccountsAccountDeleteResponse`](../../models.gen.go#L1608).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -72,7 +72,7 @@ OpenAPI `internal_finance_accounts.AccountDeleteResponse`. Go [`InternalFinanceA
 
 ## internal-finance-accounts-accountgetrequest
 
-OpenAPI `internal_finance_accounts.AccountGetRequest`. Go [`InternalFinanceAccountsAccountGetRequest`](../../api.gen.go#L24426).
+OpenAPI `internal_finance_accounts.AccountGetRequest`. Go [`FinanceAccountsAccountGetRequest`](../../models.gen.go#L1611).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -84,11 +84,11 @@ OpenAPI `internal_finance_accounts.AccountGetRequest`. Go [`InternalFinanceAccou
 
 ## internal-finance-accounts-accountlistrequest
 
-OpenAPI `internal_finance_accounts.AccountListRequest`. Go [`InternalFinanceAccountsAccountListRequest`](../../api.gen.go#L24432).
+OpenAPI `internal_finance_accounts.AccountListRequest`. Go [`FinanceAccountsAccountListRequest`](../../models.gen.go#L1614).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
-| `filters` | Условия, по которым отбираются записи. | массив [`InternalFinanceAccountsFilter`](models-internal-finance-accounts.md#internal-finance-accounts-filter) | обязательное | — |
+| `filters` | Условия, по которым отбираются записи. | массив [`FinanceAccountsFilter`](models-internal-finance-accounts.md#internal-finance-accounts-filter) | обязательное | — |
 | `limit` | Верхняя граница числа элементов в одной странице выдачи. | `integer` | обязательное | — |
 | `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | обязательное | — |
 
@@ -98,11 +98,11 @@ OpenAPI `internal_finance_accounts.AccountListRequest`. Go [`InternalFinanceAcco
 
 ## internal-finance-accounts-accountlistresponse
 
-OpenAPI `internal_finance_accounts.AccountListResponse`. Go [`InternalFinanceAccountsAccountListResponse`](../../api.gen.go#L24444).
+OpenAPI `internal_finance_accounts.AccountListResponse`. Go [`FinanceAccountsAccountListResponse`](../../models.gen.go#L1617).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
-| `accounts` | Подробности приведены в описании схемы OpenAPI. | массив [`InternalFinanceAccountsAccount`](models-internal-finance-accounts.md#internal-finance-accounts-account) | необязательное | — |
+| `accounts` | Подробности приведены в описании схемы OpenAPI. | массив [`FinanceAccountsAccount`](models-internal-finance-accounts.md#internal-finance-accounts-account) | необязательное | — |
 | `count` | Количество записей или элементов. В ответе списка сопоставьте его с limit и offset. | `integer` | необязательное | — |
 | `limit` | Верхняя граница числа элементов в одной странице выдачи. | `integer` | необязательное | — |
 | `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
@@ -113,7 +113,7 @@ OpenAPI `internal_finance_accounts.AccountListResponse`. Go [`InternalFinanceAcc
 
 ## internal-finance-accounts-accountresponse
 
-OpenAPI `internal_finance_accounts.AccountResponse`. Go [`InternalFinanceAccountsAccountResponse`](../../api.gen.go#L24459).
+OpenAPI `internal_finance_accounts.AccountResponse`. Go [`FinanceAccountsAccountResponse`](../../models.gen.go#L1620).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -141,7 +141,7 @@ OpenAPI `internal_finance_accounts.AccountResponse`. Go [`InternalFinanceAccount
 
 ## internal-finance-accounts-accountrestorerequest
 
-OpenAPI `internal_finance_accounts.AccountRestoreRequest`. Go [`InternalFinanceAccountsAccountRestoreRequest`](../../api.gen.go#L24507).
+OpenAPI `internal_finance_accounts.AccountRestoreRequest`. Go [`FinanceAccountsAccountRestoreRequest`](../../models.gen.go#L1623).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -154,7 +154,7 @@ OpenAPI `internal_finance_accounts.AccountRestoreRequest`. Go [`InternalFinanceA
 
 ## internal-finance-accounts-accountrestoreresponse
 
-OpenAPI `internal_finance_accounts.AccountRestoreResponse`. Go [`InternalFinanceAccountsAccountRestoreResponse`](../../api.gen.go#L24516).
+OpenAPI `internal_finance_accounts.AccountRestoreResponse`. Go [`FinanceAccountsAccountRestoreResponse`](../../models.gen.go#L1626).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -168,7 +168,7 @@ OpenAPI `internal_finance_accounts.AccountRestoreResponse`. Go [`InternalFinance
 
 ## internal-finance-accounts-accountupdaterequest
 
-OpenAPI `internal_finance_accounts.AccountUpdateRequest`. Go [`InternalFinanceAccountsAccountUpdateRequest`](../../api.gen.go#L24528).
+OpenAPI `internal_finance_accounts.AccountUpdateRequest`. Go [`FinanceAccountsAccountUpdateRequest`](../../models.gen.go#L1629).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -187,7 +187,7 @@ OpenAPI `internal_finance_accounts.AccountUpdateRequest`. Go [`InternalFinanceAc
 
 ## internal-finance-accounts-filter
 
-OpenAPI `internal_finance_accounts.Filter`. Go [`InternalFinanceAccountsFilter`](../../api.gen.go#L24555).
+OpenAPI `internal_finance_accounts.Filter`. Go [`FinanceAccountsFilter`](../../models.gen.go#L1632).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |

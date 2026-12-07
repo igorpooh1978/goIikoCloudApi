@@ -8,10 +8,10 @@
 
 | HTTP | Метод Connection | Request | Response | Успех | Ошибки по OpenAPI |
 | --- | --- | --- | --- | --- | --- |
-| <a name="index-createinventoryindependentpricelistv1"></a> `POST /api/inventory/v1/independent-price-list/create` | [`CreateInventoryIndependentPriceListV1`](#createinventoryindependentpricelistv1) | [`InventoryV1IndependentPriceListCreateJSONRequestBody`](models-independent.md#independentpricelistcreaterequest) | [`*IndependentPriceListSaveResponse`](models-independent.md#independentpricelistsaveresponse) | [200](#createinventoryindependentpricelistv1-http-200) — Поля `messages`, `priceListId` | [400](#createinventoryindependentpricelistv1-http-400), [401](#createinventoryindependentpricelistv1-http-401), [403](#createinventoryindependentpricelistv1-http-403), [405](#createinventoryindependentpricelistv1-http-405), [429](#createinventoryindependentpricelistv1-http-429), [500](#createinventoryindependentpricelistv1-http-500), [502](#createinventoryindependentpricelistv1-http-502), [504](#createinventoryindependentpricelistv1-http-504) |
-| <a name="index-deleteinventoryindependentpricelistv1"></a> `POST /api/inventory/v1/independent-price-list/delete` | [`DeleteInventoryIndependentPriceListV1`](#deleteinventoryindependentpricelistv1) | [`InventoryV1IndependentPriceListDeleteJSONRequestBody`](models-independent.md#independentpricelistdeleterequest) | [`*IndependentPriceListDeleteResponse`](models-independent.md#independentpricelistdeleteresponse) | [200](#deleteinventoryindependentpricelistv1-http-200) — Поля `priceListId` | [400](#deleteinventoryindependentpricelistv1-http-400), [401](#deleteinventoryindependentpricelistv1-http-401), [403](#deleteinventoryindependentpricelistv1-http-403), [404](#deleteinventoryindependentpricelistv1-http-404), [405](#deleteinventoryindependentpricelistv1-http-405), [429](#deleteinventoryindependentpricelistv1-http-429), [500](#deleteinventoryindependentpricelistv1-http-500), [502](#deleteinventoryindependentpricelistv1-http-502), [504](#deleteinventoryindependentpricelistv1-http-504) |
-| <a name="index-listinventoryindependentpricelistsv1"></a> `POST /api/inventory/v1/independent-price-list/list` | [`ListInventoryIndependentPriceListsV1`](#listinventoryindependentpricelistsv1) | [`InventoryV1IndependentPriceListListJSONRequestBody`](models-independent.md#independentpricelistlistrequest) | [`*IndependentPriceListListResponse`](models-independent.md#independentpricelistlistresponse) | [200](#listinventoryindependentpricelistsv1-http-200) — Поля `date`, `dateFrom`, `dateTo` и ещё 2 | [400](#listinventoryindependentpricelistsv1-http-400), [401](#listinventoryindependentpricelistsv1-http-401), [403](#listinventoryindependentpricelistsv1-http-403), [405](#listinventoryindependentpricelistsv1-http-405), [429](#listinventoryindependentpricelistsv1-http-429), [500](#listinventoryindependentpricelistsv1-http-500), [502](#listinventoryindependentpricelistsv1-http-502), [504](#listinventoryindependentpricelistsv1-http-504) |
-| <a name="index-updateinventoryindependentpricelistv1"></a> `POST /api/inventory/v1/independent-price-list/update` | [`UpdateInventoryIndependentPriceListV1`](#updateinventoryindependentpricelistv1) | [`InventoryV1IndependentPriceListUpdateJSONRequestBody`](models-independent.md#independentpricelistupdaterequest) | [`*IndependentPriceListSaveResponse`](models-independent.md#independentpricelistsaveresponse) | [200](#updateinventoryindependentpricelistv1-http-200) — Поля `messages`, `priceListId` | [400](#updateinventoryindependentpricelistv1-http-400), [401](#updateinventoryindependentpricelistv1-http-401), [403](#updateinventoryindependentpricelistv1-http-403), [404](#updateinventoryindependentpricelistv1-http-404), [405](#updateinventoryindependentpricelistv1-http-405), [429](#updateinventoryindependentpricelistv1-http-429), [500](#updateinventoryindependentpricelistv1-http-500), [502](#updateinventoryindependentpricelistv1-http-502), [504](#updateinventoryindependentpricelistv1-http-504) |
+| <a name="index-createinventoryindependentpricelistv1"></a> `POST /api/inventory/v1/independent-price-list/create` | [`CreateInventoryIndependentPriceListV1`](#createinventoryindependentpricelistv1) | [`InventoryV1IndependentPriceListCreateRequest`](models-independent.md#independentpricelistcreaterequest) | [`*IndependentPriceListSaveResponse`](models-independent.md#independentpricelistsaveresponse) | [200](#createinventoryindependentpricelistv1-http-200) — Поля `messages`, `priceListId` | [400](#createinventoryindependentpricelistv1-http-400), [401](#createinventoryindependentpricelistv1-http-401), [403](#createinventoryindependentpricelistv1-http-403), [405](#createinventoryindependentpricelistv1-http-405), [429](#createinventoryindependentpricelistv1-http-429), [500](#createinventoryindependentpricelistv1-http-500), [502](#createinventoryindependentpricelistv1-http-502), [504](#createinventoryindependentpricelistv1-http-504) |
+| <a name="index-deleteinventoryindependentpricelistv1"></a> `POST /api/inventory/v1/independent-price-list/delete` | [`DeleteInventoryIndependentPriceListV1`](#deleteinventoryindependentpricelistv1) | [`InventoryV1IndependentPriceListDeleteRequest`](models-independent.md#independentpricelistdeleterequest) | [`*IndependentPriceListDeleteResponse`](models-independent.md#independentpricelistdeleteresponse) | [200](#deleteinventoryindependentpricelistv1-http-200) — Поля `priceListId` | [400](#deleteinventoryindependentpricelistv1-http-400), [401](#deleteinventoryindependentpricelistv1-http-401), [403](#deleteinventoryindependentpricelistv1-http-403), [404](#deleteinventoryindependentpricelistv1-http-404), [405](#deleteinventoryindependentpricelistv1-http-405), [429](#deleteinventoryindependentpricelistv1-http-429), [500](#deleteinventoryindependentpricelistv1-http-500), [502](#deleteinventoryindependentpricelistv1-http-502), [504](#deleteinventoryindependentpricelistv1-http-504) |
+| <a name="index-listinventoryindependentpricelistsv1"></a> `POST /api/inventory/v1/independent-price-list/list` | [`ListInventoryIndependentPriceListsV1`](#listinventoryindependentpricelistsv1) | [`InventoryV1IndependentPriceListListRequest`](models-independent.md#independentpricelistlistrequest) | [`*IndependentPriceListListResponse`](models-independent.md#independentpricelistlistresponse) | [200](#listinventoryindependentpricelistsv1-http-200) — Поля `date`, `dateFrom`, `dateTo` и ещё 2 | [400](#listinventoryindependentpricelistsv1-http-400), [401](#listinventoryindependentpricelistsv1-http-401), [403](#listinventoryindependentpricelistsv1-http-403), [405](#listinventoryindependentpricelistsv1-http-405), [429](#listinventoryindependentpricelistsv1-http-429), [500](#listinventoryindependentpricelistsv1-http-500), [502](#listinventoryindependentpricelistsv1-http-502), [504](#listinventoryindependentpricelistsv1-http-504) |
+| <a name="index-updateinventoryindependentpricelistv1"></a> `POST /api/inventory/v1/independent-price-list/update` | [`UpdateInventoryIndependentPriceListV1`](#updateinventoryindependentpricelistv1) | [`InventoryV1IndependentPriceListUpdateRequest`](models-independent.md#independentpricelistupdaterequest) | [`*IndependentPriceListSaveResponse`](models-independent.md#independentpricelistsaveresponse) | [200](#updateinventoryindependentpricelistv1-http-200) — Поля `messages`, `priceListId` | [400](#updateinventoryindependentpricelistv1-http-400), [401](#updateinventoryindependentpricelistv1-http-401), [403](#updateinventoryindependentpricelistv1-http-403), [404](#updateinventoryindependentpricelistv1-http-404), [405](#updateinventoryindependentpricelistv1-http-405), [429](#updateinventoryindependentpricelistv1-http-429), [500](#updateinventoryindependentpricelistv1-http-500), [502](#updateinventoryindependentpricelistv1-http-502), [504](#updateinventoryindependentpricelistv1-http-504) |
 
 ## CreateInventoryIndependentPriceListV1
 
@@ -22,7 +22,7 @@
 Создаёт данные ресурса `independent-price-list` в группе «Inventory.IndependentPriceList».
 
 ```go
-CreateInventoryIndependentPriceListV1(ctx context.Context, request InventoryV1IndependentPriceListCreateJSONRequestBody, timeoutSeconds *int) (*IndependentPriceListSaveResponse, error)
+CreateInventoryIndependentPriceListV1(ctx context.Context, request InventoryV1IndependentPriceListCreateRequest, timeoutSeconds *int) (*IndependentPriceListSaveResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -33,7 +33,7 @@ CreateInventoryIndependentPriceListV1(ctx context.Context, request InventoryV1In
 
 ### Тело запроса
 
-Тип аргумента `request` — [`InventoryV1IndependentPriceListCreateJSONRequestBody`](../../api.gen.go#L29041).
+Тип аргумента `request` — [`InventoryV1IndependentPriceListCreateRequest`](../../models.gen.go#L2223).
 
 OpenAPI требует JSON-тело.
 
@@ -62,7 +62,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.InventoryV1IndependentPriceListCreateJSONRequestBody
+var request iikocloud.InventoryV1IndependentPriceListCreateRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -114,7 +114,7 @@ if err != nil {
 Удаляет данные ресурса `independent-price-list` в группе «Inventory.IndependentPriceList».
 
 ```go
-DeleteInventoryIndependentPriceListV1(ctx context.Context, request InventoryV1IndependentPriceListDeleteJSONRequestBody, timeoutSeconds *int) (*IndependentPriceListDeleteResponse, error)
+DeleteInventoryIndependentPriceListV1(ctx context.Context, request InventoryV1IndependentPriceListDeleteRequest, timeoutSeconds *int) (*IndependentPriceListDeleteResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -125,7 +125,7 @@ DeleteInventoryIndependentPriceListV1(ctx context.Context, request InventoryV1In
 
 ### Тело запроса
 
-Тип аргумента `request` — [`InventoryV1IndependentPriceListDeleteJSONRequestBody`](../../api.gen.go#L29044).
+Тип аргумента `request` — [`InventoryV1IndependentPriceListDeleteRequest`](../../models.gen.go#L2226).
 
 OpenAPI требует JSON-тело.
 
@@ -149,7 +149,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.InventoryV1IndependentPriceListDeleteJSONRequestBody
+var request iikocloud.InventoryV1IndependentPriceListDeleteRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -201,7 +201,7 @@ if err != nil {
 Получает список данные ресурса `independent-price-list` в группе «Inventory.IndependentPriceList».
 
 ```go
-ListInventoryIndependentPriceListsV1(ctx context.Context, request InventoryV1IndependentPriceListListJSONRequestBody, timeoutSeconds *int) (*IndependentPriceListListResponse, error)
+ListInventoryIndependentPriceListsV1(ctx context.Context, request InventoryV1IndependentPriceListListRequest, timeoutSeconds *int) (*IndependentPriceListListResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -212,7 +212,7 @@ ListInventoryIndependentPriceListsV1(ctx context.Context, request InventoryV1Ind
 
 ### Тело запроса
 
-Тип аргумента `request` — [`InventoryV1IndependentPriceListListJSONRequestBody`](../../api.gen.go#L29047).
+Тип аргумента `request` — [`InventoryV1IndependentPriceListListRequest`](../../models.gen.go#L2229).
 
 OpenAPI требует JSON-тело.
 
@@ -238,7 +238,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.InventoryV1IndependentPriceListListJSONRequestBody
+var request iikocloud.InventoryV1IndependentPriceListListRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -305,7 +305,7 @@ if err != nil {
 Обновляет данные ресурса `independent-price-list` в группе «Inventory.IndependentPriceList».
 
 ```go
-UpdateInventoryIndependentPriceListV1(ctx context.Context, request InventoryV1IndependentPriceListUpdateJSONRequestBody, timeoutSeconds *int) (*IndependentPriceListSaveResponse, error)
+UpdateInventoryIndependentPriceListV1(ctx context.Context, request InventoryV1IndependentPriceListUpdateRequest, timeoutSeconds *int) (*IndependentPriceListSaveResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -316,7 +316,7 @@ UpdateInventoryIndependentPriceListV1(ctx context.Context, request InventoryV1In
 
 ### Тело запроса
 
-Тип аргумента `request` — [`InventoryV1IndependentPriceListUpdateJSONRequestBody`](../../api.gen.go#L29050).
+Тип аргумента `request` — [`InventoryV1IndependentPriceListUpdateRequest`](../../models.gen.go#L2232).
 
 OpenAPI требует JSON-тело.
 
@@ -345,7 +345,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.InventoryV1IndependentPriceListUpdateJSONRequestBody
+var request iikocloud.InventoryV1IndependentPriceListUpdateRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }

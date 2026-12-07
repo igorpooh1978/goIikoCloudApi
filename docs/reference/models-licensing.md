@@ -6,7 +6,7 @@
 
 ## iikotransport-publicapi-contracts-licensing-getlicenselistrequest
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Licensing.GetLicenseListRequest`. Go [`IikoTransportPublicApiContractsLicensingGetLicenseListRequest`](../../api.gen.go#L20033).
+OpenAPI `iikoTransport.PublicApi.Contracts.Licensing.GetLicenseListRequest`. Go [`ContractsLicensingGetLicenseListRequest`](../../models.gen.go#L876).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -18,12 +18,12 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Licensing.GetLicenseListRequest`. Go 
 
 ## iikotransport-publicapi-contracts-licensing-getlicenselistresponse
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Licensing.GetLicenseListResponse`. Go [`IikoTransportPublicApiContractsLicensingGetLicenseListResponse`](../../api.gen.go#L20039).
+OpenAPI `iikoTransport.PublicApi.Contracts.Licensing.GetLicenseListResponse`. Go [`ContractsLicensingGetLicenseListResponse`](../../models.gen.go#L879).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
 | `correlationId` | Идентификатор вызова для диагностики и обращения в поддержку. | `string` (`uuid`) | обязательное | — |
-| `organizationLicenses` | Список — организация / `licenses`. | массив [`IikoTransportPublicApiContractsLicensingOrganizationLicenseInfo`](models-licensing.md#iikotransport-publicapi-contracts-licensing-organizationlicenseinfo) | обязательное | — |
+| `organizationLicenses` | Список — организация / `licenses`. | массив [`ContractsLicensingOrganizationLicenseInfo`](models-licensing.md#iikotransport-publicapi-contracts-licensing-organizationlicenseinfo) | обязательное | — |
 
 Используется в операциях
 
@@ -31,7 +31,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Licensing.GetLicenseListResponse`. Go
 
 ## iikotransport-publicapi-contracts-licensing-licenseitem
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Licensing.LicenseItem`. Go [`IikoTransportPublicApiContractsLicensingLicenseItem`](../../api.gen.go#L20048).
+OpenAPI `iikoTransport.PublicApi.Contracts.Licensing.LicenseItem`. Go [`ContractsLicensingLicenseItem`](../../models.gen.go#L882).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -43,10 +43,10 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Licensing.LicenseItem`. Go [`IikoTran
 
 ## iikotransport-publicapi-contracts-licensing-organizationlicenseinfo
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Licensing.OrganizationLicenseInfo`. Go [`IikoTransportPublicApiContractsLicensingOrganizationLicenseInfo`](../../api.gen.go#L20066).
+OpenAPI `iikoTransport.PublicApi.Contracts.Licensing.OrganizationLicenseInfo`. Go [`ContractsLicensingOrganizationLicenseInfo`](../../models.gen.go#L885).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
 | `isChain` | Подробности приведены в описании схемы OpenAPI. | `boolean` | обязательное | — |
-| `licenses` | Подробности приведены в описании схемы OpenAPI. | массив [`IikoTransportPublicApiContractsLicensingLicenseItem`](models-licensing.md#iikotransport-publicapi-contracts-licensing-licenseitem) | обязательное | — |
+| `licenses` | Подробности приведены в описании схемы OpenAPI. | массив [`ContractsLicensingLicenseItem`](models-licensing.md#iikotransport-publicapi-contracts-licensing-licenseitem) | обязательное | — |
 | `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | обязательное | — |

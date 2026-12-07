@@ -8,7 +8,7 @@
 
 | HTTP | Метод Connection | Request | Response | Успех | Ошибки по OpenAPI |
 | --- | --- | --- | --- | --- | --- |
-| <a name="index-listinventorypricelistsv1"></a> `POST /api/inventory/v1/price-list/list` | [`ListInventoryPriceListsV1`](#listinventorypricelistsv1) | [`InventoryV1PriceListListJSONRequestBody`](models-price.md#pricelistdeltarequest) | [`*PriceListDeltaResponse`](models-price.md#pricelistdeltaresponse) | [200](#listinventorypricelistsv1-http-200) — Поля `deletedItemIds`, `items`, `targetDate` и ещё 1 | [400](#listinventorypricelistsv1-http-400), [401](#listinventorypricelistsv1-http-401), [403](#listinventorypricelistsv1-http-403), [405](#listinventorypricelistsv1-http-405), [429](#listinventorypricelistsv1-http-429), [500](#listinventorypricelistsv1-http-500), [502](#listinventorypricelistsv1-http-502), [504](#listinventorypricelistsv1-http-504) |
+| <a name="index-listinventorypricelistsv1"></a> `POST /api/inventory/v1/price-list/list` | [`ListInventoryPriceListsV1`](#listinventorypricelistsv1) | [`InventoryV1PriceListListRequest`](models-price.md#pricelistdeltarequest) | [`*PriceListDeltaResponse`](models-price.md#pricelistdeltaresponse) | [200](#listinventorypricelistsv1-http-200) — Поля `deletedItemIds`, `items`, `targetDate` и ещё 1 | [400](#listinventorypricelistsv1-http-400), [401](#listinventorypricelistsv1-http-401), [403](#listinventorypricelistsv1-http-403), [405](#listinventorypricelistsv1-http-405), [429](#listinventorypricelistsv1-http-429), [500](#listinventorypricelistsv1-http-500), [502](#listinventorypricelistsv1-http-502), [504](#listinventorypricelistsv1-http-504) |
 
 ## ListInventoryPriceListsV1
 
@@ -19,7 +19,7 @@
 Получает список данные ресурса `price-list` в группе «Inventory.PriceList».
 
 ```go
-ListInventoryPriceListsV1(ctx context.Context, request InventoryV1PriceListListJSONRequestBody, timeoutSeconds *int) (*PriceListDeltaResponse, error)
+ListInventoryPriceListsV1(ctx context.Context, request InventoryV1PriceListListRequest, timeoutSeconds *int) (*PriceListDeltaResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -30,7 +30,7 @@ ListInventoryPriceListsV1(ctx context.Context, request InventoryV1PriceListListJ
 
 ### Тело запроса
 
-Тип аргумента `request` — [`InventoryV1PriceListListJSONRequestBody`](../../api.gen.go#L29133).
+Тип аргумента `request` — [`InventoryV1PriceListListRequest`](../../models.gen.go#L2301).
 
 OpenAPI требует JSON-тело.
 
@@ -61,7 +61,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.InventoryV1PriceListListJSONRequestBody
+var request iikocloud.InventoryV1PriceListListRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }

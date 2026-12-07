@@ -8,7 +8,7 @@
 
 | HTTP | Метод Connection | Request | Response | Успех | Ошибки по OpenAPI |
 | --- | --- | --- | --- | --- | --- |
-| <a name="index-listfinanceaccounttypesv1"></a> `POST /api/finance/v1/account-type/list` | [`ListFinanceAccountTypesV1`](#listfinanceaccounttypesv1) | [`FinanceV1AccountTypeListJSONRequestBody`](models-account.md#accounttypelistrequest) | [`*[]AccountType`](models-account.md#accounttype) | [200](#listfinanceaccounttypesv1-http-200) — Массив элементов `AccountType` | [400](#listfinanceaccounttypesv1-http-400), [401](#listfinanceaccounttypesv1-http-401), [403](#listfinanceaccounttypesv1-http-403), [429](#listfinanceaccounttypesv1-http-429), [500](#listfinanceaccounttypesv1-http-500) |
+| <a name="index-listfinanceaccounttypesv1"></a> `POST /api/finance/v1/account-type/list` | [`ListFinanceAccountTypesV1`](#listfinanceaccounttypesv1) | [`FinanceV1AccountTypeListRequest`](models-account.md#accounttypelistrequest) | [`*[]AccountType`](models-account.md#accounttype) | [200](#listfinanceaccounttypesv1-http-200) — Массив элементов `AccountType` | [400](#listfinanceaccounttypesv1-http-400), [401](#listfinanceaccounttypesv1-http-401), [403](#listfinanceaccounttypesv1-http-403), [429](#listfinanceaccounttypesv1-http-429), [500](#listfinanceaccounttypesv1-http-500) |
 
 ## ListFinanceAccountTypesV1
 
@@ -19,7 +19,7 @@
 Получает список данные ресурса `account-type` в группе «Finance.AccountType».
 
 ```go
-ListFinanceAccountTypesV1(ctx context.Context, request FinanceV1AccountTypeListJSONRequestBody, timeoutSeconds *int) (*[]AccountType, error)
+ListFinanceAccountTypesV1(ctx context.Context, request FinanceV1AccountTypeListRequest, timeoutSeconds *int) (*[]AccountType, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -30,7 +30,7 @@ ListFinanceAccountTypesV1(ctx context.Context, request FinanceV1AccountTypeListJ
 
 ### Тело запроса
 
-Тип аргумента `request` — [`FinanceV1AccountTypeListJSONRequestBody`](../../api.gen.go#L28793).
+Тип аргумента `request` — [`FinanceV1AccountTypeListRequest`](../../models.gen.go#L1707).
 
 OpenAPI требует JSON-тело.
 
@@ -49,7 +49,7 @@ OpenAPI не перечисляет отдельные поля для этог�
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.FinanceV1AccountTypeListJSONRequestBody
+var request iikocloud.FinanceV1AccountTypeListRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }

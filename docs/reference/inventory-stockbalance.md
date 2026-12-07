@@ -8,7 +8,7 @@
 
 | HTTP | Метод Connection | Request | Response | Успех | Ошибки по OpenAPI |
 | --- | --- | --- | --- | --- | --- |
-| <a name="index-listinventorystockbalancesv1"></a> `POST /api/inventory/v1/stock_balance/list` | [`ListInventoryStockBalancesV1`](#listinventorystockbalancesv1) | [`InventoryV1StockBalanceListJSONRequestBody`](models-stock.md#stockbalancelistrequest) | [`*StockBalanceListResponse`](models-stock.md#stockbalancelistresponse) | [200](#listinventorystockbalancesv1-http-200) — Поля `balanceAt`, `currencyCode`, `generatedAt` и ещё 2 | [400](#listinventorystockbalancesv1-http-400), [401](#listinventorystockbalancesv1-http-401), [403](#listinventorystockbalancesv1-http-403), [429](#listinventorystockbalancesv1-http-429), [500](#listinventorystockbalancesv1-http-500), [502](#listinventorystockbalancesv1-http-502), [504](#listinventorystockbalancesv1-http-504) |
+| <a name="index-listinventorystockbalancesv1"></a> `POST /api/inventory/v1/stock_balance/list` | [`ListInventoryStockBalancesV1`](#listinventorystockbalancesv1) | [`InventoryV1StockBalanceListRequest`](models-stock.md#stockbalancelistrequest) | [`*StockBalanceListResponse`](models-stock.md#stockbalancelistresponse) | [200](#listinventorystockbalancesv1-http-200) — Поля `balanceAt`, `currencyCode`, `generatedAt` и ещё 2 | [400](#listinventorystockbalancesv1-http-400), [401](#listinventorystockbalancesv1-http-401), [403](#listinventorystockbalancesv1-http-403), [429](#listinventorystockbalancesv1-http-429), [500](#listinventorystockbalancesv1-http-500), [502](#listinventorystockbalancesv1-http-502), [504](#listinventorystockbalancesv1-http-504) |
 
 ## ListInventoryStockBalancesV1
 
@@ -19,7 +19,7 @@
 Получает список данные ресурса `stock_balance` в группе «Inventory.StockBalance».
 
 ```go
-ListInventoryStockBalancesV1(ctx context.Context, request InventoryV1StockBalanceListJSONRequestBody, timeoutSeconds *int) (*StockBalanceListResponse, error)
+ListInventoryStockBalancesV1(ctx context.Context, request InventoryV1StockBalanceListRequest, timeoutSeconds *int) (*StockBalanceListResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -30,7 +30,7 @@ ListInventoryStockBalancesV1(ctx context.Context, request InventoryV1StockBalanc
 
 ### Тело запроса
 
-Тип аргумента `request` — [`InventoryV1StockBalanceListJSONRequestBody`](../../api.gen.go#L29216).
+Тип аргумента `request` — [`InventoryV1StockBalanceListRequest`](../../models.gen.go#L2367).
 
 OpenAPI требует JSON-тело.
 
@@ -61,7 +61,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.InventoryV1StockBalanceListJSONRequestBody
+var request iikocloud.InventoryV1StockBalanceListRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }

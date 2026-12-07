@@ -8,25 +8,25 @@
 
 | HTTP | Метод Connection | Request | Response | Успех | Ошибки по OpenAPI |
 | --- | --- | --- | --- | --- | --- |
-| <a name="index-createnomenclatureassemblychartv1"></a> `POST /api/nomenclature/v1/assembly-chart/create` | [`CreateNomenclatureAssemblyChartV1`](#createnomenclatureassemblychartv1) · deprecated | [`NomenclatureV1AssemblyChartCreateJSONRequestBody`](models-create.md#createrequest) | [`*AssemblyChartCommonResponse`](models-assembly.md#assemblychartcommonresponse) | [201](#createnomenclatureassemblychartv1-http-201) — Объект создан, поля `id` | [400](#createnomenclatureassemblychartv1-http-400), [401](#createnomenclatureassemblychartv1-http-401), [403](#createnomenclatureassemblychartv1-http-403), [429](#createnomenclatureassemblychartv1-http-429), [500](#createnomenclatureassemblychartv1-http-500), [502](#createnomenclatureassemblychartv1-http-502) |
-| <a name="index-deletenomenclatureassemblychartv1"></a> `POST /api/nomenclature/v1/assembly-chart/delete` | [`DeleteNomenclatureAssemblyChartV1`](#deletenomenclatureassemblychartv1) · deprecated | [`NomenclatureV1AssemblyChartDeleteJSONRequestBody`](models-delete.md#deleterequest) | [`*AssemblyChartCommonResponse`](models-assembly.md#assemblychartcommonresponse) | [200](#deletenomenclatureassemblychartv1-http-200) — Поля `id` | [400](#deletenomenclatureassemblychartv1-http-400), [401](#deletenomenclatureassemblychartv1-http-401), [403](#deletenomenclatureassemblychartv1-http-403), [429](#deletenomenclatureassemblychartv1-http-429), [500](#deletenomenclatureassemblychartv1-http-500), [502](#deletenomenclatureassemblychartv1-http-502) |
-| <a name="index-getnomenclatureassemblychartv1"></a> `POST /api/nomenclature/v1/assembly-chart/get` | [`GetNomenclatureAssemblyChartV1`](#getnomenclatureassemblychartv1) · deprecated | [`NomenclatureV1AssemblyChartGetJSONRequestBody`](models-get.md#getrequest) | [`*AssemblyChartResponse`](models-assembly.md#assemblychartresponse) | [200](#getnomenclatureassemblychartv1-http-200) — Поля `appearance`, `assembledQuantity`, `dateFrom` и ещё 11 | [400](#getnomenclatureassemblychartv1-http-400), [401](#getnomenclatureassemblychartv1-http-401), [403](#getnomenclatureassemblychartv1-http-403), [429](#getnomenclatureassemblychartv1-http-429), [500](#getnomenclatureassemblychartv1-http-500), [502](#getnomenclatureassemblychartv1-http-502) |
-| <a name="index-listnomenclatureassemblychartsv1"></a> `POST /api/nomenclature/v1/assembly-chart/list` | [`ListNomenclatureAssemblyChartsV1`](#listnomenclatureassemblychartsv1) · deprecated | [`NomenclatureV1AssemblyChartListJSONRequestBody`](models-list.md#listrequest) | [`*ListResponse`](models-list.md#listresponse) | [200](#listnomenclatureassemblychartsv1-http-200) — Поля `count`, `items` | [400](#listnomenclatureassemblychartsv1-http-400), [401](#listnomenclatureassemblychartsv1-http-401), [403](#listnomenclatureassemblychartsv1-http-403), [429](#listnomenclatureassemblychartsv1-http-429), [500](#listnomenclatureassemblychartsv1-http-500), [502](#listnomenclatureassemblychartsv1-http-502) |
-| <a name="index-updatenomenclatureassemblychartv1"></a> `POST /api/nomenclature/v1/assembly-chart/update` | [`UpdateNomenclatureAssemblyChartV1`](#updatenomenclatureassemblychartv1) · deprecated | [`NomenclatureV1AssemblyChartUpdateJSONRequestBody`](models-internal-document-assembly-chart-v1.md#internal-document-assembly-chart-v1-saverequest) | [`*AssemblyChartCommonResponse`](models-assembly.md#assemblychartcommonresponse) | [200](#updatenomenclatureassemblychartv1-http-200) — Поля `id` | [400](#updatenomenclatureassemblychartv1-http-400), [401](#updatenomenclatureassemblychartv1-http-401), [403](#updatenomenclatureassemblychartv1-http-403), [429](#updatenomenclatureassemblychartv1-http-429), [500](#updatenomenclatureassemblychartv1-http-500), [502](#updatenomenclatureassemblychartv1-http-502) |
-| <a name="index-getnomenclatureassemblychartassembledv2"></a> `POST /api/nomenclature/v2/assembly-chart/assembled` | [`GetNomenclatureAssemblyChartAssembledV2`](#getnomenclatureassemblychartassembledv2) | [`NomenclatureV2AssemblyChartAssembledJSONRequestBody`](models-assembled.md#assembledrequest) | [`*AssemblyChartResponse`](models-assembly.md#assemblychartresponse) | [200](#getnomenclatureassemblychartassembledv2-http-200) — Поля `appearance`, `assembledQuantity`, `dateFrom` и ещё 11 | [400](#getnomenclatureassemblychartassembledv2-http-400), [401](#getnomenclatureassemblychartassembledv2-http-401), [403](#getnomenclatureassemblychartassembledv2-http-403), [429](#getnomenclatureassemblychartassembledv2-http-429), [500](#getnomenclatureassemblychartassembledv2-http-500), [502](#getnomenclatureassemblychartassembledv2-http-502) |
-| <a name="index-createnomenclatureassemblychartv2"></a> `POST /api/nomenclature/v2/assembly-chart/create` | [`CreateNomenclatureAssemblyChartV2`](#createnomenclatureassemblychartv2) | [`NomenclatureV2AssemblyChartCreateJSONRequestBody`](models-create.md#createrequest) | [`*AssemblyChartCommonResponse`](models-assembly.md#assemblychartcommonresponse) | [201](#createnomenclatureassemblychartv2-http-201) — Объект создан, поля `id` | [400](#createnomenclatureassemblychartv2-http-400), [401](#createnomenclatureassemblychartv2-http-401), [403](#createnomenclatureassemblychartv2-http-403), [429](#createnomenclatureassemblychartv2-http-429), [500](#createnomenclatureassemblychartv2-http-500), [502](#createnomenclatureassemblychartv2-http-502) |
-| <a name="index-deletenomenclatureassemblychartv2"></a> `POST /api/nomenclature/v2/assembly-chart/delete` | [`DeleteNomenclatureAssemblyChartV2`](#deletenomenclatureassemblychartv2) | [`NomenclatureV2AssemblyChartDeleteJSONRequestBody`](models-delete.md#deleterequest) | [`*AssemblyChartCommonResponse`](models-assembly.md#assemblychartcommonresponse) | [200](#deletenomenclatureassemblychartv2-http-200) — Поля `id` | [400](#deletenomenclatureassemblychartv2-http-400), [401](#deletenomenclatureassemblychartv2-http-401), [403](#deletenomenclatureassemblychartv2-http-403), [429](#deletenomenclatureassemblychartv2-http-429), [500](#deletenomenclatureassemblychartv2-http-500), [502](#deletenomenclatureassemblychartv2-http-502) |
-| <a name="index-getnomenclatureassemblychartv2"></a> `POST /api/nomenclature/v2/assembly-chart/get` | [`GetNomenclatureAssemblyChartV2`](#getnomenclatureassemblychartv2) | [`NomenclatureV2AssemblyChartGetJSONRequestBody`](models-get.md#getrequest) | [`*AssemblyChartResponse`](models-assembly.md#assemblychartresponse) | [200](#getnomenclatureassemblychartv2-http-200) — Поля `appearance`, `assembledQuantity`, `dateFrom` и ещё 11 | [400](#getnomenclatureassemblychartv2-http-400), [401](#getnomenclatureassemblychartv2-http-401), [403](#getnomenclatureassemblychartv2-http-403), [429](#getnomenclatureassemblychartv2-http-429), [500](#getnomenclatureassemblychartv2-http-500), [502](#getnomenclatureassemblychartv2-http-502) |
-| <a name="index-listnomenclatureassemblychartsv2"></a> `POST /api/nomenclature/v2/assembly-chart/list` | [`ListNomenclatureAssemblyChartsV2`](#listnomenclatureassemblychartsv2) | [`NomenclatureV2AssemblyChartListJSONRequestBody`](models-assembly.md#assemblychartlistrequest) | [`*AssemblyChartListResponse`](models-assembly.md#assemblychartlistresponse) | [200](#listnomenclatureassemblychartsv2-http-200) — Поля `deletedAssemblyChartIds`, `deletedPreparedChartIds`, `items` и ещё 2 | [400](#listnomenclatureassemblychartsv2-http-400), [401](#listnomenclatureassemblychartsv2-http-401), [403](#listnomenclatureassemblychartsv2-http-403), [429](#listnomenclatureassemblychartsv2-http-429), [500](#listnomenclatureassemblychartsv2-http-500), [502](#listnomenclatureassemblychartsv2-http-502) |
-| <a name="index-getnomenclatureassemblychartpreparedv2"></a> `POST /api/nomenclature/v2/assembly-chart/prepared` | [`GetNomenclatureAssemblyChartPreparedV2`](#getnomenclatureassemblychartpreparedv2) | [`NomenclatureV2AssemblyChartPreparedJSONRequestBody`](models-prepared.md#preparedrequest) | [`*PreparedChartDto`](models-prepared.md#preparedchartdto) | [200](#getnomenclatureassemblychartpreparedv2-http-200) — Поля `assembledQuantity`, `dateFrom`, `dateTo` и ещё 5 | [400](#getnomenclatureassemblychartpreparedv2-http-400), [401](#getnomenclatureassemblychartpreparedv2-http-401), [403](#getnomenclatureassemblychartpreparedv2-http-403), [429](#getnomenclatureassemblychartpreparedv2-http-429), [500](#getnomenclatureassemblychartpreparedv2-http-500), [502](#getnomenclatureassemblychartpreparedv2-http-502) |
-| <a name="index-getnomenclatureassemblycharttreev2"></a> `POST /api/nomenclature/v2/assembly-chart/tree` | [`GetNomenclatureAssemblyChartTreeV2`](#getnomenclatureassemblycharttreev2) | [`NomenclatureV2AssemblyChartTreeJSONRequestBody`](models-tree.md#treerequest) | [`*ChartTreeNodeDto`](models-chart.md#charttreenodedto) | [200](#getnomenclatureassemblycharttreev2-http-200) — Поля `assembledQuantity`, `hasChart`, `id` и ещё 9 | [400](#getnomenclatureassemblycharttreev2-http-400), [401](#getnomenclatureassemblycharttreev2-http-401), [403](#getnomenclatureassemblycharttreev2-http-403), [429](#getnomenclatureassemblycharttreev2-http-429), [500](#getnomenclatureassemblycharttreev2-http-500), [502](#getnomenclatureassemblycharttreev2-http-502) |
-| <a name="index-updatenomenclatureassemblychartv2"></a> `POST /api/nomenclature/v2/assembly-chart/update` | [`UpdateNomenclatureAssemblyChartV2`](#updatenomenclatureassemblychartv2) | [`NomenclatureV2AssemblyChartUpdateJSONRequestBody`](models-internal-document-assembly-chart-v2.md#internal-document-assembly-chart-v2-saverequest) | [`*AssemblyChartCommonResponse`](models-assembly.md#assemblychartcommonresponse) | [200](#updatenomenclatureassemblychartv2-http-200) — Поля `id` | [400](#updatenomenclatureassemblychartv2-http-400), [401](#updatenomenclatureassemblychartv2-http-401), [403](#updatenomenclatureassemblychartv2-http-403), [429](#updatenomenclatureassemblychartv2-http-429), [500](#updatenomenclatureassemblychartv2-http-500), [502](#updatenomenclatureassemblychartv2-http-502) |
-| <a name="index-createnomenclatureassemblychartv3"></a> `POST /api/nomenclature/v3/assembly-chart/create` | [`CreateNomenclatureAssemblyChartV3`](#createnomenclatureassemblychartv3) | [`NomenclatureV3AssemblyChartCreateJSONRequestBody`](models-create.md#createrequestv3) | [`*AssemblyChartCommonResponseV3`](models-assembly.md#assemblychartcommonresponsev3) | [201](#createnomenclatureassemblychartv3-http-201) — Объект создан, поля `id` | [400](#createnomenclatureassemblychartv3-http-400), [401](#createnomenclatureassemblychartv3-http-401), [403](#createnomenclatureassemblychartv3-http-403), [429](#createnomenclatureassemblychartv3-http-429), [500](#createnomenclatureassemblychartv3-http-500), [502](#createnomenclatureassemblychartv3-http-502) |
-| <a name="index-deletenomenclatureassemblychartv3"></a> `POST /api/nomenclature/v3/assembly-chart/delete` | [`DeleteNomenclatureAssemblyChartV3`](#deletenomenclatureassemblychartv3) | [`NomenclatureV3AssemblyChartDeleteJSONRequestBody`](models-delete.md#deleterequestv3) | [`*AssemblyChartCommonResponseV3`](models-assembly.md#assemblychartcommonresponsev3) | [200](#deletenomenclatureassemblychartv3-http-200) — Поля `id` | [400](#deletenomenclatureassemblychartv3-http-400), [401](#deletenomenclatureassemblychartv3-http-401), [403](#deletenomenclatureassemblychartv3-http-403), [429](#deletenomenclatureassemblychartv3-http-429), [500](#deletenomenclatureassemblychartv3-http-500), [502](#deletenomenclatureassemblychartv3-http-502) |
-| <a name="index-getnomenclatureassemblychartv3"></a> `POST /api/nomenclature/v3/assembly-chart/get` | [`GetNomenclatureAssemblyChartV3`](#getnomenclatureassemblychartv3) | [`NomenclatureV3AssemblyChartGetJSONRequestBody`](models-get.md#getrequestv3) | [`*AssemblyChartResponseV3`](models-assembly.md#assemblychartresponsev3) | [200](#getnomenclatureassemblychartv3-http-200) — Поля `appearance`, `assembledQuantity`, `dateFrom` и ещё 11 | [400](#getnomenclatureassemblychartv3-http-400), [401](#getnomenclatureassemblychartv3-http-401), [403](#getnomenclatureassemblychartv3-http-403), [429](#getnomenclatureassemblychartv3-http-429), [500](#getnomenclatureassemblychartv3-http-500), [502](#getnomenclatureassemblychartv3-http-502) |
-| <a name="index-listnomenclatureassemblychartsv3"></a> `POST /api/nomenclature/v3/assembly-chart/list` | [`ListNomenclatureAssemblyChartsV3`](#listnomenclatureassemblychartsv3) | [`NomenclatureV3AssemblyChartListJSONRequestBody`](models-assembly.md#assemblychartlistrequestv3) | [`*AssemblyChartListResponseV3`](models-assembly.md#assemblychartlistresponsev3) | [200](#listnomenclatureassemblychartsv3-http-200) — Поля `count`, `deletedAssemblyChartIds`, `items` и ещё 2 | [400](#listnomenclatureassemblychartsv3-http-400), [401](#listnomenclatureassemblychartsv3-http-401), [403](#listnomenclatureassemblychartsv3-http-403), [429](#listnomenclatureassemblychartsv3-http-429), [500](#listnomenclatureassemblychartsv3-http-500), [502](#listnomenclatureassemblychartsv3-http-502) |
-| <a name="index-getnomenclatureassemblychartresolvev3"></a> `POST /api/nomenclature/v3/assembly-chart/resolve` | [`GetNomenclatureAssemblyChartResolveV3`](#getnomenclatureassemblychartresolvev3) | [`NomenclatureV3AssemblyChartResolveJSONRequestBody`](models-resolve.md#resolverequestv3) | [`*ResolveResponseV3`](models-resolve.md#resolveresponsev3) | [200](#getnomenclatureassemblychartresolvev3-http-200) — Поля `assembled`, `prepared`, `tree` и ещё 1 | [400](#getnomenclatureassemblychartresolvev3-http-400), [401](#getnomenclatureassemblychartresolvev3-http-401), [403](#getnomenclatureassemblychartresolvev3-http-403), [404](#getnomenclatureassemblychartresolvev3-http-404), [429](#getnomenclatureassemblychartresolvev3-http-429), [500](#getnomenclatureassemblychartresolvev3-http-500), [502](#getnomenclatureassemblychartresolvev3-http-502) |
-| <a name="index-updatenomenclatureassemblychartv3"></a> `POST /api/nomenclature/v3/assembly-chart/update` | [`UpdateNomenclatureAssemblyChartV3`](#updatenomenclatureassemblychartv3) | [`NomenclatureV3AssemblyChartUpdateJSONRequestBody`](models-internal-document-assembly-chart-v3.md#internal-document-assembly-chart-v3-saverequestv3) | [`*AssemblyChartCommonResponseV3`](models-assembly.md#assemblychartcommonresponsev3) | [200](#updatenomenclatureassemblychartv3-http-200) — Поля `id` | [400](#updatenomenclatureassemblychartv3-http-400), [401](#updatenomenclatureassemblychartv3-http-401), [403](#updatenomenclatureassemblychartv3-http-403), [429](#updatenomenclatureassemblychartv3-http-429), [500](#updatenomenclatureassemblychartv3-http-500), [502](#updatenomenclatureassemblychartv3-http-502) |
+| <a name="index-createnomenclatureassemblychartv1"></a> `POST /api/nomenclature/v1/assembly-chart/create` | [`CreateNomenclatureAssemblyChartV1`](#createnomenclatureassemblychartv1) · deprecated | [`NomenclatureV1AssemblyChartCreateRequest`](models-create.md#createrequest) | [`*AssemblyChartCommonResponse`](models-assembly.md#assemblychartcommonresponse) | [201](#createnomenclatureassemblychartv1-http-201) — Объект создан, поля `id` | [400](#createnomenclatureassemblychartv1-http-400), [401](#createnomenclatureassemblychartv1-http-401), [403](#createnomenclatureassemblychartv1-http-403), [429](#createnomenclatureassemblychartv1-http-429), [500](#createnomenclatureassemblychartv1-http-500), [502](#createnomenclatureassemblychartv1-http-502) |
+| <a name="index-deletenomenclatureassemblychartv1"></a> `POST /api/nomenclature/v1/assembly-chart/delete` | [`DeleteNomenclatureAssemblyChartV1`](#deletenomenclatureassemblychartv1) · deprecated | [`NomenclatureV1AssemblyChartDeleteRequest`](models-delete.md#deleterequest) | [`*AssemblyChartCommonResponse`](models-assembly.md#assemblychartcommonresponse) | [200](#deletenomenclatureassemblychartv1-http-200) — Поля `id` | [400](#deletenomenclatureassemblychartv1-http-400), [401](#deletenomenclatureassemblychartv1-http-401), [403](#deletenomenclatureassemblychartv1-http-403), [429](#deletenomenclatureassemblychartv1-http-429), [500](#deletenomenclatureassemblychartv1-http-500), [502](#deletenomenclatureassemblychartv1-http-502) |
+| <a name="index-getnomenclatureassemblychartv1"></a> `POST /api/nomenclature/v1/assembly-chart/get` | [`GetNomenclatureAssemblyChartV1`](#getnomenclatureassemblychartv1) · deprecated | [`NomenclatureV1AssemblyChartGetRequest`](models-get.md#getrequest) | [`*AssemblyChartResponse`](models-assembly.md#assemblychartresponse) | [200](#getnomenclatureassemblychartv1-http-200) — Поля `appearance`, `assembledQuantity`, `dateFrom` и ещё 11 | [400](#getnomenclatureassemblychartv1-http-400), [401](#getnomenclatureassemblychartv1-http-401), [403](#getnomenclatureassemblychartv1-http-403), [429](#getnomenclatureassemblychartv1-http-429), [500](#getnomenclatureassemblychartv1-http-500), [502](#getnomenclatureassemblychartv1-http-502) |
+| <a name="index-listnomenclatureassemblychartsv1"></a> `POST /api/nomenclature/v1/assembly-chart/list` | [`ListNomenclatureAssemblyChartsV1`](#listnomenclatureassemblychartsv1) · deprecated | [`NomenclatureV1AssemblyChartListRequest`](models-list.md#listrequest) | [`*ListResponse`](models-list.md#listresponse) | [200](#listnomenclatureassemblychartsv1-http-200) — Поля `count`, `items` | [400](#listnomenclatureassemblychartsv1-http-400), [401](#listnomenclatureassemblychartsv1-http-401), [403](#listnomenclatureassemblychartsv1-http-403), [429](#listnomenclatureassemblychartsv1-http-429), [500](#listnomenclatureassemblychartsv1-http-500), [502](#listnomenclatureassemblychartsv1-http-502) |
+| <a name="index-updatenomenclatureassemblychartv1"></a> `POST /api/nomenclature/v1/assembly-chart/update` | [`UpdateNomenclatureAssemblyChartV1`](#updatenomenclatureassemblychartv1) · deprecated | [`NomenclatureV1AssemblyChartUpdateRequest`](models-internal-document-assembly-chart-v1.md#internal-document-assembly-chart-v1-saverequest) | [`*AssemblyChartCommonResponse`](models-assembly.md#assemblychartcommonresponse) | [200](#updatenomenclatureassemblychartv1-http-200) — Поля `id` | [400](#updatenomenclatureassemblychartv1-http-400), [401](#updatenomenclatureassemblychartv1-http-401), [403](#updatenomenclatureassemblychartv1-http-403), [429](#updatenomenclatureassemblychartv1-http-429), [500](#updatenomenclatureassemblychartv1-http-500), [502](#updatenomenclatureassemblychartv1-http-502) |
+| <a name="index-getnomenclatureassemblychartassembledv2"></a> `POST /api/nomenclature/v2/assembly-chart/assembled` | [`GetNomenclatureAssemblyChartAssembledV2`](#getnomenclatureassemblychartassembledv2) | [`NomenclatureV2AssemblyChartAssembledRequest`](models-assembled.md#assembledrequest) | [`*AssemblyChartResponse`](models-assembly.md#assemblychartresponse) | [200](#getnomenclatureassemblychartassembledv2-http-200) — Поля `appearance`, `assembledQuantity`, `dateFrom` и ещё 11 | [400](#getnomenclatureassemblychartassembledv2-http-400), [401](#getnomenclatureassemblychartassembledv2-http-401), [403](#getnomenclatureassemblychartassembledv2-http-403), [429](#getnomenclatureassemblychartassembledv2-http-429), [500](#getnomenclatureassemblychartassembledv2-http-500), [502](#getnomenclatureassemblychartassembledv2-http-502) |
+| <a name="index-createnomenclatureassemblychartv2"></a> `POST /api/nomenclature/v2/assembly-chart/create` | [`CreateNomenclatureAssemblyChartV2`](#createnomenclatureassemblychartv2) | [`NomenclatureV2AssemblyChartCreateRequest`](models-create.md#createrequest) | [`*AssemblyChartCommonResponse`](models-assembly.md#assemblychartcommonresponse) | [201](#createnomenclatureassemblychartv2-http-201) — Объект создан, поля `id` | [400](#createnomenclatureassemblychartv2-http-400), [401](#createnomenclatureassemblychartv2-http-401), [403](#createnomenclatureassemblychartv2-http-403), [429](#createnomenclatureassemblychartv2-http-429), [500](#createnomenclatureassemblychartv2-http-500), [502](#createnomenclatureassemblychartv2-http-502) |
+| <a name="index-deletenomenclatureassemblychartv2"></a> `POST /api/nomenclature/v2/assembly-chart/delete` | [`DeleteNomenclatureAssemblyChartV2`](#deletenomenclatureassemblychartv2) | [`NomenclatureV2AssemblyChartDeleteRequest`](models-delete.md#deleterequest) | [`*AssemblyChartCommonResponse`](models-assembly.md#assemblychartcommonresponse) | [200](#deletenomenclatureassemblychartv2-http-200) — Поля `id` | [400](#deletenomenclatureassemblychartv2-http-400), [401](#deletenomenclatureassemblychartv2-http-401), [403](#deletenomenclatureassemblychartv2-http-403), [429](#deletenomenclatureassemblychartv2-http-429), [500](#deletenomenclatureassemblychartv2-http-500), [502](#deletenomenclatureassemblychartv2-http-502) |
+| <a name="index-getnomenclatureassemblychartv2"></a> `POST /api/nomenclature/v2/assembly-chart/get` | [`GetNomenclatureAssemblyChartV2`](#getnomenclatureassemblychartv2) | [`NomenclatureV2AssemblyChartGetRequest`](models-get.md#getrequest) | [`*AssemblyChartResponse`](models-assembly.md#assemblychartresponse) | [200](#getnomenclatureassemblychartv2-http-200) — Поля `appearance`, `assembledQuantity`, `dateFrom` и ещё 11 | [400](#getnomenclatureassemblychartv2-http-400), [401](#getnomenclatureassemblychartv2-http-401), [403](#getnomenclatureassemblychartv2-http-403), [429](#getnomenclatureassemblychartv2-http-429), [500](#getnomenclatureassemblychartv2-http-500), [502](#getnomenclatureassemblychartv2-http-502) |
+| <a name="index-listnomenclatureassemblychartsv2"></a> `POST /api/nomenclature/v2/assembly-chart/list` | [`ListNomenclatureAssemblyChartsV2`](#listnomenclatureassemblychartsv2) | [`NomenclatureV2AssemblyChartListRequest`](models-assembly.md#assemblychartlistrequest) | [`*AssemblyChartListResponse`](models-assembly.md#assemblychartlistresponse) | [200](#listnomenclatureassemblychartsv2-http-200) — Поля `deletedAssemblyChartIds`, `deletedPreparedChartIds`, `items` и ещё 2 | [400](#listnomenclatureassemblychartsv2-http-400), [401](#listnomenclatureassemblychartsv2-http-401), [403](#listnomenclatureassemblychartsv2-http-403), [429](#listnomenclatureassemblychartsv2-http-429), [500](#listnomenclatureassemblychartsv2-http-500), [502](#listnomenclatureassemblychartsv2-http-502) |
+| <a name="index-getnomenclatureassemblychartpreparedv2"></a> `POST /api/nomenclature/v2/assembly-chart/prepared` | [`GetNomenclatureAssemblyChartPreparedV2`](#getnomenclatureassemblychartpreparedv2) | [`NomenclatureV2AssemblyChartPreparedRequest`](models-prepared.md#preparedrequest) | [`*PreparedChartDto`](models-prepared.md#preparedchartdto) | [200](#getnomenclatureassemblychartpreparedv2-http-200) — Поля `assembledQuantity`, `dateFrom`, `dateTo` и ещё 5 | [400](#getnomenclatureassemblychartpreparedv2-http-400), [401](#getnomenclatureassemblychartpreparedv2-http-401), [403](#getnomenclatureassemblychartpreparedv2-http-403), [429](#getnomenclatureassemblychartpreparedv2-http-429), [500](#getnomenclatureassemblychartpreparedv2-http-500), [502](#getnomenclatureassemblychartpreparedv2-http-502) |
+| <a name="index-getnomenclatureassemblycharttreev2"></a> `POST /api/nomenclature/v2/assembly-chart/tree` | [`GetNomenclatureAssemblyChartTreeV2`](#getnomenclatureassemblycharttreev2) | [`NomenclatureV2AssemblyChartTreeRequest`](models-tree.md#treerequest) | [`*ChartTreeNodeDto`](models-chart.md#charttreenodedto) | [200](#getnomenclatureassemblycharttreev2-http-200) — Поля `assembledQuantity`, `hasChart`, `id` и ещё 9 | [400](#getnomenclatureassemblycharttreev2-http-400), [401](#getnomenclatureassemblycharttreev2-http-401), [403](#getnomenclatureassemblycharttreev2-http-403), [429](#getnomenclatureassemblycharttreev2-http-429), [500](#getnomenclatureassemblycharttreev2-http-500), [502](#getnomenclatureassemblycharttreev2-http-502) |
+| <a name="index-updatenomenclatureassemblychartv2"></a> `POST /api/nomenclature/v2/assembly-chart/update` | [`UpdateNomenclatureAssemblyChartV2`](#updatenomenclatureassemblychartv2) | [`NomenclatureV2AssemblyChartUpdateRequest`](models-internal-document-assembly-chart-v2.md#internal-document-assembly-chart-v2-saverequest) | [`*AssemblyChartCommonResponse`](models-assembly.md#assemblychartcommonresponse) | [200](#updatenomenclatureassemblychartv2-http-200) — Поля `id` | [400](#updatenomenclatureassemblychartv2-http-400), [401](#updatenomenclatureassemblychartv2-http-401), [403](#updatenomenclatureassemblychartv2-http-403), [429](#updatenomenclatureassemblychartv2-http-429), [500](#updatenomenclatureassemblychartv2-http-500), [502](#updatenomenclatureassemblychartv2-http-502) |
+| <a name="index-createnomenclatureassemblychartv3"></a> `POST /api/nomenclature/v3/assembly-chart/create` | [`CreateNomenclatureAssemblyChartV3`](#createnomenclatureassemblychartv3) | [`NomenclatureV3AssemblyChartCreateRequest`](models-create.md#createrequestv3) | [`*AssemblyChartCommonResponseV3`](models-assembly.md#assemblychartcommonresponsev3) | [201](#createnomenclatureassemblychartv3-http-201) — Объект создан, поля `id` | [400](#createnomenclatureassemblychartv3-http-400), [401](#createnomenclatureassemblychartv3-http-401), [403](#createnomenclatureassemblychartv3-http-403), [429](#createnomenclatureassemblychartv3-http-429), [500](#createnomenclatureassemblychartv3-http-500), [502](#createnomenclatureassemblychartv3-http-502) |
+| <a name="index-deletenomenclatureassemblychartv3"></a> `POST /api/nomenclature/v3/assembly-chart/delete` | [`DeleteNomenclatureAssemblyChartV3`](#deletenomenclatureassemblychartv3) | [`NomenclatureV3AssemblyChartDeleteRequest`](models-delete.md#deleterequestv3) | [`*AssemblyChartCommonResponseV3`](models-assembly.md#assemblychartcommonresponsev3) | [200](#deletenomenclatureassemblychartv3-http-200) — Поля `id` | [400](#deletenomenclatureassemblychartv3-http-400), [401](#deletenomenclatureassemblychartv3-http-401), [403](#deletenomenclatureassemblychartv3-http-403), [429](#deletenomenclatureassemblychartv3-http-429), [500](#deletenomenclatureassemblychartv3-http-500), [502](#deletenomenclatureassemblychartv3-http-502) |
+| <a name="index-getnomenclatureassemblychartv3"></a> `POST /api/nomenclature/v3/assembly-chart/get` | [`GetNomenclatureAssemblyChartV3`](#getnomenclatureassemblychartv3) | [`NomenclatureV3AssemblyChartGetRequest`](models-get.md#getrequestv3) | [`*AssemblyChartResponseV3`](models-assembly.md#assemblychartresponsev3) | [200](#getnomenclatureassemblychartv3-http-200) — Поля `appearance`, `assembledQuantity`, `dateFrom` и ещё 11 | [400](#getnomenclatureassemblychartv3-http-400), [401](#getnomenclatureassemblychartv3-http-401), [403](#getnomenclatureassemblychartv3-http-403), [429](#getnomenclatureassemblychartv3-http-429), [500](#getnomenclatureassemblychartv3-http-500), [502](#getnomenclatureassemblychartv3-http-502) |
+| <a name="index-listnomenclatureassemblychartsv3"></a> `POST /api/nomenclature/v3/assembly-chart/list` | [`ListNomenclatureAssemblyChartsV3`](#listnomenclatureassemblychartsv3) | [`NomenclatureV3AssemblyChartListRequest`](models-assembly.md#assemblychartlistrequestv3) | [`*AssemblyChartListResponseV3`](models-assembly.md#assemblychartlistresponsev3) | [200](#listnomenclatureassemblychartsv3-http-200) — Поля `count`, `deletedAssemblyChartIds`, `items` и ещё 2 | [400](#listnomenclatureassemblychartsv3-http-400), [401](#listnomenclatureassemblychartsv3-http-401), [403](#listnomenclatureassemblychartsv3-http-403), [429](#listnomenclatureassemblychartsv3-http-429), [500](#listnomenclatureassemblychartsv3-http-500), [502](#listnomenclatureassemblychartsv3-http-502) |
+| <a name="index-getnomenclatureassemblychartresolvev3"></a> `POST /api/nomenclature/v3/assembly-chart/resolve` | [`GetNomenclatureAssemblyChartResolveV3`](#getnomenclatureassemblychartresolvev3) | [`NomenclatureV3AssemblyChartResolveRequest`](models-resolve.md#resolverequestv3) | [`*ResolveResponseV3`](models-resolve.md#resolveresponsev3) | [200](#getnomenclatureassemblychartresolvev3-http-200) — Поля `assembled`, `prepared`, `tree` и ещё 1 | [400](#getnomenclatureassemblychartresolvev3-http-400), [401](#getnomenclatureassemblychartresolvev3-http-401), [403](#getnomenclatureassemblychartresolvev3-http-403), [404](#getnomenclatureassemblychartresolvev3-http-404), [429](#getnomenclatureassemblychartresolvev3-http-429), [500](#getnomenclatureassemblychartresolvev3-http-500), [502](#getnomenclatureassemblychartresolvev3-http-502) |
+| <a name="index-updatenomenclatureassemblychartv3"></a> `POST /api/nomenclature/v3/assembly-chart/update` | [`UpdateNomenclatureAssemblyChartV3`](#updatenomenclatureassemblychartv3) | [`NomenclatureV3AssemblyChartUpdateRequest`](models-internal-document-assembly-chart-v3.md#internal-document-assembly-chart-v3-saverequestv3) | [`*AssemblyChartCommonResponseV3`](models-assembly.md#assemblychartcommonresponsev3) | [200](#updatenomenclatureassemblychartv3-http-200) — Поля `id` | [400](#updatenomenclatureassemblychartv3-http-400), [401](#updatenomenclatureassemblychartv3-http-401), [403](#updatenomenclatureassemblychartv3-http-403), [429](#updatenomenclatureassemblychartv3-http-429), [500](#updatenomenclatureassemblychartv3-http-500), [502](#updatenomenclatureassemblychartv3-http-502) |
 
 ## CreateNomenclatureAssemblyChartV1
 
@@ -39,7 +39,7 @@
 iiko пометила операцию как устаревшую.
 
 ```go
-CreateNomenclatureAssemblyChartV1(ctx context.Context, request NomenclatureV1AssemblyChartCreateJSONRequestBody, timeoutSeconds *int) (*AssemblyChartCommonResponse, error)
+CreateNomenclatureAssemblyChartV1(ctx context.Context, request NomenclatureV1AssemblyChartCreateRequest, timeoutSeconds *int) (*AssemblyChartCommonResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -50,7 +50,7 @@ CreateNomenclatureAssemblyChartV1(ctx context.Context, request NomenclatureV1Ass
 
 ### Тело запроса
 
-Тип аргумента `request` — [`NomenclatureV1AssemblyChartCreateJSONRequestBody`](../../api.gen.go#L29568).
+Тип аргумента `request` — [`NomenclatureV1AssemblyChartCreateRequest`](../../models.gen.go#L2706).
 
 OpenAPI требует JSON-тело.
 
@@ -91,7 +91,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.NomenclatureV1AssemblyChartCreateJSONRequestBody
+var request iikocloud.NomenclatureV1AssemblyChartCreateRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -144,7 +144,7 @@ if err != nil {
 iiko пометила операцию как устаревшую.
 
 ```go
-DeleteNomenclatureAssemblyChartV1(ctx context.Context, request NomenclatureV1AssemblyChartDeleteJSONRequestBody, timeoutSeconds *int) (*AssemblyChartCommonResponse, error)
+DeleteNomenclatureAssemblyChartV1(ctx context.Context, request NomenclatureV1AssemblyChartDeleteRequest, timeoutSeconds *int) (*AssemblyChartCommonResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -155,7 +155,7 @@ DeleteNomenclatureAssemblyChartV1(ctx context.Context, request NomenclatureV1Ass
 
 ### Тело запроса
 
-Тип аргумента `request` — [`NomenclatureV1AssemblyChartDeleteJSONRequestBody`](../../api.gen.go#L29573).
+Тип аргумента `request` — [`NomenclatureV1AssemblyChartDeleteRequest`](../../models.gen.go#L2709).
 
 OpenAPI требует JSON-тело.
 
@@ -176,7 +176,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.NomenclatureV1AssemblyChartDeleteJSONRequestBody
+var request iikocloud.NomenclatureV1AssemblyChartDeleteRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -229,7 +229,7 @@ if err != nil {
 iiko пометила операцию как устаревшую.
 
 ```go
-GetNomenclatureAssemblyChartV1(ctx context.Context, request NomenclatureV1AssemblyChartGetJSONRequestBody, timeoutSeconds *int) (*AssemblyChartResponse, error)
+GetNomenclatureAssemblyChartV1(ctx context.Context, request NomenclatureV1AssemblyChartGetRequest, timeoutSeconds *int) (*AssemblyChartResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -240,7 +240,7 @@ GetNomenclatureAssemblyChartV1(ctx context.Context, request NomenclatureV1Assemb
 
 ### Тело запроса
 
-Тип аргумента `request` — [`NomenclatureV1AssemblyChartGetJSONRequestBody`](../../api.gen.go#L29578).
+Тип аргумента `request` — [`NomenclatureV1AssemblyChartGetRequest`](../../models.gen.go#L2712).
 
 OpenAPI требует JSON-тело.
 
@@ -261,7 +261,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.NomenclatureV1AssemblyChartGetJSONRequestBody
+var request iikocloud.NomenclatureV1AssemblyChartGetRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -334,7 +334,7 @@ if err != nil {
 iiko пометила операцию как устаревшую.
 
 ```go
-ListNomenclatureAssemblyChartsV1(ctx context.Context, request NomenclatureV1AssemblyChartListJSONRequestBody, timeoutSeconds *int) (*ListResponse, error)
+ListNomenclatureAssemblyChartsV1(ctx context.Context, request NomenclatureV1AssemblyChartListRequest, timeoutSeconds *int) (*ListResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -345,7 +345,7 @@ ListNomenclatureAssemblyChartsV1(ctx context.Context, request NomenclatureV1Asse
 
 ### Тело запроса
 
-Тип аргумента `request` — [`NomenclatureV1AssemblyChartListJSONRequestBody`](../../api.gen.go#L29583).
+Тип аргумента `request` — [`NomenclatureV1AssemblyChartListRequest`](../../models.gen.go#L2715).
 
 OpenAPI требует JSON-тело.
 
@@ -376,7 +376,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.NomenclatureV1AssemblyChartListJSONRequestBody
+var request iikocloud.NomenclatureV1AssemblyChartListRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -438,7 +438,7 @@ if err != nil {
 iiko пометила операцию как устаревшую.
 
 ```go
-UpdateNomenclatureAssemblyChartV1(ctx context.Context, request NomenclatureV1AssemblyChartUpdateJSONRequestBody, timeoutSeconds *int) (*AssemblyChartCommonResponse, error)
+UpdateNomenclatureAssemblyChartV1(ctx context.Context, request NomenclatureV1AssemblyChartUpdateRequest, timeoutSeconds *int) (*AssemblyChartCommonResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -449,11 +449,11 @@ UpdateNomenclatureAssemblyChartV1(ctx context.Context, request NomenclatureV1Ass
 
 ### Тело запроса
 
-Тип аргумента `request` — [`NomenclatureV1AssemblyChartUpdateJSONRequestBody`](../../api.gen.go#L29588).
+Тип аргумента `request` — [`NomenclatureV1AssemblyChartUpdateRequest`](../../models.gen.go#L2718).
 
 OpenAPI требует JSON-тело.
 
-Модель JSON — [`InternalDocumentAssemblyChartV1SaveRequest`](models-internal-document-assembly-chart-v1.md#internal-document-assembly-chart-v1-saverequest).
+Модель JSON — [`AssemblyChartV1SaveRequest`](models-internal-document-assembly-chart-v1.md#internal-document-assembly-chart-v1-saverequest).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -490,7 +490,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.NomenclatureV1AssemblyChartUpdateJSONRequestBody
+var request iikocloud.NomenclatureV1AssemblyChartUpdateRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -541,7 +541,7 @@ if err != nil {
 Получает данные для `assembly-chart/assembled` в группе «Nomenclature.AssemblyChart».
 
 ```go
-GetNomenclatureAssemblyChartAssembledV2(ctx context.Context, request NomenclatureV2AssemblyChartAssembledJSONRequestBody, timeoutSeconds *int) (*AssemblyChartResponse, error)
+GetNomenclatureAssemblyChartAssembledV2(ctx context.Context, request NomenclatureV2AssemblyChartAssembledRequest, timeoutSeconds *int) (*AssemblyChartResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -552,7 +552,7 @@ GetNomenclatureAssemblyChartAssembledV2(ctx context.Context, request Nomenclatur
 
 ### Тело запроса
 
-Тип аргумента `request` — [`NomenclatureV2AssemblyChartAssembledJSONRequestBody`](../../api.gen.go#L29718).
+Тип аргумента `request` — [`NomenclatureV2AssemblyChartAssembledRequest`](../../models.gen.go#L2826).
 
 OpenAPI требует JSON-тело.
 
@@ -577,7 +577,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.NomenclatureV2AssemblyChartAssembledJSONRequestBody
+var request iikocloud.NomenclatureV2AssemblyChartAssembledRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -648,7 +648,7 @@ if err != nil {
 Создаёт данные ресурса `assembly-chart` в группе «Nomenclature.AssemblyChart».
 
 ```go
-CreateNomenclatureAssemblyChartV2(ctx context.Context, request NomenclatureV2AssemblyChartCreateJSONRequestBody, timeoutSeconds *int) (*AssemblyChartCommonResponse, error)
+CreateNomenclatureAssemblyChartV2(ctx context.Context, request NomenclatureV2AssemblyChartCreateRequest, timeoutSeconds *int) (*AssemblyChartCommonResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -659,7 +659,7 @@ CreateNomenclatureAssemblyChartV2(ctx context.Context, request NomenclatureV2Ass
 
 ### Тело запроса
 
-Тип аргумента `request` — [`NomenclatureV2AssemblyChartCreateJSONRequestBody`](../../api.gen.go#L29721).
+Тип аргумента `request` — [`NomenclatureV2AssemblyChartCreateRequest`](../../models.gen.go#L2829).
 
 OpenAPI требует JSON-тело.
 
@@ -700,7 +700,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.NomenclatureV2AssemblyChartCreateJSONRequestBody
+var request iikocloud.NomenclatureV2AssemblyChartCreateRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -751,7 +751,7 @@ if err != nil {
 Удаляет данные ресурса `assembly-chart` в группе «Nomenclature.AssemblyChart».
 
 ```go
-DeleteNomenclatureAssemblyChartV2(ctx context.Context, request NomenclatureV2AssemblyChartDeleteJSONRequestBody, timeoutSeconds *int) (*AssemblyChartCommonResponse, error)
+DeleteNomenclatureAssemblyChartV2(ctx context.Context, request NomenclatureV2AssemblyChartDeleteRequest, timeoutSeconds *int) (*AssemblyChartCommonResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -762,7 +762,7 @@ DeleteNomenclatureAssemblyChartV2(ctx context.Context, request NomenclatureV2Ass
 
 ### Тело запроса
 
-Тип аргумента `request` — [`NomenclatureV2AssemblyChartDeleteJSONRequestBody`](../../api.gen.go#L29724).
+Тип аргумента `request` — [`NomenclatureV2AssemblyChartDeleteRequest`](../../models.gen.go#L2832).
 
 OpenAPI требует JSON-тело.
 
@@ -783,7 +783,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.NomenclatureV2AssemblyChartDeleteJSONRequestBody
+var request iikocloud.NomenclatureV2AssemblyChartDeleteRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -834,7 +834,7 @@ if err != nil {
 Читает данные ресурса `assembly-chart` в группе «Nomenclature.AssemblyChart».
 
 ```go
-GetNomenclatureAssemblyChartV2(ctx context.Context, request NomenclatureV2AssemblyChartGetJSONRequestBody, timeoutSeconds *int) (*AssemblyChartResponse, error)
+GetNomenclatureAssemblyChartV2(ctx context.Context, request NomenclatureV2AssemblyChartGetRequest, timeoutSeconds *int) (*AssemblyChartResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -845,7 +845,7 @@ GetNomenclatureAssemblyChartV2(ctx context.Context, request NomenclatureV2Assemb
 
 ### Тело запроса
 
-Тип аргумента `request` — [`NomenclatureV2AssemblyChartGetJSONRequestBody`](../../api.gen.go#L29727).
+Тип аргумента `request` — [`NomenclatureV2AssemblyChartGetRequest`](../../models.gen.go#L2835).
 
 OpenAPI требует JSON-тело.
 
@@ -866,7 +866,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.NomenclatureV2AssemblyChartGetJSONRequestBody
+var request iikocloud.NomenclatureV2AssemblyChartGetRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -937,7 +937,7 @@ if err != nil {
 Получает список данные ресурса `assembly-chart` в группе «Nomenclature.AssemblyChart».
 
 ```go
-ListNomenclatureAssemblyChartsV2(ctx context.Context, request NomenclatureV2AssemblyChartListJSONRequestBody, timeoutSeconds *int) (*AssemblyChartListResponse, error)
+ListNomenclatureAssemblyChartsV2(ctx context.Context, request NomenclatureV2AssemblyChartListRequest, timeoutSeconds *int) (*AssemblyChartListResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -948,7 +948,7 @@ ListNomenclatureAssemblyChartsV2(ctx context.Context, request NomenclatureV2Asse
 
 ### Тело запроса
 
-Тип аргумента `request` — [`NomenclatureV2AssemblyChartListJSONRequestBody`](../../api.gen.go#L29730).
+Тип аргумента `request` — [`NomenclatureV2AssemblyChartListRequest`](../../models.gen.go#L2838).
 
 OpenAPI требует JSON-тело.
 
@@ -974,7 +974,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.NomenclatureV2AssemblyChartListJSONRequestBody
+var request iikocloud.NomenclatureV2AssemblyChartListRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -1039,7 +1039,7 @@ if err != nil {
 Получает данные для `assembly-chart/prepared` в группе «Nomenclature.AssemblyChart».
 
 ```go
-GetNomenclatureAssemblyChartPreparedV2(ctx context.Context, request NomenclatureV2AssemblyChartPreparedJSONRequestBody, timeoutSeconds *int) (*PreparedChartDto, error)
+GetNomenclatureAssemblyChartPreparedV2(ctx context.Context, request NomenclatureV2AssemblyChartPreparedRequest, timeoutSeconds *int) (*PreparedChartDto, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -1050,7 +1050,7 @@ GetNomenclatureAssemblyChartPreparedV2(ctx context.Context, request Nomenclature
 
 ### Тело запроса
 
-Тип аргумента `request` — [`NomenclatureV2AssemblyChartPreparedJSONRequestBody`](../../api.gen.go#L29733).
+Тип аргумента `request` — [`NomenclatureV2AssemblyChartPreparedRequest`](../../models.gen.go#L2841).
 
 OpenAPI требует JSON-тело.
 
@@ -1075,7 +1075,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.NomenclatureV2AssemblyChartPreparedJSONRequestBody
+var request iikocloud.NomenclatureV2AssemblyChartPreparedRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -1140,7 +1140,7 @@ if err != nil {
 Получает данные для `assembly-chart/tree` в группе «Nomenclature.AssemblyChart».
 
 ```go
-GetNomenclatureAssemblyChartTreeV2(ctx context.Context, request NomenclatureV2AssemblyChartTreeJSONRequestBody, timeoutSeconds *int) (*ChartTreeNodeDto, error)
+GetNomenclatureAssemblyChartTreeV2(ctx context.Context, request NomenclatureV2AssemblyChartTreeRequest, timeoutSeconds *int) (*ChartTreeNodeDto, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -1151,7 +1151,7 @@ GetNomenclatureAssemblyChartTreeV2(ctx context.Context, request NomenclatureV2As
 
 ### Тело запроса
 
-Тип аргумента `request` — [`NomenclatureV2AssemblyChartTreeJSONRequestBody`](../../api.gen.go#L29736).
+Тип аргумента `request` — [`NomenclatureV2AssemblyChartTreeRequest`](../../models.gen.go#L2844).
 
 OpenAPI требует JSON-тело.
 
@@ -1176,7 +1176,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.NomenclatureV2AssemblyChartTreeJSONRequestBody
+var request iikocloud.NomenclatureV2AssemblyChartTreeRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -1242,7 +1242,7 @@ if err != nil {
 Обновляет данные ресурса `assembly-chart` в группе «Nomenclature.AssemblyChart».
 
 ```go
-UpdateNomenclatureAssemblyChartV2(ctx context.Context, request NomenclatureV2AssemblyChartUpdateJSONRequestBody, timeoutSeconds *int) (*AssemblyChartCommonResponse, error)
+UpdateNomenclatureAssemblyChartV2(ctx context.Context, request NomenclatureV2AssemblyChartUpdateRequest, timeoutSeconds *int) (*AssemblyChartCommonResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -1253,11 +1253,11 @@ UpdateNomenclatureAssemblyChartV2(ctx context.Context, request NomenclatureV2Ass
 
 ### Тело запроса
 
-Тип аргумента `request` — [`NomenclatureV2AssemblyChartUpdateJSONRequestBody`](../../api.gen.go#L29739).
+Тип аргумента `request` — [`NomenclatureV2AssemblyChartUpdateRequest`](../../models.gen.go#L2847).
 
 OpenAPI требует JSON-тело.
 
-Модель JSON — [`InternalDocumentAssemblyChartV2SaveRequest`](models-internal-document-assembly-chart-v2.md#internal-document-assembly-chart-v2-saverequest).
+Модель JSON — [`AssemblyChartV2SaveRequest`](models-internal-document-assembly-chart-v2.md#internal-document-assembly-chart-v2-saverequest).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -1294,7 +1294,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.NomenclatureV2AssemblyChartUpdateJSONRequestBody
+var request iikocloud.NomenclatureV2AssemblyChartUpdateRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -1345,7 +1345,7 @@ if err != nil {
 Создаёт данные ресурса `assembly-chart` в группе «Nomenclature.AssemblyChart».
 
 ```go
-CreateNomenclatureAssemblyChartV3(ctx context.Context, request NomenclatureV3AssemblyChartCreateJSONRequestBody, timeoutSeconds *int) (*AssemblyChartCommonResponseV3, error)
+CreateNomenclatureAssemblyChartV3(ctx context.Context, request NomenclatureV3AssemblyChartCreateRequest, timeoutSeconds *int) (*AssemblyChartCommonResponseV3, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -1356,7 +1356,7 @@ CreateNomenclatureAssemblyChartV3(ctx context.Context, request NomenclatureV3Ass
 
 ### Тело запроса
 
-Тип аргумента `request` — [`NomenclatureV3AssemblyChartCreateJSONRequestBody`](../../api.gen.go#L29775).
+Тип аргумента `request` — [`NomenclatureV3AssemblyChartCreateRequest`](../../models.gen.go#L2883).
 
 OpenAPI требует JSON-тело.
 
@@ -1397,7 +1397,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.NomenclatureV3AssemblyChartCreateJSONRequestBody
+var request iikocloud.NomenclatureV3AssemblyChartCreateRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -1448,7 +1448,7 @@ if err != nil {
 Удаляет данные ресурса `assembly-chart` в группе «Nomenclature.AssemblyChart».
 
 ```go
-DeleteNomenclatureAssemblyChartV3(ctx context.Context, request NomenclatureV3AssemblyChartDeleteJSONRequestBody, timeoutSeconds *int) (*AssemblyChartCommonResponseV3, error)
+DeleteNomenclatureAssemblyChartV3(ctx context.Context, request NomenclatureV3AssemblyChartDeleteRequest, timeoutSeconds *int) (*AssemblyChartCommonResponseV3, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -1459,7 +1459,7 @@ DeleteNomenclatureAssemblyChartV3(ctx context.Context, request NomenclatureV3Ass
 
 ### Тело запроса
 
-Тип аргумента `request` — [`NomenclatureV3AssemblyChartDeleteJSONRequestBody`](../../api.gen.go#L29778).
+Тип аргумента `request` — [`NomenclatureV3AssemblyChartDeleteRequest`](../../models.gen.go#L2886).
 
 OpenAPI требует JSON-тело.
 
@@ -1480,7 +1480,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.NomenclatureV3AssemblyChartDeleteJSONRequestBody
+var request iikocloud.NomenclatureV3AssemblyChartDeleteRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -1531,7 +1531,7 @@ if err != nil {
 Читает данные ресурса `assembly-chart` в группе «Nomenclature.AssemblyChart».
 
 ```go
-GetNomenclatureAssemblyChartV3(ctx context.Context, request NomenclatureV3AssemblyChartGetJSONRequestBody, timeoutSeconds *int) (*AssemblyChartResponseV3, error)
+GetNomenclatureAssemblyChartV3(ctx context.Context, request NomenclatureV3AssemblyChartGetRequest, timeoutSeconds *int) (*AssemblyChartResponseV3, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -1542,7 +1542,7 @@ GetNomenclatureAssemblyChartV3(ctx context.Context, request NomenclatureV3Assemb
 
 ### Тело запроса
 
-Тип аргумента `request` — [`NomenclatureV3AssemblyChartGetJSONRequestBody`](../../api.gen.go#L29781).
+Тип аргумента `request` — [`NomenclatureV3AssemblyChartGetRequest`](../../models.gen.go#L2889).
 
 OpenAPI требует JSON-тело.
 
@@ -1563,7 +1563,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.NomenclatureV3AssemblyChartGetJSONRequestBody
+var request iikocloud.NomenclatureV3AssemblyChartGetRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -1634,7 +1634,7 @@ if err != nil {
 Получает список данные ресурса `assembly-chart` в группе «Nomenclature.AssemblyChart».
 
 ```go
-ListNomenclatureAssemblyChartsV3(ctx context.Context, request NomenclatureV3AssemblyChartListJSONRequestBody, timeoutSeconds *int) (*AssemblyChartListResponseV3, error)
+ListNomenclatureAssemblyChartsV3(ctx context.Context, request NomenclatureV3AssemblyChartListRequest, timeoutSeconds *int) (*AssemblyChartListResponseV3, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -1645,7 +1645,7 @@ ListNomenclatureAssemblyChartsV3(ctx context.Context, request NomenclatureV3Asse
 
 ### Тело запроса
 
-Тип аргумента `request` — [`NomenclatureV3AssemblyChartListJSONRequestBody`](../../api.gen.go#L29784).
+Тип аргумента `request` — [`NomenclatureV3AssemblyChartListRequest`](../../models.gen.go#L2892).
 
 OpenAPI требует JSON-тело.
 
@@ -1655,7 +1655,7 @@ OpenAPI требует JSON-тело.
 | --- | --- | --- | --- | --- |
 | `dateFrom` | Начальная граница периода. | `string` | необязательное | — |
 | `dateTo` | Конечная граница периода. | `string` | необязательное | — |
-| `filters` | Условия, по которым отбираются записи. | массив [`InternalDocumentAssemblyChartV3Filter`](models-internal-document-assembly-chart-v3.md#internal-document-assembly-chart-v3-filter) | необязательное | — |
+| `filters` | Условия, по которым отбираются записи. | массив [`AssemblyChartV3Filter`](models-internal-document-assembly-chart-v3.md#internal-document-assembly-chart-v3-filter) | необязательное | — |
 | `includeDeletedProducts` | Включает в выборку — удаление / `products`. | `boolean` | необязательное | — |
 | `includePreparedCharts` | Подробности приведены в описании схемы OpenAPI. | `boolean` | необязательное | — |
 | `knownRevision` | Ревизия — `known`. | `integer` | необязательное | — |
@@ -1675,7 +1675,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.NomenclatureV3AssemblyChartListJSONRequestBody
+var request iikocloud.NomenclatureV3AssemblyChartListRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -1738,7 +1738,7 @@ if err != nil {
 Получает данные для `assembly-chart/resolve` в группе «Nomenclature.AssemblyChart».
 
 ```go
-GetNomenclatureAssemblyChartResolveV3(ctx context.Context, request NomenclatureV3AssemblyChartResolveJSONRequestBody, timeoutSeconds *int) (*ResolveResponseV3, error)
+GetNomenclatureAssemblyChartResolveV3(ctx context.Context, request NomenclatureV3AssemblyChartResolveRequest, timeoutSeconds *int) (*ResolveResponseV3, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -1749,7 +1749,7 @@ GetNomenclatureAssemblyChartResolveV3(ctx context.Context, request NomenclatureV
 
 ### Тело запроса
 
-Тип аргумента `request` — [`NomenclatureV3AssemblyChartResolveJSONRequestBody`](../../api.gen.go#L29787).
+Тип аргумента `request` — [`NomenclatureV3AssemblyChartResolveRequest`](../../models.gen.go#L2895).
 
 OpenAPI требует JSON-тело.
 
@@ -1775,7 +1775,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.NomenclatureV3AssemblyChartResolveJSONRequestBody
+var request iikocloud.NomenclatureV3AssemblyChartResolveRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -1828,7 +1828,7 @@ if err != nil {
 Обновляет данные ресурса `assembly-chart` в группе «Nomenclature.AssemblyChart».
 
 ```go
-UpdateNomenclatureAssemblyChartV3(ctx context.Context, request NomenclatureV3AssemblyChartUpdateJSONRequestBody, timeoutSeconds *int) (*AssemblyChartCommonResponseV3, error)
+UpdateNomenclatureAssemblyChartV3(ctx context.Context, request NomenclatureV3AssemblyChartUpdateRequest, timeoutSeconds *int) (*AssemblyChartCommonResponseV3, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -1839,11 +1839,11 @@ UpdateNomenclatureAssemblyChartV3(ctx context.Context, request NomenclatureV3Ass
 
 ### Тело запроса
 
-Тип аргумента `request` — [`NomenclatureV3AssemblyChartUpdateJSONRequestBody`](../../api.gen.go#L29790).
+Тип аргумента `request` — [`NomenclatureV3AssemblyChartUpdateRequest`](../../models.gen.go#L2898).
 
 OpenAPI требует JSON-тело.
 
-Модель JSON — [`InternalDocumentAssemblyChartV3SaveRequestV3`](models-internal-document-assembly-chart-v3.md#internal-document-assembly-chart-v3-saverequestv3).
+Модель JSON — [`AssemblyChartV3SaveRequestV3`](models-internal-document-assembly-chart-v3.md#internal-document-assembly-chart-v3-saverequestv3).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -1880,7 +1880,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.NomenclatureV3AssemblyChartUpdateJSONRequestBody
+var request iikocloud.NomenclatureV3AssemblyChartUpdateRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }

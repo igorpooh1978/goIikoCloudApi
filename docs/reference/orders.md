@@ -8,18 +8,18 @@
 
 | HTTP | Метод Connection | Request | Response | Успех | Ошибки по OpenAPI |
 | --- | --- | --- | --- | --- | --- |
-| <a name="index-addordercustomerv1"></a> `POST /api/1/order/add_customer` | [`AddOrderCustomerV1`](#addordercustomerv1) | [`*V1OrderAddCustomerJSONRequestBody`](models-tableorders.md#iikotransport-publicapi-contracts-tableorders-request-addcustomertotableorderrequest) | [`*IikoTransportPublicApiContractsCommonCorrelationIdResponse`](models-common.md#iikotransport-publicapi-contracts-common-correlationidresponse) | [200](#addordercustomerv1-http-200) — Поля `correlationId` | [400](#addordercustomerv1-http-400), [401](#addordercustomerv1-http-401), [408](#addordercustomerv1-http-408), [500](#addordercustomerv1-http-500) |
-| <a name="index-addorderitemsv1"></a> `POST /api/1/order/add_items` | [`AddOrderItemsV1`](#addorderitemsv1) | [`*V1OrderAddItemsJSONRequestBody`](models-tableorders.md#iikotransport-publicapi-contracts-tableorders-request-additemstotableorderrequest) | [`*IikoTransportPublicApiContractsCommonCorrelationIdResponse`](models-common.md#iikotransport-publicapi-contracts-common-correlationidresponse) | [200](#addorderitemsv1-http-200) — Поля `correlationId` | [400](#addorderitemsv1-http-400), [401](#addorderitemsv1-http-401), [408](#addorderitemsv1-http-408), [500](#addorderitemsv1-http-500) |
-| <a name="index-addorderpaymentsv1"></a> `POST /api/1/order/add_payments` | [`AddOrderPaymentsV1`](#addorderpaymentsv1) | [`*V1OrderAddPaymentsJSONRequestBody`](models-orders.md#iikotransport-publicapi-contracts-orders-common-addorderpaymentsrequest) | [`*IikoTransportPublicApiContractsCommonCorrelationIdResponse`](models-common.md#iikotransport-publicapi-contracts-common-correlationidresponse) | [200](#addorderpaymentsv1-http-200) — Поля `correlationId` | [400](#addorderpaymentsv1-http-400), [401](#addorderpaymentsv1-http-401), [408](#addorderpaymentsv1-http-408), [500](#addorderpaymentsv1-http-500) |
-| <a name="index-getorderbyidv1"></a> `POST /api/1/order/by_id` | [`GetOrderByIDV1`](#getorderbyidv1) | [`*V1OrderByIdJSONRequestBody`](models-tableorders.md#iikotransport-publicapi-contracts-tableorders-request-gettableordersbyidrequest) | [`*IikoTransportPublicApiContractsTableOrdersResponseTableOrdersResponse`](models-tableorders.md#iikotransport-publicapi-contracts-tableorders-response-tableordersresponse) | [200](#getorderbyidv1-http-200) — Список в `orders` | [400](#getorderbyidv1-http-400), [401](#getorderbyidv1-http-401), [408](#getorderbyidv1-http-408), [500](#getorderbyidv1-http-500) |
-| <a name="index-getorderbytablev1"></a> `POST /api/1/order/by_table` | [`GetOrderByTableV1`](#getorderbytablev1) | [`*V1OrderByTableJSONRequestBody`](models-tableorders.md#iikotransport-publicapi-contracts-tableorders-request-gettableordersbytablerequest) | [`*IikoTransportPublicApiContractsTableOrdersResponseTableOrdersResponse`](models-tableorders.md#iikotransport-publicapi-contracts-tableorders-response-tableordersresponse) | [200](#getorderbytablev1-http-200) — Список в `orders` | [400](#getorderbytablev1-http-400), [401](#getorderbytablev1-http-401), [408](#getorderbytablev1-http-408), [500](#getorderbytablev1-http-500) |
-| <a name="index-cancelorderv1"></a> `POST /api/1/order/cancel` | [`CancelOrderV1`](#cancelorderv1) | [`*V1OrderCancelJSONRequestBody`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-request-canceltableorderrequest) | [`*IikoTransportPublicApiContractsCommonCorrelationIdResponse`](models-common.md#iikotransport-publicapi-contracts-common-correlationidresponse) | [200](#cancelorderv1-http-200) — Поля `correlationId` | [400](#cancelorderv1-http-400), [401](#cancelorderv1-http-401), [408](#cancelorderv1-http-408), [500](#cancelorderv1-http-500) |
-| <a name="index-changeorderexternaldatav1"></a> `POST /api/1/order/change_external_data` | [`ChangeOrderExternalDataV1`](#changeorderexternaldatav1) | [`*V1OrderChangeExternalDataJSONRequestBody`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-request-updateorder-changeexternaldatarequest) | [`*IikoTransportPublicApiContractsCommonCorrelationIdResponse`](models-common.md#iikotransport-publicapi-contracts-common-correlationidresponse) | [200](#changeorderexternaldatav1-http-200) — Поля `correlationId` | [400](#changeorderexternaldatav1-http-400), [401](#changeorderexternaldatav1-http-401), [408](#changeorderexternaldatav1-http-408), [500](#changeorderexternaldatav1-http-500) |
-| <a name="index-changeorderpaymentsv1"></a> `POST /api/1/order/change_payments` | [`ChangeOrderPaymentsV1`](#changeorderpaymentsv1) | [`*V1OrderChangePaymentsJSONRequestBody`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-request-updateorder-changepaymentsrequest) | [`*IikoTransportPublicApiContractsCommonCorrelationIdResponse`](models-common.md#iikotransport-publicapi-contracts-common-correlationidresponse) | [200](#changeorderpaymentsv1-http-200) — Поля `correlationId` | [400](#changeorderpaymentsv1-http-400), [401](#changeorderpaymentsv1-http-401), [408](#changeorderpaymentsv1-http-408), [500](#changeorderpaymentsv1-http-500) |
-| <a name="index-closeorderv1"></a> `POST /api/1/order/close` | [`CloseOrderV1`](#closeorderv1) | [`*V1OrderCloseJSONRequestBody`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-request-closetableorderrequest) | [`*IikoTransportPublicApiContractsCommonCorrelationIdResponse`](models-common.md#iikotransport-publicapi-contracts-common-correlationidresponse) | [200](#closeorderv1-http-200) — Поля `correlationId` | [400](#closeorderv1-http-400), [401](#closeorderv1-http-401), [408](#closeorderv1-http-408), [500](#closeorderv1-http-500) |
-| <a name="index-createorderv1"></a> `POST /api/1/order/create` | [`CreateOrderV1`](#createorderv1) | [`*V1OrderCreateJSONRequestBody`](models-tableorders.md#iikotransport-publicapi-contracts-tableorders-request-createtableorderrequest) | [`*IikoTransportPublicApiContractsTableOrdersResponseTableOrderResponse`](models-tableorders.md#iikotransport-publicapi-contracts-tableorders-response-tableorderresponse) | [200](#createorderv1-http-200) — Команда принята, итог проверяется по `correlationId` | [400](#createorderv1-http-400), [401](#createorderv1-http-401), [408](#createorderv1-http-408), [500](#createorderv1-http-500) |
-| <a name="index-initorderbyposorderv1"></a> `POST /api/1/order/init_by_posOrder` | [`InitOrderByPosorderV1`](#initorderbyposorderv1) | [`*V1OrderInitByPosOrderJSONRequestBody`](models-tableorders.md#iikotransport-publicapi-contracts-tableorders-request-inittableorderbyposorderrequest) | [`*IikoTransportPublicApiContractsCommonCorrelationIdResponse`](models-common.md#iikotransport-publicapi-contracts-common-correlationidresponse) | [200](#initorderbyposorderv1-http-200) — Поля `correlationId` | [400](#initorderbyposorderv1-http-400), [401](#initorderbyposorderv1-http-401), [408](#initorderbyposorderv1-http-408), [500](#initorderbyposorderv1-http-500) |
-| <a name="index-initorderbytablev1"></a> `POST /api/1/order/init_by_table` | [`InitOrderByTableV1`](#initorderbytablev1) | [`*V1OrderInitByTableJSONRequestBody`](models-tableorders.md#iikotransport-publicapi-contracts-tableorders-request-inittableorderrequest) | [`*IikoTransportPublicApiContractsCommonCorrelationIdResponse`](models-common.md#iikotransport-publicapi-contracts-common-correlationidresponse) | [200](#initorderbytablev1-http-200) — Поля `correlationId` | [400](#initorderbytablev1-http-400), [401](#initorderbytablev1-http-401), [408](#initorderbytablev1-http-408), [500](#initorderbytablev1-http-500) |
+| <a name="index-addordercustomerv1"></a> `POST /api/1/order/add_customer` | [`AddOrderCustomerV1`](#addordercustomerv1) | [`*V1OrderAddCustomerRequest`](models-tableorders.md#iikotransport-publicapi-contracts-tableorders-request-addcustomertotableorderrequest) | [`*ContractsCommonCorrelationIdResponse`](models-common.md#iikotransport-publicapi-contracts-common-correlationidresponse) | [200](#addordercustomerv1-http-200) — Поля `correlationId` | [400](#addordercustomerv1-http-400), [401](#addordercustomerv1-http-401), [408](#addordercustomerv1-http-408), [500](#addordercustomerv1-http-500) |
+| <a name="index-addorderitemsv1"></a> `POST /api/1/order/add_items` | [`AddOrderItemsV1`](#addorderitemsv1) | [`*V1OrderAddItemsRequest`](models-tableorders.md#iikotransport-publicapi-contracts-tableorders-request-additemstotableorderrequest) | [`*ContractsCommonCorrelationIdResponse`](models-common.md#iikotransport-publicapi-contracts-common-correlationidresponse) | [200](#addorderitemsv1-http-200) — Поля `correlationId` | [400](#addorderitemsv1-http-400), [401](#addorderitemsv1-http-401), [408](#addorderitemsv1-http-408), [500](#addorderitemsv1-http-500) |
+| <a name="index-addorderpaymentsv1"></a> `POST /api/1/order/add_payments` | [`AddOrderPaymentsV1`](#addorderpaymentsv1) | [`*V1OrderAddPaymentsRequest`](models-orders.md#iikotransport-publicapi-contracts-orders-common-addorderpaymentsrequest) | [`*ContractsCommonCorrelationIdResponse`](models-common.md#iikotransport-publicapi-contracts-common-correlationidresponse) | [200](#addorderpaymentsv1-http-200) — Поля `correlationId` | [400](#addorderpaymentsv1-http-400), [401](#addorderpaymentsv1-http-401), [408](#addorderpaymentsv1-http-408), [500](#addorderpaymentsv1-http-500) |
+| <a name="index-getorderbyidv1"></a> `POST /api/1/order/by_id` | [`GetOrderByIDV1`](#getorderbyidv1) | [`*V1OrderByIdRequest`](models-tableorders.md#iikotransport-publicapi-contracts-tableorders-request-gettableordersbyidrequest) | [`*ContractsTableOrdersResponseTableOrdersResponse`](models-tableorders.md#iikotransport-publicapi-contracts-tableorders-response-tableordersresponse) | [200](#getorderbyidv1-http-200) — Список в `orders` | [400](#getorderbyidv1-http-400), [401](#getorderbyidv1-http-401), [408](#getorderbyidv1-http-408), [500](#getorderbyidv1-http-500) |
+| <a name="index-getorderbytablev1"></a> `POST /api/1/order/by_table` | [`GetOrderByTableV1`](#getorderbytablev1) | [`*V1OrderByTableRequest`](models-tableorders.md#iikotransport-publicapi-contracts-tableorders-request-gettableordersbytablerequest) | [`*ContractsTableOrdersResponseTableOrdersResponse`](models-tableorders.md#iikotransport-publicapi-contracts-tableorders-response-tableordersresponse) | [200](#getorderbytablev1-http-200) — Список в `orders` | [400](#getorderbytablev1-http-400), [401](#getorderbytablev1-http-401), [408](#getorderbytablev1-http-408), [500](#getorderbytablev1-http-500) |
+| <a name="index-cancelorderv1"></a> `POST /api/1/order/cancel` | [`CancelOrderV1`](#cancelorderv1) | [`*V1OrderCancelRequest`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-request-canceltableorderrequest) | [`*ContractsCommonCorrelationIdResponse`](models-common.md#iikotransport-publicapi-contracts-common-correlationidresponse) | [200](#cancelorderv1-http-200) — Поля `correlationId` | [400](#cancelorderv1-http-400), [401](#cancelorderv1-http-401), [408](#cancelorderv1-http-408), [500](#cancelorderv1-http-500) |
+| <a name="index-changeorderexternaldatav1"></a> `POST /api/1/order/change_external_data` | [`ChangeOrderExternalDataV1`](#changeorderexternaldatav1) | [`*V1OrderChangeExternalDataRequest`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-request-updateorder-changeexternaldatarequest) | [`*ContractsCommonCorrelationIdResponse`](models-common.md#iikotransport-publicapi-contracts-common-correlationidresponse) | [200](#changeorderexternaldatav1-http-200) — Поля `correlationId` | [400](#changeorderexternaldatav1-http-400), [401](#changeorderexternaldatav1-http-401), [408](#changeorderexternaldatav1-http-408), [500](#changeorderexternaldatav1-http-500) |
+| <a name="index-changeorderpaymentsv1"></a> `POST /api/1/order/change_payments` | [`ChangeOrderPaymentsV1`](#changeorderpaymentsv1) | [`*V1OrderChangePaymentsRequest`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-request-updateorder-changepaymentsrequest) | [`*ContractsCommonCorrelationIdResponse`](models-common.md#iikotransport-publicapi-contracts-common-correlationidresponse) | [200](#changeorderpaymentsv1-http-200) — Поля `correlationId` | [400](#changeorderpaymentsv1-http-400), [401](#changeorderpaymentsv1-http-401), [408](#changeorderpaymentsv1-http-408), [500](#changeorderpaymentsv1-http-500) |
+| <a name="index-closeorderv1"></a> `POST /api/1/order/close` | [`CloseOrderV1`](#closeorderv1) | [`*V1OrderCloseRequest`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-request-closetableorderrequest) | [`*ContractsCommonCorrelationIdResponse`](models-common.md#iikotransport-publicapi-contracts-common-correlationidresponse) | [200](#closeorderv1-http-200) — Поля `correlationId` | [400](#closeorderv1-http-400), [401](#closeorderv1-http-401), [408](#closeorderv1-http-408), [500](#closeorderv1-http-500) |
+| <a name="index-createorderv1"></a> `POST /api/1/order/create` | [`CreateOrderV1`](#createorderv1) | [`*V1OrderCreateRequest`](models-tableorders.md#iikotransport-publicapi-contracts-tableorders-request-createtableorderrequest) | [`*ContractsTableOrdersResponseTableOrderResponse`](models-tableorders.md#iikotransport-publicapi-contracts-tableorders-response-tableorderresponse) | [200](#createorderv1-http-200) — Команда принята, итог проверяется по `correlationId` | [400](#createorderv1-http-400), [401](#createorderv1-http-401), [408](#createorderv1-http-408), [500](#createorderv1-http-500) |
+| <a name="index-initorderbyposorderv1"></a> `POST /api/1/order/init_by_posOrder` | [`InitOrderByPosorderV1`](#initorderbyposorderv1) | [`*V1OrderInitByPosOrderRequest`](models-tableorders.md#iikotransport-publicapi-contracts-tableorders-request-inittableorderbyposorderrequest) | [`*ContractsCommonCorrelationIdResponse`](models-common.md#iikotransport-publicapi-contracts-common-correlationidresponse) | [200](#initorderbyposorderv1-http-200) — Поля `correlationId` | [400](#initorderbyposorderv1-http-400), [401](#initorderbyposorderv1-http-401), [408](#initorderbyposorderv1-http-408), [500](#initorderbyposorderv1-http-500) |
+| <a name="index-initorderbytablev1"></a> `POST /api/1/order/init_by_table` | [`InitOrderByTableV1`](#initorderbytablev1) | [`*V1OrderInitByTableRequest`](models-tableorders.md#iikotransport-publicapi-contracts-tableorders-request-inittableorderrequest) | [`*ContractsCommonCorrelationIdResponse`](models-common.md#iikotransport-publicapi-contracts-common-correlationidresponse) | [200](#initorderbytablev1-http-200) — Поля `correlationId` | [400](#initorderbytablev1-http-400), [401](#initorderbytablev1-http-401), [408](#initorderbytablev1-http-408), [500](#initorderbytablev1-http-500) |
 
 ## AddOrderCustomerV1
 
@@ -30,7 +30,7 @@
 Добавляет данные ресурса `order` в группе «Orders». Поля операции `add_customer` указаны ниже.
 
 ```go
-AddOrderCustomerV1(ctx context.Context, request *V1OrderAddCustomerJSONRequestBody, timeoutSeconds *int) (*IikoTransportPublicApiContractsCommonCorrelationIdResponse, error)
+AddOrderCustomerV1(ctx context.Context, request *V1OrderAddCustomerRequest, timeoutSeconds *int) (*ContractsCommonCorrelationIdResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -41,15 +41,15 @@ AddOrderCustomerV1(ctx context.Context, request *V1OrderAddCustomerJSONRequestBo
 
 ### Тело запроса
 
-Тип аргумента `request` — [`*V1OrderAddCustomerJSONRequestBody`](../../api.gen.go#L28581).
+Тип аргумента `request` — [`*V1OrderAddCustomerRequest`](../../models.gen.go#L3351).
 
 При `nil` SDK отправляет запрос без тела. Обязательные поля в таблице относятся к переданному JSON.
 
-Модель JSON — [`IikoTransportPublicApiContractsTableOrdersRequestAddCustomerToTableOrderRequest`](models-tableorders.md#iikotransport-publicapi-contracts-tableorders-request-addcustomertotableorderrequest).
+Модель JSON — [`ContractsTableOrdersRequestAddCustomerToTableOrderRequest`](models-tableorders.md#iikotransport-publicapi-contracts-tableorders-request-addcustomertotableorderrequest).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
-| `customer` | Данные — гость. | `allOf` ([`IikoTransportPublicApiContractsTableOrdersRequestTableOrderCustomer`](models-tableorders.md#iikotransport-publicapi-contracts-tableorders-request-tableordercustomer)) | обязательное | — |
+| `customer` | Данные — гость. | `allOf` ([`ContractsTableOrdersRequestTableOrderCustomer`](models-tableorders.md#iikotransport-publicapi-contracts-tableorders-request-tableordercustomer)) | обязательное | — |
 | `orderId` | Идентификатор заказа в iikoCloud. | `string` (`uuid`) | обязательное | — |
 | `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | обязательное | — |
 
@@ -68,7 +68,7 @@ AddOrderCustomerV1(ctx context.Context, request *V1OrderAddCustomerJSONRequestBo
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.V1OrderAddCustomerJSONRequestBody
+var request iikocloud.V1OrderAddCustomerRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -83,11 +83,11 @@ if err != nil {
 
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| [200 OK](#addordercustomerv1-http-200) | Поля `correlationId` | [`IikoTransportPublicApiContractsCommonCorrelationIdResponse`](models-common.md#iikotransport-publicapi-contracts-common-correlationidresponse) | [`*IikoTransportPublicApiContractsCommonCorrelationIdResponse`](../../api.gen.go#L16115) |
-| [400 Bad Request](../errors.md#http-400) | <a name="addordercustomerv1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="addordercustomerv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [408 Request Timeout](../errors.md#http-408) | <a name="addordercustomerv1-http-408"></a> Истекло время, отведённое на обработку запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="addordercustomerv1-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#addordercustomerv1-http-200) | Поля `correlationId` | [`ContractsCommonCorrelationIdResponse`](models-common.md#iikotransport-publicapi-contracts-common-correlationidresponse) | [`*ContractsCommonCorrelationIdResponse`](../../models.gen.go#L147) |
+| [400 Bad Request](../errors.md#http-400) | <a name="addordercustomerv1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="addordercustomerv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [408 Request Timeout](../errors.md#http-408) | <a name="addordercustomerv1-http-408"></a> Истекло время, отведённое на обработку запроса. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="addordercustomerv1-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
@@ -117,7 +117,7 @@ if err != nil {
 Добавляет данные ресурса `order` в группе «Orders». Поля операции `add_items` указаны ниже.
 
 ```go
-AddOrderItemsV1(ctx context.Context, request *V1OrderAddItemsJSONRequestBody, timeoutSeconds *int) (*IikoTransportPublicApiContractsCommonCorrelationIdResponse, error)
+AddOrderItemsV1(ctx context.Context, request *V1OrderAddItemsRequest, timeoutSeconds *int) (*ContractsCommonCorrelationIdResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -128,17 +128,17 @@ AddOrderItemsV1(ctx context.Context, request *V1OrderAddItemsJSONRequestBody, ti
 
 ### Тело запроса
 
-Тип аргумента `request` — [`*V1OrderAddItemsJSONRequestBody`](../../api.gen.go#L28584).
+Тип аргумента `request` — [`*V1OrderAddItemsRequest`](../../models.gen.go#L3354).
 
 При `nil` SDK отправляет запрос без тела. Обязательные поля в таблице относятся к переданному JSON.
 
-Модель JSON — [`IikoTransportPublicApiContractsTableOrdersRequestAddItemsToTableOrderRequest`](models-tableorders.md#iikotransport-publicapi-contracts-tableorders-request-additemstotableorderrequest).
+Модель JSON — [`ContractsTableOrdersRequestAddItemsToTableOrderRequest`](models-tableorders.md#iikotransport-publicapi-contracts-tableorders-request-additemstotableorderrequest).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
-| `addOrderItemsSettings` | Данные — `add` / заказ / `items` / настройки. | `allOf` ([`IikoTransportPublicApiContractsTableOrdersRequestAddTableOrderItemsSettings`](models-tableorders.md#iikotransport-publicapi-contracts-tableorders-request-addtableorderitemssettings)) | необязательное, допускает `null` | — |
-| `combos` | Список комбо, связанных с текущей записью. | массив [`IikoTransportPublicApiContractsDeliveriesRequestCreateOrderCombo`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-request-createorder-combo) | необязательное, допускает `null` | — |
-| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`IikoTransportPublicApiContractsDeliveriesRequestCreateOrderOrderItem`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-request-createorder-orderitem) | обязательное | — |
+| `addOrderItemsSettings` | Данные — `add` / заказ / `items` / настройки. | `allOf` ([`ContractsTableOrdersRequestAddTableOrderItemsSettings`](models-tableorders.md#iikotransport-publicapi-contracts-tableorders-request-addtableorderitemssettings)) | необязательное, допускает `null` | — |
+| `combos` | Список комбо, связанных с текущей записью. | массив [`ContractsDeliveriesRequestCreateOrderCombo`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-request-createorder-combo) | необязательное, допускает `null` | — |
+| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`ContractsDeliveriesRequestCreateOrderOrderItem`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-request-createorder-orderitem) | обязательное | — |
 | `orderId` | Идентификатор заказа в iikoCloud. | `string` (`uuid`) | обязательное | — |
 | `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | обязательное | — |
 
@@ -162,7 +162,7 @@ AddOrderItemsV1(ctx context.Context, request *V1OrderAddItemsJSONRequestBody, ti
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.V1OrderAddItemsJSONRequestBody
+var request iikocloud.V1OrderAddItemsRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -177,11 +177,11 @@ if err != nil {
 
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| [200 OK](#addorderitemsv1-http-200) | Поля `correlationId` | [`IikoTransportPublicApiContractsCommonCorrelationIdResponse`](models-common.md#iikotransport-publicapi-contracts-common-correlationidresponse) | [`*IikoTransportPublicApiContractsCommonCorrelationIdResponse`](../../api.gen.go#L16115) |
-| [400 Bad Request](../errors.md#http-400) | <a name="addorderitemsv1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="addorderitemsv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [408 Request Timeout](../errors.md#http-408) | <a name="addorderitemsv1-http-408"></a> Истекло время, отведённое на обработку запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="addorderitemsv1-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#addorderitemsv1-http-200) | Поля `correlationId` | [`ContractsCommonCorrelationIdResponse`](models-common.md#iikotransport-publicapi-contracts-common-correlationidresponse) | [`*ContractsCommonCorrelationIdResponse`](../../models.gen.go#L147) |
+| [400 Bad Request](../errors.md#http-400) | <a name="addorderitemsv1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="addorderitemsv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [408 Request Timeout](../errors.md#http-408) | <a name="addorderitemsv1-http-408"></a> Истекло время, отведённое на обработку запроса. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="addorderitemsv1-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
@@ -211,7 +211,7 @@ if err != nil {
 Добавляет данные ресурса `order` в группе «Orders». Поля операции `add_payments` указаны ниже.
 
 ```go
-AddOrderPaymentsV1(ctx context.Context, request *V1OrderAddPaymentsJSONRequestBody, timeoutSeconds *int) (*IikoTransportPublicApiContractsCommonCorrelationIdResponse, error)
+AddOrderPaymentsV1(ctx context.Context, request *V1OrderAddPaymentsRequest, timeoutSeconds *int) (*ContractsCommonCorrelationIdResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -222,18 +222,18 @@ AddOrderPaymentsV1(ctx context.Context, request *V1OrderAddPaymentsJSONRequestBo
 
 ### Тело запроса
 
-Тип аргумента `request` — [`*V1OrderAddPaymentsJSONRequestBody`](../../api.gen.go#L28587).
+Тип аргумента `request` — [`*V1OrderAddPaymentsRequest`](../../models.gen.go#L3357).
 
 При `nil` SDK отправляет запрос без тела. Обязательные поля в таблице относятся к переданному JSON.
 
-Модель JSON — [`IikoTransportPublicApiContractsOrdersCommonAddOrderPaymentsRequest`](models-orders.md#iikotransport-publicapi-contracts-orders-common-addorderpaymentsrequest).
+Модель JSON — [`ContractsOrdersCommonAddOrderPaymentsRequest`](models-orders.md#iikotransport-publicapi-contracts-orders-common-addorderpaymentsrequest).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
 | `orderId` | Идентификатор заказа в iikoCloud. | `string` (`uuid`) | обязательное | — |
 | `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | обязательное | — |
-| `payments` | Оплаты, относящиеся к заказу или документу. | массив [`IikoTransportPublicApiContractsDeliveriesRequestCreateOrderPayment`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-request-createorder-payment) | обязательное | — |
-| `tips` | Чаевые, относящиеся к заказу или оплате. | массив [`IikoTransportPublicApiContractsDeliveriesRequestCreateOrderTipsPayment`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-request-createorder-tipspayment) | необязательное, допускает `null` | — |
+| `payments` | Оплаты, относящиеся к заказу или документу. | массив [`ContractsDeliveriesRequestCreateOrderPayment`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-request-createorder-payment) | обязательное | — |
+| `tips` | Чаевые, относящиеся к заказу или оплате. | массив [`ContractsDeliveriesRequestCreateOrderTipsPayment`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-request-createorder-tipspayment) | необязательное, допускает `null` | — |
 
 ### Пример тела
 
@@ -256,7 +256,7 @@ AddOrderPaymentsV1(ctx context.Context, request *V1OrderAddPaymentsJSONRequestBo
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.V1OrderAddPaymentsJSONRequestBody
+var request iikocloud.V1OrderAddPaymentsRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -271,11 +271,11 @@ if err != nil {
 
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| [200 OK](#addorderpaymentsv1-http-200) | Поля `correlationId` | [`IikoTransportPublicApiContractsCommonCorrelationIdResponse`](models-common.md#iikotransport-publicapi-contracts-common-correlationidresponse) | [`*IikoTransportPublicApiContractsCommonCorrelationIdResponse`](../../api.gen.go#L16115) |
-| [400 Bad Request](../errors.md#http-400) | <a name="addorderpaymentsv1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="addorderpaymentsv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [408 Request Timeout](../errors.md#http-408) | <a name="addorderpaymentsv1-http-408"></a> Истекло время, отведённое на обработку запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="addorderpaymentsv1-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#addorderpaymentsv1-http-200) | Поля `correlationId` | [`ContractsCommonCorrelationIdResponse`](models-common.md#iikotransport-publicapi-contracts-common-correlationidresponse) | [`*ContractsCommonCorrelationIdResponse`](../../models.gen.go#L147) |
+| [400 Bad Request](../errors.md#http-400) | <a name="addorderpaymentsv1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="addorderpaymentsv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [408 Request Timeout](../errors.md#http-408) | <a name="addorderpaymentsv1-http-408"></a> Истекло время, отведённое на обработку запроса. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="addorderpaymentsv1-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
@@ -305,7 +305,7 @@ if err != nil {
 Получает данные для `order/by_id` в группе «Orders».
 
 ```go
-GetOrderByIDV1(ctx context.Context, request *V1OrderByIdJSONRequestBody, timeoutSeconds *int) (*IikoTransportPublicApiContractsTableOrdersResponseTableOrdersResponse, error)
+GetOrderByIDV1(ctx context.Context, request *V1OrderByIdRequest, timeoutSeconds *int) (*ContractsTableOrdersResponseTableOrdersResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -316,11 +316,11 @@ GetOrderByIDV1(ctx context.Context, request *V1OrderByIdJSONRequestBody, timeout
 
 ### Тело запроса
 
-Тип аргумента `request` — [`*V1OrderByIdJSONRequestBody`](../../api.gen.go#L28590).
+Тип аргумента `request` — [`*V1OrderByIdRequest`](../../models.gen.go#L3360).
 
 При `nil` SDK отправляет запрос без тела. Обязательные поля в таблице относятся к переданному JSON.
 
-Модель JSON — [`IikoTransportPublicApiContractsTableOrdersRequestGetTableOrdersByIdRequest`](models-tableorders.md#iikotransport-publicapi-contracts-tableorders-request-gettableordersbyidrequest).
+Модель JSON — [`ContractsTableOrdersRequestGetTableOrdersByIdRequest`](models-tableorders.md#iikotransport-publicapi-contracts-tableorders-request-gettableordersbyidrequest).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -345,7 +345,7 @@ GetOrderByIDV1(ctx context.Context, request *V1OrderByIdJSONRequestBody, timeout
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.V1OrderByIdJSONRequestBody
+var request iikocloud.V1OrderByIdRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -360,11 +360,11 @@ if err != nil {
 
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| [200 OK](#getorderbyidv1-http-200) | Список в `orders` | [`IikoTransportPublicApiContractsTableOrdersResponseTableOrdersResponse`](models-tableorders.md#iikotransport-publicapi-contracts-tableorders-response-tableordersresponse) | [`*IikoTransportPublicApiContractsTableOrdersResponseTableOrdersResponse`](../../api.gen.go#L22897) |
-| [400 Bad Request](../errors.md#http-400) | <a name="getorderbyidv1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="getorderbyidv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [408 Request Timeout](../errors.md#http-408) | <a name="getorderbyidv1-http-408"></a> Истекло время, отведённое на обработку запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="getorderbyidv1-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#getorderbyidv1-http-200) | Список в `orders` | [`ContractsTableOrdersResponseTableOrdersResponse`](models-tableorders.md#iikotransport-publicapi-contracts-tableorders-response-tableordersresponse) | [`*ContractsTableOrdersResponseTableOrdersResponse`](../../models.gen.go#L1365) |
+| [400 Bad Request](../errors.md#http-400) | <a name="getorderbyidv1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="getorderbyidv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [408 Request Timeout](../errors.md#http-408) | <a name="getorderbyidv1-http-408"></a> Истекло время, отведённое на обработку запроса. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="getorderbyidv1-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
@@ -376,7 +376,7 @@ if err != nil {
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
 | `correlationId` | Идентификатор вызова для диагностики и обращения в поддержку. | `string` (`uuid`) | обязательное | — |
-| `orders` | Подробности приведены в описании схемы OpenAPI. | массив [`IikoTransportPublicApiContractsTableOrdersResponseTableOrderInfo`](models-tableorders.md#iikotransport-publicapi-contracts-tableorders-response-tableorderinfo) | обязательное | — |
+| `orders` | Подробности приведены в описании схемы OpenAPI. | массив [`ContractsTableOrdersResponseTableOrderInfo`](models-tableorders.md#iikotransport-publicapi-contracts-tableorders-response-tableorderinfo) | обязательное | — |
 
 Пример структуры JSON. Значения демонстрационные.
 
@@ -403,7 +403,7 @@ if err != nil {
 Получает данные для `order/by_table` в группе «Orders».
 
 ```go
-GetOrderByTableV1(ctx context.Context, request *V1OrderByTableJSONRequestBody, timeoutSeconds *int) (*IikoTransportPublicApiContractsTableOrdersResponseTableOrdersResponse, error)
+GetOrderByTableV1(ctx context.Context, request *V1OrderByTableRequest, timeoutSeconds *int) (*ContractsTableOrdersResponseTableOrdersResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -414,11 +414,11 @@ GetOrderByTableV1(ctx context.Context, request *V1OrderByTableJSONRequestBody, t
 
 ### Тело запроса
 
-Тип аргумента `request` — [`*V1OrderByTableJSONRequestBody`](../../api.gen.go#L28593).
+Тип аргумента `request` — [`*V1OrderByTableRequest`](../../models.gen.go#L3363).
 
 При `nil` SDK отправляет запрос без тела. Обязательные поля в таблице относятся к переданному JSON.
 
-Модель JSON — [`IikoTransportPublicApiContractsTableOrdersRequestGetTableOrdersByTableRequest`](models-tableorders.md#iikotransport-publicapi-contracts-tableorders-request-gettableordersbytablerequest).
+Модель JSON — [`ContractsTableOrdersRequestGetTableOrdersByTableRequest`](models-tableorders.md#iikotransport-publicapi-contracts-tableorders-request-gettableordersbytablerequest).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -426,7 +426,7 @@ GetOrderByTableV1(ctx context.Context, request *V1OrderByTableJSONRequestBody, t
 | `dateTo` | Конечная граница периода. | `string` (`yyyy-MM-dd HH:mm:ss.fff`) | необязательное, допускает `null` | — |
 | `organizationIds` | Организации, по которым запрашиваются данные. См. [GetOrganizations](organizations.md#getorganizations). | массив `string` (`uuid`) | обязательное | — |
 | `sourceKeys` | Список — источник / `keys`. | массив `string` | необязательное, допускает `null` | — |
-| `statuses` | Состояния объектов или операций, перечисленные в ответе. | массив [`IikoTransportPublicApiContractsOrdersCommonOrderStatus`](models-orders.md#iikotransport-publicapi-contracts-orders-common-orderstatus) | необязательное, допускает `null` | — |
+| `statuses` | Состояния объектов или операций, перечисленные в ответе. | массив [`ContractsOrdersCommonOrderStatus`](models-orders.md#iikotransport-publicapi-contracts-orders-common-orderstatus) | необязательное, допускает `null` | — |
 | `tableIds` | Список идентификаторов — стол. См. [GetReserveAvailableRestaurantSectionsV1](banquets-reserves.md#getreserveavailablerestaurantsectionsv1). | массив `string` (`uuid`) | обязательное | — |
 
 ### Пример тела
@@ -447,7 +447,7 @@ GetOrderByTableV1(ctx context.Context, request *V1OrderByTableJSONRequestBody, t
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.V1OrderByTableJSONRequestBody
+var request iikocloud.V1OrderByTableRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -462,11 +462,11 @@ if err != nil {
 
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| [200 OK](#getorderbytablev1-http-200) | Список в `orders` | [`IikoTransportPublicApiContractsTableOrdersResponseTableOrdersResponse`](models-tableorders.md#iikotransport-publicapi-contracts-tableorders-response-tableordersresponse) | [`*IikoTransportPublicApiContractsTableOrdersResponseTableOrdersResponse`](../../api.gen.go#L22897) |
-| [400 Bad Request](../errors.md#http-400) | <a name="getorderbytablev1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="getorderbytablev1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [408 Request Timeout](../errors.md#http-408) | <a name="getorderbytablev1-http-408"></a> Истекло время, отведённое на обработку запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="getorderbytablev1-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#getorderbytablev1-http-200) | Список в `orders` | [`ContractsTableOrdersResponseTableOrdersResponse`](models-tableorders.md#iikotransport-publicapi-contracts-tableorders-response-tableordersresponse) | [`*ContractsTableOrdersResponseTableOrdersResponse`](../../models.gen.go#L1365) |
+| [400 Bad Request](../errors.md#http-400) | <a name="getorderbytablev1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="getorderbytablev1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [408 Request Timeout](../errors.md#http-408) | <a name="getorderbytablev1-http-408"></a> Истекло время, отведённое на обработку запроса. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="getorderbytablev1-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
@@ -478,7 +478,7 @@ if err != nil {
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
 | `correlationId` | Идентификатор вызова для диагностики и обращения в поддержку. | `string` (`uuid`) | обязательное | — |
-| `orders` | Подробности приведены в описании схемы OpenAPI. | массив [`IikoTransportPublicApiContractsTableOrdersResponseTableOrderInfo`](models-tableorders.md#iikotransport-publicapi-contracts-tableorders-response-tableorderinfo) | обязательное | — |
+| `orders` | Подробности приведены в описании схемы OpenAPI. | массив [`ContractsTableOrdersResponseTableOrderInfo`](models-tableorders.md#iikotransport-publicapi-contracts-tableorders-response-tableorderinfo) | обязательное | — |
 
 Пример структуры JSON. Значения демонстрационные.
 
@@ -505,7 +505,7 @@ if err != nil {
 Отменяет данные ресурса `order` в группе «Orders».
 
 ```go
-CancelOrderV1(ctx context.Context, request *V1OrderCancelJSONRequestBody, timeoutSeconds *int) (*IikoTransportPublicApiContractsCommonCorrelationIdResponse, error)
+CancelOrderV1(ctx context.Context, request *V1OrderCancelRequest, timeoutSeconds *int) (*ContractsCommonCorrelationIdResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -516,11 +516,11 @@ CancelOrderV1(ctx context.Context, request *V1OrderCancelJSONRequestBody, timeou
 
 ### Тело запроса
 
-Тип аргумента `request` — [`*V1OrderCancelJSONRequestBody`](../../api.gen.go#L28596).
+Тип аргумента `request` — [`*V1OrderCancelRequest`](../../models.gen.go#L3366).
 
 При `nil` SDK отправляет запрос без тела. Обязательные поля в таблице относятся к переданному JSON.
 
-Модель JSON — [`IikoTransportPublicApiContractsDeliveriesRequestCancelTableOrderRequest`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-request-canceltableorderrequest).
+Модель JSON — [`ContractsDeliveriesRequestCancelTableOrderRequest`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-request-canceltableorderrequest).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -544,7 +544,7 @@ CancelOrderV1(ctx context.Context, request *V1OrderCancelJSONRequestBody, timeou
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.V1OrderCancelJSONRequestBody
+var request iikocloud.V1OrderCancelRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -559,11 +559,11 @@ if err != nil {
 
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| [200 OK](#cancelorderv1-http-200) | Поля `correlationId` | [`IikoTransportPublicApiContractsCommonCorrelationIdResponse`](models-common.md#iikotransport-publicapi-contracts-common-correlationidresponse) | [`*IikoTransportPublicApiContractsCommonCorrelationIdResponse`](../../api.gen.go#L16115) |
-| [400 Bad Request](../errors.md#http-400) | <a name="cancelorderv1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="cancelorderv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [408 Request Timeout](../errors.md#http-408) | <a name="cancelorderv1-http-408"></a> Истекло время, отведённое на обработку запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="cancelorderv1-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#cancelorderv1-http-200) | Поля `correlationId` | [`ContractsCommonCorrelationIdResponse`](models-common.md#iikotransport-publicapi-contracts-common-correlationidresponse) | [`*ContractsCommonCorrelationIdResponse`](../../models.gen.go#L147) |
+| [400 Bad Request](../errors.md#http-400) | <a name="cancelorderv1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="cancelorderv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [408 Request Timeout](../errors.md#http-408) | <a name="cancelorderv1-http-408"></a> Истекло время, отведённое на обработку запроса. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="cancelorderv1-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
@@ -593,7 +593,7 @@ if err != nil {
 Изменяет данные ресурса `order` в группе «Orders». Поля операции `change_external_data` указаны ниже.
 
 ```go
-ChangeOrderExternalDataV1(ctx context.Context, request *V1OrderChangeExternalDataJSONRequestBody, timeoutSeconds *int) (*IikoTransportPublicApiContractsCommonCorrelationIdResponse, error)
+ChangeOrderExternalDataV1(ctx context.Context, request *V1OrderChangeExternalDataRequest, timeoutSeconds *int) (*ContractsCommonCorrelationIdResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -604,15 +604,15 @@ ChangeOrderExternalDataV1(ctx context.Context, request *V1OrderChangeExternalDat
 
 ### Тело запроса
 
-Тип аргумента `request` — [`*V1OrderChangeExternalDataJSONRequestBody`](../../api.gen.go#L28599).
+Тип аргумента `request` — [`*V1OrderChangeExternalDataRequest`](../../models.gen.go#L3369).
 
 При `nil` SDK отправляет запрос без тела. Обязательные поля в таблице относятся к переданному JSON.
 
-Модель JSON — [`IikoTransportPublicApiContractsDeliveriesRequestUpdateOrderChangeExternalDataRequest`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-request-updateorder-changeexternaldatarequest).
+Модель JSON — [`ContractsDeliveriesRequestUpdateOrderChangeExternalDataRequest`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-request-updateorder-changeexternaldatarequest).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
-| `externalData` | Внешние данные, привязанные к записи интеграцией. | массив [`IikoTransportPublicApiContractsDeliveriesRequestCreateOrderExternalData`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-request-createorder-externaldata) | обязательное | — |
+| `externalData` | Внешние данные, привязанные к записи интеграцией. | массив [`ContractsDeliveriesRequestCreateOrderExternalData`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-request-createorder-externaldata) | обязательное | — |
 | `orderId` | Идентификатор заказа в iikoCloud. | `string` (`uuid`) | обязательное | — |
 | `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | обязательное | — |
 
@@ -636,7 +636,7 @@ ChangeOrderExternalDataV1(ctx context.Context, request *V1OrderChangeExternalDat
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.V1OrderChangeExternalDataJSONRequestBody
+var request iikocloud.V1OrderChangeExternalDataRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -651,11 +651,11 @@ if err != nil {
 
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| [200 OK](#changeorderexternaldatav1-http-200) | Поля `correlationId` | [`IikoTransportPublicApiContractsCommonCorrelationIdResponse`](models-common.md#iikotransport-publicapi-contracts-common-correlationidresponse) | [`*IikoTransportPublicApiContractsCommonCorrelationIdResponse`](../../api.gen.go#L16115) |
-| [400 Bad Request](../errors.md#http-400) | <a name="changeorderexternaldatav1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="changeorderexternaldatav1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [408 Request Timeout](../errors.md#http-408) | <a name="changeorderexternaldatav1-http-408"></a> Истекло время, отведённое на обработку запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="changeorderexternaldatav1-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#changeorderexternaldatav1-http-200) | Поля `correlationId` | [`ContractsCommonCorrelationIdResponse`](models-common.md#iikotransport-publicapi-contracts-common-correlationidresponse) | [`*ContractsCommonCorrelationIdResponse`](../../models.gen.go#L147) |
+| [400 Bad Request](../errors.md#http-400) | <a name="changeorderexternaldatav1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="changeorderexternaldatav1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [408 Request Timeout](../errors.md#http-408) | <a name="changeorderexternaldatav1-http-408"></a> Истекло время, отведённое на обработку запроса. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="changeorderexternaldatav1-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
@@ -685,7 +685,7 @@ if err != nil {
 Изменяет данные ресурса `order` в группе «Orders». Поля операции `change_payments` указаны ниже.
 
 ```go
-ChangeOrderPaymentsV1(ctx context.Context, request *V1OrderChangePaymentsJSONRequestBody, timeoutSeconds *int) (*IikoTransportPublicApiContractsCommonCorrelationIdResponse, error)
+ChangeOrderPaymentsV1(ctx context.Context, request *V1OrderChangePaymentsRequest, timeoutSeconds *int) (*ContractsCommonCorrelationIdResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -696,18 +696,18 @@ ChangeOrderPaymentsV1(ctx context.Context, request *V1OrderChangePaymentsJSONReq
 
 ### Тело запроса
 
-Тип аргумента `request` — [`*V1OrderChangePaymentsJSONRequestBody`](../../api.gen.go#L28602).
+Тип аргумента `request` — [`*V1OrderChangePaymentsRequest`](../../models.gen.go#L3372).
 
 При `nil` SDK отправляет запрос без тела. Обязательные поля в таблице относятся к переданному JSON.
 
-Модель JSON — [`IikoTransportPublicApiContractsDeliveriesRequestUpdateOrderChangePaymentsRequest`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-request-updateorder-changepaymentsrequest).
+Модель JSON — [`ContractsDeliveriesRequestUpdateOrderChangePaymentsRequest`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-request-updateorder-changepaymentsrequest).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
 | `orderId` | Идентификатор заказа в iikoCloud. | `string` (`uuid`) | обязательное | — |
 | `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | обязательное | — |
-| `payments` | Оплаты, относящиеся к заказу или документу. | массив [`IikoTransportPublicApiContractsDeliveriesRequestCreateOrderPayment`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-request-createorder-payment) | обязательное | — |
-| `tips` | Чаевые, относящиеся к заказу или оплате. | массив [`IikoTransportPublicApiContractsDeliveriesRequestCreateOrderTipsPayment`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-request-createorder-tipspayment) | необязательное, допускает `null` | — |
+| `payments` | Оплаты, относящиеся к заказу или документу. | массив [`ContractsDeliveriesRequestCreateOrderPayment`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-request-createorder-payment) | обязательное | — |
+| `tips` | Чаевые, относящиеся к заказу или оплате. | массив [`ContractsDeliveriesRequestCreateOrderTipsPayment`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-request-createorder-tipspayment) | необязательное, допускает `null` | — |
 
 ### Пример тела
 
@@ -730,7 +730,7 @@ ChangeOrderPaymentsV1(ctx context.Context, request *V1OrderChangePaymentsJSONReq
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.V1OrderChangePaymentsJSONRequestBody
+var request iikocloud.V1OrderChangePaymentsRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -745,11 +745,11 @@ if err != nil {
 
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| [200 OK](#changeorderpaymentsv1-http-200) | Поля `correlationId` | [`IikoTransportPublicApiContractsCommonCorrelationIdResponse`](models-common.md#iikotransport-publicapi-contracts-common-correlationidresponse) | [`*IikoTransportPublicApiContractsCommonCorrelationIdResponse`](../../api.gen.go#L16115) |
-| [400 Bad Request](../errors.md#http-400) | <a name="changeorderpaymentsv1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="changeorderpaymentsv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [408 Request Timeout](../errors.md#http-408) | <a name="changeorderpaymentsv1-http-408"></a> Истекло время, отведённое на обработку запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="changeorderpaymentsv1-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#changeorderpaymentsv1-http-200) | Поля `correlationId` | [`ContractsCommonCorrelationIdResponse`](models-common.md#iikotransport-publicapi-contracts-common-correlationidresponse) | [`*ContractsCommonCorrelationIdResponse`](../../models.gen.go#L147) |
+| [400 Bad Request](../errors.md#http-400) | <a name="changeorderpaymentsv1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="changeorderpaymentsv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [408 Request Timeout](../errors.md#http-408) | <a name="changeorderpaymentsv1-http-408"></a> Истекло время, отведённое на обработку запроса. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="changeorderpaymentsv1-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
@@ -779,7 +779,7 @@ if err != nil {
 Закрывает данные ресурса `order` в группе «Orders».
 
 ```go
-CloseOrderV1(ctx context.Context, request *V1OrderCloseJSONRequestBody, timeoutSeconds *int) (*IikoTransportPublicApiContractsCommonCorrelationIdResponse, error)
+CloseOrderV1(ctx context.Context, request *V1OrderCloseRequest, timeoutSeconds *int) (*ContractsCommonCorrelationIdResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -790,15 +790,15 @@ CloseOrderV1(ctx context.Context, request *V1OrderCloseJSONRequestBody, timeoutS
 
 ### Тело запроса
 
-Тип аргумента `request` — [`*V1OrderCloseJSONRequestBody`](../../api.gen.go#L28605).
+Тип аргумента `request` — [`*V1OrderCloseRequest`](../../models.gen.go#L3375).
 
 При `nil` SDK отправляет запрос без тела. Обязательные поля в таблице относятся к переданному JSON.
 
-Модель JSON — [`IikoTransportPublicApiContractsDeliveriesRequestCloseTableOrderRequest`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-request-closetableorderrequest).
+Модель JSON — [`ContractsDeliveriesRequestCloseTableOrderRequest`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-request-closetableorderrequest).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
-| `chequeAdditionalInfo` | Сведения — `cheque` / дополнительные данные. | `allOf` ([`IikoTransportPublicApiContractsDeliveriesCommonChequeAdditionalInfo`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-common-chequeadditionalinfo)) | необязательное, допускает `null` | — |
+| `chequeAdditionalInfo` | Сведения — `cheque` / дополнительные данные. | `allOf` ([`ContractsDeliveriesCommonChequeAdditionalInfo`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-common-chequeadditionalinfo)) | необязательное, допускает `null` | — |
 | `orderId` | Идентификатор заказа в iikoCloud. | `string` (`uuid`) | обязательное | — |
 | `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | обязательное | — |
 
@@ -816,7 +816,7 @@ CloseOrderV1(ctx context.Context, request *V1OrderCloseJSONRequestBody, timeoutS
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.V1OrderCloseJSONRequestBody
+var request iikocloud.V1OrderCloseRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -831,11 +831,11 @@ if err != nil {
 
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| [200 OK](#closeorderv1-http-200) | Поля `correlationId` | [`IikoTransportPublicApiContractsCommonCorrelationIdResponse`](models-common.md#iikotransport-publicapi-contracts-common-correlationidresponse) | [`*IikoTransportPublicApiContractsCommonCorrelationIdResponse`](../../api.gen.go#L16115) |
-| [400 Bad Request](../errors.md#http-400) | <a name="closeorderv1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="closeorderv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [408 Request Timeout](../errors.md#http-408) | <a name="closeorderv1-http-408"></a> Истекло время, отведённое на обработку запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="closeorderv1-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#closeorderv1-http-200) | Поля `correlationId` | [`ContractsCommonCorrelationIdResponse`](models-common.md#iikotransport-publicapi-contracts-common-correlationidresponse) | [`*ContractsCommonCorrelationIdResponse`](../../models.gen.go#L147) |
+| [400 Bad Request](../errors.md#http-400) | <a name="closeorderv1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="closeorderv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [408 Request Timeout](../errors.md#http-408) | <a name="closeorderv1-http-408"></a> Истекло время, отведённое на обработку запроса. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="closeorderv1-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
@@ -865,7 +865,7 @@ if err != nil {
 Создаёт заказ в зале. Используйте полученный correlationId для [проверки статуса команды](operations.md#getcommandstatusv1).
 
 ```go
-CreateOrderV1(ctx context.Context, request *V1OrderCreateJSONRequestBody, timeoutSeconds *int) (*IikoTransportPublicApiContractsTableOrdersResponseTableOrderResponse, error)
+CreateOrderV1(ctx context.Context, request *V1OrderCreateRequest, timeoutSeconds *int) (*ContractsTableOrdersResponseTableOrderResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -876,16 +876,16 @@ CreateOrderV1(ctx context.Context, request *V1OrderCreateJSONRequestBody, timeou
 
 ### Тело запроса
 
-Тип аргумента `request` — [`*V1OrderCreateJSONRequestBody`](../../api.gen.go#L28608).
+Тип аргумента `request` — [`*V1OrderCreateRequest`](../../models.gen.go#L3378).
 
 При `nil` SDK отправляет запрос без тела. Обязательные поля в таблице относятся к переданному JSON.
 
-Модель JSON — [`IikoTransportPublicApiContractsTableOrdersRequestCreateTableOrderRequest`](models-tableorders.md#iikotransport-publicapi-contracts-tableorders-request-createtableorderrequest).
+Модель JSON — [`ContractsTableOrdersRequestCreateTableOrderRequest`](models-tableorders.md#iikotransport-publicapi-contracts-tableorders-request-createtableorderrequest).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
-| `createOrderSettings` | Управляет параметрами создания заказа. Допустимые настройки перечислены во вложенной модели. | `allOf` ([`IikoTransportPublicApiContractsTableOrdersRequestCreateTableOrderSettings`](models-tableorders.md#iikotransport-publicapi-contracts-tableorders-request-createtableordersettings)) | необязательное, допускает `null` | — |
-| `order` | Данные заказа. Состав позиций, оплат и других блоков задаёт вложенная модель. | `allOf` ([`IikoTransportPublicApiContractsTableOrdersRequestTableOrder`](models-tableorders.md#iikotransport-publicapi-contracts-tableorders-request-tableorder)) | необязательное | — |
+| `createOrderSettings` | Управляет параметрами создания заказа. Допустимые настройки перечислены во вложенной модели. | `allOf` ([`ContractsTableOrdersRequestCreateTableOrderSettings`](models-tableorders.md#iikotransport-publicapi-contracts-tableorders-request-createtableordersettings)) | необязательное, допускает `null` | — |
+| `order` | Данные заказа. Состав позиций, оплат и других блоков задаёт вложенная модель. | `allOf` ([`ContractsTableOrdersRequestTableOrder`](models-tableorders.md#iikotransport-publicapi-contracts-tableorders-request-tableorder)) | необязательное | — |
 | `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | обязательное | — |
 | `terminalGroupId` | Группа касс iikoFront, в которую направляется заказ. См. [GetTerminalGroupsV1](terminal-groups.md#getterminalgroupsv1). | `string` (`uuid`) | обязательное | — |
 
@@ -903,7 +903,7 @@ CreateOrderV1(ctx context.Context, request *V1OrderCreateJSONRequestBody, timeou
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.V1OrderCreateJSONRequestBody
+var request iikocloud.V1OrderCreateRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -918,11 +918,11 @@ if err != nil {
 
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| [200 OK](#createorderv1-http-200) | Команда принята, итог проверяется по `correlationId` | [`IikoTransportPublicApiContractsTableOrdersResponseTableOrderResponse`](models-tableorders.md#iikotransport-publicapi-contracts-tableorders-response-tableorderresponse) | [`*IikoTransportPublicApiContractsTableOrdersResponseTableOrderResponse`](../../api.gen.go#L22888) |
-| [400 Bad Request](../errors.md#http-400) | <a name="createorderv1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="createorderv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [408 Request Timeout](../errors.md#http-408) | <a name="createorderv1-http-408"></a> Истекло время, отведённое на обработку запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="createorderv1-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#createorderv1-http-200) | Команда принята, итог проверяется по `correlationId` | [`ContractsTableOrdersResponseTableOrderResponse`](models-tableorders.md#iikotransport-publicapi-contracts-tableorders-response-tableorderresponse) | [`*ContractsTableOrdersResponseTableOrderResponse`](../../models.gen.go#L1362) |
+| [400 Bad Request](../errors.md#http-400) | <a name="createorderv1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="createorderv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [408 Request Timeout](../errors.md#http-408) | <a name="createorderv1-http-408"></a> Истекло время, отведённое на обработку запроса. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="createorderv1-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
@@ -936,7 +936,7 @@ if err != nil {
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
 | `correlationId` | Идентификатор команды создания заказа для последующей проверки результата. См. [GetCommandStatusV1](operations.md#getcommandstatusv1). | `string` (`uuid`) | обязательное | — |
-| `orderInfo` | Сведения о заказе, включая текущее состояние обработки, если оно входит в модель. | `allOf` ([`IikoTransportPublicApiContractsTableOrdersResponseTableOrderInfo`](models-tableorders.md#iikotransport-publicapi-contracts-tableorders-response-tableorderinfo)) | обязательное | — |
+| `orderInfo` | Сведения о заказе, включая текущее состояние обработки, если оно входит в модель. | `allOf` ([`ContractsTableOrdersResponseTableOrderInfo`](models-tableorders.md#iikotransport-publicapi-contracts-tableorders-response-tableorderinfo)) | обязательное | — |
 
 Пример структуры JSON. Значения демонстрационные.
 
@@ -961,7 +961,7 @@ if err != nil {
 Инициализирует данные ресурса `order` в группе «Orders». Поля операции `init_by_posOrder` указаны ниже.
 
 ```go
-InitOrderByPosorderV1(ctx context.Context, request *V1OrderInitByPosOrderJSONRequestBody, timeoutSeconds *int) (*IikoTransportPublicApiContractsCommonCorrelationIdResponse, error)
+InitOrderByPosorderV1(ctx context.Context, request *V1OrderInitByPosOrderRequest, timeoutSeconds *int) (*ContractsCommonCorrelationIdResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -972,11 +972,11 @@ InitOrderByPosorderV1(ctx context.Context, request *V1OrderInitByPosOrderJSONReq
 
 ### Тело запроса
 
-Тип аргумента `request` — [`*V1OrderInitByPosOrderJSONRequestBody`](../../api.gen.go#L28611).
+Тип аргумента `request` — [`*V1OrderInitByPosOrderRequest`](../../models.gen.go#L3381).
 
 При `nil` SDK отправляет запрос без тела. Обязательные поля в таблице относятся к переданному JSON.
 
-Модель JSON — [`IikoTransportPublicApiContractsTableOrdersRequestInitTableOrderByPosOrderRequest`](models-tableorders.md#iikotransport-publicapi-contracts-tableorders-request-inittableorderbyposorderrequest).
+Модель JSON — [`ContractsTableOrdersRequestInitTableOrderByPosOrderRequest`](models-tableorders.md#iikotransport-publicapi-contracts-tableorders-request-inittableorderbyposorderrequest).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -1001,7 +1001,7 @@ InitOrderByPosorderV1(ctx context.Context, request *V1OrderInitByPosOrderJSONReq
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.V1OrderInitByPosOrderJSONRequestBody
+var request iikocloud.V1OrderInitByPosOrderRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -1016,11 +1016,11 @@ if err != nil {
 
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| [200 OK](#initorderbyposorderv1-http-200) | Поля `correlationId` | [`IikoTransportPublicApiContractsCommonCorrelationIdResponse`](models-common.md#iikotransport-publicapi-contracts-common-correlationidresponse) | [`*IikoTransportPublicApiContractsCommonCorrelationIdResponse`](../../api.gen.go#L16115) |
-| [400 Bad Request](../errors.md#http-400) | <a name="initorderbyposorderv1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="initorderbyposorderv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [408 Request Timeout](../errors.md#http-408) | <a name="initorderbyposorderv1-http-408"></a> Истекло время, отведённое на обработку запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="initorderbyposorderv1-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#initorderbyposorderv1-http-200) | Поля `correlationId` | [`ContractsCommonCorrelationIdResponse`](models-common.md#iikotransport-publicapi-contracts-common-correlationidresponse) | [`*ContractsCommonCorrelationIdResponse`](../../models.gen.go#L147) |
+| [400 Bad Request](../errors.md#http-400) | <a name="initorderbyposorderv1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="initorderbyposorderv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [408 Request Timeout](../errors.md#http-408) | <a name="initorderbyposorderv1-http-408"></a> Истекло время, отведённое на обработку запроса. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="initorderbyposorderv1-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
@@ -1050,7 +1050,7 @@ if err != nil {
 Инициализирует данные ресурса `order` в группе «Orders». Поля операции `init_by_table` указаны ниже.
 
 ```go
-InitOrderByTableV1(ctx context.Context, request *V1OrderInitByTableJSONRequestBody, timeoutSeconds *int) (*IikoTransportPublicApiContractsCommonCorrelationIdResponse, error)
+InitOrderByTableV1(ctx context.Context, request *V1OrderInitByTableRequest, timeoutSeconds *int) (*ContractsCommonCorrelationIdResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -1061,11 +1061,11 @@ InitOrderByTableV1(ctx context.Context, request *V1OrderInitByTableJSONRequestBo
 
 ### Тело запроса
 
-Тип аргумента `request` — [`*V1OrderInitByTableJSONRequestBody`](../../api.gen.go#L28614).
+Тип аргумента `request` — [`*V1OrderInitByTableRequest`](../../models.gen.go#L3384).
 
 При `nil` SDK отправляет запрос без тела. Обязательные поля в таблице относятся к переданному JSON.
 
-Модель JSON — [`IikoTransportPublicApiContractsTableOrdersRequestInitTableOrderRequest`](models-tableorders.md#iikotransport-publicapi-contracts-tableorders-request-inittableorderrequest).
+Модель JSON — [`ContractsTableOrdersRequestInitTableOrderRequest`](models-tableorders.md#iikotransport-publicapi-contracts-tableorders-request-inittableorderrequest).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -1090,7 +1090,7 @@ InitOrderByTableV1(ctx context.Context, request *V1OrderInitByTableJSONRequestBo
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.V1OrderInitByTableJSONRequestBody
+var request iikocloud.V1OrderInitByTableRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -1105,11 +1105,11 @@ if err != nil {
 
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| [200 OK](#initorderbytablev1-http-200) | Поля `correlationId` | [`IikoTransportPublicApiContractsCommonCorrelationIdResponse`](models-common.md#iikotransport-publicapi-contracts-common-correlationidresponse) | [`*IikoTransportPublicApiContractsCommonCorrelationIdResponse`](../../api.gen.go#L16115) |
-| [400 Bad Request](../errors.md#http-400) | <a name="initorderbytablev1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="initorderbytablev1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [408 Request Timeout](../errors.md#http-408) | <a name="initorderbytablev1-http-408"></a> Истекло время, отведённое на обработку запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="initorderbytablev1-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#initorderbytablev1-http-200) | Поля `correlationId` | [`ContractsCommonCorrelationIdResponse`](models-common.md#iikotransport-publicapi-contracts-common-correlationidresponse) | [`*ContractsCommonCorrelationIdResponse`](../../models.gen.go#L147) |
+| [400 Bad Request](../errors.md#http-400) | <a name="initorderbytablev1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="initorderbytablev1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [408 Request Timeout](../errors.md#http-408) | <a name="initorderbytablev1-http-408"></a> Истекло время, отведённое на обработку запроса. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="initorderbytablev1-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).

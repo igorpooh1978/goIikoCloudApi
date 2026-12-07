@@ -8,10 +8,10 @@
 
 | HTTP | Метод Connection | Request | Response | Успех | Ошибки по OpenAPI |
 | --- | --- | --- | --- | --- | --- |
-| <a name="index-getreportingolapcolumnsv1"></a> `POST /api/reporting/v1/olap/columns/get` | [`GetReportingOLAPColumnsV1`](#getreportingolapcolumnsv1) | [`ReportingV1OlapColumnsGetJSONRequestBody`](models-get.md#getolapcolumnsrequest) | [`*[]OlapColumn`](models-olap.md#olapcolumn) | [200](#getreportingolapcolumnsv1-http-200) — Массив элементов `OlapColumn` | [400](#getreportingolapcolumnsv1-http-400), [401](#getreportingolapcolumnsv1-http-401), [403](#getreportingolapcolumnsv1-http-403), [429](#getreportingolapcolumnsv1-http-429), [500](#getreportingolapcolumnsv1-http-500), [502](#getreportingolapcolumnsv1-http-502), [504](#getreportingolapcolumnsv1-http-504) |
-| <a name="index-getreportingolapv1"></a> `POST /api/reporting/v1/olap/get` | [`GetReportingOLAPV1`](#getreportingolapv1) | [`ReportingV1OlapGetJSONRequestBody`](models-get.md#getolapreportrequest) | [`*GetOlapReportResponse`](models-get.md#getolapreportresponse) | [200](#getreportingolapv1-http-200) — Поля `data`, `summary` | [400](#getreportingolapv1-http-400), [401](#getreportingolapv1-http-401), [403](#getreportingolapv1-http-403), [429](#getreportingolapv1-http-429), [500](#getreportingolapv1-http-500), [502](#getreportingolapv1-http-502), [504](#getreportingolapv1-http-504) |
-| <a name="index-getreportingolappresetsv1"></a> `POST /api/reporting/v1/olap/presets/get` | [`GetReportingOLAPPresetsV1`](#getreportingolappresetsv1) | [`ReportingV1OlapPresetsGetJSONRequestBody`](models-olap.md#olappresetreportrequest) | [`*GetOlapReportResponse`](models-get.md#getolapreportresponse) | [200](#getreportingolappresetsv1-http-200) — Поля `data`, `summary` | [400](#getreportingolappresetsv1-http-400), [401](#getreportingolappresetsv1-http-401), [403](#getreportingolappresetsv1-http-403), [404](#getreportingolappresetsv1-http-404), [429](#getreportingolappresetsv1-http-429), [500](#getreportingolappresetsv1-http-500), [502](#getreportingolappresetsv1-http-502), [504](#getreportingolappresetsv1-http-504) |
-| <a name="index-listreportingolappresetsv1"></a> `POST /api/reporting/v1/olap/presets/list` | [`ListReportingOLAPPresetsV1`](#listreportingolappresetsv1) | [`ReportingV1OlapPresetsListJSONRequestBody`](models-olap.md#olappresetslistrequest) | [`*[]OlapPreset`](models-olap.md#olappreset) | [200](#listreportingolappresetsv1-http-200) — Массив элементов `OlapPreset` | [400](#listreportingolappresetsv1-http-400), [401](#listreportingolappresetsv1-http-401), [403](#listreportingolappresetsv1-http-403), [429](#listreportingolappresetsv1-http-429), [500](#listreportingolappresetsv1-http-500), [502](#listreportingolappresetsv1-http-502), [504](#listreportingolappresetsv1-http-504) |
+| <a name="index-getreportingolapcolumnsv1"></a> `POST /api/reporting/v1/olap/columns/get` | [`GetReportingOLAPColumnsV1`](#getreportingolapcolumnsv1) | [`ReportingV1OlapColumnsGetRequest`](models-get.md#getolapcolumnsrequest) | [`*[]OlapColumn`](models-olap.md#olapcolumn) | [200](#getreportingolapcolumnsv1-http-200) — Массив элементов `OlapColumn` | [400](#getreportingolapcolumnsv1-http-400), [401](#getreportingolapcolumnsv1-http-401), [403](#getreportingolapcolumnsv1-http-403), [429](#getreportingolapcolumnsv1-http-429), [500](#getreportingolapcolumnsv1-http-500), [502](#getreportingolapcolumnsv1-http-502), [504](#getreportingolapcolumnsv1-http-504) |
+| <a name="index-getreportingolapv1"></a> `POST /api/reporting/v1/olap/get` | [`GetReportingOLAPV1`](#getreportingolapv1) | [`ReportingV1OlapGetRequest`](models-get.md#getolapreportrequest) | [`*GetOlapReportResponse`](models-get.md#getolapreportresponse) | [200](#getreportingolapv1-http-200) — Поля `data`, `summary` | [400](#getreportingolapv1-http-400), [401](#getreportingolapv1-http-401), [403](#getreportingolapv1-http-403), [429](#getreportingolapv1-http-429), [500](#getreportingolapv1-http-500), [502](#getreportingolapv1-http-502), [504](#getreportingolapv1-http-504) |
+| <a name="index-getreportingolappresetsv1"></a> `POST /api/reporting/v1/olap/presets/get` | [`GetReportingOLAPPresetsV1`](#getreportingolappresetsv1) | [`ReportingV1OlapPresetsGetRequest`](models-olap.md#olappresetreportrequest) | [`*GetOlapReportResponse`](models-get.md#getolapreportresponse) | [200](#getreportingolappresetsv1-http-200) — Поля `data`, `summary` | [400](#getreportingolappresetsv1-http-400), [401](#getreportingolappresetsv1-http-401), [403](#getreportingolappresetsv1-http-403), [404](#getreportingolappresetsv1-http-404), [429](#getreportingolappresetsv1-http-429), [500](#getreportingolappresetsv1-http-500), [502](#getreportingolappresetsv1-http-502), [504](#getreportingolappresetsv1-http-504) |
+| <a name="index-listreportingolappresetsv1"></a> `POST /api/reporting/v1/olap/presets/list` | [`ListReportingOLAPPresetsV1`](#listreportingolappresetsv1) | [`ReportingV1OlapPresetsListRequest`](models-olap.md#olappresetslistrequest) | [`*[]OlapPreset`](models-olap.md#olappreset) | [200](#listreportingolappresetsv1-http-200) — Массив элементов `OlapPreset` | [400](#listreportingolappresetsv1-http-400), [401](#listreportingolappresetsv1-http-401), [403](#listreportingolappresetsv1-http-403), [429](#listreportingolappresetsv1-http-429), [500](#listreportingolappresetsv1-http-500), [502](#listreportingolappresetsv1-http-502), [504](#listreportingolappresetsv1-http-504) |
 
 ## GetReportingOLAPColumnsV1
 
@@ -22,7 +22,7 @@
 Читает данные ресурса `columns` в группе «Reporting.Olap».
 
 ```go
-GetReportingOLAPColumnsV1(ctx context.Context, request ReportingV1OlapColumnsGetJSONRequestBody, timeoutSeconds *int) (*[]OlapColumn, error)
+GetReportingOLAPColumnsV1(ctx context.Context, request ReportingV1OlapColumnsGetRequest, timeoutSeconds *int) (*[]OlapColumn, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -33,7 +33,7 @@ GetReportingOLAPColumnsV1(ctx context.Context, request ReportingV1OlapColumnsGet
 
 ### Тело запроса
 
-Тип аргумента `request` — [`ReportingV1OlapColumnsGetJSONRequestBody`](../../api.gen.go#L29835).
+Тип аргумента `request` — [`ReportingV1OlapColumnsGetRequest`](../../models.gen.go#L2982).
 
 OpenAPI требует JSON-тело.
 
@@ -56,7 +56,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.ReportingV1OlapColumnsGetJSONRequestBody
+var request iikocloud.ReportingV1OlapColumnsGetRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -106,7 +106,7 @@ if err != nil {
 Строит OLAP-отчёт. Тело запроса задаёт тип отчёта, группировки, показатели и фильтры.
 
 ```go
-GetReportingOLAPV1(ctx context.Context, request ReportingV1OlapGetJSONRequestBody, timeoutSeconds *int) (*GetOlapReportResponse, error)
+GetReportingOLAPV1(ctx context.Context, request ReportingV1OlapGetRequest, timeoutSeconds *int) (*GetOlapReportResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -117,7 +117,7 @@ GetReportingOLAPV1(ctx context.Context, request ReportingV1OlapGetJSONRequestBod
 
 ### Тело запроса
 
-Тип аргумента `request` — [`ReportingV1OlapGetJSONRequestBody`](../../api.gen.go#L29838).
+Тип аргумента `request` — [`ReportingV1OlapGetRequest`](../../models.gen.go#L2985).
 
 OpenAPI требует JSON-тело.
 
@@ -154,7 +154,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.ReportingV1OlapGetJSONRequestBody
+var request iikocloud.ReportingV1OlapGetRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -205,7 +205,7 @@ if err != nil {
 Читает данные ресурса `presets` в группе «Reporting.Olap».
 
 ```go
-GetReportingOLAPPresetsV1(ctx context.Context, request ReportingV1OlapPresetsGetJSONRequestBody, timeoutSeconds *int) (*GetOlapReportResponse, error)
+GetReportingOLAPPresetsV1(ctx context.Context, request ReportingV1OlapPresetsGetRequest, timeoutSeconds *int) (*GetOlapReportResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -216,7 +216,7 @@ GetReportingOLAPPresetsV1(ctx context.Context, request ReportingV1OlapPresetsGet
 
 ### Тело запроса
 
-Тип аргумента `request` — [`ReportingV1OlapPresetsGetJSONRequestBody`](../../api.gen.go#L29841).
+Тип аргумента `request` — [`ReportingV1OlapPresetsGetRequest`](../../models.gen.go#L2988).
 
 OpenAPI требует JSON-тело.
 
@@ -243,7 +243,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.ReportingV1OlapPresetsGetJSONRequestBody
+var request iikocloud.ReportingV1OlapPresetsGetRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -295,7 +295,7 @@ if err != nil {
 Получает список данные ресурса `presets` в группе «Reporting.Olap».
 
 ```go
-ListReportingOLAPPresetsV1(ctx context.Context, request ReportingV1OlapPresetsListJSONRequestBody, timeoutSeconds *int) (*[]OlapPreset, error)
+ListReportingOLAPPresetsV1(ctx context.Context, request ReportingV1OlapPresetsListRequest, timeoutSeconds *int) (*[]OlapPreset, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -306,7 +306,7 @@ ListReportingOLAPPresetsV1(ctx context.Context, request ReportingV1OlapPresetsLi
 
 ### Тело запроса
 
-Тип аргумента `request` — [`ReportingV1OlapPresetsListJSONRequestBody`](../../api.gen.go#L29844).
+Тип аргумента `request` — [`ReportingV1OlapPresetsListRequest`](../../models.gen.go#L2991).
 
 OpenAPI требует JSON-тело.
 
@@ -325,7 +325,7 @@ OpenAPI не перечисляет отдельные поля для этог�
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.ReportingV1OlapPresetsListJSONRequestBody
+var request iikocloud.ReportingV1OlapPresetsListRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }

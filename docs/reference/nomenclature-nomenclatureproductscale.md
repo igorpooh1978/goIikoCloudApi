@@ -8,11 +8,11 @@
 
 | HTTP | Метод Connection | Request | Response | Успех | Ошибки по OpenAPI |
 | --- | --- | --- | --- | --- | --- |
-| <a name="index-createnomenclatureproductscalev1"></a> `POST /api/nomenclature/v1/product-scale/create` | [`CreateNomenclatureProductScaleV1`](#createnomenclatureproductscalev1) | [`NomenclatureV1ProductScaleCreateJSONRequestBody`](models-product.md#productsizecreaterequest) | [`*ProductScaleResponse`](models-product.md#productscaleresponse) | [200](#createnomenclatureproductscalev1-http-200) — Поля `id`, `isDeleted`, `name` и ещё 1 | [400](#createnomenclatureproductscalev1-http-400), [401](#createnomenclatureproductscalev1-http-401), [403](#createnomenclatureproductscalev1-http-403), [429](#createnomenclatureproductscalev1-http-429), [500](#createnomenclatureproductscalev1-http-500), [502](#createnomenclatureproductscalev1-http-502) |
-| <a name="index-deletenomenclatureproductscalev1"></a> `POST /api/nomenclature/v1/product-scale/delete` | [`DeleteNomenclatureProductScaleV1`](#deletenomenclatureproductscalev1) | [`NomenclatureV1ProductScaleDeleteJSONRequestBody`](models-product.md#productsizedeleterequest) | [`*ProductScaleResponse`](models-product.md#productscaleresponse) | [200](#deletenomenclatureproductscalev1-http-200) — Поля `id`, `isDeleted`, `name` и ещё 1 | [400](#deletenomenclatureproductscalev1-http-400), [401](#deletenomenclatureproductscalev1-http-401), [403](#deletenomenclatureproductscalev1-http-403), [404](#deletenomenclatureproductscalev1-http-404), [429](#deletenomenclatureproductscalev1-http-429), [500](#deletenomenclatureproductscalev1-http-500), [502](#deletenomenclatureproductscalev1-http-502) |
-| <a name="index-getnomenclatureproductscalev1"></a> `POST /api/nomenclature/v1/product-scale/get` | [`GetNomenclatureProductScaleV1`](#getnomenclatureproductscalev1) | [`NomenclatureV1ProductScaleGetJSONRequestBody`](models-product.md#productsizegetrequest) | [`*ProductScaleResponse`](models-product.md#productscaleresponse) | [200](#getnomenclatureproductscalev1-http-200) — Поля `id`, `isDeleted`, `name` и ещё 1 | [400](#getnomenclatureproductscalev1-http-400), [401](#getnomenclatureproductscalev1-http-401), [403](#getnomenclatureproductscalev1-http-403), [404](#getnomenclatureproductscalev1-http-404), [429](#getnomenclatureproductscalev1-http-429), [500](#getnomenclatureproductscalev1-http-500), [502](#getnomenclatureproductscalev1-http-502) |
-| <a name="index-listnomenclatureproductscalesv1"></a> `POST /api/nomenclature/v1/product-scale/list` | [`ListNomenclatureProductScalesV1`](#listnomenclatureproductscalesv1) | [`NomenclatureV1ProductScaleListJSONRequestBody`](models-product.md#productsizelistrequest) | [`*ProductScaleListResponse`](models-product.md#productscalelistresponse) | [200](#listnomenclatureproductscalesv1-http-200) — Список в `items` | [400](#listnomenclatureproductscalesv1-http-400), [401](#listnomenclatureproductscalesv1-http-401), [403](#listnomenclatureproductscalesv1-http-403), [429](#listnomenclatureproductscalesv1-http-429), [500](#listnomenclatureproductscalesv1-http-500), [502](#listnomenclatureproductscalesv1-http-502) |
-| <a name="index-updatenomenclatureproductscalev1"></a> `POST /api/nomenclature/v1/product-scale/update` | [`UpdateNomenclatureProductScaleV1`](#updatenomenclatureproductscalev1) | [`NomenclatureV1ProductScaleUpdateJSONRequestBody`](models-product.md#productsizeupdaterequest) | [`*ProductScaleResponse`](models-product.md#productscaleresponse) | [200](#updatenomenclatureproductscalev1-http-200) — Поля `id`, `isDeleted`, `name` и ещё 1 | [400](#updatenomenclatureproductscalev1-http-400), [401](#updatenomenclatureproductscalev1-http-401), [403](#updatenomenclatureproductscalev1-http-403), [404](#updatenomenclatureproductscalev1-http-404), [429](#updatenomenclatureproductscalev1-http-429), [500](#updatenomenclatureproductscalev1-http-500), [502](#updatenomenclatureproductscalev1-http-502) |
+| <a name="index-createnomenclatureproductscalev1"></a> `POST /api/nomenclature/v1/product-scale/create` | [`CreateNomenclatureProductScaleV1`](#createnomenclatureproductscalev1) | [`NomenclatureV1ProductScaleCreateRequest`](models-product.md#productsizecreaterequest) | [`*ProductScaleResponse`](models-product.md#productscaleresponse) | [200](#createnomenclatureproductscalev1-http-200) — Поля `id`, `isDeleted`, `name` и ещё 1 | [400](#createnomenclatureproductscalev1-http-400), [401](#createnomenclatureproductscalev1-http-401), [403](#createnomenclatureproductscalev1-http-403), [429](#createnomenclatureproductscalev1-http-429), [500](#createnomenclatureproductscalev1-http-500), [502](#createnomenclatureproductscalev1-http-502) |
+| <a name="index-deletenomenclatureproductscalev1"></a> `POST /api/nomenclature/v1/product-scale/delete` | [`DeleteNomenclatureProductScaleV1`](#deletenomenclatureproductscalev1) | [`NomenclatureV1ProductScaleDeleteRequest`](models-product.md#productsizedeleterequest) | [`*ProductScaleResponse`](models-product.md#productscaleresponse) | [200](#deletenomenclatureproductscalev1-http-200) — Поля `id`, `isDeleted`, `name` и ещё 1 | [400](#deletenomenclatureproductscalev1-http-400), [401](#deletenomenclatureproductscalev1-http-401), [403](#deletenomenclatureproductscalev1-http-403), [404](#deletenomenclatureproductscalev1-http-404), [429](#deletenomenclatureproductscalev1-http-429), [500](#deletenomenclatureproductscalev1-http-500), [502](#deletenomenclatureproductscalev1-http-502) |
+| <a name="index-getnomenclatureproductscalev1"></a> `POST /api/nomenclature/v1/product-scale/get` | [`GetNomenclatureProductScaleV1`](#getnomenclatureproductscalev1) | [`NomenclatureV1ProductScaleGetRequest`](models-product.md#productsizegetrequest) | [`*ProductScaleResponse`](models-product.md#productscaleresponse) | [200](#getnomenclatureproductscalev1-http-200) — Поля `id`, `isDeleted`, `name` и ещё 1 | [400](#getnomenclatureproductscalev1-http-400), [401](#getnomenclatureproductscalev1-http-401), [403](#getnomenclatureproductscalev1-http-403), [404](#getnomenclatureproductscalev1-http-404), [429](#getnomenclatureproductscalev1-http-429), [500](#getnomenclatureproductscalev1-http-500), [502](#getnomenclatureproductscalev1-http-502) |
+| <a name="index-listnomenclatureproductscalesv1"></a> `POST /api/nomenclature/v1/product-scale/list` | [`ListNomenclatureProductScalesV1`](#listnomenclatureproductscalesv1) | [`NomenclatureV1ProductScaleListRequest`](models-product.md#productsizelistrequest) | [`*ProductScaleListResponse`](models-product.md#productscalelistresponse) | [200](#listnomenclatureproductscalesv1-http-200) — Список в `items` | [400](#listnomenclatureproductscalesv1-http-400), [401](#listnomenclatureproductscalesv1-http-401), [403](#listnomenclatureproductscalesv1-http-403), [429](#listnomenclatureproductscalesv1-http-429), [500](#listnomenclatureproductscalesv1-http-500), [502](#listnomenclatureproductscalesv1-http-502) |
+| <a name="index-updatenomenclatureproductscalev1"></a> `POST /api/nomenclature/v1/product-scale/update` | [`UpdateNomenclatureProductScaleV1`](#updatenomenclatureproductscalev1) | [`NomenclatureV1ProductScaleUpdateRequest`](models-product.md#productsizeupdaterequest) | [`*ProductScaleResponse`](models-product.md#productscaleresponse) | [200](#updatenomenclatureproductscalev1-http-200) — Поля `id`, `isDeleted`, `name` и ещё 1 | [400](#updatenomenclatureproductscalev1-http-400), [401](#updatenomenclatureproductscalev1-http-401), [403](#updatenomenclatureproductscalev1-http-403), [404](#updatenomenclatureproductscalev1-http-404), [429](#updatenomenclatureproductscalev1-http-429), [500](#updatenomenclatureproductscalev1-http-500), [502](#updatenomenclatureproductscalev1-http-502) |
 
 ## CreateNomenclatureProductScaleV1
 
@@ -23,7 +23,7 @@
 Создаёт данные ресурса `product-scale` в группе «Nomenclature.NomenclatureProductScale».
 
 ```go
-CreateNomenclatureProductScaleV1(ctx context.Context, request NomenclatureV1ProductScaleCreateJSONRequestBody, timeoutSeconds *int) (*ProductScaleResponse, error)
+CreateNomenclatureProductScaleV1(ctx context.Context, request NomenclatureV1ProductScaleCreateRequest, timeoutSeconds *int) (*ProductScaleResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -34,7 +34,7 @@ CreateNomenclatureProductScaleV1(ctx context.Context, request NomenclatureV1Prod
 
 ### Тело запроса
 
-Тип аргумента `request` — [`NomenclatureV1ProductScaleCreateJSONRequestBody`](../../api.gen.go#L29664).
+Тип аргумента `request` — [`NomenclatureV1ProductScaleCreateRequest`](../../models.gen.go#L2796).
 
 OpenAPI требует JSON-тело.
 
@@ -56,7 +56,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.NomenclatureV1ProductScaleCreateJSONRequestBody
+var request iikocloud.NomenclatureV1ProductScaleCreateRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -111,7 +111,7 @@ if err != nil {
 Удаляет данные ресурса `product-scale` в группе «Nomenclature.NomenclatureProductScale».
 
 ```go
-DeleteNomenclatureProductScaleV1(ctx context.Context, request NomenclatureV1ProductScaleDeleteJSONRequestBody, timeoutSeconds *int) (*ProductScaleResponse, error)
+DeleteNomenclatureProductScaleV1(ctx context.Context, request NomenclatureV1ProductScaleDeleteRequest, timeoutSeconds *int) (*ProductScaleResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -122,7 +122,7 @@ DeleteNomenclatureProductScaleV1(ctx context.Context, request NomenclatureV1Prod
 
 ### Тело запроса
 
-Тип аргумента `request` — [`NomenclatureV1ProductScaleDeleteJSONRequestBody`](../../api.gen.go#L29667).
+Тип аргумента `request` — [`NomenclatureV1ProductScaleDeleteRequest`](../../models.gen.go#L2799).
 
 OpenAPI требует JSON-тело.
 
@@ -143,7 +143,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.NomenclatureV1ProductScaleDeleteJSONRequestBody
+var request iikocloud.NomenclatureV1ProductScaleDeleteRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -199,7 +199,7 @@ if err != nil {
 Читает данные ресурса `product-scale` в группе «Nomenclature.NomenclatureProductScale».
 
 ```go
-GetNomenclatureProductScaleV1(ctx context.Context, request NomenclatureV1ProductScaleGetJSONRequestBody, timeoutSeconds *int) (*ProductScaleResponse, error)
+GetNomenclatureProductScaleV1(ctx context.Context, request NomenclatureV1ProductScaleGetRequest, timeoutSeconds *int) (*ProductScaleResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -210,7 +210,7 @@ GetNomenclatureProductScaleV1(ctx context.Context, request NomenclatureV1Product
 
 ### Тело запроса
 
-Тип аргумента `request` — [`NomenclatureV1ProductScaleGetJSONRequestBody`](../../api.gen.go#L29670).
+Тип аргумента `request` — [`NomenclatureV1ProductScaleGetRequest`](../../models.gen.go#L2802).
 
 OpenAPI требует JSON-тело.
 
@@ -231,7 +231,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.NomenclatureV1ProductScaleGetJSONRequestBody
+var request iikocloud.NomenclatureV1ProductScaleGetRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -287,7 +287,7 @@ if err != nil {
 Получает список данные ресурса `product-scale` в группе «Nomenclature.NomenclatureProductScale».
 
 ```go
-ListNomenclatureProductScalesV1(ctx context.Context, request NomenclatureV1ProductScaleListJSONRequestBody, timeoutSeconds *int) (*ProductScaleListResponse, error)
+ListNomenclatureProductScalesV1(ctx context.Context, request NomenclatureV1ProductScaleListRequest, timeoutSeconds *int) (*ProductScaleListResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -298,7 +298,7 @@ ListNomenclatureProductScalesV1(ctx context.Context, request NomenclatureV1Produ
 
 ### Тело запроса
 
-Тип аргумента `request` — [`NomenclatureV1ProductScaleListJSONRequestBody`](../../api.gen.go#L29673).
+Тип аргумента `request` — [`NomenclatureV1ProductScaleListRequest`](../../models.gen.go#L2805).
 
 OpenAPI требует JSON-тело.
 
@@ -306,7 +306,7 @@ OpenAPI требует JSON-тело.
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
-| `filters` | Условия, по которым отбираются записи. | массив [`InternalEntitiesProductSizeFilter`](models-internal-entities-product-size.md#internal-entities-product-size-filter) | необязательное | — |
+| `filters` | Условия, по которым отбираются записи. | массив [`EntitiesProductSizeFilter`](models-internal-entities-product-size.md#internal-entities-product-size-filter) | необязательное | — |
 | `limit` | Верхняя граница числа элементов в одной странице выдачи. Допустимые значения от 1 до 1000. | `integer` | необязательное | — |
 | `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
 
@@ -323,7 +323,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.NomenclatureV1ProductScaleListJSONRequestBody
+var request iikocloud.NomenclatureV1ProductScaleListRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -384,7 +384,7 @@ if err != nil {
 Обновляет данные ресурса `product-scale` в группе «Nomenclature.NomenclatureProductScale».
 
 ```go
-UpdateNomenclatureProductScaleV1(ctx context.Context, request NomenclatureV1ProductScaleUpdateJSONRequestBody, timeoutSeconds *int) (*ProductScaleResponse, error)
+UpdateNomenclatureProductScaleV1(ctx context.Context, request NomenclatureV1ProductScaleUpdateRequest, timeoutSeconds *int) (*ProductScaleResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -395,7 +395,7 @@ UpdateNomenclatureProductScaleV1(ctx context.Context, request NomenclatureV1Prod
 
 ### Тело запроса
 
-Тип аргумента `request` — [`NomenclatureV1ProductScaleUpdateJSONRequestBody`](../../api.gen.go#L29676).
+Тип аргумента `request` — [`NomenclatureV1ProductScaleUpdateRequest`](../../models.gen.go#L2808).
 
 OpenAPI требует JSON-тело.
 
@@ -418,7 +418,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.NomenclatureV1ProductScaleUpdateJSONRequestBody
+var request iikocloud.NomenclatureV1ProductScaleUpdateRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }

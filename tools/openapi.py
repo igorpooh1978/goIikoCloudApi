@@ -11,6 +11,7 @@ import urllib.request
 from pathlib import Path
 
 from reference import connection_name, describe_operations, generate_methods, generate_reference, write_reference
+from type_names import generate_aliases, package_symbols, public_aliases
 
 ROOT = Path(__file__).resolve().parents[1]
 UPSTREAM = "https://api-ru.iiko.services/api-docs/docs"
@@ -77,6 +78,8 @@ def snapshot(spec):
             if conn_name in connection_names:
                 raise ValueError("duplicate Connection method: " + conn_name)
             connection_names.add(conn_name)
+            wire_contract = contract_node(operation)
+            wire_contract.pop("deprecated", None)
             operations[route] = {
                 "go": name,
                 "connection": conn_name,
@@ -85,7 +88,7 @@ def snapshot(spec):
                 "responses": sorted(operation["responses"]),
                 "sha256": fingerprint({
                     "pathParameters": contract_node(path_item.get("parameters", [])),
-                    "operation": contract_node(operation),
+                    "operation": wire_contract,
                 }),
             }
     schemas = spec["components"]["schemas"]
@@ -174,10 +177,19 @@ def generate(spec, state):
         missing = {entry["go"] for entry in state["operations"].values()} - methods
         if missing:
             raise ValueError("missing generated operations: " + ", ".join(sorted(missing)))
-        operations = describe_operations(spec, state, code)
+        alias_file = ROOT / "models.gen.go"
+        previous = alias_file.read_text(encoding="utf-8") if alias_file.exists() else ""
+        hand_written_symbols = set()
+        for source in ROOT.glob("*.go"):
+            if not source.name.endswith((".gen.go", "_test.go")):
+                hand_written_symbols.update(package_symbols(source.read_text(encoding="utf-8")))
+        aliases = public_aliases(code, previous, hand_written_symbols)
+        alias_code = generate_aliases(aliases)
+        operations = describe_operations(spec, state, code, aliases)
         methods_code = generate_methods(operations)
-        index, reference = generate_reference(operations, spec, state, code)
+        index, reference = generate_reference(operations, spec, state, code, alias_code.decode("utf-8"), aliases)
         (ROOT / "api.gen.go").write_bytes(generated.read_bytes())
+    alias_file.write_bytes(alias_code)
     (ROOT / "methods.gen.go").write_bytes(methods_code)
     write_reference(index, reference)
     BASELINE.write_text(json.dumps(state, indent=2, sort_keys=True, ensure_ascii=False) + "\n",
@@ -193,13 +205,26 @@ def compare(state):
     for kind in ("operations", "schemas", "webhooks"):
         old, new = previous[kind], state[kind]
         for name in sorted(new.keys() - old.keys()):
-            print(f"+ {kind}: {name}")
+            note = " (deprecated)" if kind == "operations" and new[name]["deprecated"] else ""
+            print(f"+ {kind}: {name}{note}")
             changed = True
         for name in sorted(old.keys() - new.keys()):
-            print(f"- {kind}: {name}")
+            note = " (previously deprecated)" if kind == "operations" and old[name]["deprecated"] else ""
+            print(f"- {kind}: {name}{note}")
             changed = True
         for name in sorted(old.keys() & new.keys()):
-            if old[name] != new[name]:
+            before, after = old[name], new[name]
+            if kind == "operations":
+                was_deprecated = before.get("deprecated", False)
+                is_deprecated = after.get("deprecated", False)
+                if was_deprecated != is_deprecated:
+                    marker = "!" if is_deprecated else "~"
+                    change = "deprecated" if is_deprecated else "deprecated flag cleared"
+                    print(f"{marker} {kind}: {name} ({change})")
+                    changed = True
+                before = {key: value for key, value in before.items() if key != "deprecated"}
+                after = {key: value for key, value in after.items() if key != "deprecated"}
+            if before != after:
                 print(f"~ {kind}: {name}")
                 changed = True
     if not changed:

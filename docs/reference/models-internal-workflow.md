@@ -6,7 +6,7 @@
 
 ## internal-workflow-workflowgetrequest
 
-OpenAPI `internal_workflow.WorkflowGetRequest`. Go [`InternalWorkflowWorkflowGetRequest`](../../api.gen.go#L25503).
+OpenAPI `internal_workflow.WorkflowGetRequest`. Go [`WorkflowWorkflowGetRequest`](../../models.gen.go#L3483).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -18,7 +18,7 @@ OpenAPI `internal_workflow.WorkflowGetRequest`. Go [`InternalWorkflowWorkflowGet
 
 ## internal-workflow-workflowlistrequest
 
-OpenAPI `internal_workflow.WorkflowListRequest`. Go [`InternalWorkflowWorkflowListRequest`](../../api.gen.go#L25509).
+OpenAPI `internal_workflow.WorkflowListRequest`. Go [`WorkflowWorkflowListRequest`](../../models.gen.go#L3486).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -31,7 +31,7 @@ OpenAPI `internal_workflow.WorkflowListRequest`. Go [`InternalWorkflowWorkflowLi
 
 ## internal-workflow-workflowlistresponse
 
-OpenAPI `internal_workflow.WorkflowListResponse`. Go [`InternalWorkflowWorkflowListResponse`](../../api.gen.go#L25518).
+OpenAPI `internal_workflow.WorkflowListResponse`. Go [`WorkflowWorkflowListResponse`](../../models.gen.go#L3489).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -43,7 +43,7 @@ OpenAPI `internal_workflow.WorkflowListResponse`. Go [`InternalWorkflowWorkflowL
 
 ## internal-workflow-workflowstatustoggleresponse
 
-OpenAPI `internal_workflow.WorkflowStatusToggleResponse`. Go [`InternalWorkflowWorkflowStatusToggleResponse`](../../api.gen.go#L25524).
+OpenAPI `internal_workflow.WorkflowStatusToggleResponse`. Go [`WorkflowWorkflowStatusToggleResponse`](../../models.gen.go#L3492).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -57,7 +57,7 @@ OpenAPI `internal_workflow.WorkflowStatusToggleResponse`. Go [`InternalWorkflowW
 
 ## internal-workflow-workflowtogglerequest
 
-OpenAPI `internal_workflow.WorkflowToggleRequest`. Go [`InternalWorkflowWorkflowToggleRequest`](../../api.gen.go#L25533).
+OpenAPI `internal_workflow.WorkflowToggleRequest`. Go [`WorkflowWorkflowToggleRequest`](../../models.gen.go#L3495).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |

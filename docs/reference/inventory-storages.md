@@ -8,7 +8,7 @@
 
 | HTTP | Метод Connection | Request | Response | Успех | Ошибки по OpenAPI |
 | --- | --- | --- | --- | --- | --- |
-| <a name="index-listinventorystoragesv2"></a> `POST /api/inventory/v2/storages/list` | [`ListInventoryStoragesV2`](#listinventorystoragesv2) | [`InventoryV2StoragesListJSONRequestBody`](models-storages.md#storageslistrequest) | [`*StorageListResponse`](models-storage.md#storagelistresponse) | [200](#listinventorystoragesv2-http-200) — Список в `stores` | [400](#listinventorystoragesv2-http-400), [401](#listinventorystoragesv2-http-401), [429](#listinventorystoragesv2-http-429), [500](#listinventorystoragesv2-http-500) |
+| <a name="index-listinventorystoragesv2"></a> `POST /api/inventory/v2/storages/list` | [`ListInventoryStoragesV2`](#listinventorystoragesv2) | [`InventoryV2StoragesListRequest`](models-storages.md#storageslistrequest) | [`*StorageListResponse`](models-storage.md#storagelistresponse) | [200](#listinventorystoragesv2-http-200) — Список в `stores` | [400](#listinventorystoragesv2-http-400), [401](#listinventorystoragesv2-http-401), [429](#listinventorystoragesv2-http-429), [500](#listinventorystoragesv2-http-500) |
 
 ## ListInventoryStoragesV2
 
@@ -19,7 +19,7 @@
 Получает список данные ресурса `storages` в группе «Inventory.Storages».
 
 ```go
-ListInventoryStoragesV2(ctx context.Context, request InventoryV2StoragesListJSONRequestBody, timeoutSeconds *int) (*StorageListResponse, error)
+ListInventoryStoragesV2(ctx context.Context, request InventoryV2StoragesListRequest, timeoutSeconds *int) (*StorageListResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -30,7 +30,7 @@ ListInventoryStoragesV2(ctx context.Context, request InventoryV2StoragesListJSON
 
 ### Тело запроса
 
-Тип аргумента `request` — [`InventoryV2StoragesListJSONRequestBody`](../../api.gen.go#L29506).
+Тип аргумента `request` — [`InventoryV2StoragesListRequest`](../../models.gen.go#L2634).
 
 OpenAPI требует JSON-тело.
 
@@ -55,7 +55,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.InventoryV2StoragesListJSONRequestBody
+var request iikocloud.InventoryV2StoragesListRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }

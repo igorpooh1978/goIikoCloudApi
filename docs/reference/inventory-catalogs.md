@@ -8,14 +8,14 @@
 
 | HTTP | Метод Connection | Request | Response | Успех | Ошибки по OpenAPI |
 | --- | --- | --- | --- | --- | --- |
-| <a name="index-getinventoryaccountingcategoriesv1"></a> `POST /api/inventory/v1/accounting_categories/get` | [`GetInventoryAccountingCategoriesV1`](#getinventoryaccountingcategoriesv1) | [`InventoryV1AccountingCategoriesGetJSONRequestBody`](models-accounting.md#accountingcategorygetbyidrequest) | [`*AccountingCategory`](models-accounting.md#accountingcategory) | [200](#getinventoryaccountingcategoriesv1-http-200) — Поля `code`, `id`, `isDeleted` и ещё 1 | [400](#getinventoryaccountingcategoriesv1-http-400), [401](#getinventoryaccountingcategoriesv1-http-401), [404](#getinventoryaccountingcategoriesv1-http-404), [429](#getinventoryaccountingcategoriesv1-http-429), [500](#getinventoryaccountingcategoriesv1-http-500) |
-| <a name="index-listinventoryaccountingcategoriesv1"></a> `POST /api/inventory/v1/accounting_categories/list` | [`ListInventoryAccountingCategoriesV1`](#listinventoryaccountingcategoriesv1) | [`InventoryV1AccountingCategoriesListJSONRequestBody`](models-accounting.md#accountingcategorylistrequest) | [`*AccountingCategoryListResponse`](models-accounting.md#accountingcategorylistresponse) | [200](#listinventoryaccountingcategoriesv1-http-200) — Список в `entities` | [400](#listinventoryaccountingcategoriesv1-http-400), [401](#listinventoryaccountingcategoriesv1-http-401), [429](#listinventoryaccountingcategoriesv1-http-429), [500](#listinventoryaccountingcategoriesv1-http-500) |
-| <a name="index-getinventoryconceptionsv1"></a> `POST /api/inventory/v1/conceptions/get` | [`GetInventoryConceptionsV1`](#getinventoryconceptionsv1) | [`InventoryV1ConceptionsGetJSONRequestBody`](models-conception.md#conceptiongetbyidrequest) | [`*Conception`](models-conception.md#conception) | [200](#getinventoryconceptionsv1-http-200) — Поля `code`, `id`, `isDeleted` и ещё 1 | [400](#getinventoryconceptionsv1-http-400), [401](#getinventoryconceptionsv1-http-401), [404](#getinventoryconceptionsv1-http-404), [429](#getinventoryconceptionsv1-http-429), [500](#getinventoryconceptionsv1-http-500) |
-| <a name="index-listinventoryconceptionsv1"></a> `POST /api/inventory/v1/conceptions/list` | [`ListInventoryConceptionsV1`](#listinventoryconceptionsv1) | [`InventoryV1ConceptionsListJSONRequestBody`](models-conception.md#conceptionlistrequest) | [`*ConceptionListResponse`](models-conception.md#conceptionlistresponse) | [200](#listinventoryconceptionsv1-http-200) — Список в `entities` | [400](#listinventoryconceptionsv1-http-400), [401](#listinventoryconceptionsv1-http-401), [429](#listinventoryconceptionsv1-http-429), [500](#listinventoryconceptionsv1-http-500) |
-| <a name="index-getinventorymeasureunitsv1"></a> `POST /api/inventory/v1/measure_units/get` | [`GetInventoryMeasureUnitsV1`](#getinventorymeasureunitsv1) | [`InventoryV1MeasureUnitsGetJSONRequestBody`](models-measure.md#measureunitgetbyidrequest) | [`*MeasureUnit`](models-measure.md#measureunit) | [200](#getinventorymeasureunitsv1-http-200) — Поля `code`, `fullName`, `id` и ещё 2 | [400](#getinventorymeasureunitsv1-http-400), [401](#getinventorymeasureunitsv1-http-401), [404](#getinventorymeasureunitsv1-http-404), [429](#getinventorymeasureunitsv1-http-429), [500](#getinventorymeasureunitsv1-http-500) |
-| <a name="index-listinventorymeasureunitsv1"></a> `POST /api/inventory/v1/measure_units/list` | [`ListInventoryMeasureUnitsV1`](#listinventorymeasureunitsv1) | [`InventoryV1MeasureUnitsListJSONRequestBody`](models-measure.md#measureunitlistrequest) | [`*MeasureUnitListResponse`](models-measure.md#measureunitlistresponse) | [200](#listinventorymeasureunitsv1-http-200) — Список в `entities` | [400](#listinventorymeasureunitsv1-http-400), [401](#listinventorymeasureunitsv1-http-401), [429](#listinventorymeasureunitsv1-http-429), [500](#listinventorymeasureunitsv1-http-500) |
-| <a name="index-getinventorypaymenttypesv1"></a> `POST /api/inventory/v1/payment_types/get` | [`GetInventoryPaymentTypesV1`](#getinventorypaymenttypesv1) | [`InventoryV1PaymentTypesGetJSONRequestBody`](models-payment.md#paymenttypegetbyidrequest) | [`*PaymentType`](models-payment.md#paymenttype) | [200](#getinventorypaymenttypesv1-http-200) — Поля `code`, `id`, `isDeleted` и ещё 1 | [400](#getinventorypaymenttypesv1-http-400), [401](#getinventorypaymenttypesv1-http-401), [404](#getinventorypaymenttypesv1-http-404), [429](#getinventorypaymenttypesv1-http-429), [500](#getinventorypaymenttypesv1-http-500) |
-| <a name="index-listinventorypaymenttypesv1"></a> `POST /api/inventory/v1/payment_types/list` | [`ListInventoryPaymentTypesV1`](#listinventorypaymenttypesv1) | [`InventoryV1PaymentTypesListJSONRequestBody`](models-payment.md#paymenttypelistrequest) | [`*PaymentTypeListResponse`](models-payment.md#paymenttypelistresponse) | [200](#listinventorypaymenttypesv1-http-200) — Список в `entities` | [400](#listinventorypaymenttypesv1-http-400), [401](#listinventorypaymenttypesv1-http-401), [429](#listinventorypaymenttypesv1-http-429), [500](#listinventorypaymenttypesv1-http-500) |
+| <a name="index-getinventoryaccountingcategoriesv1"></a> `POST /api/inventory/v1/accounting_categories/get` | [`GetInventoryAccountingCategoriesV1`](#getinventoryaccountingcategoriesv1) | [`InventoryV1AccountingCategoriesGetRequest`](models-accounting.md#accountingcategorygetbyidrequest) | [`*AccountingCategory`](models-accounting.md#accountingcategory) | [200](#getinventoryaccountingcategoriesv1-http-200) — Поля `code`, `id`, `isDeleted` и ещё 1 | [400](#getinventoryaccountingcategoriesv1-http-400), [401](#getinventoryaccountingcategoriesv1-http-401), [404](#getinventoryaccountingcategoriesv1-http-404), [429](#getinventoryaccountingcategoriesv1-http-429), [500](#getinventoryaccountingcategoriesv1-http-500) |
+| <a name="index-listinventoryaccountingcategoriesv1"></a> `POST /api/inventory/v1/accounting_categories/list` | [`ListInventoryAccountingCategoriesV1`](#listinventoryaccountingcategoriesv1) | [`InventoryV1AccountingCategoriesListRequest`](models-accounting.md#accountingcategorylistrequest) | [`*AccountingCategoryListResponse`](models-accounting.md#accountingcategorylistresponse) | [200](#listinventoryaccountingcategoriesv1-http-200) — Список в `entities` | [400](#listinventoryaccountingcategoriesv1-http-400), [401](#listinventoryaccountingcategoriesv1-http-401), [429](#listinventoryaccountingcategoriesv1-http-429), [500](#listinventoryaccountingcategoriesv1-http-500) |
+| <a name="index-getinventoryconceptionsv1"></a> `POST /api/inventory/v1/conceptions/get` | [`GetInventoryConceptionsV1`](#getinventoryconceptionsv1) | [`InventoryV1ConceptionsGetRequest`](models-conception.md#conceptiongetbyidrequest) | [`*Conception`](models-conception.md#conception) | [200](#getinventoryconceptionsv1-http-200) — Поля `code`, `id`, `isDeleted` и ещё 1 | [400](#getinventoryconceptionsv1-http-400), [401](#getinventoryconceptionsv1-http-401), [404](#getinventoryconceptionsv1-http-404), [429](#getinventoryconceptionsv1-http-429), [500](#getinventoryconceptionsv1-http-500) |
+| <a name="index-listinventoryconceptionsv1"></a> `POST /api/inventory/v1/conceptions/list` | [`ListInventoryConceptionsV1`](#listinventoryconceptionsv1) | [`InventoryV1ConceptionsListRequest`](models-conception.md#conceptionlistrequest) | [`*ConceptionListResponse`](models-conception.md#conceptionlistresponse) | [200](#listinventoryconceptionsv1-http-200) — Список в `entities` | [400](#listinventoryconceptionsv1-http-400), [401](#listinventoryconceptionsv1-http-401), [429](#listinventoryconceptionsv1-http-429), [500](#listinventoryconceptionsv1-http-500) |
+| <a name="index-getinventorymeasureunitsv1"></a> `POST /api/inventory/v1/measure_units/get` | [`GetInventoryMeasureUnitsV1`](#getinventorymeasureunitsv1) | [`InventoryV1MeasureUnitsGetRequest`](models-measure.md#measureunitgetbyidrequest) | [`*MeasureUnit`](models-measure.md#measureunit) | [200](#getinventorymeasureunitsv1-http-200) — Поля `code`, `fullName`, `id` и ещё 2 | [400](#getinventorymeasureunitsv1-http-400), [401](#getinventorymeasureunitsv1-http-401), [404](#getinventorymeasureunitsv1-http-404), [429](#getinventorymeasureunitsv1-http-429), [500](#getinventorymeasureunitsv1-http-500) |
+| <a name="index-listinventorymeasureunitsv1"></a> `POST /api/inventory/v1/measure_units/list` | [`ListInventoryMeasureUnitsV1`](#listinventorymeasureunitsv1) | [`InventoryV1MeasureUnitsListRequest`](models-measure.md#measureunitlistrequest) | [`*MeasureUnitListResponse`](models-measure.md#measureunitlistresponse) | [200](#listinventorymeasureunitsv1-http-200) — Список в `entities` | [400](#listinventorymeasureunitsv1-http-400), [401](#listinventorymeasureunitsv1-http-401), [429](#listinventorymeasureunitsv1-http-429), [500](#listinventorymeasureunitsv1-http-500) |
+| <a name="index-getinventorypaymenttypesv1"></a> `POST /api/inventory/v1/payment_types/get` | [`GetInventoryPaymentTypesV1`](#getinventorypaymenttypesv1) | [`InventoryV1PaymentTypesGetRequest`](models-payment.md#paymenttypegetbyidrequest) | [`*PaymentType`](models-payment.md#paymenttype) | [200](#getinventorypaymenttypesv1-http-200) — Поля `code`, `id`, `isDeleted` и ещё 1 | [400](#getinventorypaymenttypesv1-http-400), [401](#getinventorypaymenttypesv1-http-401), [404](#getinventorypaymenttypesv1-http-404), [429](#getinventorypaymenttypesv1-http-429), [500](#getinventorypaymenttypesv1-http-500) |
+| <a name="index-listinventorypaymenttypesv1"></a> `POST /api/inventory/v1/payment_types/list` | [`ListInventoryPaymentTypesV1`](#listinventorypaymenttypesv1) | [`InventoryV1PaymentTypesListRequest`](models-payment.md#paymenttypelistrequest) | [`*PaymentTypeListResponse`](models-payment.md#paymenttypelistresponse) | [200](#listinventorypaymenttypesv1-http-200) — Список в `entities` | [400](#listinventorypaymenttypesv1-http-400), [401](#listinventorypaymenttypesv1-http-401), [429](#listinventorypaymenttypesv1-http-429), [500](#listinventorypaymenttypesv1-http-500) |
 
 ## GetInventoryAccountingCategoriesV1
 
@@ -26,7 +26,7 @@
 Читает данные ресурса `accounting_categories` в группе «Inventory.Catalogs».
 
 ```go
-GetInventoryAccountingCategoriesV1(ctx context.Context, request InventoryV1AccountingCategoriesGetJSONRequestBody, timeoutSeconds *int) (*AccountingCategory, error)
+GetInventoryAccountingCategoriesV1(ctx context.Context, request InventoryV1AccountingCategoriesGetRequest, timeoutSeconds *int) (*AccountingCategory, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -37,7 +37,7 @@ GetInventoryAccountingCategoriesV1(ctx context.Context, request InventoryV1Accou
 
 ### Тело запроса
 
-Тип аргумента `request` — [`InventoryV1AccountingCategoriesGetJSONRequestBody`](../../api.gen.go#L28892).
+Тип аргумента `request` — [`InventoryV1AccountingCategoriesGetRequest`](../../models.gen.go#L2094).
 
 OpenAPI требует JSON-тело.
 
@@ -58,7 +58,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.InventoryV1AccountingCategoriesGetJSONRequestBody
+var request iikocloud.InventoryV1AccountingCategoriesGetRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -112,7 +112,7 @@ if err != nil {
 Получает список данные ресурса `accounting_categories` в группе «Inventory.Catalogs».
 
 ```go
-ListInventoryAccountingCategoriesV1(ctx context.Context, request InventoryV1AccountingCategoriesListJSONRequestBody, timeoutSeconds *int) (*AccountingCategoryListResponse, error)
+ListInventoryAccountingCategoriesV1(ctx context.Context, request InventoryV1AccountingCategoriesListRequest, timeoutSeconds *int) (*AccountingCategoryListResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -123,7 +123,7 @@ ListInventoryAccountingCategoriesV1(ctx context.Context, request InventoryV1Acco
 
 ### Тело запроса
 
-Тип аргумента `request` — [`InventoryV1AccountingCategoriesListJSONRequestBody`](../../api.gen.go#L28895).
+Тип аргумента `request` — [`InventoryV1AccountingCategoriesListRequest`](../../models.gen.go#L2097).
 
 OpenAPI требует JSON-тело.
 
@@ -149,7 +149,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.InventoryV1AccountingCategoriesListJSONRequestBody
+var request iikocloud.InventoryV1AccountingCategoriesListRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -203,7 +203,7 @@ if err != nil {
 Читает данные ресурса `conceptions` в группе «Inventory.Catalogs».
 
 ```go
-GetInventoryConceptionsV1(ctx context.Context, request InventoryV1ConceptionsGetJSONRequestBody, timeoutSeconds *int) (*Conception, error)
+GetInventoryConceptionsV1(ctx context.Context, request InventoryV1ConceptionsGetRequest, timeoutSeconds *int) (*Conception, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -214,7 +214,7 @@ GetInventoryConceptionsV1(ctx context.Context, request InventoryV1ConceptionsGet
 
 ### Тело запроса
 
-Тип аргумента `request` — [`InventoryV1ConceptionsGetJSONRequestBody`](../../api.gen.go#L28898).
+Тип аргумента `request` — [`InventoryV1ConceptionsGetRequest`](../../models.gen.go#L2100).
 
 OpenAPI требует JSON-тело.
 
@@ -235,7 +235,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.InventoryV1ConceptionsGetJSONRequestBody
+var request iikocloud.InventoryV1ConceptionsGetRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -289,7 +289,7 @@ if err != nil {
 Получает список данные ресурса `conceptions` в группе «Inventory.Catalogs».
 
 ```go
-ListInventoryConceptionsV1(ctx context.Context, request InventoryV1ConceptionsListJSONRequestBody, timeoutSeconds *int) (*ConceptionListResponse, error)
+ListInventoryConceptionsV1(ctx context.Context, request InventoryV1ConceptionsListRequest, timeoutSeconds *int) (*ConceptionListResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -300,7 +300,7 @@ ListInventoryConceptionsV1(ctx context.Context, request InventoryV1ConceptionsLi
 
 ### Тело запроса
 
-Тип аргумента `request` — [`InventoryV1ConceptionsListJSONRequestBody`](../../api.gen.go#L28901).
+Тип аргумента `request` — [`InventoryV1ConceptionsListRequest`](../../models.gen.go#L2103).
 
 OpenAPI требует JSON-тело.
 
@@ -326,7 +326,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.InventoryV1ConceptionsListJSONRequestBody
+var request iikocloud.InventoryV1ConceptionsListRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -380,7 +380,7 @@ if err != nil {
 Читает данные ресурса `measure_units` в группе «Inventory.Catalogs».
 
 ```go
-GetInventoryMeasureUnitsV1(ctx context.Context, request InventoryV1MeasureUnitsGetJSONRequestBody, timeoutSeconds *int) (*MeasureUnit, error)
+GetInventoryMeasureUnitsV1(ctx context.Context, request InventoryV1MeasureUnitsGetRequest, timeoutSeconds *int) (*MeasureUnit, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -391,7 +391,7 @@ GetInventoryMeasureUnitsV1(ctx context.Context, request InventoryV1MeasureUnitsG
 
 ### Тело запроса
 
-Тип аргумента `request` — [`InventoryV1MeasureUnitsGetJSONRequestBody`](../../api.gen.go#L29084).
+Тип аргумента `request` — [`InventoryV1MeasureUnitsGetRequest`](../../models.gen.go#L2256).
 
 OpenAPI требует JSON-тело.
 
@@ -412,7 +412,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.InventoryV1MeasureUnitsGetJSONRequestBody
+var request iikocloud.InventoryV1MeasureUnitsGetRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -467,7 +467,7 @@ if err != nil {
 Получает список данные ресурса `measure_units` в группе «Inventory.Catalogs».
 
 ```go
-ListInventoryMeasureUnitsV1(ctx context.Context, request InventoryV1MeasureUnitsListJSONRequestBody, timeoutSeconds *int) (*MeasureUnitListResponse, error)
+ListInventoryMeasureUnitsV1(ctx context.Context, request InventoryV1MeasureUnitsListRequest, timeoutSeconds *int) (*MeasureUnitListResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -478,7 +478,7 @@ ListInventoryMeasureUnitsV1(ctx context.Context, request InventoryV1MeasureUnits
 
 ### Тело запроса
 
-Тип аргумента `request` — [`InventoryV1MeasureUnitsListJSONRequestBody`](../../api.gen.go#L29087).
+Тип аргумента `request` — [`InventoryV1MeasureUnitsListRequest`](../../models.gen.go#L2259).
 
 OpenAPI требует JSON-тело.
 
@@ -504,7 +504,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.InventoryV1MeasureUnitsListJSONRequestBody
+var request iikocloud.InventoryV1MeasureUnitsListRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -558,7 +558,7 @@ if err != nil {
 Читает данные ресурса `payment_types` в группе «Inventory.Catalogs».
 
 ```go
-GetInventoryPaymentTypesV1(ctx context.Context, request InventoryV1PaymentTypesGetJSONRequestBody, timeoutSeconds *int) (*PaymentType, error)
+GetInventoryPaymentTypesV1(ctx context.Context, request InventoryV1PaymentTypesGetRequest, timeoutSeconds *int) (*PaymentType, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -569,7 +569,7 @@ GetInventoryPaymentTypesV1(ctx context.Context, request InventoryV1PaymentTypesG
 
 ### Тело запроса
 
-Тип аргумента `request` — [`InventoryV1PaymentTypesGetJSONRequestBody`](../../api.gen.go#L29127).
+Тип аргумента `request` — [`InventoryV1PaymentTypesGetRequest`](../../models.gen.go#L2295).
 
 OpenAPI требует JSON-тело.
 
@@ -590,7 +590,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.InventoryV1PaymentTypesGetJSONRequestBody
+var request iikocloud.InventoryV1PaymentTypesGetRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -644,7 +644,7 @@ if err != nil {
 Получает список данные ресурса `payment_types` в группе «Inventory.Catalogs».
 
 ```go
-ListInventoryPaymentTypesV1(ctx context.Context, request InventoryV1PaymentTypesListJSONRequestBody, timeoutSeconds *int) (*PaymentTypeListResponse, error)
+ListInventoryPaymentTypesV1(ctx context.Context, request InventoryV1PaymentTypesListRequest, timeoutSeconds *int) (*PaymentTypeListResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -655,7 +655,7 @@ ListInventoryPaymentTypesV1(ctx context.Context, request InventoryV1PaymentTypes
 
 ### Тело запроса
 
-Тип аргумента `request` — [`InventoryV1PaymentTypesListJSONRequestBody`](../../api.gen.go#L29130).
+Тип аргумента `request` — [`InventoryV1PaymentTypesListRequest`](../../models.gen.go#L2298).
 
 OpenAPI требует JSON-тело.
 
@@ -681,7 +681,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.InventoryV1PaymentTypesListJSONRequestBody
+var request iikocloud.InventoryV1PaymentTypesListRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }

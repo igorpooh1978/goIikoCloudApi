@@ -8,7 +8,7 @@
 
 | HTTP | Метод Connection | Request | Response | Успех | Ошибки по OpenAPI |
 | --- | --- | --- | --- | --- | --- |
-| <a name="index-listterminalscashregistersv1"></a> `POST /api/terminals/v1/cash-registers/list` | [`ListTerminalsCashRegistersV1`](#listterminalscashregistersv1) | [`TerminalsV1CashRegistersListJSONRequestBody`](models-cash.md#cashregisterlistrequest) | [`*CashRegisterListResponse`](models-cash.md#cashregisterlistresponse) | [200](#listterminalscashregistersv1-http-200) — Список в `items` | [400](#listterminalscashregistersv1-http-400), [401](#listterminalscashregistersv1-http-401), [403](#listterminalscashregistersv1-http-403), [429](#listterminalscashregistersv1-http-429), [500](#listterminalscashregistersv1-http-500), [502](#listterminalscashregistersv1-http-502) |
+| <a name="index-listterminalscashregistersv1"></a> `POST /api/terminals/v1/cash-registers/list` | [`ListTerminalsCashRegistersV1`](#listterminalscashregistersv1) | [`TerminalsV1CashRegistersListRequest`](models-cash.md#cashregisterlistrequest) | [`*CashRegisterListResponse`](models-cash.md#cashregisterlistresponse) | [200](#listterminalscashregistersv1-http-200) — Список в `items` | [400](#listterminalscashregistersv1-http-400), [401](#listterminalscashregistersv1-http-401), [403](#listterminalscashregistersv1-http-403), [429](#listterminalscashregistersv1-http-429), [500](#listterminalscashregistersv1-http-500), [502](#listterminalscashregistersv1-http-502) |
 
 ## ListTerminalsCashRegistersV1
 
@@ -19,7 +19,7 @@
 Получает список данные ресурса `cash-registers` в группе «Terminals.CashRegisters».
 
 ```go
-ListTerminalsCashRegistersV1(ctx context.Context, request TerminalsV1CashRegistersListJSONRequestBody, timeoutSeconds *int) (*CashRegisterListResponse, error)
+ListTerminalsCashRegistersV1(ctx context.Context, request TerminalsV1CashRegistersListRequest, timeoutSeconds *int) (*CashRegisterListResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -30,7 +30,7 @@ ListTerminalsCashRegistersV1(ctx context.Context, request TerminalsV1CashRegiste
 
 ### Тело запроса
 
-Тип аргумента `request` — [`TerminalsV1CashRegistersListJSONRequestBody`](../../api.gen.go#L29847).
+Тип аргумента `request` — [`TerminalsV1CashRegistersListRequest`](../../models.gen.go#L3063).
 
 OpenAPI требует JSON-тело.
 
@@ -58,7 +58,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.TerminalsV1CashRegistersListJSONRequestBody
+var request iikocloud.TerminalsV1CashRegistersListRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }

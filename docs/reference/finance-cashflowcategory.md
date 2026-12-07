@@ -8,12 +8,12 @@
 
 | HTTP | Метод Connection | Request | Response | Успех | Ошибки по OpenAPI |
 | --- | --- | --- | --- | --- | --- |
-| <a name="index-createfinancecashflowcategoryv1"></a> `POST /api/finance/v1/cash-flow-category/create` | [`CreateFinanceCashFlowCategoryV1`](#createfinancecashflowcategoryv1) | [`FinanceV1CashFlowCategoryCreateJSONRequestBody`](models-internal-finance-cashflowcategories.md#internal-finance-cashflowcategories-cashflowcategorycreaterequest) | [`*InternalFinanceCashflowcategoriesCashFlowCategoryResponse`](models-internal-finance-cashflowcategories.md#internal-finance-cashflowcategories-cashflowcategoryresponse) | [201](#createfinancecashflowcategoryv1-http-201) — Объект создан, поля `code`, `createdAt`, `deletedAt` и ещё 6 | [400](#createfinancecashflowcategoryv1-http-400), [401](#createfinancecashflowcategoryv1-http-401), [403](#createfinancecashflowcategoryv1-http-403), [404](#createfinancecashflowcategoryv1-http-404), [409](#createfinancecashflowcategoryv1-http-409), [422](#createfinancecashflowcategoryv1-http-422), [429](#createfinancecashflowcategoryv1-http-429), [500](#createfinancecashflowcategoryv1-http-500), [502](#createfinancecashflowcategoryv1-http-502) |
-| <a name="index-deletefinancecashflowcategoryv1"></a> `POST /api/finance/v1/cash-flow-category/delete` | [`DeleteFinanceCashFlowCategoryV1`](#deletefinancecashflowcategoryv1) | [`FinanceV1CashFlowCategoryDeleteJSONRequestBody`](models-internal-finance-cashflowcategories.md#internal-finance-cashflowcategories-cashflowcategorydeleterequest) | [`*InternalFinanceCashflowcategoriesCashFlowCategoryCascadeResponse`](models-internal-finance-cashflowcategories.md#internal-finance-cashflowcategories-cashflowcategorycascaderesponse) | [200](#deletefinancecashflowcategoryv1-http-200) — Поля `affectedIds`, `id`, `isDeleted` | [400](#deletefinancecashflowcategoryv1-http-400), [401](#deletefinancecashflowcategoryv1-http-401), [403](#deletefinancecashflowcategoryv1-http-403), [404](#deletefinancecashflowcategoryv1-http-404), [409](#deletefinancecashflowcategoryv1-http-409), [422](#deletefinancecashflowcategoryv1-http-422), [429](#deletefinancecashflowcategoryv1-http-429), [500](#deletefinancecashflowcategoryv1-http-500), [502](#deletefinancecashflowcategoryv1-http-502) |
-| <a name="index-getfinancecashflowcategoryv1"></a> `POST /api/finance/v1/cash-flow-category/get` | [`GetFinanceCashFlowCategoryV1`](#getfinancecashflowcategoryv1) | [`FinanceV1CashFlowCategoryGetJSONRequestBody`](models-internal-finance-cashflowcategories.md#internal-finance-cashflowcategories-cashflowcategorygetrequest) | [`*InternalFinanceCashflowcategoriesCashFlowCategoryResponse`](models-internal-finance-cashflowcategories.md#internal-finance-cashflowcategories-cashflowcategoryresponse) | [200](#getfinancecashflowcategoryv1-http-200) — Поля `code`, `createdAt`, `deletedAt` и ещё 6 | [400](#getfinancecashflowcategoryv1-http-400), [401](#getfinancecashflowcategoryv1-http-401), [403](#getfinancecashflowcategoryv1-http-403), [404](#getfinancecashflowcategoryv1-http-404), [429](#getfinancecashflowcategoryv1-http-429), [500](#getfinancecashflowcategoryv1-http-500), [502](#getfinancecashflowcategoryv1-http-502) |
-| <a name="index-listfinancecashflowcategoriesv1"></a> `POST /api/finance/v1/cash-flow-category/list` | [`ListFinanceCashFlowCategoriesV1`](#listfinancecashflowcategoriesv1) | [`FinanceV1CashFlowCategoryListJSONRequestBody`](models-internal-finance-cashflowcategories.md#internal-finance-cashflowcategories-cashflowcategorylistrequest) | [`*InternalFinanceCashflowcategoriesCashFlowCategoryListResponse`](models-internal-finance-cashflowcategories.md#internal-finance-cashflowcategories-cashflowcategorylistresponse) | [200](#listfinancecashflowcategoriesv1-http-200) — Поля `cashFlowCategories`, `count` | [400](#listfinancecashflowcategoriesv1-http-400), [401](#listfinancecashflowcategoriesv1-http-401), [403](#listfinancecashflowcategoriesv1-http-403), [429](#listfinancecashflowcategoriesv1-http-429), [500](#listfinancecashflowcategoriesv1-http-500), [502](#listfinancecashflowcategoriesv1-http-502) |
-| <a name="index-restorefinancecashflowcategoryv1"></a> `POST /api/finance/v1/cash-flow-category/restore` | [`RestoreFinanceCashFlowCategoryV1`](#restorefinancecashflowcategoryv1) | [`FinanceV1CashFlowCategoryRestoreJSONRequestBody`](models-internal-finance-cashflowcategories.md#internal-finance-cashflowcategories-cashflowcategoryrestorerequest) | [`*InternalFinanceCashflowcategoriesCashFlowCategoryCascadeResponse`](models-internal-finance-cashflowcategories.md#internal-finance-cashflowcategories-cashflowcategorycascaderesponse) | [200](#restorefinancecashflowcategoryv1-http-200) — Поля `affectedIds`, `id`, `isDeleted` | [400](#restorefinancecashflowcategoryv1-http-400), [401](#restorefinancecashflowcategoryv1-http-401), [403](#restorefinancecashflowcategoryv1-http-403), [404](#restorefinancecashflowcategoryv1-http-404), [409](#restorefinancecashflowcategoryv1-http-409), [422](#restorefinancecashflowcategoryv1-http-422), [429](#restorefinancecashflowcategoryv1-http-429), [500](#restorefinancecashflowcategoryv1-http-500), [502](#restorefinancecashflowcategoryv1-http-502) |
-| <a name="index-updatefinancecashflowcategoryv1"></a> `POST /api/finance/v1/cash-flow-category/update` | [`UpdateFinanceCashFlowCategoryV1`](#updatefinancecashflowcategoryv1) | [`FinanceV1CashFlowCategoryUpdateJSONRequestBody`](models-internal-finance-cashflowcategories.md#internal-finance-cashflowcategories-cashflowcategoryupdaterequest) | [`*InternalFinanceCashflowcategoriesCashFlowCategoryResponse`](models-internal-finance-cashflowcategories.md#internal-finance-cashflowcategories-cashflowcategoryresponse) | [200](#updatefinancecashflowcategoryv1-http-200) — Поля `code`, `createdAt`, `deletedAt` и ещё 6 | [400](#updatefinancecashflowcategoryv1-http-400), [401](#updatefinancecashflowcategoryv1-http-401), [403](#updatefinancecashflowcategoryv1-http-403), [404](#updatefinancecashflowcategoryv1-http-404), [409](#updatefinancecashflowcategoryv1-http-409), [422](#updatefinancecashflowcategoryv1-http-422), [429](#updatefinancecashflowcategoryv1-http-429), [500](#updatefinancecashflowcategoryv1-http-500), [502](#updatefinancecashflowcategoryv1-http-502) |
+| <a name="index-createfinancecashflowcategoryv1"></a> `POST /api/finance/v1/cash-flow-category/create` | [`CreateFinanceCashFlowCategoryV1`](#createfinancecashflowcategoryv1) | [`FinanceV1CashFlowCategoryCreateRequest`](models-internal-finance-cashflowcategories.md#internal-finance-cashflowcategories-cashflowcategorycreaterequest) | [`*FinanceCashflowcategoriesCashFlowCategoryResponse`](models-internal-finance-cashflowcategories.md#internal-finance-cashflowcategories-cashflowcategoryresponse) | [201](#createfinancecashflowcategoryv1-http-201) — Объект создан, поля `code`, `createdAt`, `deletedAt` и ещё 6 | [400](#createfinancecashflowcategoryv1-http-400), [401](#createfinancecashflowcategoryv1-http-401), [403](#createfinancecashflowcategoryv1-http-403), [404](#createfinancecashflowcategoryv1-http-404), [409](#createfinancecashflowcategoryv1-http-409), [422](#createfinancecashflowcategoryv1-http-422), [429](#createfinancecashflowcategoryv1-http-429), [500](#createfinancecashflowcategoryv1-http-500), [502](#createfinancecashflowcategoryv1-http-502) |
+| <a name="index-deletefinancecashflowcategoryv1"></a> `POST /api/finance/v1/cash-flow-category/delete` | [`DeleteFinanceCashFlowCategoryV1`](#deletefinancecashflowcategoryv1) | [`FinanceV1CashFlowCategoryDeleteRequest`](models-internal-finance-cashflowcategories.md#internal-finance-cashflowcategories-cashflowcategorydeleterequest) | [`*FinanceCashflowcategoriesCashFlowCategoryCascadeResponse`](models-internal-finance-cashflowcategories.md#internal-finance-cashflowcategories-cashflowcategorycascaderesponse) | [200](#deletefinancecashflowcategoryv1-http-200) — Поля `affectedIds`, `id`, `isDeleted` | [400](#deletefinancecashflowcategoryv1-http-400), [401](#deletefinancecashflowcategoryv1-http-401), [403](#deletefinancecashflowcategoryv1-http-403), [404](#deletefinancecashflowcategoryv1-http-404), [409](#deletefinancecashflowcategoryv1-http-409), [422](#deletefinancecashflowcategoryv1-http-422), [429](#deletefinancecashflowcategoryv1-http-429), [500](#deletefinancecashflowcategoryv1-http-500), [502](#deletefinancecashflowcategoryv1-http-502) |
+| <a name="index-getfinancecashflowcategoryv1"></a> `POST /api/finance/v1/cash-flow-category/get` | [`GetFinanceCashFlowCategoryV1`](#getfinancecashflowcategoryv1) | [`FinanceV1CashFlowCategoryGetRequest`](models-internal-finance-cashflowcategories.md#internal-finance-cashflowcategories-cashflowcategorygetrequest) | [`*FinanceCashflowcategoriesCashFlowCategoryResponse`](models-internal-finance-cashflowcategories.md#internal-finance-cashflowcategories-cashflowcategoryresponse) | [200](#getfinancecashflowcategoryv1-http-200) — Поля `code`, `createdAt`, `deletedAt` и ещё 6 | [400](#getfinancecashflowcategoryv1-http-400), [401](#getfinancecashflowcategoryv1-http-401), [403](#getfinancecashflowcategoryv1-http-403), [404](#getfinancecashflowcategoryv1-http-404), [429](#getfinancecashflowcategoryv1-http-429), [500](#getfinancecashflowcategoryv1-http-500), [502](#getfinancecashflowcategoryv1-http-502) |
+| <a name="index-listfinancecashflowcategoriesv1"></a> `POST /api/finance/v1/cash-flow-category/list` | [`ListFinanceCashFlowCategoriesV1`](#listfinancecashflowcategoriesv1) | [`FinanceV1CashFlowCategoryListRequest`](models-internal-finance-cashflowcategories.md#internal-finance-cashflowcategories-cashflowcategorylistrequest) | [`*FinanceCashflowcategoriesCashFlowCategoryListResponse`](models-internal-finance-cashflowcategories.md#internal-finance-cashflowcategories-cashflowcategorylistresponse) | [200](#listfinancecashflowcategoriesv1-http-200) — Поля `cashFlowCategories`, `count` | [400](#listfinancecashflowcategoriesv1-http-400), [401](#listfinancecashflowcategoriesv1-http-401), [403](#listfinancecashflowcategoriesv1-http-403), [429](#listfinancecashflowcategoriesv1-http-429), [500](#listfinancecashflowcategoriesv1-http-500), [502](#listfinancecashflowcategoriesv1-http-502) |
+| <a name="index-restorefinancecashflowcategoryv1"></a> `POST /api/finance/v1/cash-flow-category/restore` | [`RestoreFinanceCashFlowCategoryV1`](#restorefinancecashflowcategoryv1) | [`FinanceV1CashFlowCategoryRestoreRequest`](models-internal-finance-cashflowcategories.md#internal-finance-cashflowcategories-cashflowcategoryrestorerequest) | [`*FinanceCashflowcategoriesCashFlowCategoryCascadeResponse`](models-internal-finance-cashflowcategories.md#internal-finance-cashflowcategories-cashflowcategorycascaderesponse) | [200](#restorefinancecashflowcategoryv1-http-200) — Поля `affectedIds`, `id`, `isDeleted` | [400](#restorefinancecashflowcategoryv1-http-400), [401](#restorefinancecashflowcategoryv1-http-401), [403](#restorefinancecashflowcategoryv1-http-403), [404](#restorefinancecashflowcategoryv1-http-404), [409](#restorefinancecashflowcategoryv1-http-409), [422](#restorefinancecashflowcategoryv1-http-422), [429](#restorefinancecashflowcategoryv1-http-429), [500](#restorefinancecashflowcategoryv1-http-500), [502](#restorefinancecashflowcategoryv1-http-502) |
+| <a name="index-updatefinancecashflowcategoryv1"></a> `POST /api/finance/v1/cash-flow-category/update` | [`UpdateFinanceCashFlowCategoryV1`](#updatefinancecashflowcategoryv1) | [`FinanceV1CashFlowCategoryUpdateRequest`](models-internal-finance-cashflowcategories.md#internal-finance-cashflowcategories-cashflowcategoryupdaterequest) | [`*FinanceCashflowcategoriesCashFlowCategoryResponse`](models-internal-finance-cashflowcategories.md#internal-finance-cashflowcategories-cashflowcategoryresponse) | [200](#updatefinancecashflowcategoryv1-http-200) — Поля `code`, `createdAt`, `deletedAt` и ещё 6 | [400](#updatefinancecashflowcategoryv1-http-400), [401](#updatefinancecashflowcategoryv1-http-401), [403](#updatefinancecashflowcategoryv1-http-403), [404](#updatefinancecashflowcategoryv1-http-404), [409](#updatefinancecashflowcategoryv1-http-409), [422](#updatefinancecashflowcategoryv1-http-422), [429](#updatefinancecashflowcategoryv1-http-429), [500](#updatefinancecashflowcategoryv1-http-500), [502](#updatefinancecashflowcategoryv1-http-502) |
 
 ## CreateFinanceCashFlowCategoryV1
 
@@ -24,7 +24,7 @@
 Создаёт данные ресурса `cash-flow-category` в группе «Finance.CashFlowCategory».
 
 ```go
-CreateFinanceCashFlowCategoryV1(ctx context.Context, request FinanceV1CashFlowCategoryCreateJSONRequestBody, timeoutSeconds *int) (*InternalFinanceCashflowcategoriesCashFlowCategoryResponse, error)
+CreateFinanceCashFlowCategoryV1(ctx context.Context, request FinanceV1CashFlowCategoryCreateRequest, timeoutSeconds *int) (*FinanceCashflowcategoriesCashFlowCategoryResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -35,11 +35,11 @@ CreateFinanceCashFlowCategoryV1(ctx context.Context, request FinanceV1CashFlowCa
 
 ### Тело запроса
 
-Тип аргумента `request` — [`FinanceV1CashFlowCategoryCreateJSONRequestBody`](../../api.gen.go#L28820).
+Тип аргумента `request` — [`FinanceV1CashFlowCategoryCreateRequest`](../../models.gen.go#L1716).
 
 OpenAPI требует JSON-тело.
 
-Модель JSON — [`InternalFinanceCashflowcategoriesCashFlowCategoryCreateRequest`](models-internal-finance-cashflowcategories.md#internal-finance-cashflowcategories-cashflowcategorycreaterequest).
+Модель JSON — [`FinanceCashflowcategoriesCashFlowCategoryCreateRequest`](models-internal-finance-cashflowcategories.md#internal-finance-cashflowcategories-cashflowcategorycreaterequest).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -63,7 +63,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.FinanceV1CashFlowCategoryCreateJSONRequestBody
+var request iikocloud.FinanceV1CashFlowCategoryCreateRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -78,7 +78,7 @@ if err != nil {
 
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| [201 Created](#createfinancecashflowcategoryv1-http-201) | Объект создан, поля `code`, `createdAt`, `deletedAt` и ещё 6 | [`InternalFinanceCashflowcategoriesCashFlowCategoryResponse`](models-internal-finance-cashflowcategories.md#internal-finance-cashflowcategories-cashflowcategoryresponse) | [`*InternalFinanceCashflowcategoriesCashFlowCategoryResponse`](../../api.gen.go#L24696) |
+| [201 Created](#createfinancecashflowcategoryv1-http-201) | Объект создан, поля `code`, `createdAt`, `deletedAt` и ещё 6 | [`FinanceCashflowcategoriesCashFlowCategoryResponse`](models-internal-finance-cashflowcategories.md#internal-finance-cashflowcategories-cashflowcategoryresponse) | [`*FinanceCashflowcategoriesCashFlowCategoryResponse`](../../models.gen.go#L1665) |
 | [400 Bad Request](../errors.md#http-400) | <a name="createfinancecashflowcategoryv1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="createfinancecashflowcategoryv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [403 Forbidden](../errors.md#http-403) | <a name="createfinancecashflowcategoryv1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
@@ -127,7 +127,7 @@ if err != nil {
 Удаляет данные ресурса `cash-flow-category` в группе «Finance.CashFlowCategory».
 
 ```go
-DeleteFinanceCashFlowCategoryV1(ctx context.Context, request FinanceV1CashFlowCategoryDeleteJSONRequestBody, timeoutSeconds *int) (*InternalFinanceCashflowcategoriesCashFlowCategoryCascadeResponse, error)
+DeleteFinanceCashFlowCategoryV1(ctx context.Context, request FinanceV1CashFlowCategoryDeleteRequest, timeoutSeconds *int) (*FinanceCashflowcategoriesCashFlowCategoryCascadeResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -138,11 +138,11 @@ DeleteFinanceCashFlowCategoryV1(ctx context.Context, request FinanceV1CashFlowCa
 
 ### Тело запроса
 
-Тип аргумента `request` — [`FinanceV1CashFlowCategoryDeleteJSONRequestBody`](../../api.gen.go#L28823).
+Тип аргумента `request` — [`FinanceV1CashFlowCategoryDeleteRequest`](../../models.gen.go#L1719).
 
 OpenAPI требует JSON-тело.
 
-Модель JSON — [`InternalFinanceCashflowcategoriesCashFlowCategoryDeleteRequest`](models-internal-finance-cashflowcategories.md#internal-finance-cashflowcategories-cashflowcategorydeleterequest).
+Модель JSON — [`FinanceCashflowcategoriesCashFlowCategoryDeleteRequest`](models-internal-finance-cashflowcategories.md#internal-finance-cashflowcategories-cashflowcategorydeleterequest).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -161,7 +161,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.FinanceV1CashFlowCategoryDeleteJSONRequestBody
+var request iikocloud.FinanceV1CashFlowCategoryDeleteRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -176,7 +176,7 @@ if err != nil {
 
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| [200 OK](#deletefinancecashflowcategoryv1-http-200) | Поля `affectedIds`, `id`, `isDeleted` | [`InternalFinanceCashflowcategoriesCashFlowCategoryCascadeResponse`](models-internal-finance-cashflowcategories.md#internal-finance-cashflowcategories-cashflowcategorycascaderesponse) | [`*InternalFinanceCashflowcategoriesCashFlowCategoryCascadeResponse`](../../api.gen.go#L24630) |
+| [200 OK](#deletefinancecashflowcategoryv1-http-200) | Поля `affectedIds`, `id`, `isDeleted` | [`FinanceCashflowcategoriesCashFlowCategoryCascadeResponse`](models-internal-finance-cashflowcategories.md#internal-finance-cashflowcategories-cashflowcategorycascaderesponse) | [`*FinanceCashflowcategoriesCashFlowCategoryCascadeResponse`](../../models.gen.go#L1647) |
 | [400 Bad Request](../errors.md#http-400) | <a name="deletefinancecashflowcategoryv1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="deletefinancecashflowcategoryv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [403 Forbidden](../errors.md#http-403) | <a name="deletefinancecashflowcategoryv1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
@@ -217,7 +217,7 @@ if err != nil {
 Читает данные ресурса `cash-flow-category` в группе «Finance.CashFlowCategory».
 
 ```go
-GetFinanceCashFlowCategoryV1(ctx context.Context, request FinanceV1CashFlowCategoryGetJSONRequestBody, timeoutSeconds *int) (*InternalFinanceCashflowcategoriesCashFlowCategoryResponse, error)
+GetFinanceCashFlowCategoryV1(ctx context.Context, request FinanceV1CashFlowCategoryGetRequest, timeoutSeconds *int) (*FinanceCashflowcategoriesCashFlowCategoryResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -228,11 +228,11 @@ GetFinanceCashFlowCategoryV1(ctx context.Context, request FinanceV1CashFlowCateg
 
 ### Тело запроса
 
-Тип аргумента `request` — [`FinanceV1CashFlowCategoryGetJSONRequestBody`](../../api.gen.go#L28826).
+Тип аргумента `request` — [`FinanceV1CashFlowCategoryGetRequest`](../../models.gen.go#L1722).
 
 OpenAPI требует JSON-тело.
 
-Модель JSON — [`InternalFinanceCashflowcategoriesCashFlowCategoryGetRequest`](models-internal-finance-cashflowcategories.md#internal-finance-cashflowcategories-cashflowcategorygetrequest).
+Модель JSON — [`FinanceCashflowcategoriesCashFlowCategoryGetRequest`](models-internal-finance-cashflowcategories.md#internal-finance-cashflowcategories-cashflowcategorygetrequest).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -251,7 +251,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.FinanceV1CashFlowCategoryGetJSONRequestBody
+var request iikocloud.FinanceV1CashFlowCategoryGetRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -266,7 +266,7 @@ if err != nil {
 
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| [200 OK](#getfinancecashflowcategoryv1-http-200) | Поля `code`, `createdAt`, `deletedAt` и ещё 6 | [`InternalFinanceCashflowcategoriesCashFlowCategoryResponse`](models-internal-finance-cashflowcategories.md#internal-finance-cashflowcategories-cashflowcategoryresponse) | [`*InternalFinanceCashflowcategoriesCashFlowCategoryResponse`](../../api.gen.go#L24696) |
+| [200 OK](#getfinancecashflowcategoryv1-http-200) | Поля `code`, `createdAt`, `deletedAt` и ещё 6 | [`FinanceCashflowcategoriesCashFlowCategoryResponse`](models-internal-finance-cashflowcategories.md#internal-finance-cashflowcategories-cashflowcategoryresponse) | [`*FinanceCashflowcategoriesCashFlowCategoryResponse`](../../models.gen.go#L1665) |
 | [400 Bad Request](../errors.md#http-400) | <a name="getfinancecashflowcategoryv1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="getfinancecashflowcategoryv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [403 Forbidden](../errors.md#http-403) | <a name="getfinancecashflowcategoryv1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
@@ -313,7 +313,7 @@ if err != nil {
 Получает список данные ресурса `cash-flow-category` в группе «Finance.CashFlowCategory».
 
 ```go
-ListFinanceCashFlowCategoriesV1(ctx context.Context, request FinanceV1CashFlowCategoryListJSONRequestBody, timeoutSeconds *int) (*InternalFinanceCashflowcategoriesCashFlowCategoryListResponse, error)
+ListFinanceCashFlowCategoriesV1(ctx context.Context, request FinanceV1CashFlowCategoryListRequest, timeoutSeconds *int) (*FinanceCashflowcategoriesCashFlowCategoryListResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -324,15 +324,15 @@ ListFinanceCashFlowCategoriesV1(ctx context.Context, request FinanceV1CashFlowCa
 
 ### Тело запроса
 
-Тип аргумента `request` — [`FinanceV1CashFlowCategoryListJSONRequestBody`](../../api.gen.go#L28829).
+Тип аргумента `request` — [`FinanceV1CashFlowCategoryListRequest`](../../models.gen.go#L1725).
 
 OpenAPI требует JSON-тело.
 
-Модель JSON — [`InternalFinanceCashflowcategoriesCashFlowCategoryListRequest`](models-internal-finance-cashflowcategories.md#internal-finance-cashflowcategories-cashflowcategorylistrequest).
+Модель JSON — [`FinanceCashflowcategoriesCashFlowCategoryListRequest`](models-internal-finance-cashflowcategories.md#internal-finance-cashflowcategories-cashflowcategorylistrequest).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
-| `filters` | Условия, по которым отбираются записи. | массив [`InternalFinanceCashflowcategoriesFilter`](models-internal-finance-cashflowcategories.md#internal-finance-cashflowcategories-filter) | обязательное | — |
+| `filters` | Условия, по которым отбираются записи. | массив [`FinanceCashflowcategoriesFilter`](models-internal-finance-cashflowcategories.md#internal-finance-cashflowcategories-filter) | обязательное | — |
 | `limit` | Верхняя граница числа элементов в одной странице выдачи. | `integer` | обязательное | — |
 | `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | обязательное | — |
 
@@ -353,7 +353,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.FinanceV1CashFlowCategoryListJSONRequestBody
+var request iikocloud.FinanceV1CashFlowCategoryListRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -368,7 +368,7 @@ if err != nil {
 
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| [200 OK](#listfinancecashflowcategoriesv1-http-200) | Поля `cashFlowCategories`, `count` | [`InternalFinanceCashflowcategoriesCashFlowCategoryListResponse`](models-internal-finance-cashflowcategories.md#internal-finance-cashflowcategories-cashflowcategorylistresponse) | [`*InternalFinanceCashflowcategoriesCashFlowCategoryListResponse`](../../api.gen.go#L24681) |
+| [200 OK](#listfinancecashflowcategoriesv1-http-200) | Поля `cashFlowCategories`, `count` | [`FinanceCashflowcategoriesCashFlowCategoryListResponse`](models-internal-finance-cashflowcategories.md#internal-finance-cashflowcategories-cashflowcategorylistresponse) | [`*FinanceCashflowcategoriesCashFlowCategoryListResponse`](../../models.gen.go#L1662) |
 | [400 Bad Request](../errors.md#http-400) | <a name="listfinancecashflowcategoriesv1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="listfinancecashflowcategoriesv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [403 Forbidden](../errors.md#http-403) | <a name="listfinancecashflowcategoriesv1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
@@ -385,7 +385,7 @@ if err != nil {
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
-| `cashFlowCategories` | Список — наличные / `flow` / `categories`. | массив [`InternalFinanceCashflowcategoriesCashFlowCategory`](models-internal-finance-cashflowcategories.md#internal-finance-cashflowcategories-cashflowcategory) | необязательное | — |
+| `cashFlowCategories` | Список — наличные / `flow` / `categories`. | массив [`FinanceCashflowcategoriesCashFlowCategory`](models-internal-finance-cashflowcategories.md#internal-finance-cashflowcategories-cashflowcategory) | необязательное | — |
 | `count` | Количество записей или элементов. В ответе списка сопоставьте его с limit и offset. | `integer` | необязательное | — |
 | `limit` | Верхняя граница числа элементов в одной странице выдачи. | `integer` | необязательное | — |
 | `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
@@ -408,7 +408,7 @@ if err != nil {
 Восстанавливает данные ресурса `cash-flow-category` в группе «Finance.CashFlowCategory».
 
 ```go
-RestoreFinanceCashFlowCategoryV1(ctx context.Context, request FinanceV1CashFlowCategoryRestoreJSONRequestBody, timeoutSeconds *int) (*InternalFinanceCashflowcategoriesCashFlowCategoryCascadeResponse, error)
+RestoreFinanceCashFlowCategoryV1(ctx context.Context, request FinanceV1CashFlowCategoryRestoreRequest, timeoutSeconds *int) (*FinanceCashflowcategoriesCashFlowCategoryCascadeResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -419,11 +419,11 @@ RestoreFinanceCashFlowCategoryV1(ctx context.Context, request FinanceV1CashFlowC
 
 ### Тело запроса
 
-Тип аргумента `request` — [`FinanceV1CashFlowCategoryRestoreJSONRequestBody`](../../api.gen.go#L28832).
+Тип аргумента `request` — [`FinanceV1CashFlowCategoryRestoreRequest`](../../models.gen.go#L1728).
 
 OpenAPI требует JSON-тело.
 
-Модель JSON — [`InternalFinanceCashflowcategoriesCashFlowCategoryRestoreRequest`](models-internal-finance-cashflowcategories.md#internal-finance-cashflowcategories-cashflowcategoryrestorerequest).
+Модель JSON — [`FinanceCashflowcategoriesCashFlowCategoryRestoreRequest`](models-internal-finance-cashflowcategories.md#internal-finance-cashflowcategories-cashflowcategoryrestorerequest).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -444,7 +444,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.FinanceV1CashFlowCategoryRestoreJSONRequestBody
+var request iikocloud.FinanceV1CashFlowCategoryRestoreRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -459,7 +459,7 @@ if err != nil {
 
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| [200 OK](#restorefinancecashflowcategoryv1-http-200) | Поля `affectedIds`, `id`, `isDeleted` | [`InternalFinanceCashflowcategoriesCashFlowCategoryCascadeResponse`](models-internal-finance-cashflowcategories.md#internal-finance-cashflowcategories-cashflowcategorycascaderesponse) | [`*InternalFinanceCashflowcategoriesCashFlowCategoryCascadeResponse`](../../api.gen.go#L24630) |
+| [200 OK](#restorefinancecashflowcategoryv1-http-200) | Поля `affectedIds`, `id`, `isDeleted` | [`FinanceCashflowcategoriesCashFlowCategoryCascadeResponse`](models-internal-finance-cashflowcategories.md#internal-finance-cashflowcategories-cashflowcategorycascaderesponse) | [`*FinanceCashflowcategoriesCashFlowCategoryCascadeResponse`](../../models.gen.go#L1647) |
 | [400 Bad Request](../errors.md#http-400) | <a name="restorefinancecashflowcategoryv1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="restorefinancecashflowcategoryv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [403 Forbidden](../errors.md#http-403) | <a name="restorefinancecashflowcategoryv1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
@@ -500,7 +500,7 @@ if err != nil {
 Обновляет данные ресурса `cash-flow-category` в группе «Finance.CashFlowCategory».
 
 ```go
-UpdateFinanceCashFlowCategoryV1(ctx context.Context, request FinanceV1CashFlowCategoryUpdateJSONRequestBody, timeoutSeconds *int) (*InternalFinanceCashflowcategoriesCashFlowCategoryResponse, error)
+UpdateFinanceCashFlowCategoryV1(ctx context.Context, request FinanceV1CashFlowCategoryUpdateRequest, timeoutSeconds *int) (*FinanceCashflowcategoriesCashFlowCategoryResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -511,11 +511,11 @@ UpdateFinanceCashFlowCategoryV1(ctx context.Context, request FinanceV1CashFlowCa
 
 ### Тело запроса
 
-Тип аргумента `request` — [`FinanceV1CashFlowCategoryUpdateJSONRequestBody`](../../api.gen.go#L28835).
+Тип аргумента `request` — [`FinanceV1CashFlowCategoryUpdateRequest`](../../models.gen.go#L1731).
 
 OpenAPI требует JSON-тело.
 
-Модель JSON — [`InternalFinanceCashflowcategoriesCashFlowCategoryUpdateRequest`](models-internal-finance-cashflowcategories.md#internal-finance-cashflowcategories-cashflowcategoryupdaterequest).
+Модель JSON — [`FinanceCashflowcategoriesCashFlowCategoryUpdateRequest`](models-internal-finance-cashflowcategories.md#internal-finance-cashflowcategories-cashflowcategoryupdaterequest).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -541,7 +541,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.FinanceV1CashFlowCategoryUpdateJSONRequestBody
+var request iikocloud.FinanceV1CashFlowCategoryUpdateRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -556,7 +556,7 @@ if err != nil {
 
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| [200 OK](#updatefinancecashflowcategoryv1-http-200) | Поля `code`, `createdAt`, `deletedAt` и ещё 6 | [`InternalFinanceCashflowcategoriesCashFlowCategoryResponse`](models-internal-finance-cashflowcategories.md#internal-finance-cashflowcategories-cashflowcategoryresponse) | [`*InternalFinanceCashflowcategoriesCashFlowCategoryResponse`](../../api.gen.go#L24696) |
+| [200 OK](#updatefinancecashflowcategoryv1-http-200) | Поля `code`, `createdAt`, `deletedAt` и ещё 6 | [`FinanceCashflowcategoriesCashFlowCategoryResponse`](models-internal-finance-cashflowcategories.md#internal-finance-cashflowcategories-cashflowcategoryresponse) | [`*FinanceCashflowcategoriesCashFlowCategoryResponse`](../../models.gen.go#L1665) |
 | [400 Bad Request](../errors.md#http-400) | <a name="updatefinancecashflowcategoryv1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="updatefinancecashflowcategoryv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [403 Forbidden](../errors.md#http-403) | <a name="updatefinancecashflowcategoryv1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |

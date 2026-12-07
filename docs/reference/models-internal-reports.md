@@ -6,7 +6,7 @@
 
 ## internal-reports-employeetransaction
 
-OpenAPI `internal_reports.EmployeeTransaction`. Go [`InternalReportsEmployeeTransaction`](../../api.gen.go#L24957).
+OpenAPI `internal_reports.EmployeeTransaction`. Go [`ReportsEmployeeTransaction`](../../models.gen.go#L2994).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -20,7 +20,7 @@ OpenAPI `internal_reports.EmployeeTransaction`. Go [`InternalReportsEmployeeTran
 
 ## internal-reports-personalreportrequest
 
-OpenAPI `internal_reports.PersonalReportRequest`. Go [`InternalReportsPersonalReportRequest`](../../api.gen.go#L24984).
+OpenAPI `internal_reports.PersonalReportRequest`. Go [`ReportsPersonalReportRequest`](../../models.gen.go#L2997).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -36,7 +36,7 @@ OpenAPI `internal_reports.PersonalReportRequest`. Go [`InternalReportsPersonalRe
 
 ## internal-reports-personalreportresponse
 
-OpenAPI `internal_reports.PersonalReportResponse`. Go [`InternalReportsPersonalReportResponse`](../../api.gen.go#L25002).
+OpenAPI `internal_reports.PersonalReportResponse`. Go [`ReportsPersonalReportResponse`](../../models.gen.go#L3000).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -44,8 +44,8 @@ OpenAPI `internal_reports.PersonalReportResponse`. Go [`InternalReportsPersonalR
 | `dateTo` | Конечная граница периода. | `string` (`date`) | необязательное | — |
 | `employeeId` | Идентификатор — сотрудник. | `string` (`uuid`) | необязательное | — |
 | `employeeName` | Название — сотрудник. | `string` | необязательное | — |
-| `rows` | Подробности приведены в описании схемы OpenAPI. | массив [`InternalReportsPersonalReportRow`](models-internal-reports.md#internal-reports-personalreportrow) | необязательное | — |
-| `totals` | Подробности приведены в описании схемы OpenAPI. | `allOf` ([`InternalReportsPersonalReportTotals`](models-internal-reports.md#internal-reports-personalreporttotals)) | необязательное | — |
+| `rows` | Подробности приведены в описании схемы OpenAPI. | массив [`ReportsPersonalReportRow`](models-internal-reports.md#internal-reports-personalreportrow) | необязательное | — |
+| `totals` | Подробности приведены в описании схемы OpenAPI. | `allOf` ([`ReportsPersonalReportTotals`](models-internal-reports.md#internal-reports-personalreporttotals)) | необязательное | — |
 
 Используется в операциях
 
@@ -53,7 +53,7 @@ OpenAPI `internal_reports.PersonalReportResponse`. Go [`InternalReportsPersonalR
 
 ## internal-reports-personalreportrow
 
-OpenAPI `internal_reports.PersonalReportRow`. Go [`InternalReportsPersonalReportRow`](../../api.gen.go#L25023).
+OpenAPI `internal_reports.PersonalReportRow`. Go [`ReportsPersonalReportRow`](../../models.gen.go#L3003).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -72,12 +72,12 @@ OpenAPI `internal_reports.PersonalReportRow`. Go [`InternalReportsPersonalReport
 | `shiftName` | Название — смена. | `string` | необязательное | — |
 | `timePaymentSum` | Денежная сумма — время / оплата. | `number` | необязательное | — |
 | `totalSum` | Денежная сумма — итоговое значение. | `number` | необязательное | — |
-| `transactions` | Транзакции, относящиеся к запросу. | массив [`InternalReportsEmployeeTransaction`](models-internal-reports.md#internal-reports-employeetransaction) | необязательное | — |
+| `transactions` | Транзакции, относящиеся к запросу. | массив [`ReportsEmployeeTransaction`](models-internal-reports.md#internal-reports-employeetransaction) | необязательное | — |
 | `workedMinutes` | Подробности приведены в описании схемы OpenAPI. | `integer` | необязательное | — |
 
 ## internal-reports-personalreporttotals
 
-OpenAPI `internal_reports.PersonalReportTotals`. Go [`InternalReportsPersonalReportTotals`](../../api.gen.go#L25077).
+OpenAPI `internal_reports.PersonalReportTotals`. Go [`ReportsPersonalReportTotals`](../../models.gen.go#L3006).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -94,7 +94,7 @@ OpenAPI `internal_reports.PersonalReportTotals`. Go [`InternalReportsPersonalRep
 
 ## internal-reports-transactiontotalsrequest
 
-OpenAPI `internal_reports.TransactionTotalsRequest`. Go [`InternalReportsTransactionTotalsRequest`](../../api.gen.go#L25110).
+OpenAPI `internal_reports.TransactionTotalsRequest`. Go [`ReportsTransactionTotalsRequest`](../../models.gen.go#L3009).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -108,7 +108,7 @@ OpenAPI `internal_reports.TransactionTotalsRequest`. Go [`InternalReportsTransac
 
 ## internal-reports-transactiontotalsresponse
 
-OpenAPI `internal_reports.TransactionTotalsResponse`. Go [`InternalReportsTransactionTotalsResponse`](../../api.gen.go#L25122).
+OpenAPI `internal_reports.TransactionTotalsResponse`. Go [`ReportsTransactionTotalsResponse`](../../models.gen.go#L3012).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -122,7 +122,7 @@ OpenAPI `internal_reports.TransactionTotalsResponse`. Go [`InternalReportsTransa
 | `openingBalance` | Данные — `opening` / остаток или баланс. | `number` | необязательное | — |
 | `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | необязательное | — |
 | `payoutsSum` | Денежная сумма — `payouts`. | `number` | необязательное | — |
-| `transactions` | Транзакции, относящиеся к запросу. | массив [`InternalReportsEmployeeTransaction`](models-internal-reports.md#internal-reports-employeetransaction) | необязательное | — |
+| `transactions` | Транзакции, относящиеся к запросу. | массив [`ReportsEmployeeTransaction`](models-internal-reports.md#internal-reports-employeetransaction) | необязательное | — |
 
 Используется в операциях
 

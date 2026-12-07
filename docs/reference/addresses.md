@@ -8,10 +8,10 @@
 
 | HTTP | Метод Connection | Request | Response | Успех | Ошибки по OpenAPI |
 | --- | --- | --- | --- | --- | --- |
-| <a name="index-getcitiesv1"></a> `POST /api/1/cities` | [`GetCitiesV1`](#getcitiesv1) | [`*V1CitiesJSONRequestBody`](models-address.md#iikotransport-publicapi-contracts-address-citiesrequest) | [`*IikoTransportPublicApiContractsAddressCitiesResponse`](models-address.md#iikotransport-publicapi-contracts-address-citiesresponse) | [200](#getcitiesv1-http-200) — Список городов в `cities` | [400](#getcitiesv1-http-400), [401](#getcitiesv1-http-401), [408](#getcitiesv1-http-408), [500](#getcitiesv1-http-500) |
-| <a name="index-getregionsv1"></a> `POST /api/1/regions` | [`GetRegionsV1`](#getregionsv1) | [`*V1RegionsJSONRequestBody`](models-address.md#iikotransport-publicapi-contracts-address-regionsrequest) | [`*IikoTransportPublicApiContractsAddressRegionsResponse`](models-address.md#iikotransport-publicapi-contracts-address-regionsresponse) | [200](#getregionsv1-http-200) — Список районов в `regions` | [400](#getregionsv1-http-400), [401](#getregionsv1-http-401), [408](#getregionsv1-http-408), [500](#getregionsv1-http-500) |
-| <a name="index-getstreetsbycityv1"></a> `POST /api/1/streets/by_city` | [`GetStreetsByCityV1`](#getstreetsbycityv1) | [`*V1StreetsByCityJSONRequestBody`](models-address.md#iikotransport-publicapi-contracts-address-streetsbycityrequest) | [`*IikoTransportPublicApiContractsAddressStreetsResponse`](models-address.md#iikotransport-publicapi-contracts-address-streetsresponse) | [200](#getstreetsbycityv1-http-200) — Улицы выбранного города в `streets` | [400](#getstreetsbycityv1-http-400), [401](#getstreetsbycityv1-http-401), [408](#getstreetsbycityv1-http-408), [500](#getstreetsbycityv1-http-500) |
-| <a name="index-getstreetsbyidv1"></a> `POST /api/1/streets/by_id` | [`GetStreetsByIDV1`](#getstreetsbyidv1) | [`*V1StreetsByIdJSONRequestBody`](models-address.md#iikotransport-publicapi-contracts-address-streetsbyidrequest) | [`*IikoTransportPublicApiContractsAddressStreetsByIdResponse`](models-address.md#iikotransport-publicapi-contracts-address-streetsbyidresponse) | [200](#getstreetsbyidv1-http-200) — Найденные по идентификаторам улицы в `streets` | [400](#getstreetsbyidv1-http-400), [401](#getstreetsbyidv1-http-401), [408](#getstreetsbyidv1-http-408), [500](#getstreetsbyidv1-http-500) |
+| <a name="index-getcitiesv1"></a> `POST /api/1/cities` | [`GetCitiesV1`](#getcitiesv1) | [`*V1CitiesRequest`](models-address.md#iikotransport-publicapi-contracts-address-citiesrequest) | [`*ContractsAddressCitiesResponse`](models-address.md#iikotransport-publicapi-contracts-address-citiesresponse) | [200](#getcitiesv1-http-200) — Список городов в `cities` | [400](#getcitiesv1-http-400), [401](#getcitiesv1-http-401), [408](#getcitiesv1-http-408), [500](#getcitiesv1-http-500) |
+| <a name="index-getregionsv1"></a> `POST /api/1/regions` | [`GetRegionsV1`](#getregionsv1) | [`*V1RegionsRequest`](models-address.md#iikotransport-publicapi-contracts-address-regionsrequest) | [`*ContractsAddressRegionsResponse`](models-address.md#iikotransport-publicapi-contracts-address-regionsresponse) | [200](#getregionsv1-http-200) — Список районов в `regions` | [400](#getregionsv1-http-400), [401](#getregionsv1-http-401), [408](#getregionsv1-http-408), [500](#getregionsv1-http-500) |
+| <a name="index-getstreetsbycityv1"></a> `POST /api/1/streets/by_city` | [`GetStreetsByCityV1`](#getstreetsbycityv1) | [`*V1StreetsByCityRequest`](models-address.md#iikotransport-publicapi-contracts-address-streetsbycityrequest) | [`*ContractsAddressStreetsResponse`](models-address.md#iikotransport-publicapi-contracts-address-streetsresponse) | [200](#getstreetsbycityv1-http-200) — Улицы выбранного города в `streets` | [400](#getstreetsbycityv1-http-400), [401](#getstreetsbycityv1-http-401), [408](#getstreetsbycityv1-http-408), [500](#getstreetsbycityv1-http-500) |
+| <a name="index-getstreetsbyidv1"></a> `POST /api/1/streets/by_id` | [`GetStreetsByIDV1`](#getstreetsbyidv1) | [`*V1StreetsByIdRequest`](models-address.md#iikotransport-publicapi-contracts-address-streetsbyidrequest) | [`*ContractsAddressStreetsByIdResponse`](models-address.md#iikotransport-publicapi-contracts-address-streetsbyidresponse) | [200](#getstreetsbyidv1-http-200) — Найденные по идентификаторам улицы в `streets` | [400](#getstreetsbyidv1-http-400), [401](#getstreetsbyidv1-http-401), [408](#getstreetsbyidv1-http-408), [500](#getstreetsbyidv1-http-500) |
 
 ## GetCitiesV1
 
@@ -22,7 +22,7 @@
 Получает данные для `cities` в группе «Addresses».
 
 ```go
-GetCitiesV1(ctx context.Context, request *V1CitiesJSONRequestBody, timeoutSeconds *int) (*IikoTransportPublicApiContractsAddressCitiesResponse, error)
+GetCitiesV1(ctx context.Context, request *V1CitiesRequest, timeoutSeconds *int) (*ContractsAddressCitiesResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -33,11 +33,11 @@ GetCitiesV1(ctx context.Context, request *V1CitiesJSONRequestBody, timeoutSecond
 
 ### Тело запроса
 
-Тип аргумента `request` — [`*V1CitiesJSONRequestBody`](../../api.gen.go#L28331).
+Тип аргумента `request` — [`*V1CitiesRequest`](../../models.gen.go#L3105).
 
 При `nil` SDK отправляет запрос без тела. Обязательные поля в таблице относятся к переданному JSON.
 
-Модель JSON — [`IikoTransportPublicApiContractsAddressCitiesRequest`](models-address.md#iikotransport-publicapi-contracts-address-citiesrequest).
+Модель JSON — [`ContractsAddressCitiesRequest`](models-address.md#iikotransport-publicapi-contracts-address-citiesrequest).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -59,7 +59,7 @@ GetCitiesV1(ctx context.Context, request *V1CitiesJSONRequestBody, timeoutSecond
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.V1CitiesJSONRequestBody
+var request iikocloud.V1CitiesRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -74,11 +74,11 @@ if err != nil {
 
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| [200 OK](#getcitiesv1-http-200) | Список городов в `cities` | [`IikoTransportPublicApiContractsAddressCitiesResponse`](models-address.md#iikotransport-publicapi-contracts-address-citiesresponse) | [`*IikoTransportPublicApiContractsAddressCitiesResponse`](../../api.gen.go#L15872) |
-| [400 Bad Request](../errors.md#http-400) | <a name="getcitiesv1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="getcitiesv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [408 Request Timeout](../errors.md#http-408) | <a name="getcitiesv1-http-408"></a> Истекло время, отведённое на обработку запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="getcitiesv1-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#getcitiesv1-http-200) | Список городов в `cities` | [`ContractsAddressCitiesResponse`](models-address.md#iikotransport-publicapi-contracts-address-citiesresponse) | [`*ContractsAddressCitiesResponse`](../../models.gen.go#L69) |
+| [400 Bad Request](../errors.md#http-400) | <a name="getcitiesv1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="getcitiesv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [408 Request Timeout](../errors.md#http-408) | <a name="getcitiesv1-http-408"></a> Истекло время, отведённое на обработку запроса. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="getcitiesv1-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
@@ -89,7 +89,7 @@ if err != nil {
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
-| `cities` | Подробности приведены в описании схемы OpenAPI. | массив [`IikoTransportPublicApiContractsCommonRmsItemsResponseWrapper1IikoTransportPublicApiContractsAddressCityIikoTransportPublicApiContractsVersion9952CultureNeutralPublicKeyTokenNull`](models-common.md#iikotransport-publicapi-contracts-common-rmsitemsresponsewrapper-1-iikotransport-publicapi-contracts-address-city-iikotransport-publicapi-contracts-version-9-9-5-2-culture-neutral-publickeytoken-null) | обязательное | — |
+| `cities` | Подробности приведены в описании схемы OpenAPI. | массив [`ContractsAddressCityItems`](models-common.md#iikotransport-publicapi-contracts-common-rmsitemsresponsewrapper-1-iikotransport-publicapi-contracts-address-city-iikotransport-publicapi-contracts-version-9-9-5-2-culture-neutral-publickeytoken-null) | обязательное | — |
 | `correlationId` | Идентификатор вызова для диагностики и обращения в поддержку. | `string` (`uuid`) | обязательное | — |
 
 Пример структуры JSON. Значения демонстрационные.
@@ -121,7 +121,7 @@ if err != nil {
 Получает данные для `regions` в группе «Addresses».
 
 ```go
-GetRegionsV1(ctx context.Context, request *V1RegionsJSONRequestBody, timeoutSeconds *int) (*IikoTransportPublicApiContractsAddressRegionsResponse, error)
+GetRegionsV1(ctx context.Context, request *V1RegionsRequest, timeoutSeconds *int) (*ContractsAddressRegionsResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -132,11 +132,11 @@ GetRegionsV1(ctx context.Context, request *V1RegionsJSONRequestBody, timeoutSeco
 
 ### Тело запроса
 
-Тип аргумента `request` — [`*V1RegionsJSONRequestBody`](../../api.gen.go#L28629).
+Тип аргумента `request` — [`*V1RegionsRequest`](../../models.gen.go#L3399).
 
 При `nil` SDK отправляет запрос без тела. Обязательные поля в таблице относятся к переданному JSON.
 
-Модель JSON — [`IikoTransportPublicApiContractsAddressRegionsRequest`](models-address.md#iikotransport-publicapi-contracts-address-regionsrequest).
+Модель JSON — [`ContractsAddressRegionsRequest`](models-address.md#iikotransport-publicapi-contracts-address-regionsrequest).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -157,7 +157,7 @@ GetRegionsV1(ctx context.Context, request *V1RegionsJSONRequestBody, timeoutSeco
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.V1RegionsJSONRequestBody
+var request iikocloud.V1RegionsRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -172,11 +172,11 @@ if err != nil {
 
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| [200 OK](#getregionsv1-http-200) | Список районов в `regions` | [`IikoTransportPublicApiContractsAddressRegionsResponse`](models-address.md#iikotransport-publicapi-contracts-address-regionsresponse) | [`*IikoTransportPublicApiContractsAddressRegionsResponse`](../../api.gen.go#L15923) |
-| [400 Bad Request](../errors.md#http-400) | <a name="getregionsv1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="getregionsv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [408 Request Timeout](../errors.md#http-408) | <a name="getregionsv1-http-408"></a> Истекло время, отведённое на обработку запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="getregionsv1-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#getregionsv1-http-200) | Список районов в `regions` | [`ContractsAddressRegionsResponse`](models-address.md#iikotransport-publicapi-contracts-address-regionsresponse) | [`*ContractsAddressRegionsResponse`](../../models.gen.go#L90) |
+| [400 Bad Request](../errors.md#http-400) | <a name="getregionsv1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="getregionsv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [408 Request Timeout](../errors.md#http-408) | <a name="getregionsv1-http-408"></a> Истекло время, отведённое на обработку запроса. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="getregionsv1-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
@@ -188,7 +188,7 @@ if err != nil {
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
 | `correlationId` | Идентификатор вызова для диагностики и обращения в поддержку. | `string` (`uuid`) | обязательное | — |
-| `regions` | Подробности приведены в описании схемы OpenAPI. | массив [`IikoTransportPublicApiContractsCommonRmsItemsResponseWrapper1IikoTransportPublicApiContractsAddressRegionIikoTransportPublicApiContractsVersion9952CultureNeutralPublicKeyTokenNull`](models-common.md#iikotransport-publicapi-contracts-common-rmsitemsresponsewrapper-1-iikotransport-publicapi-contracts-address-region-iikotransport-publicapi-contracts-version-9-9-5-2-culture-neutral-publickeytoken-null) | обязательное | — |
+| `regions` | Подробности приведены в описании схемы OpenAPI. | массив [`ContractsAddressRegionItems`](models-common.md#iikotransport-publicapi-contracts-common-rmsitemsresponsewrapper-1-iikotransport-publicapi-contracts-address-region-iikotransport-publicapi-contracts-version-9-9-5-2-culture-neutral-publickeytoken-null) | обязательное | — |
 
 Пример структуры JSON. Значения демонстрационные.
 
@@ -219,7 +219,7 @@ if err != nil {
 Получает данные для `streets/by_city` в группе «Addresses».
 
 ```go
-GetStreetsByCityV1(ctx context.Context, request *V1StreetsByCityJSONRequestBody, timeoutSeconds *int) (*IikoTransportPublicApiContractsAddressStreetsResponse, error)
+GetStreetsByCityV1(ctx context.Context, request *V1StreetsByCityRequest, timeoutSeconds *int) (*ContractsAddressStreetsResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -230,11 +230,11 @@ GetStreetsByCityV1(ctx context.Context, request *V1StreetsByCityJSONRequestBody,
 
 ### Тело запроса
 
-Тип аргумента `request` — [`*V1StreetsByCityJSONRequestBody`](../../api.gen.go#L28686).
+Тип аргумента `request` — [`*V1StreetsByCityRequest`](../../models.gen.go#L3456).
 
 При `nil` SDK отправляет запрос без тела. Обязательные поля в таблице относятся к переданному JSON.
 
-Модель JSON — [`IikoTransportPublicApiContractsAddressStreetsByCityRequest`](models-address.md#iikotransport-publicapi-contracts-address-streetsbycityrequest).
+Модель JSON — [`ContractsAddressStreetsByCityRequest`](models-address.md#iikotransport-publicapi-contracts-address-streetsbycityrequest).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -256,7 +256,7 @@ GetStreetsByCityV1(ctx context.Context, request *V1StreetsByCityJSONRequestBody,
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.V1StreetsByCityJSONRequestBody
+var request iikocloud.V1StreetsByCityRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -271,11 +271,11 @@ if err != nil {
 
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| [200 OK](#getstreetsbycityv1-http-200) | Улицы выбранного города в `streets` | [`IikoTransportPublicApiContractsAddressStreetsResponse`](models-address.md#iikotransport-publicapi-contracts-address-streetsresponse) | [`*IikoTransportPublicApiContractsAddressStreetsResponse`](../../api.gen.go#L16001) |
-| [400 Bad Request](../errors.md#http-400) | <a name="getstreetsbycityv1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="getstreetsbycityv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [408 Request Timeout](../errors.md#http-408) | <a name="getstreetsbycityv1-http-408"></a> Истекло время, отведённое на обработку запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="getstreetsbycityv1-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#getstreetsbycityv1-http-200) | Улицы выбранного города в `streets` | [`ContractsAddressStreetsResponse`](models-address.md#iikotransport-publicapi-contracts-address-streetsresponse) | [`*ContractsAddressStreetsResponse`](../../models.gen.go#L108) |
+| [400 Bad Request](../errors.md#http-400) | <a name="getstreetsbycityv1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="getstreetsbycityv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [408 Request Timeout](../errors.md#http-408) | <a name="getstreetsbycityv1-http-408"></a> Истекло время, отведённое на обработку запроса. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="getstreetsbycityv1-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
@@ -287,7 +287,7 @@ if err != nil {
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
 | `correlationId` | Идентификатор вызова для диагностики и обращения в поддержку. | `string` (`uuid`) | обязательное | — |
-| `streets` | Подробности приведены в описании схемы OpenAPI. | массив [`IikoTransportPublicApiContractsAddressStreet`](models-address.md#iikotransport-publicapi-contracts-address-street) | обязательное | — |
+| `streets` | Подробности приведены в описании схемы OpenAPI. | массив [`ContractsAddressStreet`](models-address.md#iikotransport-publicapi-contracts-address-street) | обязательное | — |
 
 Пример структуры JSON. Значения демонстрационные.
 
@@ -313,7 +313,7 @@ if err != nil {
 Получает данные для `streets/by_id` в группе «Addresses».
 
 ```go
-GetStreetsByIDV1(ctx context.Context, request *V1StreetsByIdJSONRequestBody, timeoutSeconds *int) (*IikoTransportPublicApiContractsAddressStreetsByIdResponse, error)
+GetStreetsByIDV1(ctx context.Context, request *V1StreetsByIdRequest, timeoutSeconds *int) (*ContractsAddressStreetsByIdResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -324,11 +324,11 @@ GetStreetsByIDV1(ctx context.Context, request *V1StreetsByIdJSONRequestBody, tim
 
 ### Тело запроса
 
-Тип аргумента `request` — [`*V1StreetsByIdJSONRequestBody`](../../api.gen.go#L28689).
+Тип аргумента `request` — [`*V1StreetsByIdRequest`](../../models.gen.go#L3459).
 
 При `nil` SDK отправляет запрос без тела. Обязательные поля в таблице относятся к переданному JSON.
 
-Модель JSON — [`IikoTransportPublicApiContractsAddressStreetsByIdRequest`](models-address.md#iikotransport-publicapi-contracts-address-streetsbyidrequest).
+Модель JSON — [`ContractsAddressStreetsByIdRequest`](models-address.md#iikotransport-publicapi-contracts-address-streetsbyidrequest).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -349,7 +349,7 @@ GetStreetsByIDV1(ctx context.Context, request *V1StreetsByIdJSONRequestBody, tim
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.V1StreetsByIdJSONRequestBody
+var request iikocloud.V1StreetsByIdRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -364,11 +364,11 @@ if err != nil {
 
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| [200 OK](#getstreetsbyidv1-http-200) | Найденные по идентификаторам улицы в `streets` | [`IikoTransportPublicApiContractsAddressStreetsByIdResponse`](models-address.md#iikotransport-publicapi-contracts-address-streetsbyidresponse) | [`*IikoTransportPublicApiContractsAddressStreetsByIdResponse`](../../api.gen.go#L15992) |
-| [400 Bad Request](../errors.md#http-400) | <a name="getstreetsbyidv1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="getstreetsbyidv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [408 Request Timeout](../errors.md#http-408) | <a name="getstreetsbyidv1-http-408"></a> Истекло время, отведённое на обработку запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="getstreetsbyidv1-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#getstreetsbyidv1-http-200) | Найденные по идентификаторам улицы в `streets` | [`ContractsAddressStreetsByIdResponse`](models-address.md#iikotransport-publicapi-contracts-address-streetsbyidresponse) | [`*ContractsAddressStreetsByIdResponse`](../../models.gen.go#L105) |
+| [400 Bad Request](../errors.md#http-400) | <a name="getstreetsbyidv1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="getstreetsbyidv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [408 Request Timeout](../errors.md#http-408) | <a name="getstreetsbyidv1-http-408"></a> Истекло время, отведённое на обработку запроса. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="getstreetsbyidv1-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
@@ -380,7 +380,7 @@ if err != nil {
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
 | `correlationId` | Идентификатор вызова для диагностики и обращения в поддержку. | `string` (`uuid`) | необязательное | — |
-| `streets` | Подробности приведены в описании схемы OpenAPI. | массив [`IikoTransportPublicApiContractsAddressStreetById`](models-address.md#iikotransport-publicapi-contracts-address-streetbyid) | необязательное | — |
+| `streets` | Подробности приведены в описании схемы OpenAPI. | массив [`ContractsAddressStreetById`](models-address.md#iikotransport-publicapi-contracts-address-streetbyid) | необязательное | — |
 
 Пример структуры JSON. Значения демонстрационные.
 

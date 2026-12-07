@@ -6,7 +6,7 @@
 
 ## internal-finance-balancesheet-balanceitem
 
-OpenAPI `internal_finance_balancesheet.BalanceItem`. Go [`InternalFinanceBalancesheetBalanceItem`](../../api.gen.go#L24570).
+OpenAPI `internal_finance_balancesheet.BalanceItem`. Go [`FinanceBalancesheetBalanceItem`](../../models.gen.go#L1635).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -15,7 +15,7 @@ OpenAPI `internal_finance_balancesheet.BalanceItem`. Go [`InternalFinanceBalance
 
 ## internal-finance-balancesheet-balancesheetlistrequest
 
-OpenAPI `internal_finance_balancesheet.BalanceSheetListRequest`. Go [`InternalFinanceBalancesheetBalanceSheetListRequest`](../../api.gen.go#L24579).
+OpenAPI `internal_finance_balancesheet.BalanceSheetListRequest`. Go [`FinanceBalancesheetBalanceSheetListRequest`](../../models.gen.go#L1638).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -28,12 +28,12 @@ OpenAPI `internal_finance_balancesheet.BalanceSheetListRequest`. Go [`InternalFi
 
 ## internal-finance-balancesheet-balancesheetlistresponse
 
-OpenAPI `internal_finance_balancesheet.BalanceSheetListResponse`. Go [`InternalFinanceBalancesheetBalanceSheetListResponse`](../../api.gen.go#L24588).
+OpenAPI `internal_finance_balancesheet.BalanceSheetListResponse`. Go [`FinanceBalancesheetBalanceSheetListResponse`](../../models.gen.go#L1641).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
 | `balanceAt` | Данные — остаток или баланс / `at`. | `string` | необязательное | — |
-| `balances` | Подробности приведены в описании схемы OpenAPI. | массив [`InternalFinanceBalancesheetBalanceItem`](models-internal-finance-balancesheet.md#internal-finance-balancesheet-balanceitem) | необязательное | — |
+| `balances` | Подробности приведены в описании схемы OpenAPI. | массив [`FinanceBalancesheetBalanceItem`](models-internal-finance-balancesheet.md#internal-finance-balancesheet-balanceitem) | необязательное | — |
 
 Используется в операциях
 

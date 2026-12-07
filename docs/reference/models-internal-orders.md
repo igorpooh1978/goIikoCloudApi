@@ -6,7 +6,7 @@
 
 ## internal-orders-createorderrequest
 
-OpenAPI `internal_orders.CreateOrderRequest`. Go [`InternalOrdersCreateOrderRequest`](../../api.gen.go#L24819).
+OpenAPI `internal_orders.CreateOrderRequest`. Go [`OrdersCreateOrderRequest`](../../models.gen.go#L2901).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -21,7 +21,7 @@ OpenAPI `internal_orders.CreateOrderRequest`. Go [`InternalOrdersCreateOrderRequ
 
 ## internal-orders-createorderresponse
 
-OpenAPI `internal_orders.CreateOrderResponse`. Go [`InternalOrdersCreateOrderResponse`](../../api.gen.go#L24834).
+OpenAPI `internal_orders.CreateOrderResponse`. Go [`OrdersCreateOrderResponse`](../../models.gen.go#L2904).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -36,7 +36,7 @@ OpenAPI `internal_orders.CreateOrderResponse`. Go [`InternalOrdersCreateOrderRes
 
 ## internal-orders-ordergetrequest
 
-OpenAPI `internal_orders.OrderGetRequest`. Go [`InternalOrdersOrderGetRequest`](../../api.gen.go#L24840).
+OpenAPI `internal_orders.OrderGetRequest`. Go [`OrdersOrderGetRequest`](../../models.gen.go#L2907).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -49,7 +49,7 @@ OpenAPI `internal_orders.OrderGetRequest`. Go [`InternalOrdersOrderGetRequest`](
 
 ## internal-orders-orderlistfilters
 
-OpenAPI `internal_orders.OrderListFilters`. Go [`InternalOrdersOrderListFilters`](../../api.gen.go#L24849).
+OpenAPI `internal_orders.OrderListFilters`. Go [`OrdersOrderListFilters`](../../models.gen.go#L2910).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -64,11 +64,11 @@ OpenAPI `internal_orders.OrderListFilters`. Go [`InternalOrdersOrderListFilters`
 
 ## internal-orders-orderlistrequest
 
-OpenAPI `internal_orders.OrderListRequest`. Go [`InternalOrdersOrderListRequest`](../../api.gen.go#L24876).
+OpenAPI `internal_orders.OrderListRequest`. Go [`OrdersOrderListRequest`](../../models.gen.go#L2913).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
-| `filters` | Условия, по которым отбираются записи. | `allOf` ([`InternalOrdersOrderListFilters`](models-internal-orders.md#internal-orders-orderlistfilters)) | необязательное | — |
+| `filters` | Условия, по которым отбираются записи. | `allOf` ([`OrdersOrderListFilters`](models-internal-orders.md#internal-orders-orderlistfilters)) | необязательное | — |
 | `limit` | Верхняя граница числа элементов в одной странице выдачи. | `integer` | необязательное | — |
 | `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
 | `store` | Склад, к которому относится запись. | `integer` | необязательное | — |
@@ -79,7 +79,7 @@ OpenAPI `internal_orders.OrderListRequest`. Go [`InternalOrdersOrderListRequest`
 
 ## internal-orders-orderlistresponse
 
-OpenAPI `internal_orders.OrderListResponse`. Go [`InternalOrdersOrderListResponse`](../../api.gen.go#L24891).
+OpenAPI `internal_orders.OrderListResponse`. Go [`OrdersOrderListResponse`](../../models.gen.go#L2916).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -91,7 +91,7 @@ OpenAPI `internal_orders.OrderListResponse`. Go [`InternalOrdersOrderListRespons
 
 ## internal-orders-orderproductsaddrequest
 
-OpenAPI `internal_orders.OrderProductsAddRequest`. Go [`InternalOrdersOrderProductsAddRequest`](../../api.gen.go#L24897).
+OpenAPI `internal_orders.OrderProductsAddRequest`. Go [`OrdersOrderProductsAddRequest`](../../models.gen.go#L2919).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -104,7 +104,7 @@ OpenAPI `internal_orders.OrderProductsAddRequest`. Go [`InternalOrdersOrderProdu
 
 ## internal-orders-ordersupplierselectrequest
 
-OpenAPI `internal_orders.OrderSupplierSelectRequest`. Go [`InternalOrdersOrderSupplierSelectRequest`](../../api.gen.go#L24906).
+OpenAPI `internal_orders.OrderSupplierSelectRequest`. Go [`OrdersOrderSupplierSelectRequest`](../../models.gen.go#L2922).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -117,12 +117,12 @@ OpenAPI `internal_orders.OrderSupplierSelectRequest`. Go [`InternalOrdersOrderSu
 
 ## internal-orders-orderunitsselectrequest
 
-OpenAPI `internal_orders.OrderUnitsSelectRequest`. Go [`InternalOrdersOrderUnitsSelectRequest`](../../api.gen.go#L24915).
+OpenAPI `internal_orders.OrderUnitsSelectRequest`. Go [`OrdersOrderUnitsSelectRequest`](../../models.gen.go#L2925).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
 | `orderId` | Идентификатор заказа в iikoCloud. | `integer` | необязательное | — |
-| `units` | Подробности приведены в описании схемы OpenAPI. | массив [`InternalOrdersOrderUnitsSelectUnit`](models-internal-orders.md#internal-orders-orderunitsselectunit) | необязательное | — |
+| `units` | Подробности приведены в описании схемы OpenAPI. | массив [`OrdersOrderUnitsSelectUnit`](models-internal-orders.md#internal-orders-orderunitsselectunit) | необязательное | — |
 
 Используется в операциях
 
@@ -130,7 +130,7 @@ OpenAPI `internal_orders.OrderUnitsSelectRequest`. Go [`InternalOrdersOrderUnits
 
 ## internal-orders-orderunitsselectunit
 
-OpenAPI `internal_orders.OrderUnitsSelectUnit`. Go [`InternalOrdersOrderUnitsSelectUnit`](../../api.gen.go#L24924).
+OpenAPI `internal_orders.OrderUnitsSelectUnit`. Go [`OrdersOrderUnitsSelectUnit`](../../models.gen.go#L2928).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -140,7 +140,7 @@ OpenAPI `internal_orders.OrderUnitsSelectUnit`. Go [`InternalOrdersOrderUnitsSel
 
 ## internal-orders-taskstatusrequest
 
-OpenAPI `internal_orders.TaskStatusRequest`. Go [`InternalOrdersTaskStatusRequest`](../../api.gen.go#L24936).
+OpenAPI `internal_orders.TaskStatusRequest`. Go [`OrdersTaskStatusRequest`](../../models.gen.go#L2931).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -152,7 +152,7 @@ OpenAPI `internal_orders.TaskStatusRequest`. Go [`InternalOrdersTaskStatusReques
 
 ## internal-orders-taskstatusresponse
 
-OpenAPI `internal_orders.TaskStatusResponse`. Go [`InternalOrdersTaskStatusResponse`](../../api.gen.go#L24942).
+OpenAPI `internal_orders.TaskStatusResponse`. Go [`OrdersTaskStatusResponse`](../../models.gen.go#L2934).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |

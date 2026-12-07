@@ -6,7 +6,7 @@
 
 ## iikotransport-publicapi-contracts-common-correlationidresponse
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Common.CorrelationIdResponse`. Go [`IikoTransportPublicApiContractsCommonCorrelationIdResponse`](../../api.gen.go#L16115).
+OpenAPI `iikoTransport.PublicApi.Contracts.Common.CorrelationIdResponse`. Go [`ContractsCommonCorrelationIdResponse`](../../models.gen.go#L147).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -60,7 +60,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Common.CorrelationIdResponse`. Go [`I
 
 ## iikotransport-publicapi-contracts-common-externaldata
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Common.ExternalData`. Go [`IikoTransportPublicApiContractsCommonExternalData`](../../api.gen.go#L16121).
+OpenAPI `iikoTransport.PublicApi.Contracts.Common.ExternalData`. Go [`ContractsCommonExternalData`](../../models.gen.go#L150).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -69,7 +69,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Common.ExternalData`. Go [`IikoTransp
 
 ## iikotransport-publicapi-contracts-common-pricecategory
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Common.PriceCategory`. Go [`IikoTransportPublicApiContractsCommonPriceCategory`](../../api.gen.go#L16130).
+OpenAPI `iikoTransport.PublicApi.Contracts.Common.PriceCategory`. Go [`ContractsCommonPriceCategory`](../../models.gen.go#L153).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -78,97 +78,97 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Common.PriceCategory`. Go [`IikoTrans
 
 ## iikotransport-publicapi-contracts-common-rmsitemsresponsewrapper-1-iikotransport-publicapi-contracts-address-city-iikotransport-publicapi-contracts-version-9-9-5-2-culture-neutral-publickeytoken-null
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Common.RmsItemsResponseWrapper`1[[iikoTransport.PublicApi.Contracts.Address.City, iikoTransport.PublicApi.Contracts, Version=9.9.5.2, Culture=neutral, PublicKeyToken=null]]`. Go [`IikoTransportPublicApiContractsCommonRmsItemsResponseWrapper1IikoTransportPublicApiContractsAddressCityIikoTransportPublicApiContractsVersion9952CultureNeutralPublicKeyTokenNull`](../../api.gen.go#L16139).
+OpenAPI `iikoTransport.PublicApi.Contracts.Common.RmsItemsResponseWrapper`1[[iikoTransport.PublicApi.Contracts.Address.City, iikoTransport.PublicApi.Contracts, Version=9.9.5.2, Culture=neutral, PublicKeyToken=null]]`. Go [`ContractsAddressCityItems`](../../models.gen.go#L75).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
-| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`IikoTransportPublicApiContractsAddressCity`](models-address.md#iikotransport-publicapi-contracts-address-city) | обязательное | — |
+| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`ContractsAddressCity`](models-address.md#iikotransport-publicapi-contracts-address-city) | обязательное | — |
 | `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | обязательное | — |
 
 ## iikotransport-publicapi-contracts-common-rmsitemsresponsewrapper-1-iikotransport-publicapi-contracts-address-region-iikotransport-publicapi-contracts-version-9-9-5-2-culture-neutral-publickeytoken-null
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Common.RmsItemsResponseWrapper`1[[iikoTransport.PublicApi.Contracts.Address.Region, iikoTransport.PublicApi.Contracts, Version=9.9.5.2, Culture=neutral, PublicKeyToken=null]]`. Go [`IikoTransportPublicApiContractsCommonRmsItemsResponseWrapper1IikoTransportPublicApiContractsAddressRegionIikoTransportPublicApiContractsVersion9952CultureNeutralPublicKeyTokenNull`](../../api.gen.go#L16148).
+OpenAPI `iikoTransport.PublicApi.Contracts.Common.RmsItemsResponseWrapper`1[[iikoTransport.PublicApi.Contracts.Address.Region, iikoTransport.PublicApi.Contracts, Version=9.9.5.2, Culture=neutral, PublicKeyToken=null]]`. Go [`ContractsAddressRegionItems`](../../models.gen.go#L84).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
-| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`IikoTransportPublicApiContractsAddressRegion`](models-address.md#iikotransport-publicapi-contracts-address-region) | обязательное | — |
+| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`ContractsAddressRegion`](models-address.md#iikotransport-publicapi-contracts-address-region) | обязательное | — |
 | `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | обязательное | — |
 
 ## iikotransport-publicapi-contracts-common-rmsitemsresponsewrapper-1-iikotransport-publicapi-contracts-discounts-discountcardtypeinfo-iikotransport-publicapi-contracts-version-9-9-5-2-culture-neutral-publickeytoken-null
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Common.RmsItemsResponseWrapper`1[[iikoTransport.PublicApi.Contracts.Discounts.DiscountCardTypeInfo, iikoTransport.PublicApi.Contracts, Version=9.9.5.2, Culture=neutral, PublicKeyToken=null]]`. Go [`IikoTransportPublicApiContractsCommonRmsItemsResponseWrapper1IikoTransportPublicApiContractsDiscountsDiscountCardTypeInfoIikoTransportPublicApiContractsVersion9952CultureNeutralPublicKeyTokenNull`](../../api.gen.go#L16157).
+OpenAPI `iikoTransport.PublicApi.Contracts.Common.RmsItemsResponseWrapper`1[[iikoTransport.PublicApi.Contracts.Discounts.DiscountCardTypeInfo, iikoTransport.PublicApi.Contracts, Version=9.9.5.2, Culture=neutral, PublicKeyToken=null]]`. Go [`ContractsDiscountsDiscountCardTypeInfoItems`](../../models.gen.go#L684).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
-| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`IikoTransportPublicApiContractsDiscountsDiscountCardTypeInfo`](models-discounts.md#iikotransport-publicapi-contracts-discounts-discountcardtypeinfo) | обязательное | — |
+| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`ContractsDiscountsDiscountCardTypeInfo`](models-discounts.md#iikotransport-publicapi-contracts-discounts-discountcardtypeinfo) | обязательное | — |
 | `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | обязательное | — |
 
 ## iikotransport-publicapi-contracts-common-rmsitemsresponsewrapper-1-iikotransport-publicapi-contracts-employees-activecourierlocation-iikotransport-publicapi-contracts-version-9-9-5-2-culture-neutral-publickeytoken-null
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Common.RmsItemsResponseWrapper`1[[iikoTransport.PublicApi.Contracts.Employees.ActiveCourierLocation, iikoTransport.PublicApi.Contracts, Version=9.9.5.2, Culture=neutral, PublicKeyToken=null]]`. Go [`IikoTransportPublicApiContractsCommonRmsItemsResponseWrapper1IikoTransportPublicApiContractsEmployeesActiveCourierLocationIikoTransportPublicApiContractsVersion9952CultureNeutralPublicKeyTokenNull`](../../api.gen.go#L16166).
+OpenAPI `iikoTransport.PublicApi.Contracts.Common.RmsItemsResponseWrapper`1[[iikoTransport.PublicApi.Contracts.Employees.ActiveCourierLocation, iikoTransport.PublicApi.Contracts, Version=9.9.5.2, Culture=neutral, PublicKeyToken=null]]`. Go [`ContractsEmployeesActiveCourierLocationItems`](../../models.gen.go#L699).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
-| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`IikoTransportPublicApiContractsEmployeesActiveCourierLocation`](models-employees.md#iikotransport-publicapi-contracts-employees-activecourierlocation) | обязательное | — |
+| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`ContractsEmployeesActiveCourierLocation`](models-employees.md#iikotransport-publicapi-contracts-employees-activecourierlocation) | обязательное | — |
 | `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | обязательное | — |
 
 ## iikotransport-publicapi-contracts-common-rmsitemsresponsewrapper-1-iikotransport-publicapi-contracts-employees-courierlocations-iikotransport-publicapi-contracts-version-9-9-5-2-culture-neutral-publickeytoken-null
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Common.RmsItemsResponseWrapper`1[[iikoTransport.PublicApi.Contracts.Employees.CourierLocations, iikoTransport.PublicApi.Contracts, Version=9.9.5.2, Culture=neutral, PublicKeyToken=null]]`. Go [`IikoTransportPublicApiContractsCommonRmsItemsResponseWrapper1IikoTransportPublicApiContractsEmployeesCourierLocationsIikoTransportPublicApiContractsVersion9952CultureNeutralPublicKeyTokenNull`](../../api.gen.go#L16175).
+OpenAPI `iikoTransport.PublicApi.Contracts.Common.RmsItemsResponseWrapper`1[[iikoTransport.PublicApi.Contracts.Employees.CourierLocations, iikoTransport.PublicApi.Contracts, Version=9.9.5.2, Culture=neutral, PublicKeyToken=null]]`. Go [`ContractsEmployeesCourierLocationsItems`](../../models.gen.go#L726).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
-| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`IikoTransportPublicApiContractsEmployeesCourierLocations`](models-employees.md#iikotransport-publicapi-contracts-employees-courierlocations) | обязательное | — |
+| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`ContractsEmployeesCourierLocations`](models-employees.md#iikotransport-publicapi-contracts-employees-courierlocations) | обязательное | — |
 | `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | обязательное | — |
 
 ## iikotransport-publicapi-contracts-common-rmsitemsresponsewrapper-1-iikotransport-publicapi-contracts-employees-employee-iikotransport-publicapi-contracts-version-9-9-5-2-culture-neutral-publickeytoken-null
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Common.RmsItemsResponseWrapper`1[[iikoTransport.PublicApi.Contracts.Employees.Employee, iikoTransport.PublicApi.Contracts, Version=9.9.5.2, Culture=neutral, PublicKeyToken=null]]`. Go [`IikoTransportPublicApiContractsCommonRmsItemsResponseWrapper1IikoTransportPublicApiContractsEmployeesEmployeeIikoTransportPublicApiContractsVersion9952CultureNeutralPublicKeyTokenNull`](../../api.gen.go#L16184).
+OpenAPI `iikoTransport.PublicApi.Contracts.Common.RmsItemsResponseWrapper`1[[iikoTransport.PublicApi.Contracts.Employees.Employee, iikoTransport.PublicApi.Contracts, Version=9.9.5.2, Culture=neutral, PublicKeyToken=null]]`. Go [`ContractsEmployeesEmployeeItems`](../../models.gen.go#L747).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
-| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`IikoTransportPublicApiContractsEmployeesEmployee`](models-employees.md#iikotransport-publicapi-contracts-employees-employee) | обязательное | — |
+| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`ContractsEmployeesEmployee`](models-employees.md#iikotransport-publicapi-contracts-employees-employee) | обязательное | — |
 | `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | обязательное | — |
 
 ## iikotransport-publicapi-contracts-common-rmsitemsresponsewrapper-1-iikotransport-publicapi-contracts-employees-employeewithcheckedrole-iikotransport-publicapi-contracts-version-9-9-5-2-culture-neutral-publickeytoken-null
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Common.RmsItemsResponseWrapper`1[[iikoTransport.PublicApi.Contracts.Employees.EmployeeWithCheckedRole, iikoTransport.PublicApi.Contracts, Version=9.9.5.2, Culture=neutral, PublicKeyToken=null]]`. Go [`IikoTransportPublicApiContractsCommonRmsItemsResponseWrapper1IikoTransportPublicApiContractsEmployeesEmployeeWithCheckedRoleIikoTransportPublicApiContractsVersion9952CultureNeutralPublicKeyTokenNull`](../../api.gen.go#L16193).
+OpenAPI `iikoTransport.PublicApi.Contracts.Common.RmsItemsResponseWrapper`1[[iikoTransport.PublicApi.Contracts.Employees.EmployeeWithCheckedRole, iikoTransport.PublicApi.Contracts, Version=9.9.5.2, Culture=neutral, PublicKeyToken=null]]`. Go [`ContractsEmployeesEmployeeWithCheckedRoleItems`](../../models.gen.go#L753).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
-| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`IikoTransportPublicApiContractsEmployeesEmployeeWithCheckedRole`](models-employees.md#iikotransport-publicapi-contracts-employees-employeewithcheckedrole) | обязательное | — |
+| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`ContractsEmployeesEmployeeWithCheckedRole`](models-employees.md#iikotransport-publicapi-contracts-employees-employeewithcheckedrole) | обязательное | — |
 | `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | обязательное | — |
 
 ## iikotransport-publicapi-contracts-common-rmsitemsresponsewrapper-1-iikotransport-publicapi-contracts-ordertypes-ordertype-iikotransport-publicapi-contracts-version-9-9-5-2-culture-neutral-publickeytoken-null
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Common.RmsItemsResponseWrapper`1[[iikoTransport.PublicApi.Contracts.OrderTypes.OrderType, iikoTransport.PublicApi.Contracts, Version=9.9.5.2, Culture=neutral, PublicKeyToken=null]]`. Go [`IikoTransportPublicApiContractsCommonRmsItemsResponseWrapper1IikoTransportPublicApiContractsOrderTypesOrderTypeIikoTransportPublicApiContractsVersion9952CultureNeutralPublicKeyTokenNull`](../../api.gen.go#L16202).
+OpenAPI `iikoTransport.PublicApi.Contracts.Common.RmsItemsResponseWrapper`1[[iikoTransport.PublicApi.Contracts.OrderTypes.OrderType, iikoTransport.PublicApi.Contracts, Version=9.9.5.2, Culture=neutral, PublicKeyToken=null]]`. Go [`ContractsOrderTypesOrderTypeItems`](../../models.gen.go#L1089).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
-| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`IikoTransportPublicApiContractsOrderTypesOrderType`](models-ordertypes.md#iikotransport-publicapi-contracts-ordertypes-ordertype) | обязательное | — |
+| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`ContractsOrderTypesOrderType`](models-ordertypes.md#iikotransport-publicapi-contracts-ordertypes-ordertype) | обязательное | — |
 | `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | обязательное | — |
 
 ## iikotransport-publicapi-contracts-common-rmsitemsresponsewrapper-1-iikotransport-publicapi-contracts-stoplists-terminalgroupstoplist-iikotransport-publicapi-contracts-version-9-9-5-2-culture-neutral-publickeytoken-null
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Common.RmsItemsResponseWrapper`1[[iikoTransport.PublicApi.Contracts.StopLists.TerminalGroupStopList, iikoTransport.PublicApi.Contracts, Version=9.9.5.2, Culture=neutral, PublicKeyToken=null]]`. Go [`IikoTransportPublicApiContractsCommonRmsItemsResponseWrapper1IikoTransportPublicApiContractsStopListsTerminalGroupStopListIikoTransportPublicApiContractsVersion9952CultureNeutralPublicKeyTokenNull`](../../api.gen.go#L16211).
+OpenAPI `iikoTransport.PublicApi.Contracts.Common.RmsItemsResponseWrapper`1[[iikoTransport.PublicApi.Contracts.StopLists.TerminalGroupStopList, iikoTransport.PublicApi.Contracts, Version=9.9.5.2, Culture=neutral, PublicKeyToken=null]]`. Go [`ContractsStopListsTerminalGroupStopListItems`](../../models.gen.go#L1308).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
-| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`IikoTransportPublicApiContractsStopListsTerminalGroupStopList`](models-stoplists.md#iikotransport-publicapi-contracts-stoplists-terminalgroupstoplist) | обязательное | — |
+| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`ContractsStopListsTerminalGroupStopList`](models-stoplists.md#iikotransport-publicapi-contracts-stoplists-terminalgroupstoplist) | обязательное | — |
 | `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | обязательное | — |
 
 ## iikotransport-publicapi-contracts-common-rmsitemsresponsewrapper-1-iikotransport-publicapi-contracts-terminals-terminalgroup-iikotransport-publicapi-contracts-version-9-9-5-2-culture-neutral-publickeytoken-null
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Common.RmsItemsResponseWrapper`1[[iikoTransport.PublicApi.Contracts.Terminals.TerminalGroup, iikoTransport.PublicApi.Contracts, Version=9.9.5.2, Culture=neutral, PublicKeyToken=null]]`. Go [`IikoTransportPublicApiContractsCommonRmsItemsResponseWrapper1IikoTransportPublicApiContractsTerminalsTerminalGroupIikoTransportPublicApiContractsVersion9952CultureNeutralPublicKeyTokenNull`](../../api.gen.go#L16220).
+OpenAPI `iikoTransport.PublicApi.Contracts.Common.RmsItemsResponseWrapper`1[[iikoTransport.PublicApi.Contracts.Terminals.TerminalGroup, iikoTransport.PublicApi.Contracts, Version=9.9.5.2, Culture=neutral, PublicKeyToken=null]]`. Go [`ContractsTerminalsTerminalGroupItems`](../../models.gen.go#L1383).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
-| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`IikoTransportPublicApiContractsTerminalsTerminalGroup`](models-terminals.md#iikotransport-publicapi-contracts-terminals-terminalgroup) | обязательное | — |
+| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`ContractsTerminalsTerminalGroup`](models-terminals.md#iikotransport-publicapi-contracts-terminals-terminalgroup) | обязательное | — |
 | `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | обязательное | — |
 
 ## iikotransport-publicapi-contracts-common-sortdirection
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Common.SortDirection`. Go [`IikoTransportPublicApiContractsCommonSortDirection`](../../api.gen.go#L16229).
+OpenAPI `iikoTransport.PublicApi.Contracts.Common.SortDirection`. Go [`ContractsCommonSortDirection`](../../models.gen.go#L156).
 
 Тип JSON — `string`.
 

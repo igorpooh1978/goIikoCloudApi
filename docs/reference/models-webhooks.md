@@ -6,31 +6,31 @@
 
 ## iikotransport-publicapi-contracts-webhooks-deliveryordererrorwebhookeventinfo
 
-OpenAPI `iikoTransport.PublicApi.Contracts.WebHooks.DeliveryOrderErrorWebHookEventInfo`. Go [`IikoTransportPublicApiContractsWebHooksDeliveryOrderErrorWebHookEventInfo`](../../api.gen.go#L23040).
+OpenAPI `iikoTransport.PublicApi.Contracts.WebHooks.DeliveryOrderErrorWebHookEventInfo`. Go [`ContractsWebHooksDeliveryOrderErrorWebHookEventInfo`](../../models.gen.go#L1404).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
 | `correlationId` | Идентификатор вызова для диагностики и обращения в поддержку. | `string` (`uuid`) | необязательное | — |
-| `eventInfo` | Сведения — событие. | `allOf` ([`IikoTransportPublicApiContractsDeliveriesResponseOrderOrderInfo`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-response-order-orderinfo)) | необязательное | — |
+| `eventInfo` | Сведения — событие. | `allOf` ([`ContractsDeliveriesResponseOrderOrderInfo`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-response-order-orderinfo)) | необязательное | — |
 | `eventTime` | Время — событие. В OpenAPI указано время UTC. | `string` (`yyyy-MM-dd HH:mm:ss.fff`) | необязательное | — |
 | `eventType` | Тип события. По нему выбирают модель данных вебхука. | `constant string 'DeliveryOrderError'` | необязательное | — |
 | `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | необязательное | — |
 
 ## iikotransport-publicapi-contracts-webhooks-deliveryorderupdatewebhookeventinfo
 
-OpenAPI `iikoTransport.PublicApi.Contracts.WebHooks.DeliveryOrderUpdateWebHookEventInfo`. Go [`IikoTransportPublicApiContractsWebHooksDeliveryOrderUpdateWebHookEventInfo`](../../api.gen.go#L23061).
+OpenAPI `iikoTransport.PublicApi.Contracts.WebHooks.DeliveryOrderUpdateWebHookEventInfo`. Go [`ContractsWebHooksDeliveryOrderUpdateWebHookEventInfo`](../../models.gen.go#L1407).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
 | `correlationId` | Идентификатор вызова для диагностики и обращения в поддержку. | `string` (`uuid`) | необязательное | — |
-| `eventInfo` | Сведения — событие. | `allOf` ([`IikoTransportPublicApiContractsDeliveriesResponseOrderOrderInfo`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-response-order-orderinfo)) | необязательное | — |
+| `eventInfo` | Сведения — событие. | `allOf` ([`ContractsDeliveriesResponseOrderOrderInfo`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-response-order-orderinfo)) | необязательное | — |
 | `eventTime` | Время — событие. В OpenAPI указано время UTC. | `string` (`yyyy-MM-dd HH:mm:ss.fff`) | необязательное | — |
 | `eventType` | Тип события. По нему выбирают модель данных вебхука. | `constant string 'DeliveryOrderUpdate'` | необязательное | — |
 | `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | необязательное | — |
 
 ## iikotransport-publicapi-contracts-webhooks-getwebhooksettingsrequest
 
-OpenAPI `iikoTransport.PublicApi.Contracts.WebHooks.GetWebHookSettingsRequest`. Go [`IikoTransportPublicApiContractsWebHooksGetWebHookSettingsRequest`](../../api.gen.go#L23082).
+OpenAPI `iikoTransport.PublicApi.Contracts.WebHooks.GetWebHookSettingsRequest`. Go [`ContractsWebHooksGetWebHookSettingsRequest`](../../models.gen.go#L1410).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -42,14 +42,14 @@ OpenAPI `iikoTransport.PublicApi.Contracts.WebHooks.GetWebHookSettingsRequest`. 
 
 ## iikotransport-publicapi-contracts-webhooks-getwebhooksettingsresponse
 
-OpenAPI `iikoTransport.PublicApi.Contracts.WebHooks.GetWebHookSettingsResponse`. Go [`IikoTransportPublicApiContractsWebHooksGetWebHookSettingsResponse`](../../api.gen.go#L23088).
+OpenAPI `iikoTransport.PublicApi.Contracts.WebHooks.GetWebHookSettingsResponse`. Go [`ContractsWebHooksGetWebHookSettingsResponse`](../../models.gen.go#L1413).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
 | `apiLoginName` | Название — `apilogin`. | `string` | обязательное, допускает `null` | — |
 | `authToken` | Подробности приведены в описании схемы OpenAPI. | `string` | необязательное, допускает `null` | — |
 | `correlationId` | Идентификатор вызова для диагностики и обращения в поддержку. | `string` (`uuid`) | обязательное | — |
-| `webHooksFilter` | Данные — `web` / `hooks` / фильтр. | `allOf` ([`IikoTransportPublicApiContractsIntegrationWebHooksFiltersWebHooksFilter`](models-integration.md#iikotransport-publicapi-contracts-integration-webhooksfilters-webhooksfilter)) | необязательное, допускает `null` | — |
+| `webHooksFilter` | Данные — `web` / `hooks` / фильтр. | `allOf` ([`ContractsIntegrationWebHooksFiltersWebHooksFilter`](models-integration.md#iikotransport-publicapi-contracts-integration-webhooksfilters-webhooksfilter)) | необязательное, допускает `null` | — |
 | `webHooksUri` | Подробности приведены в описании схемы OpenAPI. | `string` | обязательное, допускает `null` | — |
 
 Используется в операциях
@@ -58,85 +58,85 @@ OpenAPI `iikoTransport.PublicApi.Contracts.WebHooks.GetWebHookSettingsResponse`.
 
 ## iikotransport-publicapi-contracts-webhooks-personalshiftwebhookeventinfo
 
-OpenAPI `iikoTransport.PublicApi.Contracts.WebHooks.PersonalShiftWebHookEventInfo`. Go [`IikoTransportPublicApiContractsWebHooksPersonalShiftWebHookEventInfo`](../../api.gen.go#L23106).
+OpenAPI `iikoTransport.PublicApi.Contracts.WebHooks.PersonalShiftWebHookEventInfo`. Go [`ContractsWebHooksPersonalShiftWebHookEventInfo`](../../models.gen.go#L1416).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
 | `correlationId` | Идентификатор вызова для диагностики и обращения в поддержку. | `string` (`uuid`) | необязательное | — |
-| `eventInfo` | Сведения — событие. | `allOf` ([`IikoTransportPublicApiContractsEmployeesPersonalShift`](models-employees.md#iikotransport-publicapi-contracts-employees-personalshift)) | необязательное | — |
+| `eventInfo` | Сведения — событие. | `allOf` ([`ContractsEmployeesPersonalShift`](models-employees.md#iikotransport-publicapi-contracts-employees-personalshift)) | необязательное | — |
 | `eventTime` | Время — событие. В OpenAPI указано время UTC. | `string` (`yyyy-MM-dd HH:mm:ss.fff`) | необязательное | — |
 | `eventType` | Тип события. По нему выбирают модель данных вебхука. | `constant string 'PersonalShift'` | необязательное | — |
 | `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | необязательное | — |
 
 ## iikotransport-publicapi-contracts-webhooks-reserveerrorwebhookeventinfo
 
-OpenAPI `iikoTransport.PublicApi.Contracts.WebHooks.ReserveErrorWebHookEventInfo`. Go [`IikoTransportPublicApiContractsWebHooksReserveErrorWebHookEventInfo`](../../api.gen.go#L23127).
+OpenAPI `iikoTransport.PublicApi.Contracts.WebHooks.ReserveErrorWebHookEventInfo`. Go [`ContractsWebHooksReserveErrorWebHookEventInfo`](../../models.gen.go#L1419).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
 | `correlationId` | Идентификатор вызова для диагностики и обращения в поддержку. | `string` (`uuid`) | необязательное | — |
-| `eventInfo` | Сведения — событие. | `allOf` ([`IikoTransportPublicApiContractsReservesReserveInfo`](models-reserves.md#iikotransport-publicapi-contracts-reserves-reserveinfo)) | необязательное | — |
+| `eventInfo` | Сведения — событие. | `allOf` ([`ContractsReservesReserveInfo`](models-reserves.md#iikotransport-publicapi-contracts-reserves-reserveinfo)) | необязательное | — |
 | `eventTime` | Время — событие. В OpenAPI указано время UTC. | `string` (`yyyy-MM-dd HH:mm:ss.fff`) | необязательное | — |
 | `eventType` | Тип события. По нему выбирают модель данных вебхука. | `constant string 'ReserveError'` | необязательное | — |
 | `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | необязательное | — |
 
 ## iikotransport-publicapi-contracts-webhooks-reserveupdatewebhookeventinfo
 
-OpenAPI `iikoTransport.PublicApi.Contracts.WebHooks.ReserveUpdateWebHookEventInfo`. Go [`IikoTransportPublicApiContractsWebHooksReserveUpdateWebHookEventInfo`](../../api.gen.go#L23148).
+OpenAPI `iikoTransport.PublicApi.Contracts.WebHooks.ReserveUpdateWebHookEventInfo`. Go [`ContractsWebHooksReserveUpdateWebHookEventInfo`](../../models.gen.go#L1422).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
 | `correlationId` | Идентификатор вызова для диагностики и обращения в поддержку. | `string` (`uuid`) | необязательное | — |
-| `eventInfo` | Сведения — событие. | `allOf` ([`IikoTransportPublicApiContractsReservesReserveInfo`](models-reserves.md#iikotransport-publicapi-contracts-reserves-reserveinfo)) | необязательное | — |
+| `eventInfo` | Сведения — событие. | `allOf` ([`ContractsReservesReserveInfo`](models-reserves.md#iikotransport-publicapi-contracts-reserves-reserveinfo)) | необязательное | — |
 | `eventTime` | Время — событие. В OpenAPI указано время UTC. | `string` (`yyyy-MM-dd HH:mm:ss.fff`) | необязательное | — |
 | `eventType` | Тип события. По нему выбирают модель данных вебхука. | `constant string 'ReserveUpdate'` | необязательное | — |
 | `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | необязательное | — |
 
 ## iikotransport-publicapi-contracts-webhooks-stoplistupdatewebhookeventinfo
 
-OpenAPI `iikoTransport.PublicApi.Contracts.WebHooks.StopListUpdateWebHookEventInfo`. Go [`IikoTransportPublicApiContractsWebHooksStopListUpdateWebHookEventInfo`](../../api.gen.go#L23169).
+OpenAPI `iikoTransport.PublicApi.Contracts.WebHooks.StopListUpdateWebHookEventInfo`. Go [`ContractsWebHooksStopListUpdateWebHookEventInfo`](../../models.gen.go#L1425).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
 | `correlationId` | Идентификатор вызова для диагностики и обращения в поддержку. | `string` (`uuid`) | необязательное | — |
-| `eventInfo` | Сведения — событие. | `allOf` ([`IikoTransportPublicApiContractsStopListsWebHookOnStopListChangeData`](models-stoplists.md#iikotransport-publicapi-contracts-stoplists-webhookonstoplistchangedata)) | необязательное | — |
+| `eventInfo` | Сведения — событие. | `allOf` ([`ContractsStopListsWebHookOnStopListChangeData`](models-stoplists.md#iikotransport-publicapi-contracts-stoplists-webhookonstoplistchangedata)) | необязательное | — |
 | `eventTime` | Время — событие. В OpenAPI указано время UTC. | `string` (`yyyy-MM-dd HH:mm:ss.fff`) | необязательное | — |
 | `eventType` | Тип события. По нему выбирают модель данных вебхука. | `constant string 'StopListUpdate'` | необязательное | — |
 | `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | необязательное | — |
 
 ## iikotransport-publicapi-contracts-webhooks-tableordererrorwebhookeventinfo
 
-OpenAPI `iikoTransport.PublicApi.Contracts.WebHooks.TableOrderErrorWebHookEventInfo`. Go [`IikoTransportPublicApiContractsWebHooksTableOrderErrorWebHookEventInfo`](../../api.gen.go#L23190).
+OpenAPI `iikoTransport.PublicApi.Contracts.WebHooks.TableOrderErrorWebHookEventInfo`. Go [`ContractsWebHooksTableOrderErrorWebHookEventInfo`](../../models.gen.go#L1428).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
 | `correlationId` | Идентификатор вызова для диагностики и обращения в поддержку. | `string` (`uuid`) | необязательное | — |
-| `eventInfo` | Сведения — событие. | `allOf` ([`IikoTransportPublicApiContractsTableOrdersResponseTableOrderInfo`](models-tableorders.md#iikotransport-publicapi-contracts-tableorders-response-tableorderinfo)) | необязательное | — |
+| `eventInfo` | Сведения — событие. | `allOf` ([`ContractsTableOrdersResponseTableOrderInfo`](models-tableorders.md#iikotransport-publicapi-contracts-tableorders-response-tableorderinfo)) | необязательное | — |
 | `eventTime` | Время — событие. В OpenAPI указано время UTC. | `string` (`yyyy-MM-dd HH:mm:ss.fff`) | необязательное | — |
 | `eventType` | Тип события. По нему выбирают модель данных вебхука. | `constant string 'TableOrderError'` | необязательное | — |
 | `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | необязательное | — |
 
 ## iikotransport-publicapi-contracts-webhooks-tableorderupdatewebhookeventinfo
 
-OpenAPI `iikoTransport.PublicApi.Contracts.WebHooks.TableOrderUpdateWebHookEventInfo`. Go [`IikoTransportPublicApiContractsWebHooksTableOrderUpdateWebHookEventInfo`](../../api.gen.go#L23211).
+OpenAPI `iikoTransport.PublicApi.Contracts.WebHooks.TableOrderUpdateWebHookEventInfo`. Go [`ContractsWebHooksTableOrderUpdateWebHookEventInfo`](../../models.gen.go#L1431).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
 | `correlationId` | Идентификатор вызова для диагностики и обращения в поддержку. | `string` (`uuid`) | необязательное | — |
-| `eventInfo` | Сведения — событие. | `allOf` ([`IikoTransportPublicApiContractsTableOrdersResponseTableOrderInfo`](models-tableorders.md#iikotransport-publicapi-contracts-tableorders-response-tableorderinfo)) | необязательное | — |
+| `eventInfo` | Сведения — событие. | `allOf` ([`ContractsTableOrdersResponseTableOrderInfo`](models-tableorders.md#iikotransport-publicapi-contracts-tableorders-response-tableorderinfo)) | необязательное | — |
 | `eventTime` | Время — событие. В OpenAPI указано время UTC. | `string` (`yyyy-MM-dd HH:mm:ss.fff`) | необязательное | — |
 | `eventType` | Тип события. По нему выбирают модель данных вебхука. | `constant string 'TableOrderUpdate'` | необязательное | — |
 | `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | необязательное | — |
 
 ## iikotransport-publicapi-contracts-webhooks-updatewebhooksettingsrequest
 
-OpenAPI `iikoTransport.PublicApi.Contracts.WebHooks.UpdateWebHookSettingsRequest`. Go [`IikoTransportPublicApiContractsWebHooksUpdateWebHookSettingsRequest`](../../api.gen.go#L23232).
+OpenAPI `iikoTransport.PublicApi.Contracts.WebHooks.UpdateWebHookSettingsRequest`. Go [`ContractsWebHooksUpdateWebHookSettingsRequest`](../../models.gen.go#L1434).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
 | `authToken` | Подробности приведены в описании схемы OpenAPI. | `string` | необязательное, допускает `null` | — |
 | `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | обязательное | — |
-| `webHooksFilter` | Данные — `web` / `hooks` / фильтр. | `allOf` ([`IikoTransportPublicApiContractsIntegrationWebHooksFiltersWebHooksFilter`](models-integration.md#iikotransport-publicapi-contracts-integration-webhooksfilters-webhooksfilter)) | необязательное, допускает `null` | — |
+| `webHooksFilter` | Данные — `web` / `hooks` / фильтр. | `allOf` ([`ContractsIntegrationWebHooksFiltersWebHooksFilter`](models-integration.md#iikotransport-publicapi-contracts-integration-webhooksfilters-webhooksfilter)) | необязательное, допускает `null` | — |
 | `webHooksUri` | Подробности приведены в описании схемы OpenAPI. | `string` | обязательное | — |
 
 Используется в операциях
@@ -145,7 +145,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.WebHooks.UpdateWebHookSettingsRequest
 
 ## iikotransport-publicapi-contracts-webhooks-webhookeventtype
 
-OpenAPI `iikoTransport.PublicApi.Contracts.WebHooks.WebHookEventType`. Go [`IikoTransportPublicApiContractsWebHooksWebHookEventType`](../../api.gen.go#L23247).
+OpenAPI `iikoTransport.PublicApi.Contracts.WebHooks.WebHookEventType`. Go [`ContractsWebHooksWebHookEventType`](../../models.gen.go#L1437).
 
 Тип JSON — `string`.
 

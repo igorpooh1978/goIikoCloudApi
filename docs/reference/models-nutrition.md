@@ -21,7 +21,7 @@ OpenAPI `NutritionComponentListRequest`. Go [`NutritionComponentListRequest`](..
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
-| `filters` | Условия, по которым отбираются записи. | массив [`InternalEntitiesNutritionComponentFilter`](models-internal-entities-nutrition-component.md#internal-entities-nutrition-component-filter) | необязательное | — |
+| `filters` | Условия, по которым отбираются записи. | массив [`EntitiesNutritionComponentFilter`](models-internal-entities-nutrition-component.md#internal-entities-nutrition-component-filter) | необязательное | — |
 | `limit` | Верхняя граница числа элементов в одной странице выдачи. Допустимые значения от 1 до 1000. | `integer` | необязательное | — |
 | `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
 

@@ -6,7 +6,7 @@
 
 ## internal-entities-nutrition-component-filter
 
-OpenAPI `internal_entities_nutrition_component.Filter`. Go [`InternalEntitiesNutritionComponentFilter`](../../api.gen.go#L24129).
+OpenAPI `internal_entities_nutrition_component.Filter`. Go [`EntitiesNutritionComponentFilter`](../../models.gen.go#L1569).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |

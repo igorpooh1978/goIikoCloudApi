@@ -6,7 +6,7 @@
 
 ## iikotransport-publicapi-contracts-iikoweballoweddeliveryrestrictions-addressv2
 
-OpenAPI `iikoTransport.PublicApi.Contracts.IikoWebAllowedDeliveryRestrictions.AddressV2`. Go [`IikoTransportPublicApiContractsIikoWebAllowedDeliveryRestrictionsAddressV2`](../../api.gen.go#L19663).
+OpenAPI `iikoTransport.PublicApi.Contracts.IikoWebAllowedDeliveryRestrictions.AddressV2`. Go [`ContractsIikoWebAllowedDeliveryRestrictionsAddressV2`](../../models.gen.go#L792).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -19,35 +19,35 @@ OpenAPI `iikoTransport.PublicApi.Contracts.IikoWebAllowedDeliveryRestrictions.Ad
 
 ## iikotransport-publicapi-contracts-iikoweballoweddeliveryrestrictions-alloweditemv2
 
-OpenAPI `iikoTransport.PublicApi.Contracts.IikoWebAllowedDeliveryRestrictions.AllowedItemV2`. Go [`IikoTransportPublicApiContractsIikoWebAllowedDeliveryRestrictionsAllowedItemV2`](../../api.gen.go#L19684).
+OpenAPI `iikoTransport.PublicApi.Contracts.IikoWebAllowedDeliveryRestrictions.AllowedItemV2`. Go [`ContractsIikoWebAllowedDeliveryRestrictionsAllowedItemV2`](../../models.gen.go#L795).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
 | `defaultDeliveryDuration` | Данные — значение по умолчанию / доставка / длительность. | `integer` (`int32`) | необязательное, допускает `null` | — |
-| `deliveryService` | Данные — доставка / `service`. | `allOf` ([`IikoTransportPublicApiContractsIikoWebDeliveryRestrictionsDeliveryService`](models-iikowebdeliveryrestrictions.md#iikotransport-publicapi-contracts-iikowebdeliveryrestrictions-deliveryservice)) | необязательное, допускает `null` | — |
+| `deliveryService` | Данные — доставка / `service`. | `allOf` ([`ContractsIikoWebDeliveryRestrictionsDeliveryService`](models-iikowebdeliveryrestrictions.md#iikotransport-publicapi-contracts-iikowebdeliveryrestrictions-deliveryservice)) | необязательное, допускает `null` | — |
 | `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | обязательное | — |
 | `terminalGroupId` | Идентификатор группы терминалов iikoFront. См. [GetTerminalGroupsV1](terminal-groups.md#getterminalgroupsv1). | `string` (`uuid`) | обязательное | — |
-| `zoneSettings` | Данные — зона / настройки. | `allOf` ([`IikoTransportPublicApiContractsIikoWebDeliveryRestrictionsZoneSettings`](models-iikowebdeliveryrestrictions.md#iikotransport-publicapi-contracts-iikowebdeliveryrestrictions-zonesettings)) | обязательное | — |
+| `zoneSettings` | Данные — зона / настройки. | `allOf` ([`ContractsIikoWebDeliveryRestrictionsZoneSettings`](models-iikowebdeliveryrestrictions.md#iikotransport-publicapi-contracts-iikowebdeliveryrestrictions-zonesettings)) | обязательное | — |
 
 ## iikotransport-publicapi-contracts-iikoweballoweddeliveryrestrictions-deliverypointv2
 
-OpenAPI `iikoTransport.PublicApi.Contracts.IikoWebAllowedDeliveryRestrictions.DeliveryPointV2`. Go [`IikoTransportPublicApiContractsIikoWebAllowedDeliveryRestrictionsDeliveryPointV2`](../../api.gen.go#L19702).
+OpenAPI `iikoTransport.PublicApi.Contracts.IikoWebAllowedDeliveryRestrictions.DeliveryPointV2`. Go [`ContractsIikoWebAllowedDeliveryRestrictionsDeliveryPointV2`](../../models.gen.go#L798).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
-| `address` | Адрес объекта. Состав адреса зависит от связанной модели. | `allOf` ([`IikoTransportPublicApiContractsIikoWebAllowedDeliveryRestrictionsAddressV2`](models-iikoweballoweddeliveryrestrictions.md#iikotransport-publicapi-contracts-iikoweballoweddeliveryrestrictions-addressv2)) | необязательное, допускает `null` | — |
+| `address` | Адрес объекта. Состав адреса зависит от связанной модели. | `allOf` ([`ContractsIikoWebAllowedDeliveryRestrictionsAddressV2`](models-iikoweballoweddeliveryrestrictions.md#iikotransport-publicapi-contracts-iikoweballoweddeliveryrestrictions-addressv2)) | необязательное, допускает `null` | — |
 | `comment` | Свободный комментарий к записи или операции. | `string` | необязательное, допускает `null` | `minLength=0`, `maxLength=500` |
-| `coordinates` | Координаты точки доставки. Передавайте долготу и широту вместе. | `allOf` ([`IikoTransportPublicApiContractsDeliveriesCommonCoordinates`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-common-coordinates)) | необязательное, допускает `null` | — |
+| `coordinates` | Координаты точки доставки. Передавайте долготу и широту вместе. | `allOf` ([`ContractsDeliveriesCommonCoordinates`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-common-coordinates)) | необязательное, допускает `null` | — |
 | `externalCartographyId` | Идентификатор — внешняя система / `cartography`. | `string` | необязательное, допускает `null` | `minLength=0`, `maxLength=100` |
 
 ## iikotransport-publicapi-contracts-iikoweballoweddeliveryrestrictions-getallowedrestrictionsv2request
 
-OpenAPI `iikoTransport.PublicApi.Contracts.IikoWebAllowedDeliveryRestrictions.GetAllowedRestrictionsV2Request`. Go [`IikoTransportPublicApiContractsIikoWebAllowedDeliveryRestrictionsGetAllowedRestrictionsV2Request`](../../api.gen.go#L19717).
+OpenAPI `iikoTransport.PublicApi.Contracts.IikoWebAllowedDeliveryRestrictions.GetAllowedRestrictionsV2Request`. Go [`ContractsIikoWebAllowedDeliveryRestrictionsGetAllowedRestrictionsV2Request`](../../models.gen.go#L801).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
-| `deliveryPoint` | Данные — доставка / точка. | `allOf` ([`IikoTransportPublicApiContractsIikoWebAllowedDeliveryRestrictionsDeliveryPointV2`](models-iikoweballoweddeliveryrestrictions.md#iikotransport-publicapi-contracts-iikoweballoweddeliveryrestrictions-deliverypointv2)) | необязательное, допускает `null` | — |
-| `orderServiceType` | Вид — заказ / `service`. | `allOf` ([`IikoTransportPublicApiContractsIikoWebAllowedDeliveryRestrictionsOrderServiceTypeV2`](models-iikoweballoweddeliveryrestrictions.md#iikotransport-publicapi-contracts-iikoweballoweddeliveryrestrictions-orderservicetypev2)) | обязательное | — |
+| `deliveryPoint` | Данные — доставка / точка. | `allOf` ([`ContractsIikoWebAllowedDeliveryRestrictionsDeliveryPointV2`](models-iikoweballoweddeliveryrestrictions.md#iikotransport-publicapi-contracts-iikoweballoweddeliveryrestrictions-deliverypointv2)) | необязательное, допускает `null` | — |
+| `orderServiceType` | Вид — заказ / `service`. | `allOf` ([`ContractsIikoWebAllowedDeliveryRestrictionsOrderServiceTypeV2`](models-iikoweballoweddeliveryrestrictions.md#iikotransport-publicapi-contracts-iikoweballoweddeliveryrestrictions-orderservicetypev2)) | обязательное | — |
 | `organizationIds` | Организации, по которым запрашиваются данные. См. [GetOrganizations](organizations.md#getorganizations). | массив `string` (`uuid`) | необязательное, допускает `null` | — |
 
 Используется в операциях
@@ -56,14 +56,14 @@ OpenAPI `iikoTransport.PublicApi.Contracts.IikoWebAllowedDeliveryRestrictions.Ge
 
 ## iikotransport-publicapi-contracts-iikoweballoweddeliveryrestrictions-getallowedrestrictionsv2response
 
-OpenAPI `iikoTransport.PublicApi.Contracts.IikoWebAllowedDeliveryRestrictions.GetAllowedRestrictionsV2Response`. Go [`IikoTransportPublicApiContractsIikoWebAllowedDeliveryRestrictionsGetAllowedRestrictionsV2Response`](../../api.gen.go#L19729).
+OpenAPI `iikoTransport.PublicApi.Contracts.IikoWebAllowedDeliveryRestrictions.GetAllowedRestrictionsV2Response`. Go [`ContractsIikoWebAllowedDeliveryRestrictionsGetAllowedRestrictionsV2Response`](../../models.gen.go#L804).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
-| `allowedItems` | Подробности приведены в описании схемы OpenAPI. | массив [`IikoTransportPublicApiContractsIikoWebAllowedDeliveryRestrictionsAllowedItemV2`](models-iikoweballoweddeliveryrestrictions.md#iikotransport-publicapi-contracts-iikoweballoweddeliveryrestrictions-alloweditemv2) | обязательное | — |
+| `allowedItems` | Подробности приведены в описании схемы OpenAPI. | массив [`ContractsIikoWebAllowedDeliveryRestrictionsAllowedItemV2`](models-iikoweballoweddeliveryrestrictions.md#iikotransport-publicapi-contracts-iikoweballoweddeliveryrestrictions-alloweditemv2) | обязательное | — |
 | `correlationId` | Идентификатор вызова для диагностики и обращения в поддержку. | `string` (`uuid`) | обязательное | — |
-| `orderLocation` | Данные — заказ / `location`. | `allOf` ([`IikoTransportPublicApiContractsDeliveriesCommonCoordinates`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-common-coordinates)) | необязательное, допускает `null` | — |
-| `rejectCauses` | Подробности приведены в описании схемы OpenAPI. | массив [`IikoTransportPublicApiContractsIikoWebAllowedDeliveryRestrictionsRejectCauseV2`](models-iikoweballoweddeliveryrestrictions.md#iikotransport-publicapi-contracts-iikoweballoweddeliveryrestrictions-rejectcausev2) | обязательное | — |
+| `orderLocation` | Данные — заказ / `location`. | `allOf` ([`ContractsDeliveriesCommonCoordinates`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-common-coordinates)) | необязательное, допускает `null` | — |
+| `rejectCauses` | Подробности приведены в описании схемы OpenAPI. | массив [`ContractsIikoWebAllowedDeliveryRestrictionsRejectCauseV2`](models-iikoweballoweddeliveryrestrictions.md#iikotransport-publicapi-contracts-iikoweballoweddeliveryrestrictions-rejectcausev2) | обязательное | — |
 
 Используется в операциях
 
@@ -71,7 +71,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.IikoWebAllowedDeliveryRestrictions.Ge
 
 ## iikotransport-publicapi-contracts-iikoweballoweddeliveryrestrictions-orderservicetypev2
 
-OpenAPI `iikoTransport.PublicApi.Contracts.IikoWebAllowedDeliveryRestrictions.OrderServiceTypeV2`. Go [`IikoTransportPublicApiContractsIikoWebAllowedDeliveryRestrictionsOrderServiceTypeV2`](../../api.gen.go#L19744).
+OpenAPI `iikoTransport.PublicApi.Contracts.IikoWebAllowedDeliveryRestrictions.OrderServiceTypeV2`. Go [`ContractsIikoWebAllowedDeliveryRestrictionsOrderServiceTypeV2`](../../models.gen.go#L807).
 
 Тип JSON — `string`.
 
@@ -79,16 +79,16 @@ OpenAPI `iikoTransport.PublicApi.Contracts.IikoWebAllowedDeliveryRestrictions.Or
 
 ## iikotransport-publicapi-contracts-iikoweballoweddeliveryrestrictions-rejectcausev2
 
-OpenAPI `iikoTransport.PublicApi.Contracts.IikoWebAllowedDeliveryRestrictions.RejectCauseV2`. Go [`IikoTransportPublicApiContractsIikoWebAllowedDeliveryRestrictionsRejectCauseV2`](../../api.gen.go#L19747).
+OpenAPI `iikoTransport.PublicApi.Contracts.IikoWebAllowedDeliveryRestrictions.RejectCauseV2`. Go [`ContractsIikoWebAllowedDeliveryRestrictionsRejectCauseV2`](../../models.gen.go#L810).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
-| `rejectCode` | Код — `reject`. | `allOf` ([`IikoTransportPublicApiContractsIikoWebAllowedDeliveryRestrictionsRejectCodeV2`](models-iikoweballoweddeliveryrestrictions.md#iikotransport-publicapi-contracts-iikoweballoweddeliveryrestrictions-rejectcodev2)) | обязательное | — |
+| `rejectCode` | Код — `reject`. | `allOf` ([`ContractsIikoWebAllowedDeliveryRestrictionsRejectCodeV2`](models-iikoweballoweddeliveryrestrictions.md#iikotransport-publicapi-contracts-iikoweballoweddeliveryrestrictions-rejectcodev2)) | обязательное | — |
 | `rejectHint` | Подробности приведены в описании схемы OpenAPI. | `string` | необязательное, допускает `null` | — |
 
 ## iikotransport-publicapi-contracts-iikoweballoweddeliveryrestrictions-rejectcodev2
 
-OpenAPI `iikoTransport.PublicApi.Contracts.IikoWebAllowedDeliveryRestrictions.RejectCodeV2`. Go [`IikoTransportPublicApiContractsIikoWebAllowedDeliveryRestrictionsRejectCodeV2`](../../api.gen.go#L19756).
+OpenAPI `iikoTransport.PublicApi.Contracts.IikoWebAllowedDeliveryRestrictions.RejectCodeV2`. Go [`ContractsIikoWebAllowedDeliveryRestrictionsRejectCodeV2`](../../models.gen.go#L813).
 
 Тип JSON — `string`.
 

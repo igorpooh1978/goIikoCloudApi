@@ -6,7 +6,7 @@
 
 ## internal-employees-employeecreaterequest
 
-OpenAPI `internal_employees.EmployeeCreateRequest`. Go [`InternalEmployeesEmployeeCreateRequest`](../../api.gen.go#L23787).
+OpenAPI `internal_employees.EmployeeCreateRequest`. Go [`EmployeesEmployeeCreateRequest`](../../models.gen.go#L1440).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -31,7 +31,7 @@ OpenAPI `internal_employees.EmployeeCreateRequest`. Go [`InternalEmployeesEmploy
 
 ## internal-employees-employeefirerequest
 
-OpenAPI `internal_employees.EmployeeFireRequest`. Go [`InternalEmployeesEmployeeFireRequest`](../../api.gen.go#L23832).
+OpenAPI `internal_employees.EmployeeFireRequest`. Go [`EmployeesEmployeeFireRequest`](../../models.gen.go#L1443).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -43,7 +43,7 @@ OpenAPI `internal_employees.EmployeeFireRequest`. Go [`InternalEmployeesEmployee
 
 ## internal-employees-employeefireresponse
 
-OpenAPI `internal_employees.EmployeeFireResponse`. Go [`InternalEmployeesEmployeeFireResponse`](../../api.gen.go#L23838).
+OpenAPI `internal_employees.EmployeeFireResponse`. Go [`EmployeesEmployeeFireResponse`](../../models.gen.go#L1446).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -55,7 +55,7 @@ OpenAPI `internal_employees.EmployeeFireResponse`. Go [`InternalEmployeesEmploye
 
 ## internal-employees-employeegetrequest
 
-OpenAPI `internal_employees.EmployeeGetRequest`. Go [`InternalEmployeesEmployeeGetRequest`](../../api.gen.go#L23844).
+OpenAPI `internal_employees.EmployeeGetRequest`. Go [`EmployeesEmployeeGetRequest`](../../models.gen.go#L1449).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -67,12 +67,12 @@ OpenAPI `internal_employees.EmployeeGetRequest`. Go [`InternalEmployeesEmployeeG
 
 ## internal-employees-employeelistrequest
 
-OpenAPI `internal_employees.EmployeeListRequest`. Go [`InternalEmployeesEmployeeListRequest`](../../api.gen.go#L23850).
+OpenAPI `internal_employees.EmployeeListRequest`. Go [`EmployeesEmployeeListRequest`](../../models.gen.go#L1452).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
 | `fields` | Подробности приведены в описании схемы OpenAPI. | массив `string` | необязательное | — |
-| `filters` | Условия, по которым отбираются записи. | массив [`InternalEmployeesFilter`](models-internal-employees.md#internal-employees-filter) | обязательное | — |
+| `filters` | Условия, по которым отбираются записи. | массив [`EmployeesFilter`](models-internal-employees.md#internal-employees-filter) | обязательное | — |
 | `limit` | Верхняя граница числа элементов в одной странице выдачи. | `integer` | необязательное | — |
 | `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
 
@@ -82,7 +82,7 @@ OpenAPI `internal_employees.EmployeeListRequest`. Go [`InternalEmployeesEmployee
 
 ## internal-employees-employeeresponse
 
-OpenAPI `internal_employees.EmployeeResponse`. Go [`InternalEmployeesEmployeeResponse`](../../api.gen.go#L23865).
+OpenAPI `internal_employees.EmployeeResponse`. Go [`EmployeesEmployeeResponse`](../../models.gen.go#L1455).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -114,7 +114,7 @@ OpenAPI `internal_employees.EmployeeResponse`. Go [`InternalEmployeesEmployeeRes
 
 ## internal-employees-employeerestorerequest
 
-OpenAPI `internal_employees.EmployeeRestoreRequest`. Go [`InternalEmployeesEmployeeRestoreRequest`](../../api.gen.go#L23925).
+OpenAPI `internal_employees.EmployeeRestoreRequest`. Go [`EmployeesEmployeeRestoreRequest`](../../models.gen.go#L1458).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -126,7 +126,7 @@ OpenAPI `internal_employees.EmployeeRestoreRequest`. Go [`InternalEmployeesEmplo
 
 ## internal-employees-employeerestoreresponse
 
-OpenAPI `internal_employees.EmployeeRestoreResponse`. Go [`InternalEmployeesEmployeeRestoreResponse`](../../api.gen.go#L23931).
+OpenAPI `internal_employees.EmployeeRestoreResponse`. Go [`EmployeesEmployeeRestoreResponse`](../../models.gen.go#L1461).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -138,7 +138,7 @@ OpenAPI `internal_employees.EmployeeRestoreResponse`. Go [`InternalEmployeesEmpl
 
 ## internal-employees-employeeupdaterequest
 
-OpenAPI `internal_employees.EmployeeUpdateRequest`. Go [`InternalEmployeesEmployeeUpdateRequest`](../../api.gen.go#L23937).
+OpenAPI `internal_employees.EmployeeUpdateRequest`. Go [`EmployeesEmployeeUpdateRequest`](../../models.gen.go#L1464).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -164,7 +164,7 @@ OpenAPI `internal_employees.EmployeeUpdateRequest`. Go [`InternalEmployeesEmploy
 
 ## internal-employees-filter
 
-OpenAPI `internal_employees.Filter`. Go [`InternalEmployeesFilter`](../../api.gen.go#L23985).
+OpenAPI `internal_employees.Filter`. Go [`EmployeesFilter`](../../models.gen.go#L1467).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -173,11 +173,11 @@ OpenAPI `internal_employees.Filter`. Go [`InternalEmployeesFilter`](../../api.ge
 
 ## internal-employees-swaggeremployeelistresponse
 
-OpenAPI `internal_employees.SwaggerEmployeeListResponse`. Go [`InternalEmployeesSwaggerEmployeeListResponse`](../../api.gen.go#L23994).
+OpenAPI `internal_employees.SwaggerEmployeeListResponse`. Go [`EmployeesSwaggerEmployeeListResponse`](../../models.gen.go#L1470).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
-| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`InternalEmployeesEmployeeResponse`](models-internal-employees.md#internal-employees-employeeresponse) | необязательное | — |
+| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`EmployeesEmployeeResponse`](models-internal-employees.md#internal-employees-employeeresponse) | необязательное | — |
 | `limit` | Верхняя граница числа элементов в одной странице выдачи. | `integer` | необязательное | — |
 | `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
 | `totalCount` | Общее число записей, удовлетворяющих запросу, до разбиения на страницы. | `integer` | необязательное | — |

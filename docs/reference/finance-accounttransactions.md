@@ -8,7 +8,7 @@
 
 | HTTP | Метод Connection | Request | Response | Успех | Ошибки по OpenAPI |
 | --- | --- | --- | --- | --- | --- |
-| <a name="index-listfinanceaccounttransactionsv1"></a> `POST /api/finance/v1/account_transactions/list` | [`ListFinanceAccountTransactionsV1`](#listfinanceaccounttransactionsv1) | [`FinanceV1AccountTransactionsListJSONRequestBody`](models-account.md#accounttransactionslistrequest) | [`*AccountTransactionsResponse`](models-account.md#accounttransactionsresponse) | [200](#listfinanceaccounttransactionsv1-http-200) — Поля `items`, `startBalance`, `sumTotal` | — |
+| <a name="index-listfinanceaccounttransactionsv1"></a> `POST /api/finance/v1/account_transactions/list` | [`ListFinanceAccountTransactionsV1`](#listfinanceaccounttransactionsv1) | [`FinanceV1AccountTransactionsListRequest`](models-account.md#accounttransactionslistrequest) | [`*AccountTransactionsResponse`](models-account.md#accounttransactionsresponse) | [200](#listfinanceaccounttransactionsv1-http-200) — Поля `items`, `startBalance`, `sumTotal` | — |
 
 ## ListFinanceAccountTransactionsV1
 
@@ -19,7 +19,7 @@
 Получает список данные ресурса `account_transactions` в группе «Finance.AccountTransactions».
 
 ```go
-ListFinanceAccountTransactionsV1(ctx context.Context, request FinanceV1AccountTransactionsListJSONRequestBody, timeoutSeconds *int) (*AccountTransactionsResponse, error)
+ListFinanceAccountTransactionsV1(ctx context.Context, request FinanceV1AccountTransactionsListRequest, timeoutSeconds *int) (*AccountTransactionsResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -30,7 +30,7 @@ ListFinanceAccountTransactionsV1(ctx context.Context, request FinanceV1AccountTr
 
 ### Тело запроса
 
-Тип аргумента `request` — [`FinanceV1AccountTransactionsListJSONRequestBody`](../../api.gen.go#L28814).
+Тип аргумента `request` — [`FinanceV1AccountTransactionsListRequest`](../../models.gen.go#L1704).
 
 OpenAPI требует JSON-тело.
 
@@ -59,7 +59,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.FinanceV1AccountTransactionsListJSONRequestBody
+var request iikocloud.FinanceV1AccountTransactionsListRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }

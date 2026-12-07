@@ -6,7 +6,7 @@
 
 ## internal-finance-chartofaccounts-chartofaccount
 
-OpenAPI `internal_finance_chartofaccounts.ChartOfAccount`. Go [`InternalFinanceChartofaccountsChartOfAccount`](../../api.gen.go#L24771).
+OpenAPI `internal_finance_chartofaccounts.ChartOfAccount`. Go [`FinanceChartofaccountsChartOfAccount`](../../models.gen.go#L1677).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -23,7 +23,7 @@ OpenAPI `internal_finance_chartofaccounts.ChartOfAccount`. Go [`InternalFinanceC
 
 ## internal-finance-chartofaccounts-chartofaccountslistrequest
 
-OpenAPI `internal_finance_chartofaccounts.ChartOfAccountsListRequest`. Go [`InternalFinanceChartofaccountsChartOfAccountsListRequest`](../../api.gen.go#L24804).
+OpenAPI `internal_finance_chartofaccounts.ChartOfAccountsListRequest`. Go [`FinanceChartofaccountsChartOfAccountsListRequest`](../../models.gen.go#L1680).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -36,11 +36,11 @@ OpenAPI `internal_finance_chartofaccounts.ChartOfAccountsListRequest`. Go [`Inte
 
 ## internal-finance-chartofaccounts-chartofaccountslistresponse
 
-OpenAPI `internal_finance_chartofaccounts.ChartOfAccountsListResponse`. Go [`InternalFinanceChartofaccountsChartOfAccountsListResponse`](../../api.gen.go#L24813).
+OpenAPI `internal_finance_chartofaccounts.ChartOfAccountsListResponse`. Go [`FinanceChartofaccountsChartOfAccountsListResponse`](../../models.gen.go#L1683).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
-| `accounts` | Подробности приведены в описании схемы OpenAPI. | массив [`InternalFinanceChartofaccountsChartOfAccount`](models-internal-finance-chartofaccounts.md#internal-finance-chartofaccounts-chartofaccount) | необязательное | — |
+| `accounts` | Подробности приведены в описании схемы OpenAPI. | массив [`FinanceChartofaccountsChartOfAccount`](models-internal-finance-chartofaccounts.md#internal-finance-chartofaccounts-chartofaccount) | необязательное | — |
 
 Используется в операциях
 

@@ -8,11 +8,11 @@
 
 | HTTP | Метод Connection | Request | Response | Успех | Ошибки по OpenAPI |
 | --- | --- | --- | --- | --- | --- |
-| <a name="index-createnomenclaturecategoryv1"></a> `POST /api/nomenclature/v1/category/create` | [`CreateNomenclatureCategoryV1`](#createnomenclaturecategoryv1) | [`NomenclatureV1CategoryCreateJSONRequestBody`](models-nomenclature.md#nomenclaturecategorycreaterequest) | [`*NomenclatureCategoryWriteResponse`](models-nomenclature.md#nomenclaturecategorywriteresponse) | [201](#createnomenclaturecategoryv1-http-201) — Объект создан, поля `id` | [400](#createnomenclaturecategoryv1-http-400), [401](#createnomenclaturecategoryv1-http-401), [403](#createnomenclaturecategoryv1-http-403), [429](#createnomenclaturecategoryv1-http-429), [500](#createnomenclaturecategoryv1-http-500), [502](#createnomenclaturecategoryv1-http-502) |
-| <a name="index-deletenomenclaturecategoryv1"></a> `POST /api/nomenclature/v1/category/delete` | [`DeleteNomenclatureCategoryV1`](#deletenomenclaturecategoryv1) | [`NomenclatureV1CategoryDeleteJSONRequestBody`](models-nomenclature.md#nomenclaturecategorydeleterequest) | [`*NomenclatureCategoryWriteResponse`](models-nomenclature.md#nomenclaturecategorywriteresponse) | [200](#deletenomenclaturecategoryv1-http-200) — Поля `id` | [400](#deletenomenclaturecategoryv1-http-400), [401](#deletenomenclaturecategoryv1-http-401), [403](#deletenomenclaturecategoryv1-http-403), [429](#deletenomenclaturecategoryv1-http-429), [500](#deletenomenclaturecategoryv1-http-500), [502](#deletenomenclaturecategoryv1-http-502) |
-| <a name="index-listnomenclaturecategoriesv1"></a> `POST /api/nomenclature/v1/category/list` | [`ListNomenclatureCategoriesV1`](#listnomenclaturecategoriesv1) | [`NomenclatureV1CategoryListJSONRequestBody`](models-nomenclature.md#nomenclaturecategorylistrequest) | [`*NomenclatureCategoryListResponse`](models-nomenclature.md#nomenclaturecategorylistresponse) | [200](#listnomenclaturecategoriesv1-http-200) — Список в `items` | [400](#listnomenclaturecategoriesv1-http-400), [401](#listnomenclaturecategoriesv1-http-401), [403](#listnomenclaturecategoriesv1-http-403), [429](#listnomenclaturecategoriesv1-http-429), [500](#listnomenclaturecategoriesv1-http-500), [502](#listnomenclaturecategoriesv1-http-502) |
-| <a name="index-restorenomenclaturecategoryv1"></a> `POST /api/nomenclature/v1/category/restore` | [`RestoreNomenclatureCategoryV1`](#restorenomenclaturecategoryv1) | [`NomenclatureV1CategoryRestoreJSONRequestBody`](models-nomenclature.md#nomenclaturecategoryrestorerequest) | [`*NomenclatureCategoryWriteResponse`](models-nomenclature.md#nomenclaturecategorywriteresponse) | [200](#restorenomenclaturecategoryv1-http-200) — Поля `id` | [400](#restorenomenclaturecategoryv1-http-400), [401](#restorenomenclaturecategoryv1-http-401), [403](#restorenomenclaturecategoryv1-http-403), [429](#restorenomenclaturecategoryv1-http-429), [500](#restorenomenclaturecategoryv1-http-500), [502](#restorenomenclaturecategoryv1-http-502) |
-| <a name="index-updatenomenclaturecategoryv1"></a> `POST /api/nomenclature/v1/category/update` | [`UpdateNomenclatureCategoryV1`](#updatenomenclaturecategoryv1) | [`NomenclatureV1CategoryUpdateJSONRequestBody`](models-nomenclature.md#nomenclaturecategoryupdaterequest) | [`*NomenclatureCategoryWriteResponse`](models-nomenclature.md#nomenclaturecategorywriteresponse) | [200](#updatenomenclaturecategoryv1-http-200) — Поля `id` | [400](#updatenomenclaturecategoryv1-http-400), [401](#updatenomenclaturecategoryv1-http-401), [403](#updatenomenclaturecategoryv1-http-403), [429](#updatenomenclaturecategoryv1-http-429), [500](#updatenomenclaturecategoryv1-http-500), [502](#updatenomenclaturecategoryv1-http-502) |
+| <a name="index-createnomenclaturecategoryv1"></a> `POST /api/nomenclature/v1/category/create` | [`CreateNomenclatureCategoryV1`](#createnomenclaturecategoryv1) | [`NomenclatureV1CategoryCreateRequest`](models-nomenclature.md#nomenclaturecategorycreaterequest) | [`*NomenclatureCategoryWriteResponse`](models-nomenclature.md#nomenclaturecategorywriteresponse) | [201](#createnomenclaturecategoryv1-http-201) — Объект создан, поля `id` | [400](#createnomenclaturecategoryv1-http-400), [401](#createnomenclaturecategoryv1-http-401), [403](#createnomenclaturecategoryv1-http-403), [429](#createnomenclaturecategoryv1-http-429), [500](#createnomenclaturecategoryv1-http-500), [502](#createnomenclaturecategoryv1-http-502) |
+| <a name="index-deletenomenclaturecategoryv1"></a> `POST /api/nomenclature/v1/category/delete` | [`DeleteNomenclatureCategoryV1`](#deletenomenclaturecategoryv1) | [`NomenclatureV1CategoryDeleteRequest`](models-nomenclature.md#nomenclaturecategorydeleterequest) | [`*NomenclatureCategoryWriteResponse`](models-nomenclature.md#nomenclaturecategorywriteresponse) | [200](#deletenomenclaturecategoryv1-http-200) — Поля `id` | [400](#deletenomenclaturecategoryv1-http-400), [401](#deletenomenclaturecategoryv1-http-401), [403](#deletenomenclaturecategoryv1-http-403), [429](#deletenomenclaturecategoryv1-http-429), [500](#deletenomenclaturecategoryv1-http-500), [502](#deletenomenclaturecategoryv1-http-502) |
+| <a name="index-listnomenclaturecategoriesv1"></a> `POST /api/nomenclature/v1/category/list` | [`ListNomenclatureCategoriesV1`](#listnomenclaturecategoriesv1) | [`NomenclatureV1CategoryListRequest`](models-nomenclature.md#nomenclaturecategorylistrequest) | [`*NomenclatureCategoryListResponse`](models-nomenclature.md#nomenclaturecategorylistresponse) | [200](#listnomenclaturecategoriesv1-http-200) — Список в `items` | [400](#listnomenclaturecategoriesv1-http-400), [401](#listnomenclaturecategoriesv1-http-401), [403](#listnomenclaturecategoriesv1-http-403), [429](#listnomenclaturecategoriesv1-http-429), [500](#listnomenclaturecategoriesv1-http-500), [502](#listnomenclaturecategoriesv1-http-502) |
+| <a name="index-restorenomenclaturecategoryv1"></a> `POST /api/nomenclature/v1/category/restore` | [`RestoreNomenclatureCategoryV1`](#restorenomenclaturecategoryv1) | [`NomenclatureV1CategoryRestoreRequest`](models-nomenclature.md#nomenclaturecategoryrestorerequest) | [`*NomenclatureCategoryWriteResponse`](models-nomenclature.md#nomenclaturecategorywriteresponse) | [200](#restorenomenclaturecategoryv1-http-200) — Поля `id` | [400](#restorenomenclaturecategoryv1-http-400), [401](#restorenomenclaturecategoryv1-http-401), [403](#restorenomenclaturecategoryv1-http-403), [429](#restorenomenclaturecategoryv1-http-429), [500](#restorenomenclaturecategoryv1-http-500), [502](#restorenomenclaturecategoryv1-http-502) |
+| <a name="index-updatenomenclaturecategoryv1"></a> `POST /api/nomenclature/v1/category/update` | [`UpdateNomenclatureCategoryV1`](#updatenomenclaturecategoryv1) | [`NomenclatureV1CategoryUpdateRequest`](models-nomenclature.md#nomenclaturecategoryupdaterequest) | [`*NomenclatureCategoryWriteResponse`](models-nomenclature.md#nomenclaturecategorywriteresponse) | [200](#updatenomenclaturecategoryv1-http-200) — Поля `id` | [400](#updatenomenclaturecategoryv1-http-400), [401](#updatenomenclaturecategoryv1-http-401), [403](#updatenomenclaturecategoryv1-http-403), [429](#updatenomenclaturecategoryv1-http-429), [500](#updatenomenclaturecategoryv1-http-500), [502](#updatenomenclaturecategoryv1-http-502) |
 
 ## CreateNomenclatureCategoryV1
 
@@ -23,7 +23,7 @@
 Создаёт данные ресурса `category` в группе «Nomenclature.NomenclatureCategory».
 
 ```go
-CreateNomenclatureCategoryV1(ctx context.Context, request NomenclatureV1CategoryCreateJSONRequestBody, timeoutSeconds *int) (*NomenclatureCategoryWriteResponse, error)
+CreateNomenclatureCategoryV1(ctx context.Context, request NomenclatureV1CategoryCreateRequest, timeoutSeconds *int) (*NomenclatureCategoryWriteResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -34,7 +34,7 @@ CreateNomenclatureCategoryV1(ctx context.Context, request NomenclatureV1Category
 
 ### Тело запроса
 
-Тип аргумента `request` — [`NomenclatureV1CategoryCreateJSONRequestBody`](../../api.gen.go#L29591).
+Тип аргумента `request` — [`NomenclatureV1CategoryCreateRequest`](../../models.gen.go#L2721).
 
 OpenAPI требует JSON-тело.
 
@@ -55,7 +55,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.NomenclatureV1CategoryCreateJSONRequestBody
+var request iikocloud.NomenclatureV1CategoryCreateRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -106,7 +106,7 @@ if err != nil {
 Удаляет данные ресурса `category` в группе «Nomenclature.NomenclatureCategory».
 
 ```go
-DeleteNomenclatureCategoryV1(ctx context.Context, request NomenclatureV1CategoryDeleteJSONRequestBody, timeoutSeconds *int) (*NomenclatureCategoryWriteResponse, error)
+DeleteNomenclatureCategoryV1(ctx context.Context, request NomenclatureV1CategoryDeleteRequest, timeoutSeconds *int) (*NomenclatureCategoryWriteResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -117,7 +117,7 @@ DeleteNomenclatureCategoryV1(ctx context.Context, request NomenclatureV1Category
 
 ### Тело запроса
 
-Тип аргумента `request` — [`NomenclatureV1CategoryDeleteJSONRequestBody`](../../api.gen.go#L29594).
+Тип аргумента `request` — [`NomenclatureV1CategoryDeleteRequest`](../../models.gen.go#L2724).
 
 OpenAPI требует JSON-тело.
 
@@ -138,7 +138,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.NomenclatureV1CategoryDeleteJSONRequestBody
+var request iikocloud.NomenclatureV1CategoryDeleteRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -189,7 +189,7 @@ if err != nil {
 Получает список данные ресурса `category` в группе «Nomenclature.NomenclatureCategory».
 
 ```go
-ListNomenclatureCategoriesV1(ctx context.Context, request NomenclatureV1CategoryListJSONRequestBody, timeoutSeconds *int) (*NomenclatureCategoryListResponse, error)
+ListNomenclatureCategoriesV1(ctx context.Context, request NomenclatureV1CategoryListRequest, timeoutSeconds *int) (*NomenclatureCategoryListResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -200,7 +200,7 @@ ListNomenclatureCategoriesV1(ctx context.Context, request NomenclatureV1Category
 
 ### Тело запроса
 
-Тип аргумента `request` — [`NomenclatureV1CategoryListJSONRequestBody`](../../api.gen.go#L29597).
+Тип аргумента `request` — [`NomenclatureV1CategoryListRequest`](../../models.gen.go#L2727).
 
 OpenAPI требует JSON-тело.
 
@@ -226,7 +226,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.NomenclatureV1CategoryListJSONRequestBody
+var request iikocloud.NomenclatureV1CategoryListRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -287,7 +287,7 @@ if err != nil {
 Восстанавливает данные ресурса `category` в группе «Nomenclature.NomenclatureCategory».
 
 ```go
-RestoreNomenclatureCategoryV1(ctx context.Context, request NomenclatureV1CategoryRestoreJSONRequestBody, timeoutSeconds *int) (*NomenclatureCategoryWriteResponse, error)
+RestoreNomenclatureCategoryV1(ctx context.Context, request NomenclatureV1CategoryRestoreRequest, timeoutSeconds *int) (*NomenclatureCategoryWriteResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -298,7 +298,7 @@ RestoreNomenclatureCategoryV1(ctx context.Context, request NomenclatureV1Categor
 
 ### Тело запроса
 
-Тип аргумента `request` — [`NomenclatureV1CategoryRestoreJSONRequestBody`](../../api.gen.go#L29600).
+Тип аргумента `request` — [`NomenclatureV1CategoryRestoreRequest`](../../models.gen.go#L2730).
 
 OpenAPI требует JSON-тело.
 
@@ -319,7 +319,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.NomenclatureV1CategoryRestoreJSONRequestBody
+var request iikocloud.NomenclatureV1CategoryRestoreRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -370,7 +370,7 @@ if err != nil {
 Обновляет данные ресурса `category` в группе «Nomenclature.NomenclatureCategory».
 
 ```go
-UpdateNomenclatureCategoryV1(ctx context.Context, request NomenclatureV1CategoryUpdateJSONRequestBody, timeoutSeconds *int) (*NomenclatureCategoryWriteResponse, error)
+UpdateNomenclatureCategoryV1(ctx context.Context, request NomenclatureV1CategoryUpdateRequest, timeoutSeconds *int) (*NomenclatureCategoryWriteResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -381,7 +381,7 @@ UpdateNomenclatureCategoryV1(ctx context.Context, request NomenclatureV1Category
 
 ### Тело запроса
 
-Тип аргумента `request` — [`NomenclatureV1CategoryUpdateJSONRequestBody`](../../api.gen.go#L29603).
+Тип аргумента `request` — [`NomenclatureV1CategoryUpdateRequest`](../../models.gen.go#L2733).
 
 OpenAPI требует JSON-тело.
 
@@ -403,7 +403,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.NomenclatureV1CategoryUpdateJSONRequestBody
+var request iikocloud.NomenclatureV1CategoryUpdateRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }

@@ -8,7 +8,7 @@
 
 | HTTP | Метод Connection | Request | Response | Успех | Ошибки по OpenAPI |
 | --- | --- | --- | --- | --- | --- |
-| <a name="index-getorganizationslegacyv1"></a> `GET /api/1/organizations` | [`GetOrganizationsLegacyV1`](#getorganizationslegacyv1) · deprecated | Без тела | [`*IikoTransportPublicApiContractsOrganizationsGetSimpleOrganizationsResponse`](models-organizations.md#iikotransport-publicapi-contracts-organizations-getsimpleorganizationsresponse) | [200](#getorganizationslegacyv1-http-200) — Список в `organizations` | [400](#getorganizationslegacyv1-http-400), [401](#getorganizationslegacyv1-http-401), [408](#getorganizationslegacyv1-http-408), [500](#getorganizationslegacyv1-http-500) |
+| <a name="index-getorganizationslegacyv1"></a> `GET /api/1/organizations` | [`GetOrganizationsLegacyV1`](#getorganizationslegacyv1) · deprecated | Без тела | [`*ContractsOrganizationsGetSimpleOrganizationsResponse`](models-organizations.md#iikotransport-publicapi-contracts-organizations-getsimpleorganizationsresponse) | [200](#getorganizationslegacyv1-http-200) — Список в `organizations` | [400](#getorganizationslegacyv1-http-400), [401](#getorganizationslegacyv1-http-401), [408](#getorganizationslegacyv1-http-408), [500](#getorganizationslegacyv1-http-500) |
 
 ## GetOrganizationsLegacyV1
 
@@ -21,7 +21,7 @@
 iiko пометила операцию как устаревшую.
 
 ```go
-GetOrganizationsLegacyV1(ctx context.Context, timeoutSeconds *int) (*IikoTransportPublicApiContractsOrganizationsGetSimpleOrganizationsResponse, error)
+GetOrganizationsLegacyV1(ctx context.Context, timeoutSeconds *int) (*ContractsOrganizationsGetSimpleOrganizationsResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -44,11 +44,11 @@ if err != nil {
 
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| [200 OK](#getorganizationslegacyv1-http-200) | Список в `organizations` | [`IikoTransportPublicApiContractsOrganizationsGetSimpleOrganizationsResponse`](models-organizations.md#iikotransport-publicapi-contracts-organizations-getsimpleorganizationsresponse) | [`*IikoTransportPublicApiContractsOrganizationsGetSimpleOrganizationsResponse`](../../api.gen.go#L21526) |
-| [400 Bad Request](../errors.md#http-400) | <a name="getorganizationslegacyv1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="getorganizationslegacyv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [408 Request Timeout](../errors.md#http-408) | <a name="getorganizationslegacyv1-http-408"></a> Истекло время, отведённое на обработку запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="getorganizationslegacyv1-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#getorganizationslegacyv1-http-200) | Список в `organizations` | [`ContractsOrganizationsGetSimpleOrganizationsResponse`](models-organizations.md#iikotransport-publicapi-contracts-organizations-getsimpleorganizationsresponse) | [`*ContractsOrganizationsGetSimpleOrganizationsResponse`](../../models.gen.go#L1128) |
+| [400 Bad Request](../errors.md#http-400) | <a name="getorganizationslegacyv1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="getorganizationslegacyv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [408 Request Timeout](../errors.md#http-408) | <a name="getorganizationslegacyv1-http-408"></a> Истекло время, отведённое на обработку запроса. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="getorganizationslegacyv1-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
@@ -60,7 +60,7 @@ if err != nil {
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
 | `correlationId` | Идентификатор вызова для диагностики и обращения в поддержку. | `string` (`uuid`) | обязательное | — |
-| `organizations` | Организации, попавшие в ответ с учётом прав API-ключа и параметров запроса. См. [GetOrganizations](organizations.md#getorganizations). | массив [`IikoTransportPublicApiContractsOrganizationsSimpleOrganizationInfo`](models-organizations.md#iikotransport-publicapi-contracts-organizations-simpleorganizationinfo) | обязательное | — |
+| `organizations` | Организации, попавшие в ответ с учётом прав API-ключа и параметров запроса. См. [GetOrganizations](organizations.md#getorganizations). | массив [`ContractsOrganizationsSimpleOrganizationInfo`](models-organizations.md#iikotransport-publicapi-contracts-organizations-simpleorganizationinfo) | обязательное | — |
 
 Пример структуры JSON. Значения демонстрационные.
 

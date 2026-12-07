@@ -8,8 +8,8 @@
 
 | HTTP | Метод Connection | Request | Response | Успех | Ошибки по OpenAPI |
 | --- | --- | --- | --- | --- | --- |
-| <a name="index-getwebhookssettingsv1"></a> `POST /api/1/webhooks/settings` | [`GetWebhooksSettingsV1`](#getwebhookssettingsv1) | [`*V1WebhooksSettingsJSONRequestBody`](models-webhooks.md#iikotransport-publicapi-contracts-webhooks-getwebhooksettingsrequest) | [`*IikoTransportPublicApiContractsWebHooksGetWebHookSettingsResponse`](models-webhooks.md#iikotransport-publicapi-contracts-webhooks-getwebhooksettingsresponse) | [200](#getwebhookssettingsv1-http-200) — Поля `apiLoginName`, `authToken`, `webHooksFilter` и ещё 1 | [400](#getwebhookssettingsv1-http-400), [401](#getwebhookssettingsv1-http-401), [408](#getwebhookssettingsv1-http-408), [500](#getwebhookssettingsv1-http-500) |
-| <a name="index-updatewebhookssettingsv1"></a> `POST /api/1/webhooks/update_settings` | [`UpdateWebhooksSettingsV1`](#updatewebhookssettingsv1) | [`*V1WebhooksUpdateSettingsJSONRequestBody`](models-webhooks.md#iikotransport-publicapi-contracts-webhooks-updatewebhooksettingsrequest) | [`*IikoTransportPublicApiContractsCommonCorrelationIdResponse`](models-common.md#iikotransport-publicapi-contracts-common-correlationidresponse) | [200](#updatewebhookssettingsv1-http-200) — Поля `correlationId` | [400](#updatewebhookssettingsv1-http-400), [401](#updatewebhookssettingsv1-http-401), [408](#updatewebhookssettingsv1-http-408), [500](#updatewebhookssettingsv1-http-500) |
+| <a name="index-getwebhookssettingsv1"></a> `POST /api/1/webhooks/settings` | [`GetWebhooksSettingsV1`](#getwebhookssettingsv1) | [`*V1WebhooksSettingsRequest`](models-webhooks.md#iikotransport-publicapi-contracts-webhooks-getwebhooksettingsrequest) | [`*ContractsWebHooksGetWebHookSettingsResponse`](models-webhooks.md#iikotransport-publicapi-contracts-webhooks-getwebhooksettingsresponse) | [200](#getwebhookssettingsv1-http-200) — Поля `apiLoginName`, `authToken`, `webHooksFilter` и ещё 1 | [400](#getwebhookssettingsv1-http-400), [401](#getwebhookssettingsv1-http-401), [408](#getwebhookssettingsv1-http-408), [500](#getwebhookssettingsv1-http-500) |
+| <a name="index-updatewebhookssettingsv1"></a> `POST /api/1/webhooks/update_settings` | [`UpdateWebhooksSettingsV1`](#updatewebhookssettingsv1) | [`*V1WebhooksUpdateSettingsRequest`](models-webhooks.md#iikotransport-publicapi-contracts-webhooks-updatewebhooksettingsrequest) | [`*ContractsCommonCorrelationIdResponse`](models-common.md#iikotransport-publicapi-contracts-common-correlationidresponse) | [200](#updatewebhookssettingsv1-http-200) — Поля `correlationId` | [400](#updatewebhookssettingsv1-http-400), [401](#updatewebhookssettingsv1-http-401), [408](#updatewebhookssettingsv1-http-408), [500](#updatewebhookssettingsv1-http-500) |
 
 ## GetWebhooksSettingsV1
 
@@ -20,7 +20,7 @@
 Получает данные для `webhooks/settings` в группе «Webhooks».
 
 ```go
-GetWebhooksSettingsV1(ctx context.Context, request *V1WebhooksSettingsJSONRequestBody, timeoutSeconds *int) (*IikoTransportPublicApiContractsWebHooksGetWebHookSettingsResponse, error)
+GetWebhooksSettingsV1(ctx context.Context, request *V1WebhooksSettingsRequest, timeoutSeconds *int) (*ContractsWebHooksGetWebHookSettingsResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -31,11 +31,11 @@ GetWebhooksSettingsV1(ctx context.Context, request *V1WebhooksSettingsJSONReques
 
 ### Тело запроса
 
-Тип аргумента `request` — [`*V1WebhooksSettingsJSONRequestBody`](../../api.gen.go#L28701).
+Тип аргумента `request` — [`*V1WebhooksSettingsRequest`](../../models.gen.go#L3471).
 
 При `nil` SDK отправляет запрос без тела. Обязательные поля в таблице относятся к переданному JSON.
 
-Модель JSON — [`IikoTransportPublicApiContractsWebHooksGetWebHookSettingsRequest`](models-webhooks.md#iikotransport-publicapi-contracts-webhooks-getwebhooksettingsrequest).
+Модель JSON — [`ContractsWebHooksGetWebHookSettingsRequest`](models-webhooks.md#iikotransport-publicapi-contracts-webhooks-getwebhooksettingsrequest).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -54,7 +54,7 @@ GetWebhooksSettingsV1(ctx context.Context, request *V1WebhooksSettingsJSONReques
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.V1WebhooksSettingsJSONRequestBody
+var request iikocloud.V1WebhooksSettingsRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -69,11 +69,11 @@ if err != nil {
 
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| [200 OK](#getwebhookssettingsv1-http-200) | Поля `apiLoginName`, `authToken`, `webHooksFilter` и ещё 1 | [`IikoTransportPublicApiContractsWebHooksGetWebHookSettingsResponse`](models-webhooks.md#iikotransport-publicapi-contracts-webhooks-getwebhooksettingsresponse) | [`*IikoTransportPublicApiContractsWebHooksGetWebHookSettingsResponse`](../../api.gen.go#L23088) |
-| [400 Bad Request](../errors.md#http-400) | <a name="getwebhookssettingsv1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="getwebhookssettingsv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [408 Request Timeout](../errors.md#http-408) | <a name="getwebhookssettingsv1-http-408"></a> Истекло время, отведённое на обработку запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="getwebhookssettingsv1-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#getwebhookssettingsv1-http-200) | Поля `apiLoginName`, `authToken`, `webHooksFilter` и ещё 1 | [`ContractsWebHooksGetWebHookSettingsResponse`](models-webhooks.md#iikotransport-publicapi-contracts-webhooks-getwebhooksettingsresponse) | [`*ContractsWebHooksGetWebHookSettingsResponse`](../../models.gen.go#L1413) |
+| [400 Bad Request](../errors.md#http-400) | <a name="getwebhookssettingsv1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="getwebhookssettingsv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [408 Request Timeout](../errors.md#http-408) | <a name="getwebhookssettingsv1-http-408"></a> Истекло время, отведённое на обработку запроса. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="getwebhookssettingsv1-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
@@ -87,7 +87,7 @@ if err != nil {
 | `apiLoginName` | Название — `apilogin`. | `string` | обязательное, допускает `null` | — |
 | `authToken` | Подробности приведены в описании схемы OpenAPI. | `string` | необязательное, допускает `null` | — |
 | `correlationId` | Идентификатор вызова для диагностики и обращения в поддержку. | `string` (`uuid`) | обязательное | — |
-| `webHooksFilter` | Данные — `web` / `hooks` / фильтр. | `allOf` ([`IikoTransportPublicApiContractsIntegrationWebHooksFiltersWebHooksFilter`](models-integration.md#iikotransport-publicapi-contracts-integration-webhooksfilters-webhooksfilter)) | необязательное, допускает `null` | — |
+| `webHooksFilter` | Данные — `web` / `hooks` / фильтр. | `allOf` ([`ContractsIntegrationWebHooksFiltersWebHooksFilter`](models-integration.md#iikotransport-publicapi-contracts-integration-webhooksfilters-webhooksfilter)) | необязательное, допускает `null` | — |
 | `webHooksUri` | Подробности приведены в описании схемы OpenAPI. | `string` | обязательное, допускает `null` | — |
 
 Пример структуры JSON. Значения демонстрационные.
@@ -109,7 +109,7 @@ if err != nil {
 Обновляет данные ресурса `webhooks` в группе «Webhooks». Поля операции `update_settings` указаны ниже.
 
 ```go
-UpdateWebhooksSettingsV1(ctx context.Context, request *V1WebhooksUpdateSettingsJSONRequestBody, timeoutSeconds *int) (*IikoTransportPublicApiContractsCommonCorrelationIdResponse, error)
+UpdateWebhooksSettingsV1(ctx context.Context, request *V1WebhooksUpdateSettingsRequest, timeoutSeconds *int) (*ContractsCommonCorrelationIdResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -120,17 +120,17 @@ UpdateWebhooksSettingsV1(ctx context.Context, request *V1WebhooksUpdateSettingsJ
 
 ### Тело запроса
 
-Тип аргумента `request` — [`*V1WebhooksUpdateSettingsJSONRequestBody`](../../api.gen.go#L28704).
+Тип аргумента `request` — [`*V1WebhooksUpdateSettingsRequest`](../../models.gen.go#L3474).
 
 При `nil` SDK отправляет запрос без тела. Обязательные поля в таблице относятся к переданному JSON.
 
-Модель JSON — [`IikoTransportPublicApiContractsWebHooksUpdateWebHookSettingsRequest`](models-webhooks.md#iikotransport-publicapi-contracts-webhooks-updatewebhooksettingsrequest).
+Модель JSON — [`ContractsWebHooksUpdateWebHookSettingsRequest`](models-webhooks.md#iikotransport-publicapi-contracts-webhooks-updatewebhooksettingsrequest).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
 | `authToken` | Подробности приведены в описании схемы OpenAPI. | `string` | необязательное, допускает `null` | — |
 | `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | обязательное | — |
-| `webHooksFilter` | Данные — `web` / `hooks` / фильтр. | `allOf` ([`IikoTransportPublicApiContractsIntegrationWebHooksFiltersWebHooksFilter`](models-integration.md#iikotransport-publicapi-contracts-integration-webhooksfilters-webhooksfilter)) | необязательное, допускает `null` | — |
+| `webHooksFilter` | Данные — `web` / `hooks` / фильтр. | `allOf` ([`ContractsIntegrationWebHooksFiltersWebHooksFilter`](models-integration.md#iikotransport-publicapi-contracts-integration-webhooksfilters-webhooksfilter)) | необязательное, допускает `null` | — |
 | `webHooksUri` | Подробности приведены в описании схемы OpenAPI. | `string` | обязательное | — |
 
 ### Пример тела
@@ -147,7 +147,7 @@ UpdateWebhooksSettingsV1(ctx context.Context, request *V1WebhooksUpdateSettingsJ
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.V1WebhooksUpdateSettingsJSONRequestBody
+var request iikocloud.V1WebhooksUpdateSettingsRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -162,11 +162,11 @@ if err != nil {
 
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| [200 OK](#updatewebhookssettingsv1-http-200) | Поля `correlationId` | [`IikoTransportPublicApiContractsCommonCorrelationIdResponse`](models-common.md#iikotransport-publicapi-contracts-common-correlationidresponse) | [`*IikoTransportPublicApiContractsCommonCorrelationIdResponse`](../../api.gen.go#L16115) |
-| [400 Bad Request](../errors.md#http-400) | <a name="updatewebhookssettingsv1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="updatewebhookssettingsv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [408 Request Timeout](../errors.md#http-408) | <a name="updatewebhookssettingsv1-http-408"></a> Истекло время, отведённое на обработку запроса. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="updatewebhookssettingsv1-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`IikoTransportPublicApiContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#updatewebhookssettingsv1-http-200) | Поля `correlationId` | [`ContractsCommonCorrelationIdResponse`](models-common.md#iikotransport-publicapi-contracts-common-correlationidresponse) | [`*ContractsCommonCorrelationIdResponse`](../../models.gen.go#L147) |
+| [400 Bad Request](../errors.md#http-400) | <a name="updatewebhookssettingsv1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="updatewebhookssettingsv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [408 Request Timeout](../errors.md#http-408) | <a name="updatewebhookssettingsv1-http-408"></a> Истекло время, отведённое на обработку запроса. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="updatewebhookssettingsv1-http-500"></a> Внутренний сбой iikoCloud. Точную причину уточняйте по данным ошибки. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 
 Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
 [Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).

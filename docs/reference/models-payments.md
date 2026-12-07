@@ -6,20 +6,20 @@
 
 ## iikotransport-publicapi-contracts-payments-paymentlink
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Payments.PaymentLink`. Go [`IikoTransportPublicApiContractsPaymentsPaymentLink`](../../api.gen.go#L21739).
+OpenAPI `iikoTransport.PublicApi.Contracts.Payments.PaymentLink`. Go [`ContractsPaymentsPaymentLink`](../../models.gen.go#L1164).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
 | `id` | Идентификатор этой записи в iikoCloud. | `string` (`uuid`) | обязательное | — |
 | `integrationType` | Вид — `integration`. | `string` | необязательное, допускает `null` | — |
-| `status` | Состояние записи в её жизненном цикле. Допустимые значения задаёт модель статуса. | `allOf` ([`IikoTransportPublicApiContractsPaymentsPaymentLinkStatus`](models-payments.md#iikotransport-publicapi-contracts-payments-paymentlinkstatus)) | обязательное | — |
+| `status` | Состояние записи в её жизненном цикле. Допустимые значения задаёт модель статуса. | `allOf` ([`ContractsPaymentsPaymentLinkStatus`](models-payments.md#iikotransport-publicapi-contracts-payments-paymentlinkstatus)) | обязательное | — |
 | `statusText` | Данные — статус / текст. | `string` | необязательное, допускает `null` | — |
 | `updatedAt` | Данные — обновление / `at`. В OpenAPI указано время UTC. | `string` (`yyyy-MM-dd HH:mm:ss.fff`) | обязательное | — |
 | `url` | Подробности приведены в описании схемы OpenAPI. | `string` | необязательное, допускает `null` | — |
 
 ## iikotransport-publicapi-contracts-payments-paymentlinkstatus
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Payments.PaymentLinkStatus`. Go [`IikoTransportPublicApiContractsPaymentsPaymentLinkStatus`](../../api.gen.go#L21760).
+OpenAPI `iikoTransport.PublicApi.Contracts.Payments.PaymentLinkStatus`. Go [`ContractsPaymentsPaymentLinkStatus`](../../models.gen.go#L1167).
 
 Тип JSON — `string`.
 

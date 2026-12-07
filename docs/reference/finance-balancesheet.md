@@ -8,7 +8,7 @@
 
 | HTTP | Метод Connection | Request | Response | Успех | Ошибки по OpenAPI |
 | --- | --- | --- | --- | --- | --- |
-| <a name="index-listfinancebalancesheetsv1"></a> `POST /api/finance/v1/balance-sheet/list` | [`ListFinanceBalanceSheetsV1`](#listfinancebalancesheetsv1) | [`FinanceV1BalanceSheetListJSONRequestBody`](models-internal-finance-balancesheet.md#internal-finance-balancesheet-balancesheetlistrequest) | [`*InternalFinanceBalancesheetBalanceSheetListResponse`](models-internal-finance-balancesheet.md#internal-finance-balancesheet-balancesheetlistresponse) | [200](#listfinancebalancesheetsv1-http-200) — Поля `balanceAt`, `balances` | [400](#listfinancebalancesheetsv1-http-400), [401](#listfinancebalancesheetsv1-http-401), [403](#listfinancebalancesheetsv1-http-403), [404](#listfinancebalancesheetsv1-http-404), [429](#listfinancebalancesheetsv1-http-429), [500](#listfinancebalancesheetsv1-http-500), [502](#listfinancebalancesheetsv1-http-502) |
+| <a name="index-listfinancebalancesheetsv1"></a> `POST /api/finance/v1/balance-sheet/list` | [`ListFinanceBalanceSheetsV1`](#listfinancebalancesheetsv1) | [`FinanceV1BalanceSheetListRequest`](models-internal-finance-balancesheet.md#internal-finance-balancesheet-balancesheetlistrequest) | [`*FinanceBalancesheetBalanceSheetListResponse`](models-internal-finance-balancesheet.md#internal-finance-balancesheet-balancesheetlistresponse) | [200](#listfinancebalancesheetsv1-http-200) — Поля `balanceAt`, `balances` | [400](#listfinancebalancesheetsv1-http-400), [401](#listfinancebalancesheetsv1-http-401), [403](#listfinancebalancesheetsv1-http-403), [404](#listfinancebalancesheetsv1-http-404), [429](#listfinancebalancesheetsv1-http-429), [500](#listfinancebalancesheetsv1-http-500), [502](#listfinancebalancesheetsv1-http-502) |
 
 ## ListFinanceBalanceSheetsV1
 
@@ -19,7 +19,7 @@
 Получает список данные ресурса `balance-sheet` в группе «Finance.BalanceSheet».
 
 ```go
-ListFinanceBalanceSheetsV1(ctx context.Context, request FinanceV1BalanceSheetListJSONRequestBody, timeoutSeconds *int) (*InternalFinanceBalancesheetBalanceSheetListResponse, error)
+ListFinanceBalanceSheetsV1(ctx context.Context, request FinanceV1BalanceSheetListRequest, timeoutSeconds *int) (*FinanceBalancesheetBalanceSheetListResponse, error)
 ```
 
 `Authorization: Bearer …` добавляет `Connection`.
@@ -30,11 +30,11 @@ ListFinanceBalanceSheetsV1(ctx context.Context, request FinanceV1BalanceSheetLis
 
 ### Тело запроса
 
-Тип аргумента `request` — [`FinanceV1BalanceSheetListJSONRequestBody`](../../api.gen.go#L28817).
+Тип аргумента `request` — [`FinanceV1BalanceSheetListRequest`](../../models.gen.go#L1713).
 
 OpenAPI требует JSON-тело.
 
-Модель JSON — [`InternalFinanceBalancesheetBalanceSheetListRequest`](models-internal-finance-balancesheet.md#internal-finance-balancesheet-balancesheetlistrequest).
+Модель JSON — [`FinanceBalancesheetBalanceSheetListRequest`](models-internal-finance-balancesheet.md#internal-finance-balancesheet-balancesheetlistrequest).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -56,7 +56,7 @@ OpenAPI требует JSON-тело.
 `requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
 
 ```go
-var request iikocloud.FinanceV1BalanceSheetListJSONRequestBody
+var request iikocloud.FinanceV1BalanceSheetListRequest
 if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
     return err
 }
@@ -71,7 +71,7 @@ if err != nil {
 
 | HTTP | Когда приходит | Тело ответа iiko | Результат Go |
 | --- | --- | --- | --- |
-| [200 OK](#listfinancebalancesheetsv1-http-200) | Поля `balanceAt`, `balances` | [`InternalFinanceBalancesheetBalanceSheetListResponse`](models-internal-finance-balancesheet.md#internal-finance-balancesheet-balancesheetlistresponse) | [`*InternalFinanceBalancesheetBalanceSheetListResponse`](../../api.gen.go#L24588) |
+| [200 OK](#listfinancebalancesheetsv1-http-200) | Поля `balanceAt`, `balances` | [`FinanceBalancesheetBalanceSheetListResponse`](models-internal-finance-balancesheet.md#internal-finance-balancesheet-balancesheetlistresponse) | [`*FinanceBalancesheetBalanceSheetListResponse`](../../models.gen.go#L1641) |
 | [400 Bad Request](../errors.md#http-400) | <a name="listfinancebalancesheetsv1-http-400"></a> iiko отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="listfinancebalancesheetsv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
 | [403 Forbidden](../errors.md#http-403) | <a name="listfinancebalancesheetsv1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
@@ -90,7 +90,7 @@ if err != nil {
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
 | `balanceAt` | Данные — остаток или баланс / `at`. | `string` | необязательное | — |
-| `balances` | Подробности приведены в описании схемы OpenAPI. | массив [`InternalFinanceBalancesheetBalanceItem`](models-internal-finance-balancesheet.md#internal-finance-balancesheet-balanceitem) | необязательное | — |
+| `balances` | Подробности приведены в описании схемы OpenAPI. | массив [`FinanceBalancesheetBalanceItem`](models-internal-finance-balancesheet.md#internal-finance-balancesheet-balanceitem) | необязательное | — |
 
 Пример структуры JSON. Значения демонстрационные.
 

@@ -6,7 +6,7 @@
 
 ## internal-schedule-schedulecreaterequest
 
-OpenAPI `internal_schedule.ScheduleCreateRequest`. Go [`InternalScheduleScheduleCreateRequest`](../../api.gen.go#L25263).
+OpenAPI `internal_schedule.ScheduleCreateRequest`. Go [`ScheduleScheduleCreateRequest`](../../models.gen.go#L3030).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -24,7 +24,7 @@ OpenAPI `internal_schedule.ScheduleCreateRequest`. Go [`InternalScheduleSchedule
 
 ## internal-schedule-scheduledeleterequest
 
-OpenAPI `internal_schedule.ScheduleDeleteRequest`. Go [`InternalScheduleScheduleDeleteRequest`](../../api.gen.go#L25287).
+OpenAPI `internal_schedule.ScheduleDeleteRequest`. Go [`ScheduleScheduleDeleteRequest`](../../models.gen.go#L3033).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -37,7 +37,7 @@ OpenAPI `internal_schedule.ScheduleDeleteRequest`. Go [`InternalScheduleSchedule
 
 ## internal-schedule-scheduledeleteresponse
 
-OpenAPI `internal_schedule.ScheduleDeleteResponse`. Go [`InternalScheduleScheduleDeleteResponse`](../../api.gen.go#L25296).
+OpenAPI `internal_schedule.ScheduleDeleteResponse`. Go [`ScheduleScheduleDeleteResponse`](../../models.gen.go#L3036).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -50,7 +50,7 @@ OpenAPI `internal_schedule.ScheduleDeleteResponse`. Go [`InternalScheduleSchedul
 
 ## internal-schedule-schedulelistrequest
 
-OpenAPI `internal_schedule.ScheduleListRequest`. Go [`InternalScheduleScheduleListRequest`](../../api.gen.go#L25305).
+OpenAPI `internal_schedule.ScheduleListRequest`. Go [`ScheduleScheduleListRequest`](../../models.gen.go#L3039).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -68,11 +68,11 @@ OpenAPI `internal_schedule.ScheduleListRequest`. Go [`InternalScheduleScheduleLi
 
 ## internal-schedule-schedulelistresponse
 
-OpenAPI `internal_schedule.ScheduleListResponse`. Go [`InternalScheduleScheduleListResponse`](../../api.gen.go#L25329).
+OpenAPI `internal_schedule.ScheduleListResponse`. Go [`ScheduleScheduleListResponse`](../../models.gen.go#L3042).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
-| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`InternalScheduleScheduleResponse`](models-internal-schedule.md#internal-schedule-scheduleresponse) | необязательное | — |
+| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`ScheduleScheduleResponse`](models-internal-schedule.md#internal-schedule-scheduleresponse) | необязательное | — |
 | `limit` | Верхняя граница числа элементов в одной странице выдачи. | `integer` | необязательное | — |
 | `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
 | `totalCount` | Общее число записей, удовлетворяющих запросу, до разбиения на страницы. | `integer` | необязательное | — |
@@ -83,7 +83,7 @@ OpenAPI `internal_schedule.ScheduleListResponse`. Go [`InternalScheduleScheduleL
 
 ## internal-schedule-schedulepaymentdetails
 
-OpenAPI `internal_schedule.SchedulePaymentDetails`. Go [`InternalScheduleSchedulePaymentDetails`](../../api.gen.go#L25344).
+OpenAPI `internal_schedule.SchedulePaymentDetails`. Go [`ScheduleSchedulePaymentDetails`](../../models.gen.go#L3045).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -97,7 +97,7 @@ OpenAPI `internal_schedule.SchedulePaymentDetails`. Go [`InternalScheduleSchedul
 
 ## internal-schedule-scheduleresponse
 
-OpenAPI `internal_schedule.ScheduleResponse`. Go [`InternalScheduleScheduleResponse`](../../api.gen.go#L25368).
+OpenAPI `internal_schedule.ScheduleResponse`. Go [`ScheduleScheduleResponse`](../../models.gen.go#L3048).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -111,7 +111,7 @@ OpenAPI `internal_schedule.ScheduleResponse`. Go [`InternalScheduleScheduleRespo
 | `nonPaidMinutes` | Данные — `non` / оплата / `minutes`. | `integer` | необязательное | — |
 | `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | необязательное | — |
 | `organizationName` | Название — организация. | `string` | необязательное | — |
-| `paymentDetails` | Данные — оплата / `details`. | `allOf` ([`InternalScheduleSchedulePaymentDetails`](models-internal-schedule.md#internal-schedule-schedulepaymentdetails)) | необязательное | — |
+| `paymentDetails` | Данные — оплата / `details`. | `allOf` ([`ScheduleSchedulePaymentDetails`](models-internal-schedule.md#internal-schedule-schedulepaymentdetails)) | необязательное | — |
 | `roleId` | Идентификатор — роль. | `string` (`uuid`) | необязательное | — |
 | `roleName` | Название — роль. | `string` | необязательное | — |
 | `scheduleTypeCode` | Код — график / вид. | `string` | необязательное | — |
@@ -125,7 +125,7 @@ OpenAPI `internal_schedule.ScheduleResponse`. Go [`InternalScheduleScheduleRespo
 
 ## internal-schedule-scheduletypelistrequest
 
-OpenAPI `internal_schedule.ScheduleTypeListRequest`. Go [`InternalScheduleScheduleTypeListRequest`](../../api.gen.go#L25419).
+OpenAPI `internal_schedule.ScheduleTypeListRequest`. Go [`ScheduleScheduleTypeListRequest`](../../models.gen.go#L3051).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -139,11 +139,11 @@ OpenAPI `internal_schedule.ScheduleTypeListRequest`. Go [`InternalScheduleSchedu
 
 ## internal-schedule-scheduletypelistresponse
 
-OpenAPI `internal_schedule.ScheduleTypeListResponse`. Go [`InternalScheduleScheduleTypeListResponse`](../../api.gen.go#L25431).
+OpenAPI `internal_schedule.ScheduleTypeListResponse`. Go [`ScheduleScheduleTypeListResponse`](../../models.gen.go#L3054).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
-| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`InternalScheduleScheduleTypeResponse`](models-internal-schedule.md#internal-schedule-scheduletyperesponse) | необязательное | — |
+| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`ScheduleScheduleTypeResponse`](models-internal-schedule.md#internal-schedule-scheduletyperesponse) | необязательное | — |
 | `limit` | Верхняя граница числа элементов в одной странице выдачи. | `integer` | необязательное | — |
 | `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
 | `totalCount` | Общее число записей, удовлетворяющих запросу, до разбиения на страницы. | `integer` | необязательное | — |
@@ -154,7 +154,7 @@ OpenAPI `internal_schedule.ScheduleTypeListResponse`. Go [`InternalScheduleSched
 
 ## internal-schedule-scheduletyperesponse
 
-OpenAPI `internal_schedule.ScheduleTypeResponse`. Go [`InternalScheduleScheduleTypeResponse`](../../api.gen.go#L25446).
+OpenAPI `internal_schedule.ScheduleTypeResponse`. Go [`ScheduleScheduleTypeResponse`](../../models.gen.go#L3057).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
@@ -171,7 +171,7 @@ OpenAPI `internal_schedule.ScheduleTypeResponse`. Go [`InternalScheduleScheduleT
 
 ## internal-schedule-scheduleupdaterequest
 
-OpenAPI `internal_schedule.ScheduleUpdateRequest`. Go [`InternalScheduleScheduleUpdateRequest`](../../api.gen.go#L25479).
+OpenAPI `internal_schedule.ScheduleUpdateRequest`. Go [`ScheduleScheduleUpdateRequest`](../../models.gen.go#L3060).
 
 | JSON-поле | Назначение | Тип | Наличие | Ограничения |
 | --- | --- | --- | --- | --- |
